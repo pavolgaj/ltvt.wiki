@@ -1,0 +1,18 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+
+* This is a list of positions and diameters recorded with the LTVT Circle Drawing Tool
+* It is in LTVT dot file format.
+* The circle names, flag field, and feature type code can be edited with any text processor.
+* A non-blank character in the Flag Field causes the dot to display when the feature size threshold is set to -1.
+
+* Flag Field, Name, Latitude [deg N], Longitude [deg E], Diam [km], FT [USGS feature type code]
+x,Lallemand,-14.441,-84.177,14.7, AA
+x,Eichstadt K,-18.297,-83.374,12.4, SF
+x,Kopff B,-16.928,-86.315,7.7, SF
+x,Kopff C,-18.362,-86.192,13.3, SF
+x,1,-17.801,-85.229,8, GD
+x,2,-16.571,-85.959,15, GD
+x,3,-17.114,-85.32,5.2, MO
+x,4,-16.633,-86.965,15.6, MO
+x,5,-17.668,-87.087,8.7, MO
+x,6,-18.609,-85.2,8.2, LC

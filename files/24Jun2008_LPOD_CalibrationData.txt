@@ -1,0 +1,18 @@
+* Calibration data for Lunar Orbiter image used to create 24 Jun 2008 LPOD 
+*  by Jim Mosher (jimmosher@yahoo.com) 
+
+* For the calibration data file to work without editing place the downloaded file 
+* in the folder C:\LTVT\Lunar_Orbiter\
+* If the file is placed in another folder please edit the calibration accordingly.
+
+*  Edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+U1, 1967/5/25, 09:47:06,86.05,33.95,5503.41,16300,4375,53.79,38.29,-15.878,0.752,3223,2016,31.24,62.941,14654,1509,60.249,13.172,1, C:\LTVT\Lunar_Orbiter\4191_h1_h2_h3.jpg

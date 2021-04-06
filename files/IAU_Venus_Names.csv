@@ -1,0 +1,2056 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+*          They inform the program reading it of the file format.
+
+*---------------------------------------------------------------------------------------
+* The following list consists of all IAU approved names for features on Venus
+* in the database maintained by the United States Geological Survey (USGS) at:
+*
+*  http://planetarynames.wr.usgs.gov/
+*
+* The present list is based on a download of the IAU database made on 14 Feb 2010
+
+* The names are sorted alphabetically with no distinction for feature type.
+* Discontinued names in (square brackets) are segregated at the end.
+* The ? symbols appearing in names indicate characters with diacritical marks that
+* cannot easily be displayed in a non-unicode system.
+
+*---------------------------------------------------------------------------------------
+
+* The data are in comma-separated (CSV) format:  data fields are separated by commas.
+* Do not use commas for any other purpose!
+
+* The latitude - longitude fields must be valid decimal numbers writtten
+*  using a period (.) for the decimal point (where necessary).
+
+* All other fields are treated as strings and can contain any characters other than commas and double quotation marks.
+* Comments can be added beyond the 2-character USGS feature code at the end of the line -- they will be ignored
+
+* The fields that have been retained have the following meanings:
+
+*P,Name,CLAT,CLON,DIAM,FT,Origin
+,Abe Mango Dorsa,47,212,800,DO,Tukano (Brazil) daughter of sun god.
+,Abeona Mons,-44.8,273.1,375,MO,Roman goddess of travelers.
+,Abigail,-52.2,111.2,18.4,AA,First name from Hebrew.
+,Abika,-52.5,104.4,14.5,AA,Mari first name.
+,Abington,-47.8,277.7,21.7,AA,Frances; English actress (1737-1815).
+,Abra,6.2,97.4,7.2,AA,Ewe first name.
+,Abundia Corona,18.5,125,250,CR,Norse goddess of giving.
+,Achall Corona,-31.2,259.6,265,CR,Celtic earth and nature goddess.
+,Achek Dorsa,-37.2,230,1000,DO,Dinka (Sudan) wife of rain god Deng.
+,Acrea Corona,24.2,243.7,200,CR,Greek resplendent mother goddess.
+,Adaiah,-47.3,253.4,18,AA,Hebrew first name.
+,Adamson,-14.8,29.6,27.2,AA,Joy; Austrian author, animal expert (1910-1980).
+,Addams,-56.2,98.9,87,AA,Jane; American social reformer (1860-1935).
+,Aditi Dorsa,-30,189,1200,DO,Indian sky goddess.
+,Adivar,8.9,76.2,30.3,AA,Halide; Turkish educator, author (1883-1964).
+,Adrasthea Tesserae,30,55,750,TE,Greek goddess of law.
+,Adzoba,12.8,117,10,AA,Ewe (Ghana) first name.
+,Aegina Farrum,35.5,20.9,60,FR,Greek river nymph.
+,Aeracura Corona,-19,238.5,250,CR,Celtic earth goddess.
+,Aethelflaed,-18.2,196.6,20,AA,English leader of the Mercians (c. 884-918).
+,Afiba,-47.1,102.7,9.5,AA,Ewe first name.
+,Afiruwa,4.3,3.8,5.2,AA,Hausa first name.
+,Aftenia,50,324,7,AA,Moldavian first name.
+,Afua,15.5,124,10,AA,Akan (Ghana) first name.
+,Aglaonice,-26.4,339.9,63.7,AA,Ancient Greek astronomer.
+,Agnesi,-39.4,37.7,42.4,AA,Maria; Italian mathemetician (1718-1799).
+,Agoe,13.1,4.3,6.3,AA,Eve first name.
+,Agraulos Corona,-27.7,165.8,170,CR,Greek fertility goddess.
+,Agrippina,-33.2,65.7,38.6,AA,Roman empress (c. 13 B.C.-A.D. 33).
+,Agrona Linea,40,280,2300,LI,Welsh goddess of slaughter, destroyer of life.
+,Ahava,53.6,187.3,10.4,AA,Hebrew first name.
+,Ahsabkab Vallis,-24,79,700,VA,Mayan name for morning Venus.
+,Ahsonnutli Dorsa,47.9,196.5,1708,DO,Navajo (N. America) spirit of light and sky.
+,Aibarchin Planitia,-73,25,1200,PL,Uzbek Alpamysh epic tale heroine.
+,Aida-Wedo Dorsa,73,214,450,DO,Haitian rainbow spirit.
+,Aife Fossae,67,131,280,FO,Irish warrior deity.
+,Aigul,38.2,280.4,6,AA,Kalmyk first name.
+,Aikhylu Chasma,32,292,300,CM,Bashkir myth's moon daughter.
+,Ailar,-15.8,68.4,8.2,AA,Turkman first name.
+,Aimee,16.1,127.2,17,AA,French first name.
+,Aino Planitia,-40.5,94.5,4985,PL,Finnish heroine who became water spirit.
+,Aisha,39.3,53.3,10.6,AA,Kyrgyz first name.
+,Aita,8.9,270.7,14,AA,Estonian first name.
+,Aitchison Patera,-16.7,349.4,28,PE,Alison; American geographer.
+,Živile,48.8,113.1,13.5,AA,Lithuanian first name.
+,Ajina Fossae,-45,258,300,FO,Tajik evil spirit.
+,Akeley,8,244.5,23.4,AA,Delia; American explorer (1875-1970).
+,Ak-Ene Corona,9.4,254.7,150,CR,Altay Great Mother, White Mother.
+,Akewa Dorsa,45.5,184,900,DO,Toba (Argentina) sun goddess.
+,Akhmatova,61.3,307.9,41.4,AA,Anna; Soviet poet (1889-1966).
+,Akhtamar Planitia,27,65,2700,PL,Armenian epic heroine.
+,Akiko,30.6,187.3,17.4,AA,Yosano; Japanese Tanka poetess (1878-1942).
+,Akka Tholus,75.1,233,19.4,TH,Finnish mother goddess.
+,Akkruva Colles,46.1,115.5,1059,CO,Saami-Lapp fishing goddess.
+,Akna Montes,68.9,318.2,830,MO,Mayan goddess of birth.
+,Akosua,-58.6,18.1,6.2,AA,Akan first name.
+,Aksentyeva,-42,271.9,42.5,AA,Zinaida; Soviet geophysicist, astronomer (1900-1969).
+,Akuanda Dorsa,63.5,232,800,DO,Adygan light deity.
+,Akuba,9.6,23,5.5,AA,Eve first name.
+,Alajen Vallis,-3.3,337.1,200,VA,Talysh (Caspian Sea, SW coast) river deity.
+,Albasty Fossae,-9,336.5,500,FO,Tartar evil spirit.
+,Albys Vallis,-39.5,30.5,240,VA,Tuva/Altay river deity.
+,Alcott,-59.5,354.4,66,AA,Louisa M.; American author (1832-1888).
+,Alcyone Tholus,-2.1,256.4,70,TH,Greek goddess who is the personification of a rain cloud.
+,Ale Tholus,68.2,247,87,TH,Igbo (Nigeria) goddess who created Earth and vegetation.
+,Aleksota Mons,-9,308.5,250,MO,Lithuanian goddess of love.
+,Alima,-46,229.2,10.3,AA,Tatar first name.
+,Alimat,-29.5,205.9,13.5,AA,Osset first name.
+,Alina,8.3,267.78,3.7,AA,Short form of French first name Adeline/Adelaide.
+,Alison,-4,165.6,14.4,AA,Irish first name.
+,Alkonost Dorsa,-5,341,730,DO,E. Slavic wonder bird with woman's face, lives in Paradise.
+,Allat Dorsa,60,70,750,DO,Arab sky goddess.
+,Allatu Corona,15.5,114,125,CR,Akkadian earth goddess.
+,Alma,-2.4,228.8,16.8,AA,Kazakh first name.
+,Alma-Merghen Planitia,-76,100,1500,PL,Mongol/Tibet/Buryat Gheser epic tale heroine.
+,Almeida,46.6,123.3,15.5,AA,Portuguese first name.
+,Alpan Fluctus,-7.5,349,500,FL,Lezghin (Daghestan) fire goddess.
+x,Alpha Regio,-25.5,0.3,1897,RE,First letter in Greek alphabet.
+,Altana,1.4,69.9,6,AA,Kalmyk first name.
+,Al-Taymuriyya,32.9,336.1,19,AA,Ayesha; Egyptian author, feminist (1840-1902).
+,Al-Uzza Undae,67.7,90.5,150,UN,Arabian desert goddess.
+,Ama Corona,-45.7,278.2,300,CR,Jukun (Central Nigeria) goddess of childbirth, personification of earth.
+,Amalasuntha,-11.5,342.4,15.4,AA,Ostrogoth queen (c. 498-535 A.D.). Changed from Amalasthuna.
+,Amanda,-29.2,94.5,12.5,AA,Latin first name. Name changed from Lida.
+,Amaya,11.3,89.4,34.5,AA,Carmen; Spanish Gypsy dancer (1913-1963).
+,Ambar-ona Corona,-70,82.5,550,CR,Uzbek women's and fertility goddess.
+,Amelia,8.57,280.45,3.3,AA,First name from Latin.
+,Amenardes,15,54.3,27.9,AA,Egyptian princess (718-655 B.C.).
+,Ament Corona,-67.2,217.9,115,CR,Egyptian earth goddess.
+,Aminata,6.6,25.2,9.7,AA,Mandingo first name.
+,Amitolane Dorsa,-77,335,900,DO,Zuni (SW USA) name of the rainbow.
+,Among Corona,-13.4,213.5,210,CR,Karen (Burma/Myanmar) mythological first woman.
+,Amra Tholus,53,98,50,TH,Abkhazian sun deity.
+,Anahit Corona,77.1,277.3,324,CR,Armenian goddess of fertility.
+,Anala Mons,11,14.1,525,MO,Hindu fertility goddess. Name changed from Anala Corona.
+,Ananke Tessera,53.3,137,1060,TE,Greek goddess of necessity.
+,Anaxandra,44.2,162.3,20.4,AA,Greek artist (fl. c. 228 B.C.).
+,Andami,-17.5,26.5,28.9,AA,Iranian doctor.
+,Andreianova,-3,68.8,66.1,AA,Elena; Russian ballerina (c. 1821-c. 1855).
+,Angerona Tholus,-29.8,287.2,200,TH,Italian goddess of silence.
+,Angrboda Tholus,-73.8,116,80,TH,Norse Titaness, mother of three terrible deities.
+,Anicia,-26.3,31.3,38.2,AA,Greek physician, poet (fl. c.300 B.C.).
+,Anjea Corona,-29,282.8,145,CR,Australian (Queensland) mother and guardian goddess, forms infants from mud and places them into their future mothers.
+,Annapurna Corona,-35.5,152,300,CR,Indian goddess of wealth.
+,Annia Faustina,22.1,4.7,23.4,AA,Roman empress, wife of Marcus Aurelius (125-175 A.D.).
+,Anning Paterae,66.5,57.8,0,PE,Mary; English paleontologist (1799-1847).
+,Anpao Dorsa,62,207,550,DO,Dakota name of the dawn.
+,Anqet Farra,33.6,311.5,125,FR,Egyptian goddess of fertile waters.
+,Anthony Patera,48.2,32.6,70,PE,Susan B.; American suffrage leader (1820-1906).
+,Antiope Linea,-40,350,0,LI,Amazon awarded to Theseus.
+,Antonina,28.1,106.8,13.8,AA,Russian first name.
+,Anuket Vallis,66.7,8,350,VA,Egyptian river goddess.
+,Anush,14.9,86.5,12.7,AA,Armenian first name.
+,Anya,39.5,297.8,18.1,AA,Russian first name.
+,Apakura Tholus,40.3,208.8,10,TH,Maori (New Zealand) goddess of justice.
+,Apgar Patera,43.1,83.8,126,PE,Virginia; American doctor (1909-1974).
+x,Aphrodite Terra,-5.8,104.8,10000,TA,Greek goddess of love.
+,Api Mons,38.9,54.7,190,MO,Scythian goddess of earth.
+,Apisuahts Vallis,-66.5,17,550,VA,Blackfoot/Algonquin name for planet Venus.
+,Aramaiti Corona,-26.3,82,350,CR,Persian fertility goddess.
+,Aranyani Chasma,69.3,74.4,718,CM,Indian forest goddess.
+,Ardwinna Chasma,21,197,500,CM,Continental Celtic wildwood goddess.
+,Arev Dorsa,-52,216,420,DO,Armenian female solar deity.
+,Argimpasa Fluctus,0,175.5,950,FL,Scythian goddess of love.
+x,Ariadne,43.9,360,23.6,AA,Greek first name. Note: Central peak in this crater defines zero degrees longitude.
+,Arianrod Fossae,37,239.9,715,FO,Celtic warrior queen.
+,Artemis Chasma,-41.2,138.5,3087,CM,Greek goddess of hunt/moon.
+x,Artemis Corona,-35,135,2600,CR,Named from associated chasma.
+,Artio Chasma,-35.5,39,450,CM,Celtic wildlife bear-goddess.
+,Arubani Fluctus,-55,132,620,FL,Urartu supreme goddess.
+,Aruru Corona,9,262,450,CR,Sumerian earth goddess.
+,Asherat Colles,12,162,500,CO,Phoenician goddess known as Asherat-of-the-Sea.
+,Ashnan Corona,50.2,357,300,CR,Sumerian harvest goddess.
+,Ashtart Tholus,48.7,247,138,TH,Phoenician goddess of love, fertility and war; personification of planet Venus.
+,Asiaq Dorsa,-53,55,400,DO,Eskimo weather goddess.
+,Asintmah Corona,25.9,208,150,CR,Athabaskan (W. Canada Subarctic) Earth and nature goddess; the first woman on Earth.
+,Asmik,3.9,166.4,19.5,AA,Armenian first name.
+,Asomama Corona,23.3,21.6,180,CR,Quechua potato goddess.
+,Aspasia Corona,56.1,189.1,200,CR,Name changed from Aspasia Patera.
+,Asteria Regio,21.6,267.5,1131,RE,Greek Titaness.
+,Astkhik Planum,-45,20,2000,PM,Armenian goddess of love.
+,Astrid,-21.4,335.2,10.5,AA,Scandinavian first name.
+x,Atahensik Corona,-19,170,700,CR,Huron/Iroquois goddess, creator of the sun and moon.
+,Atai Mons,-22,291,250,MO,Efik (Ghana) wife of sky god Abassi.
+,Atalanta Planitia,45.6,165.8,2050,PL,Greek mythical heroine.
+,Atanua Mons,9.5,308.9,1000,MO,Dawn goddess from Marquesas Islands.
+,Atargatis Corona,-8,8.6,360,CR,Hittite fertility goddess.
+,Atete Corona,-16,243.5,600,CR,Oromo (Ethiopia) fertility goddess.
+,Athena Tessera,35,175,1800,TE,Greek goddess of wisdom.
+,Atira Mons,52.2,267.6,152,MO,Pawnee (N. America) wife of Great Spirit Tirawa.
+x,Atla Regio,9.2,200.1,3200,RE,Norse giantess, mother of Heimdall.
+,Atropos Tessera,71.5,304,469,TE,Greek; one of three Fates.
+,Atse Estsan Corona,8.5,92,150,CR,Navajo fertility goddess.
+,Atsyrkhus Mons,-78.5,227,170,MO,Ossetian, daughther of sun god Khur.
+,Attabeira Corona,-1.5,211.5,240,CR,Taino (Puerto Rico) fertility goddess.
+,Audhumla Corona,45.5,12,225,CR,Norse primordial nourisher.
+,Audra Planitia,61,72,1900,PL,Lithuanian sea mistress.
+,Audrey,23.8,348.1,15.2,AA,English first name.
+,Aurelia,20.3,331.8,31.1,AA,Mother of Julius Caesar.
+,Auska Dorsum,59.9,357.8,361,DO,Lithuanian goddess of sun rays.
+,Austen,-25,168.4,45.1,AA,Jane; English novelist (1775-1817).
+,Austrina Vallis,-49.5,177,600,VA,Latvian name for planet Venus.
+,Aušr? Dorsa,49.4,25.3,859,DO,Lithuanian dawn goddess.
+,Avene,40.4,149.4,10,AA,Akan (Ghana) first name.
+,Avfruvva Vallis,2,70,70,VA,Saami (Lapp) river goddess.
+,Avviyar,-18,353.7,20.6,AA,Tamil poet (c. 100 B.C.).
+,Awenhai Mons,-60,248,100,MO,Mohawk/Iroquois fertility goddess.
+,Ayana,-29.2,175.5,13.8,AA,Altai first name.
+,Ayashe,22.7,31.4,6.7,AA,Hausa first name.
+,Ayisatu,34.6,5.5,7,AA,Fulbe first name.
+,Ayrton Patera,6,227.3,85,PE,Hertha M.; English physicist (1854-1923).
+,Azham Corona,66.4,252.7,380,CR,Karachay and Balkar (N. Caucasus) great goddess of the nature forces.
+,Azimua Tholi                      -,34.05,249.35,40,TH,Sumerian underworld goddess.
+,Baba-Jaga Chasma,53.2,49.5,580,CM,Slavic forest witch.
+,Bachira,26.5,10,7.3,AA,Algerian first name.
+,Bachue Corona,73.3,261.4,463,CR,Chibcha (Colombia) goddess of fertility.
+,Badarzewska,-22.6,137.2,29.6,AA,Thekla; Polish composer (1834-1861).
+,Badb Linea,14,15,1750,LI,Irish war goddess.
+,Bagbartu Mons,65.5,279,600,MO,Urartu goddess, worshipped at Musasir.
+,Ba'het Corona,48.4,0.1,145,CR,Egyptian who defeated Portugese. Changed from Ba'het Patera.
+,Bahriyat,50.3,357.5,5,AA,Kumyk (Daghestan) first name.
+,Baker,62.5,40.3,109,AA,Josephine; American expatriatedancer, singer (1906-1975).
+,Bakhtadze Patera,45.5,219.5,50,PE,Kseniya; Georgian tea genetist (1899-1978).
+,Bakisat,26,356.8,7.4,AA,Chechen first name.
+,Balch,29.9,282.9,40,AA,Emily; American economist, Nobel laureate (1867-1961).
+,Baltis Vallis,37.3,161.4,6000,VA,Syrian word for planet Venus.
+,Ban Zhao,17.1,147,39,AA,Chinese historian (c. A.D. 35-100).
+,Banba Corona,-47.2,209.2,110,CR,Irish earth goddess.
+,Banumbirr Vallis,-7,4,400,VA,Arnhemland word for planet Venus.
+,Baranamtarra,17.9,267.8,25.5,AA,Mesopotamian queen (c. 2500 B.C.).
+,Barauka,10.6,346.3,12.9,AA,Hausa (Nigeria) first name.
+,Barbale Dorsa,15,143,1200,DO,Georgian sun goddess.
+,Barnes Patera,-15.5,229.2,15,PE,Florence Lowe Pancho; American aviatrix (1901-1975).
+,Barrera,16.6,109.4,27,AA,Olivia; Spanish medical writer (b. 1562).
+,Barrymore,-52.3,195.7,56.6,AA,Ethel; American actress (1879-1959).
+,Barsova,61.3,223,76,AA,Valeria; Soviet singer (1892-1967).
+,Barto,45.3,146.3,48,AA,Agniya; Soviet poetess (1906-1981).
+,Barton,27.4,337.5,52.2,AA,Clara; American Red Cross founder (1821-1912).
+,Bascom,-10.4,302.2,34.6,AA,Florence; American geologist (1862-1945).
+,Bashkirtseff,14.7,194,36.2,AA,Marie; Russian painter, diarist (c. 1859-1884).
+,Bassi,-19,64.6,31,AA,Laura; Italian physicist, mathemetician (1711-1778).
+,Bast Tholus,57.8,130.3,83,TH,Egyptian goddess of joy.
+,Bastryk Vallis,-7.5,347.5,190,VA,Kumyk (Daghestan) river deity.
+,Bathkol Tessera,61,200,1485,TE,Israeli goddess of fate.
+,Bathsheba,-15.1,49.5,32.3,AA,Hebrew queen (c. 1030 B.C.).
+,Batten,15.2,217.4,65,AA,Jean; New Zealand aviatrix (1909-1982).
+,Batya,72.7,235.4,9.3,AA,Hebrew first name.
+,Bau Corona,52.8,259.3,355,CR,Sumerian fertility goddess.
+,Bayara Vallis,45.6,16.5,500,VA,Dogon (Mali) word for planet Venus.
+,Beecher,13,253.4,40.4,AA,Catherine; American educator, author (1800-1878).
+,Behn,-32.4,142,25.4,AA,Aphra; English novelist, poet, playwright (1640-1689).
+,Beiwe Corona,52.6,306.5,600,CR,Saami (Lapp) fertility goddess.
+,Belet-Ili Corona,6,20,300,CR,Mesopotamian nature/fertility goddess.
+,Belisama Vallis,50,22.5,220,VA,English Celtic river goddess.
+,Bell Regio,32.8,51.4,1778,RE,English giantess.
+,Bellona Fossae,38,222.1,855,FO,Roman war goddess, wife of Mars.
+,Ben Dorsa,71.2,284.1,628,DO,Vietnamese sky goddess.
+,Bender,-13,327.4,39.8,AA,Heidi Julia; American author and artist (1979-1991).
+,Bennu Vallis,1.3,341.2,710,VA,Egyptian word for planet Venus.
+,Benten Corona,16,340,310,CR,Japanese love/fertility goddess.
+,Benzozia Corona,27.5,204.5,185,CR,Basque mother goddess.
+,Bereghinya Planitia,28.6,23.6,3900,PL,Slavic water spirit.
+,Berggolts,-63.5,53,29.5,AA,Olga; Russian poet (1910-1975).
+,Bernadette,-46.6,285.6,12.8,AA,French first name.
+,Bernhardt,31.6,84.4,25.3,AA,Sarah; French actress (1844-1923).
+,Bernice,-40.7,14.8,12.6,AA,Greek first name.
+,Bers Patera,-66.7,183,17,PE,Sofya Andreyevna (Tolstaya); wife and copyist for Leo Tolstoy (1844-1919).
+,Berta,62,322,20,AA,Finnish first name.
+,Beruth Corona,-19,233.5,350,CR,Phoenician earth goddess.
+x,Beta Regio,25.3,282.8,2869,RE,Second letter in Greek alphabet.
+,Bethune Patera,46.5,321.3,94,PE,Mary; American educator (1875-1955).
+,Bette,-24.6,347.9,7.2,AA,German first name (form of Elizabeth).
+,Beyla Corona,26.5,15.5,400,CR,Norse earth goddess.
+,Bezlea Dorsa,30.4,36.5,807,DO,Lithuanian evening light goddess.
+,Bhumidevi Corona,-17.2,343.6,150,CR,Hindu earth goddess.
+,Bhumiya Corona,15,118,100,CR,Hindu earth goddess.
+,Bibi-Patma Corona,-47,302,450,CR,Turkman goddess of women.
+,Bickerdyke,-82,171.3,36.3,AA,Mary; American Civil War nurse (1817-1901).
+,Bil Corona,3,168,225,CR,Norse-Viking Earth and nature goddess.
+,Biliku Dorsa,-47,138,600,DO,Andaman Isl. moonsoon deity.
+,Bineta,57.3,144.1,10.7,AA,Mandingo (W. Africa, Mali) first name.
+,Birute,36.1,32,22.3,AA,Lithuanian first name.
+,Blackburne,11,183.9,30.5,AA,Anna; English biologist (1726-1793).
+,Blai Corona,-0.4,134.5,125,CR,Celtic fertility goddess.
+,Blanche,-9.3,157,12.3,AA,French first name.
+,Blathnat Corona,35,293.8,300,CR,Celtic fertility goddess.
+,Blid Corona,-0.5,231.3,175,CR,Scandinavian Earth, nature, and happiness goddess.
+,Blixen,-60.1,145.7,20.8,AA,Karen; Danish author (1885-1962).
+,Bly,37.7,305.5,18.7,AA,Nellie; American journalist (1867-1892).
+,Boadicea Paterae,56.6,96.5,220,PE,(Boudicca); queen and heroine of Iceni (English Celtic tribe) (d. A.D. 62).
+,Boala Corona,-70,359,220,CR,Mongo-Nkundo (Bantu group, Zaire) the first woman, ancestor of people.
+,Boann Corona,27,136.5,300,CR,Irish fertility goddess.
+,Boivin,4.3,299.5,20.4,AA,Marie; French medical researcher (1773-1847).
+,Boleyn,24.4,220.1,70.4,AA,Ann; English queen (1507-1536).
+,Bolotnitsa Fluctus,50,160,1100,FL,E. Slavic swamp mermaid.
+,Bona Corona,-24,157.5,275,CR,Roman virgin/fertility goddess.
+,Bonnevie,-36.1,127,92.2,AA,Norwegian biologist.
+,Bonnin,-6.3,117.6,28.5,AA,Gertrude (Zitkala-sa) Dakota reformer, writer (1875-1938).
+,Boszorkßny Dorsa,-19.5,105,550,DO,Hungarian witch, flies over the sky. Note: Spelling changed from Boszorkany to Boszorkßny March 11, 2009.
+,Boulanger,-26.6,99.2,71.5,AA,Nadia; French pianist, composer (1881-1979).
+,Bourke-White,21.2,147.9,33.6,AA,Margaret; American photo-journalist (1905-1971).
+,Boyd,-39.4,221.4,22,AA,Louise; American explorer (1887-1972).
+,Boye,-9.6,292.3,28,AA,Karen; Swedish poet, novelist (1900-1941).
+,Bradstreet,16.5,47.7,36,AA,Anne; American poet (c. 1612-1672).
+,Branwen Corona,27,35,320,CR,British goddess of love.
+,Breksta Linea,35.9,304,700,LI,Lithuanian night darkness goddess. (Name changed from Breksta Dorsa August 2004.)
+,Bremer Patera,66.8,63.7,91,PE,Frederika; Swedish writer, reformer, feminist (1801-1865).
+,Bridgit,-45.3,348.9,10,AA,Irish first name.
+,Britomartis Chasma,-33,130,1000,CM,Greek/Cretan goddess of the hunt.
+,Brooke,48.4,296.6,22.9,AA,Frances; Canadian novelist (1724-1789).
+,Browning,28.3,4.9,23.4,AA,Elizabeth; British poet (1806-1861).
+,Bryce,-62.5,197,23.9,AA,Lucy; Australian medical pioneer (1897-1968).
+,Brynhild Fossae,-26,18,1800,FO,Norse warrior maiden.
+,Buck,-5.7,349.6,21.8,AA,Pearl S.; American writer (1892-1973).
+,Budevska,0.5,143.2,18,AA,Adriana; Bulgarian actress (1878-1955).
+,Bugoslavskaya,-23,300.4,29.9,AA,Yevgenia; Soviet astronomer (1899-1960).
+,Bunzi Mons,45.8,354.9,36,MO,Woyo (Zaire) rainbow goddess.
+,Bécuma Mons,34,21.9,0,MO,Irish dawn goddess.
+,Caccini,17.4,170.4,38.1,AA,Francesca; Italian poet, composer (c. 1581-c. 1640).
+,Cailleach Corona,-48,88.3,125,CR,Scottish Celtic fertility goddess.
+,Caitlin,-65.3,12,14.7,AA,Welsh first name.
+,Caiwenji,-12.4,287.6,22.6,AA,Chinese painter, calligrapher (907-960).
+,Calakomana Corona,6.5,43.5,575,CR,Pueblo Indian corn goddess.
+,Caldwell,23.6,112.4,51,AA,Taylor; American author (1900-1985).
+,Callas,2.4,27,33.8,AA,Maria; American opera singer (1923-1977).
+,Callirhoe,21.2,140.7,33.8,AA,Greek sculptor (c. 600 B.C.).
+,Carmenta Farra,12.4,8,180,FR,Roman goddess of springs.
+,Caroline,6.9,306.3,18,AA,First name from French.
+,Carpo Corona,-37.5,3,215,CR,Greek fertility goddess.
+,Carr,-24,295.7,31.9,AA,Emily; Canadian artist (1871-1945).
+,Carreno,-3.9,16.1,57,AA,Teresa; Venezuelan pianist, composer (1853-1917).
+,Carson,-24.2,344.1,38.8,AA,Rachel; American biologist, author (1907-1964).
+,Carter,5.3,67.3,17.5,AA,Maybelle; American singer, songwriter (1909-1978).
+,Cassatt Corona,65.6,207.6,152,CR,Mary; American Impressionist painter (1844-1926). Name changed from Cassatt Patera.
+,Castro,3.4,233.9,22.9,AA,Rosalie; Spanish poet, novelist (1837-1885).
+,Cather,47.1,107,24.6,AA,Willa; American novelist (1876-1947).
+,Cauteovan Corona,31.5,142.9,553,CR,Kataba (Columbia) fertility goddess.
+,Cavell Corona,38.3,18.8,100,CR,Edith; British nurse, heroine (1865-1915). (Changed from Cavell Patera.)
+,Cavillaca Fluctus,-72,340,800,FL,Huarochiri (Peru) virgin goddess, turned herself into a rock.
+,Centlivre,19.1,290.4,28.8,AA,Susannah; English actress, playwright (c. 1667-1723).
+,Ceres Corona,-16,151.5,675,CR,Roman harvest goddess.
+,Cerridwen Corona,49.6,201.8,217,CR,Celtic nature goddess.
+,Chang Xi Chasmata,-59,17,220,CM,Chinese, gave birth to twelve moons.
+,Changko Corona,10.9,6.2,200,CR,Kachin (Burma/Myanmar) mother of all humans.
+,Chantico Corona,-1.7,215,200,CR,Aztec hearth goddess.
+,Chanum Coronae,-29.2,245.5,330,CR,Kachin (Tibetan people of Burma/Myanmar) creator goddess.
+,Chapelle,6.4,103.8,22,AA,Georgette; Am. photo-journalist, killed in Viet Nam (1919-1965).
+,Charykh-Keyok Dorsa,54.5,285,550,DO,Khakasian (S. Siberia) magic bird.
+,Chasca Vallis,-52.8,359,400,VA,Quechua name for planet Venus.
+,Chechek,-2.6,272.3,7.2,AA,Tuva (Siberia) first name.
+,Chernava Colles,-10.5,335.5,1000,CO,Russian sea maiden, sea czar's daughter.
+,Cherskaya Patera,-5.2,232.5,85,PE,Mavra Pavlovna; Russian explorer of E. Siberia, wife of Ivan Chersky (c. 1850 - c. 1900).
+,Chih Nu Dorsum,-73,195,625,DO,Chinese sky goddess.
+,Chimon-mana Tessera,-3,270,1500,TE,Hopi (SW USA) goddess of insane.
+,Chiun Corona,18.3,340.5,150,CR,Hebrew fertility goddess.
+,Chiyojo,-47.8,95.7,40.2,AA,Japanese poet.
+,Chloe,-7.4,98.6,18.6,AA,First name from Greek.
+,Chloris Mons,-45.4,294.6,180,MO,Greek flower goddess.
+,Cholpon,40,290,6.3,AA,Kyrgyz first name.
+,Chondi Chasma,-18.5,230,1000,CM,Bengali goddess of wild animals.
+,Christie,28.3,72.7,23.3,AA,Agatha; British novelist (1891-1976).
+,Chubado,45.3,5.6,7,AA,Fulbe first name.
+,Chuginadak Mons,-38,246,450,MO,Aleutian volcano goddess.
+,Chuku Corona,-23.5,265.5,380,CR,Igbo (Nigeria) creator goddess.
+,Cipactli Mons,-31.5,332.5,200,MO,Aztec crocodile-like monster-goddess from which the earth was created.
+,Citlalpul Vallis,-51.8,187,3160,VA,Aztec name for planet Venus. Name changed from Citlalpul Valles.
+,Ciuacoatl Mons,53,150.9,100,MO,Aztec earth goddess. Changed from Ciuacoatl Corona.
+,Clara,-37.5,235.3,3.2,AA,First name from Latin.
+,Clementina,35.9,208.6,4,AA,Portuguese form of Clementine, French first name.
+,Cleopatra,65.8,7.1,105,AA,Egyptian queen, notable for love affairs with Julius Caesar and Mark Anthony (69-30 B.C.).
+,Clidna Tessera,-42,29,500,TE,Irish bird goddess of afterlife.
+,Cline,-21.8,317.1,38,AA,Patsy; American singer (1932-1963).
+,Clio,6.3,333.5,11.4,AA,Greek first name.
+,Clonia Corona,16,167.4,100,CR,Greek Earth and nature goddess.
+,Clotho Tessera,56.4,334.9,289,TE,Greek; one of three Fates.
+,Coatlicue Corona,63.2,273,199,CR,Aztec earth goddess.
+,Cochran,51.9,143.4,100,AA,Jacqueline; American aviator (c. 1906-1980).
+,Cocomama Tessera,-62,23,1600,TE,Quechua (Peru) happiness goddess.
+,Codidon Corona,-46,56,250,CR,Arauakan (Colombia) great mother goddess.
+,Cohn,-33.3,208.1,18.3,AA,Carola; Australian artist (1892-1964).
+,Colette Patera,66.3,322.8,149,PE,Claudine; French novelist (1873-1954).
+,Colijnsplaat Corona,-32,151,350,CR,Teutonic fertility goddess.
+,Colleen,-60.8,162.2,13.5,AA,Irish first name.
+,Comnena,1.2,343.7,19.5,AA,Anna; Byzantine princess, physician, writer (1083-1148).
+,Conway,48.3,39,49.3,AA,Anne Finch; English natural scientist (1631-1679).
+,Copacati Mons,34.8,276.8,80,MO,Inca lake goddess.
+,Copia Corona,-42.5,75.5,500,CR,Roman goddess of plenty.
+,Cori,25.4,72.9,56.1,AA,Gerty; Czech biochemist, Nobel laureate (1896-1957).
+,Corinna,22.9,40.6,19.2,AA,Greek poet (fl. c. 490 B.C.).
+,Corpman,0.3,151.8,46,AA,Elizabeth; Polish astronomer, wife of Hevelius (17th century).
+,Cortese,-11.4,218.4,27.7,AA,Isabella; Italian physician, medical writer (d. 1561).
+,Cotis Tholus,44.3,233,62,TH,Thracian goddess, mother of gods, similar to Cybele. Named changed from Cotis Mons.
+,Cotton,70.8,300.2,48.1,AA,Egenni; French physicist (1881-1967).
+,Cunitz,14.5,350.9,48.6,AA,Maria; Polish astronomer-mathemetician (1610-1664).
+,Cybele Corona,-7.5,20.7,500,CR,Phrygian fertility goddess.
+,Cynthia,-16.7,347.5,15.9,AA,First name from Greek.
+,Dado,-13.9,87.6,11.2,AA,Fulbe first name.
+,Dafina,28.6,244.1,5.5,AA,Albanian first name.
+,Dali Chasma,-17.6,167,2077,CM,Georgian; goddess of hunt.
+,Damona Corona,48.9,28,140,CR,Gaulish fertility goddess, Great Cow.
+,Danilova,-26.4,337.2,48.8,AA,Maria; Russian ballet dancer (1793-1810), Alexandra; Russian-American ballet dancer (1903-1997).
+,Danu Montes,58.5,334,808,MO,Celtic mother of gods.
+,Danute,-63.5,56.5,12.3,AA,Lithuanian first name.
+,Daphne,41.3,280.4,15.5,AA,First name from Greek.
+,Darago Fluctus,-11.5,313.5,775,FL,Philippine volcano goddess.
+,Darclée Patera,-37.4,263.8,15,PE,Hariclea; Romanian soprano singer (1860-1939).
+,Darline,-19.3,232.6,13,AA,Anglo-Saxon first name.
+,Dashkova,78.2,306.5,45.1,AA,Yekaterina; Russian philologist (1743-1810).
+,Datsolalee,38.3,171.8,17.5,AA,Washo Indian artist, basketmaker (1835-1925).
+,Daura Chasma,73.8,53.8,729,CM,Hausa (W. Sudan) great huntress.
+,Davies Patera,47.2,269.3,93,PE,Emily Sarah; British educator; college founder (1830-1921).
+,de Ayala,12.4,31.9,19,AA,Josefa; Spanish painter (1630-1684).
+,de Beausoleil,-5,102.8,28.2,AA,Martine; French earth science researcher (17th century).
+,de Beauvoir,2,96.1,52.5,AA,Simone; French writer (1908-1986).
+,de Lalande,20.5,355,21.3,AA,Marie-Jeanne; French astronomer (1768-1832).
+,de Staël,37.4,324.3,25,AA,Anne; French writer (1766-1817).
+,De Witt,-6.5,275.6,20.7,AA,Lydia; American pathologist (1859-1928).
+,Deborah,-37.3,10.6,9.7,AA,Hebrew first name.
+,Defa,32.2,11.3,8.5,AA,Fulbe first name.
+,Degu,27.3,289.9,5.5,AA,Adygan (N. Caucasus) first name.
+,Deken,47.1,288.5,48,AA,Agatha; Dutch novelist (1741-1804).
+,Dekla Tessera,57.4,71.8,1363,TE,Latvian goddess of fate.
+,Deledda,76,127.5,32,AA,Grazia; Italian novelist (1871-1936).
+,Delilah,-57.9,250.2,18.5,AA,First name from Hebrew.
+,Deloria,-32,97.1,31.9,AA,Ella; Dakota (Sioux) anthropologist (1888-1971).
+,Demeter Corona,53.9,294.8,560,CR,Greek goddess of fertility.
+,Demvamvit Corona,-65.5,38,370,CR,Gurage (SW Ethiopia) women's goddess.
+,Dena,-20.7,338.7,2.4,AA,Lithuanian first name. Name changed from Drena.
+,Denise,-14.4,94.7,2,AA,Greek first name.
+,Dennitsa Dorsa,85.6,205.9,872,DO,Slavic goddess of day, light.
+,Deohako Corona,-67.5,118,300,CR,Seneca Iroquois spirit of crops.
+,Derceto Corona,-46.8,20.2,200,CR,Phillistine fertility goddess.
+,d'Este                            -,34.3,238.9,21.6,AA,Isabella; Italian archaeologist, businesswoman (1474-1539).
+,Destinnová Patera,-31.5,250.2,15,PE,Ema (pseudonym of Emilia Kittlova); Bohemian/Czech singer, also known as Emmy Destinn (1878-1930).
+,Devana Chasma,16,285,4600,CM,Czechoslovakian goddess of hunting.
+,Devorah,-22.5,343.4,4.8,AA,Hebrew first name.
+,Devorguilla,15.3,4,22.9,AA,Irish heroine (d. 1193).
+,Dewi Ratih Chasma,-6.5,359.7,1000,CM,Bali (Indonesia) moon goddess.
+,Dheepa,-21.6,176.3,4.7,AA,First name from India.
+,Dhisana Corona,14.5,111.7,100,CR,Vedic goddess of plenty.
+,Dhorani Corona,-8,243,200,CR,Thai earth and love goddess.
+,Diana Chasma,-14.8,154.8,938,CM,Roman goddess of hunt/moon.
+,Dickinson,74.6,177.2,67.5,AA,Emily; American poet (1830-1886).
+,Didilia Corona,19,38,320,CR,E. Slavic childbirth goddess.
+,Dietrich Patera,-5.3,235.3,100,PE,Marlene (Maria Magdalena von Losch); German-born American actress (1901-1992).
+,Dilbat Vallis,-55,184,420,VA,Assyro-Babylonian name for planet Venus.
+,Dilga Corona,-18.7,250.4,220,CR,Karadjeri (NW Australia) Earth goddess.
+,Dinah,-62.9,37.1,15.6,AA,Hebrew first name.
+,Dione Regio,-31.5,328,2300,RE,Greek Titanness; 1st wife of Zeus.
+,Disani Corona,2.7,57.5,300,CR,Nuristan (NE Afghanistan) fertility goddess.
+,Discordia Linea,-58,246.5,800,LI,Roman war goddess, close to Bellona.
+,Dix,-37,329,63.3,AA,Dorothea; American nurse, reformer (1802-1887).
+,Djabran Fluctus,-43.5,183,300,FL,Abkhazian goddess of goats.
+,Djata Fluctus,66.5,307.5,280,FL,Ngadju (Kalimantan Isl., Indonesia) water goddess.
+,Dodola Dorsa,46.8,272.6,607,DO,South Slavic rain goddess.
+,Dolores,51.4,201.6,12.6,AA,Spanish first name.
+,Dolya Tessera,-8,296,1100,TE,E. Slavic good fate goddess.
+,Domnika,18.4,294.3,6.7,AA,Moldavian first name.
+,Doris,2.3,90,14.5,AA,First name from Greek.
+,Dorothy,-35.4,11.3,8.4,AA,Greek first name.
+,Dotetem Fluctus,-6,177.5,530,FL,Ketian (Yenisey R.) evil spirit.
+,Dou-Mu Tesserae,-60,244,400,TE,Chinese life/death ruling goddess.
+,Dröl-ma Tholus,24.2,6.3,40,TH,Tibetan goddess of compassion.
+,Dsonkwa Regio,-53,167,1500,RE,Kwakiutl (NW Coast) forest giantess.
+,du Chatelet,21.5,165,18.5,AA,Emilie; French mathemetician, physicist (1706-1749).
+,Dudumitsa Dorsa,-13.5,358,980,DO,Bulgarian rain deity.
+,Duncan,68.1,291.7,40.3,AA,Isadora; American dancer (1878-1927).
+,Dunghe,-56.2,295.3,5.5,AA,Kalmyk first name.
+,Dunne-Musun Corona,-60,85,630,CR,Evenk (Tungu) earth and taiga mistress.
+,Durant,-62.3,227.7,21.1,AA,Ariel; American writer (1898-1981).
+,Durga Corona,-31.1,286.2,227,CR,Hindu goddess of Earth, nature, and evil.
+,Duse,-82.5,358,30.4,AA,Eleonora; Italian actress (1858-1924).
+,Dutrieu Patera,33.8,198.5,80,PE,Helene; Belgian/French pioneer aviatrix (1877-1961).
+,Dyamenyuo Corona,-57.5,42.5,200,CR,Enets (Samoyed) women's and childbirth deity.
+,Dyan-Mu Dorsa,78.2,31.9,687,DO,Chinese lightning goddess.
+,Dyasya,5.1,297.6,7.8,AA,Nganasan (Samoyed) first name.
+,Dylacha Dorsa,-19,76,650,DO,Evenk/Tungu (Siberia) sun goddess.
+x,Dzalarhons Mons,0.5,34,120,MO,Haida (NW Coast) volcano goddess.
+,Dzerassa Planitia,-15,295,2800,PL,Ossetian epic heroine; golden-haired daughter of water king.
+,Dziwica Chasma,-16.5,235,1300,CM,Forest maiden in myths of Luzicke Serby/Sorben/Wenden, W. Slavic group in E. Germany.
+,Dzuzdi Corona,35.2,20.6,80,CR,W. Komi-Permyakan (Ural Finn) mythological ancestor of Zyuzdino tribes, Upper Kama River area.
+,Dzyzlan Vallis,-16,182,250,VA,Abkhazian river goddess.
+,Earhart Corona,70.1,136.2,414,CR,Amelia; American aviator (1897-1937).
+,Edda Corona,47.2,25.4,50,CR,Scandinavian goddess, great grandmother, first woman to produce offspring.
+,Edgeworth,32.2,22.8,29,AA,Maria; Irish writer (1767-1849).
+,Edinger,-68.8,208.5,33.3,AA,Tilly; American geologist (1897-1967).
+,Efimova,81,223,26.5,AA,(Simonovich-Efimova) Nina; Soviet painter and puppet-theatre designer (1877-1948).
+,Egeria Farrum,43.6,7.5,40,FR,Roman water nymph.
+,Egle Mons,-59,134,110,MO,Lithuanian underwater queen.
+,Eigin Corona,-5,175,200,CR,Celtic fertility goddess.
+,Eila,-75,94.6,9.5,AA,Finnish first name.
+,Eileen,-22.8,232.7,16.1,AA,Irish first name.
+,Eingana Corona,5,350,375,CR,Australian aboriginal snake goddess, maker of all beings.
+,Eini,-41.6,96.4,5.9,AA,Finnish first name.
+,Eirene Tholus,75.5,230,58,TH,Greek goddess of peace.
+,Eistla Regio,10.5,21.5,8015,RE,Norse giantess.
+,Eithinoha Corona,-57,7.5,500,CR,Iroquois earth goddess.
+,Ekhe-Burkhan Corona,-50,40,600,CR,Buryatian creator goddess.
+,Elena,-18.3,73.4,17.6,AA,Italian first name.
+,Elenora,47.1,6.9,4.5,AA,German first name (variation of Eleanor).
+,Eliot Patera,39.1,79,116,PE,George; (Mary Ann Evans) English writer (1819-1880).
+,Elizabeth,59.1,215.4,10.5,AA,Hebrew first name.
+,Ellen,-22.8,281.3,14.6,AA,German first name.
+,Elma,-10.1,91.1,10.2,AA,Finnish first name.
+,Elza,-34.4,275.9,18,AA,Latvian first name.
+,Embla Coronae,28.9,205.4,132,CR,Scandinavian Earth goddess, creator of life.
+,Emegelji Coronae,-21.5,213.5,225,CR,Mongolian childcare goddess.
+,Emegen Corona,37.5,290.5,180,CR,Tuva (S. Siberia) childcare goddess.
+,Emilia,-26.5,88.2,12.5,AA,Swedish first name.
+,Emma,-13.7,302.3,11.8,AA,German first name.
+,Enekeler Corona,-46,264,350,CR,Altay childbirth goddess.
+,Enid,16.4,352.1,9.2,AA,Celtic first name.
+,Enyo Fossae,-62,351,700,FO,Greek war goddess.
+,Eostre Mons,45.1,329.1,26,MO,Teutonic goddess of spring.
+,Epona Corona,-28,208.5,225,CR,Celtic horse/fertility goddess.
+,Ereshkigal Corona,21,84.5,320,CR,Mesopotamian nature/fertility goddess.
+,Erigone Corona,-34.5,284,325,CR,Greek harvest goddess.
+,Erika,72,175.4,10.5,AA,Hungarian, German first name.
+,Erin,-47,184.8,13.6,AA,Irish first name.
+,Erinna,-78,309.1,33.8,AA,Greek poet (c. 500 B.C.).
+,Eriu Fluctus,-37,357,600,FL,Irish earth mother.
+,Erkeley,43.9,103.3,8,AA,Altai first name.
+,Erkir Corona,-16.3,233.7,275,CR,Armenian earth goddess.
+,Ermolova,60.3,154.4,60.9,AA,Mariya; Russian actress (1853-1928).
+,Erxleben,-50.9,39.4,31.6,AA,Dorothea; first woman Ph.D in Germany (1715-1762).
+,Erzulie Mons,-68,8,300,MO,Haitian voodoo goddess of love.
+,Escoda,18.2,149.5,19.6,AA,Philipino organizer of Girl Scouts of P.I. (1898-1945).
+,Esmeralda,64.4,104.5,9.8,AA,Gypsy first name.
+,Estelle,1.1,93.7,18.8,AA,First name from Latin.
+,Esterica,36.8,3.6,3.6,AA,Romanian first name.
+,Esther,19.4,21.8,17.6,AA,First name from Persian.
+,Etain Dorsa,-45,199,1400,DO,Irish sun and horse goddess.
+,Eudocia,-59.1,202,27.5,AA,Byzantine empress (c. 401-460).
+,Eugenia,80.6,105.4,6,AA,Greek first name.
+,Eurynome Corona,26.5,94.5,200,CR,Greek mother earth goddess.
+,Evaki Tholus,37.6,342.2,200,TH,Amazonian sleep goddess.
+,Evangeline,69.6,221.9,16,AA,First name from Greek.
+,Eve Corona,-32,359.8,330,CR,Hebrew first name; name changed from Eve (crater).
+,Evelyn,-61.2,212.3,18,AA,Celtic first name.
+,Evika,-5.1,31.4,20.3,AA,Tatar first name.
+x,Ezili Tholus,23.7,91.3,150,TH,Benin (West Africa) goddess of sweet water, beauty, and love.
+,Ezraela,57,186.8,7.8,AA,Hebrew first name.
+,Faiga,4.9,170.9,9.6,AA,Anglo-Saxon first name.
+,Faina,71.1,100.7,10,AA,Turkish first name.
+,Fakahotu Corona,59.1,106.4,290,CR,Tuamotu earth mother.
+,Fand Mons,7,158,300,MO,Celtic goddess of healing and pleasure.
+,Fara Vallis,-1.2,345.5,260,VA,Malagasy (Madagascar) water goddess.
+,Faravari Mons,-43.5,309,500,MO,Malagasy (Madagascar) water goddess.
+,Farida,4.8,39,18,AA,Azeri first name.
+,Fatima,-17.8,31.9,14.5,AA,Arabic first name.
+,Fatua Corona,-16.3,17.7,400,CR,Roman goddess of fertility.
+,Faufau,18.8,8.3,7.8,AA,Polynesian first name.
+,Fava,-0.7,87.4,9.7,AA,Dunghan (Kyrgyzstan) first name.
+,Fazu,32.4,106,6.1,AA,Avarian (Daghestan) first name.
+,Fea Fossae,27.5,224,620,FO,Gaelic war goddess.
+,Fedchenko Patera,-24,226.5,75,PE,Olga; Russian botanist, explorer of Central Asia (1845-1921).
+,Fedorets,59.7,65.6,57.6,AA,Velentina; Soviet astronomer (1923-1976).
+,Fedosova Patera,45,171.8,24,PE,Irina; Russian folk poet (1831-1899). Changed from Fedosova crater.
+,Fefafa Corona,-24.8,210.8,100,CR,Polynesian goddess of Earth, nature, and the life/death cycle.
+,Felesta Fossae,34.5,46.5,570,FO,Amazon queen in Scythian epic tales.
+,Felicia,-19.8,226.5,11.5,AA,First name from Latin.
+,Ferber,26.4,12.9,23.1,AA,Edna; American author (1887-1968).
+,Fernandez,76.2,17.2,23.7,AA,M. A.; Spanish actress (18th century).
+,Feronia Corona,68,281.7,360,CR,Ancient Italian goddess of spring and flowers.
+,Ferrier,15.7,111.3,29.1,AA,Kathleen; English opera singer (1912-1953).
+,Feruk,-64,107.6,8.3,AA,Nivkhi (Sakhalin Isl.) first name.
+,Festa,11.5,27.2,35.3,AA,Italian painter.
+,Fetu-ao Vallis,-61,254.7,400,VA,Samoan name for planet Venus.
+,Fiona,5,166.6,3.5,AA,Celtic first name.
+,Firuza,51.8,108,6,AA,Persian first name.
+,Flagstad,-54.3,18.9,39.2,AA,Kirsten; Norwegian opera singer (1895-1962).
+,Flidais Corona,-24.5,177.3,150,CR,Irish fertility goddess.
+,Florence,-15.2,85,10.5,AA,English first name.
+,Flosshilde Farra,10.5,279.4,75,FR,German water nymph.
+,Flutra,-68.4,112,6,AA,Albanian first name.
+,Fonueha Planitia,-44,48,3000,PL,Samoan folktale blind old woman who became the shark.
+,Fornax Rupes,30.3,201.1,729,RU,Roman goddess of hearth and baking of bread.
+,Fortuna Tessera,69.9,45.1,2801,TE,Roman goddess of chance.
+,Fossey,2,188.7,30.4,AA,Dian; American zoologist, conservationist (1932-1985).
+,Fotla Corona,-58.5,163.5,150,CR,Celtic fertility goddess.
+,Fouquet,-15.1,203.5,47.8,AA,Marie; French medical writer, charity worker (17th century).
+,Francesca,-28,57.7,17,AA,Italian first name.
+,Frank,-13.1,12.9,22.7,AA,Anne; Dutch heroine, diarist (1929-1945).
+,Fredegonde,-50.5,93.3,25.2,AA,Frankish queen (d. A.D. 597).
+,Freyja Montes,74.1,333.8,579,MO,Norse, mother of Odin.
+,Friagabi Fossae,50.2,109.5,141,FO,Old English goddess, connected with Mars.
+,Frida,68.2,55.6,21.6,AA,Swedish first name.
+,Frigg Dorsa,51.2,150.6,896,DO,Norse, wife of supreme god Odin.
+,Frosya,29.5,113.4,9.8,AA,Russian first name.
+,Fufei Vallis,46,341,170,VA,Chinese goddess of Lo River.
+,Fukiko,-23.1,105.8,13.9,AA,Japanese first name.
+,Fulgora Dorsa,78.5,342,463,DO,Roman goddess of lightning.
+,Furki Tholus,35.9,236.4,79,TH,Chechen and Ingush (Caucasus) goddess, wife of thunder god Sela. Name changed from Furki Mons.
+,Gabie Rupes,67.5,109.9,350,RU,Lithuanian goddess of fire and hearth.
+,Gabriela,-17.8,240.4,17.5,AA,First name from Hebrew.
+,Gahano,-80.2,77.4,4.5,AA,Seneca first name.
+,Gaia Corona,6,21.5,400,CR,Greek earth/fertility goddess.
+,Gail,-16.1,97.5,10,AA,Hebrew first name.
+,Galina,47.6,307.1,16.8,AA,Bulgarian first name.
+,Galindo,-23.3,258.8,23.8,AA,Beatrix; Italian professor of Latin, philosophy, and medicine (1473-1535).
+,Gamsilg Chasma,-46,64,600,CM,Chechen and Ingush evil forest deity.
+,Ganga Valles,4.8,53,200,VA,Hindu goddess of the sacred river Ganges.
+,Ganiki Planitia,40,202,5160,PL,Orochian (Siberia) water spirit, mermaid.
+,Ganis Chasma,18,189,3700,CM,Western Lapp forest maiden. Note: Coordinates changed April 9, 2009 to extend the feature to the northwest.
+,Garbo Patera,1.5,258.2,75,PE,Greta Gustafsson; Swedish-born American actress (1905-1990).
+,Garland Patera,32.7,206.8,45,PE,Judy; American singer and actress (1922-1969).
+,Gashan-Ki Corona,11.7,243.7,225,CR,Babylonian Lady of the Earth.
+,Gauri Mons,-20.2,102.2,75,MO,Indian mountain goddess.
+,Gautier,26.3,42.8,59.3,AA,Judith; French novelist (1845-1917).
+,Gaze,17.9,240.2,33.3,AA,Vera; Soviet astronomer (1899-1954).
+,Gbadu Tessera,-1,38,700,TE,Fon (Benin) goddess of guessing.
+,Gefjun Corona,-33.5,98.5,300,CR,Norse fertility goddess.
+,Gegute Tessera,17,121,1600,TE,Lithuanian goddess of time.
+,Gendenwitha Vallis,-63,259,900,VA,Iroquois name for planet Venus.
+,Gentileschi,45.2,260.6,20.5,AA,Artemisia; Italian painter (1593-c. 1652).
+,Georgina,-20.4,58.8,5.9,AA,Greek first name.
+,Gerd Tholi,-54.5,291.5,50,TH,Scandinavian sky maiden.
+,Germain,-37.9,63.7,35.5,AA,Sophie; French mathemetician (1776-1831).
+,Gertjon Corona,-30,276,250,CR,Teutonic goddess of fertility.
+,Geyaguga Chasma,-56.5,70,800,CM,Cherokee moon deity.
+,Giliani,-72.9,142.1,19.9,AA,Alessandra; Italian anatomist (c. 1307-1326).
+,Gillian,-15.2,50.1,14.7,AA,First name from Latin.
+,Gilmore,-6.7,132.8,21.3,AA,Mary; Australian poet (1865-1962).
+,Giltine Tesserae,-39,250,300,TE,Lithuanian bad fate goddess.
+,Gina,78.1,76.5,14.6,AA,Italian first name.
+,Giselle,-11.8,298,10.4,AA,French first name.
+,Glaspell,-58.4,269.6,26.3,AA,Susan; American playwright, novelist (c. 1876-1948).
+,Gloria,68.5,94.2,20.7,AA,Portuguese first name.
+,Godiva,-56.1,251.6,30.7,AA,(Godgifu); Mercian noblewoman (c. 1040-1085).
+,Goeppert-Mayer,59.7,26.8,33.5,AA,Maria; Polish physicist, Nobel laureate (1907-1972).
+,Golubkina,60.3,286.5,28.4,AA,Anna; Soviet sculptor (1864-1927).
+,Goncharova,-63,97.7,30.3,AA,Natalya; Russian artist (1881-1962).
+,Gražina,72.4,337.5,16.5,AA,Lithuanian first name.
+,Grace,-13.8,268.9,19,AA,First name from Greek.
+,Graham Patera,-6,6,75,PE,Martha; American dancer, choreographer (1894-1991). Name changed from Graham crater.
+,Grechukha Tholi,-8.6,255.8,200,TH,Ukrainian field deity.
+,Greenaway,22.9,145.1,93,AA,Kate; English author, illustrator (1846-1901).
+,Gregory,7.1,95.8,18,AA,Isabella; Irish playwright (1852-1932).
+,Gretchen,-59.7,212.3,20.8,AA,German first name.
+,Grey,-52.4,329.4,50,AA,Jane; English queen (1537-1554).
+,Grimke,17.2,215.3,34.8,AA,Sarah; American abolishionist (1792-1873).
+,Grizodubova Patera,16.7,299.6,50,PE,Valentina; Soviet aviatrix (1910-1993).
+,Guan Daosheng,-61.1,181.8,43.6,AA,Chinese painter, calligrapher (1262-1319).
+,Gudrun,10.6,326.4,13.3,AA,First name from Norse.
+,Gui Ye Chasma,-9,337.1,210,CM,Chinese moon fairy.
+,Guilbert,-58,13.6,25.5,AA,Yvette; French singer (1865-1944).
+,Guinevere Planitia,21.9,325,7520,PL,British, wife of Arthur.
+x,Gula Mons,21.9,359.1,276,MO,Babylonian earth mother, creative force.
+,Gulaim Fossae,-5,329,800,FO,Karakalpak amazon leader.
+,Gulchatay,20.5,295.5,9,AA,Arabic first name.
+,Gulnara,-23.7,174,5,AA,Uzbek first name.
+,Gunda Planitia,-16,267,1200,PL,Abkhazian epic heroine, beautiful sister of the giant knights.
+,Guor Linea,20,0,0,LI,Northern European Valkyrie.
+,Gurshi Mons,-47.5,58.5,210,MO,Buryatian fishing deity.
+,Guzel,-57.6,298.7,7.3,AA,Arabic first name.
+,Gwen Mons,-21.4,238.7,200,MO,Irish goddess of happiness and smiles.
+,Gwynn,9.7,37.2,32,AA,Nell; English actress, courtesan (1650-1687).
+,Haasttse-baad Tessera,6,127,2600,TE,Navajo good health goddess.
+,Habonde Corona,3,81.8,125,CR,Danish goddess of abundance.
+,Hadisha,-39,97.2,8.9,AA,Kazakh first name.
+,Halima,28.5,14.6,8.9,AA,Hausa first name.
+,Halle,-19.8,145.5,21.5,AA,Wilhelmina; Austrian violinist (1839-1911).
+,Hallgerda Mons,53.1,198.3,57,MO,Icelandic goddess of vanity.
+,Hamuda,62.9,2.5,15.8,AA,Hebrew first name.
+,Hanekasa Fossae,29,148.5,700,FO,Sanema (Venezuela) amazon warrior.
+,Hanghepiwi Chasma,-48.5,18,1100,CM,Dakota name of the moon and night.
+,Hanka,-27.3,114.3,5,AA,Czech first name.
+,Hannah,17.9,102.6,19.8,AA,First name from Hebrew.
+,Hannahannas Corona,0,170.5,200,CR,Hittite (Asia Minor) mother and insect goddess.
+,Hansberry,-22.7,324.1,26.6,AA,Lorraine; American playwright (1930-1965).
+,Hanwi Chasma,10.5,247,1800,CM,Oglala (Sioux) moon and sky goddess.
+,Hapei,66.1,178,4.2,AA,Cheyenne (Oklahoma) first name.
+x,Hathor Mons,-38.7,324.7,333,MO,Egyptian sky goddess.
+,Hatshepsut Patera,28.1,64.5,118,PE,Egyptian pharoah (1479 B.C.).
+,Haumea Corona,54,21.8,375,CR,Polynesian fertility goddess.
+,Hayashi,53.8,243.9,43.1,AA,Fumiko; Japanese writer (1903-1951).
+,Heather,-6.8,334.1,11.5,AA,English first name.
+,Hecate Chasma,18.2,254.3,3145,CM,Greek moon goddess.
+,Heidi,23.6,350.1,15.2,AA,First name; form of Hester.
+,Helen Planitia,-51.7,263.9,4360,PL,Greek; the face that launched 1000 ships.
+,Helga,-10.4,116.7,8.8,AA,Norwegian first name.
+,Hellman,4.7,356.3,34.7,AA,Lillian; American playwright, author (1905-1984).
+,Helmud Vallis,-33.9,171.3,280,VA,Afghanistan river goddess.
+,Heloha Fluctus,77,344,375,FL,Choktaw (SE USA) female thunderbird.
+,Heloise,40,51.9,38,AA,French physician, hospital founder (c. 1098-1164).
+,Helvi,12.4,82.7,12.2,AA,Estonian first name.
+,Hemera Dorsa,51,243.4,587,DO,Greek goddess, personification of day.
+,Heng-o Chasma,6.6,355.5,734,CM,Chinese moon goddess.
+,Heng-o Corona,2,355,1060,CR,Named for associated chasma.
+,Henie,-51.9,146,70.4,AA,Sonja; Norwegian skater (1912-1969).
+,Henwen Fluctus,-20.5,179.9,485,FL,British Celtic sow-goddess.
+,Hepat Corona,-2,145.5,150,CR,Hittite mother goddess.
+,Hepworth,5.1,94.7,62.6,AA,Barbara; English sculptor (1903-1975).
+,Heqet Corona,7,169.5,250,CR,Egyptian fertility goddess.
+,Hera Dorsa,36.4,29.5,813,DO,Greek sky goddess, wife of Zeus.
+,Hervor Corona,-25.5,269,250,CR,Norse fertility goddess.
+,Hestia Rupes,6,71.1,588,RU,Greek hearth goddess.
+,Hiei Chu Patera,48.2,97.4,139,PE,Chinese, converted silk worm product into thread and material (2698 B.C.).
+,Higgins,8.1,241.3,40,AA,Marguerite; American journalist (1920-1966).
+,Hikuleo Fluctus,52.5,208,600,FL,Tonga (Polynesia) underworld goddess.
+,Hilkka,-69,72,10.3,AA,Finnish first name.
+,Himiko,19,124.3,36.6,AA,Japanese queen (4th century A.D.).
+,Hina Chasma,63.7,20,415,CM,Hawaiian moon goddess.
+,Hinemoa Planitia,5,265,3700,PL,Maori tale heroine; swam across Rotorua Lake to her friend.
+,Hippolyta Linea,-42,345,0,LI,Amazon queen.
+,Hiriata,15.3,23.5,5,AA,Polynesian first name.
+,Hiromi,35.2,287.3,6,AA,Japanese first name.
+,Hlineu Corona,-38.7,241,150,CR,Chin/Kieng (Burma/Myanmar, Bangladesh) ancestor goddess.
+,Hoku-ao Vallis,28,166.5,450,VA,Hawaiian name for planet Venus.
+,Holde Corona,53.5,155.8,200,CR,German fertility goddess.
+,Holiday,-46.7,12.8,27.7,AA,Billie; American singer (1915-1959).
+,Holla Corona,-13,237.7,180,CR,German Earth, nature, and household affairs goddess.
+,Horner,23.4,97.7,25.2,AA,Mary; English naturalist, geologist (19th century).
+,Howe,-45.7,174.8,38.6,AA,Julia; American biographer, poet (1819-1910).
+,Hroswitha Patera,35.8,34.8,163,PE,German writer (c. A.D. 935-975).
+,Hsueh T'ao                        -,52.6,13.8,21,AA,Chinese poet, artist (c. A.D.760).
+,Hua Mulan,86.8,337.7,24,AA,Chinese warrior (c. A.D. 590).
+,Huang Daopo,-54.2,165.3,29.1,AA,Chinese engineer.
+,Huarei,15,32.3,8.5,AA,Polynesian first name.
+,Hulda Corona,12,308.3,230,CR,German goddess of fruitfulness and marriage.
+,Hull,59.4,263.6,47.3,AA,Peggy; American war correspondent (1889-1967).
+,Humai Tessera,-53,250,350,TE,Iranian happiness bird.
+,H'uraru Corona,9,68,150,CR,Pawnee earth mother.
+,Hurston,-77.6,94.7,52.4,AA,Zora; American writer, anthropologist (1891-1960).
+,Husbishag Tesserae,-28,101,1100,TE,Semitic underworld goddess, kept hour of death records.
+,Hutash Corona,-34.3,275.7,91,CR,Chumash (S. California) Earth and nature goddess, creator of the first people.
+,Hwangcini,6.3,141.8,30.2,AA,Korean poet (16th century A.D.).
+,Hyndla Regio,22.5,294.5,2300,RE,Norse wood giantess.
+,Iang-Mdiye Corona,-47,86,300,CR,Ede (Vietnam) goddess of rice.
+,Iaso Tholus,5.2,255.3,30,TH,Greek goddess of health, medicine, and recovery.
+,Icheko,6.6,97.9,5.9,AA,Evenk/Tungu first name.
+,Ichikawa,-61.6,156.3,31.4,AA,Fusaye; Japanese feminist (1893-1981).
+,Idem-Kuva Corona,25,358,230,CR,Finno-Ugraic harvest spirit.
+,Idunn Mons,-46.5,214.5,250,MO,Norse goddess.
+,Ikas Coronae,-40.7,288.6,225,CR,Algonquin Earth and mother goddess.
+,Ikhwezi Vallis,16,147.8,1700,VA,Zulu name for planet Venus.
+,Ilaheva Fluctus,-42.5,84,900,FL,Tonga (Polynesia) worm goddess.
+,Ilbis Fossae,71.9,254.6,512,FO,Yakutian (Siberia) goddess of bloodshed.
+,Ilga,-12.4,307.3,10.8,AA,Latvian first name.
+,Ilithyia Mons,-13.5,315.5,90,MO,Greek goddess of childbirth.
+,Ilmatar Corona,34.3,25,110,CR,Finnish sky goddess, creator of the world.
+,Ilyana Corona,-69.5,65,300,CR,Moldavian main female deity.
+,Imagmi,-48.4,100.7,7.6,AA,Eskimo (Chukotka) first name.
+,Imapinua Planitia,-60,142,2100,PL,E. Greenland Eskimo sea mistress.
+,Imdr Regio,-43,212,1611,RE,Norse giantess.
+,Inacho Corona,-20.5,212.2,125,CR,Micronesian Earth and nature goddess.
+,Inanna Corona,-37,35.9,350,CR,Semitic fertility goddess.
+,Inari Corona,-18,120.3,300,CR,Japanese rice goddess.
+,Indira,64.1,289.8,16.6,AA,Hindu first name.
+,Indrani Corona,-37.5,70.5,200,CR,Hindu fertility goddess.
+,Ines,-67.1,241.9,11.2,AA,Spanish first name.
+,Inga,38.1,226.6,10,AA,Danish first name.
+,Ingrid,-12.4,308.9,11.5,AA,Scandanavian first name.
+,Inira,-43.1,239.4,16.5,AA,Eskimo first name.
+,Inkeri,-28.3,223.9,10.1,AA,Finnish first name.
+,Innini Mons,-34.6,328.5,339,MO,Babylonian earth mother worshipped at Kish.
+,Iondra,10.5,286.5,7.9,AA,Selkup (Samoyed) first name.
+,Iraida,27.8,108.1,6.5,AA,Greek first name.
+,Irene,49.8,134,13.6,AA,First name from Greek.
+,Irina,35,91.2,15.2,AA,Russian first name.
+,Irinuca,51.4,121.9,8,AA,Romanian first name.
+,Iris Dorsa,52.7,221.3,2050,DO,Greek goddess of the rainbow.
+,Irma,-50.9,122,9.5,AA,Finnish first name.
+,Irnini Mons,14.6,16,525,MO,Assyro-Babylonian goddess of cedar-tree mountains.
+,Isabella,-29.8,204.2,175,AA,Of Castile; Spanish queen (1451-1504).
+,Isako,-9,278,13.5,AA,Japanese first name.
+,Iseghey Mons,9,171,500,MO,Yakutian/Saha goddess of cows.
+,Ishkus Regio,-61,245,1000,RE,Makah (NW Coast) forest giantess.
+x,Ishtar Terra,70.4,27.5,5610,TA,Babylonian goddess of love.
+,Isolde,-74.5,211.9,11.9,AA,English first name.
+,Isong Corona,12,49.2,540,CR,Ibibio (Nigeria) fertility goddess.
+,Istadoy,-51.8,132.6,5.4,AA,Tajik first name.
+,Itoki Fluctus,-6,229,900,FL,Nicaraguan goddess of insects, stars, and planets.
+,Ituana Corona,19.5,153.5,220,CR,Amazon River goddess, Mother Scorpion, afterworld ruler.
+,Itzpapalotl Tessera,75.7,317.6,380,TE,Aztec goddess of fate.
+,Ivka,68.2,303.8,14.9,AA,Serbocroatian first name.
+,Ivne,-27,132.8,9,AA,Koryak (Kamchatka) first name.
+,Iweridd Corona,-21,310,500,CR,Brythonic (English Celtic) earth goddess.
+,Ix Chel Chasma,-10,73.4,503,CM,Aztec wife of the Sun god; probably moon goddess.
+,Ixcuina Corona,-47.5,207.5,150,CR,Aztec earth and fertility goddess.
+,Ixtab Mons,15.7,242.2,80,MO,Mayan goddess of death.
+,Iyatik Corona,-16.5,347.5,200,CR,Keresan Pueblo (New Mexico) corn mother.
+,Iyele Dorsa,50,278.7,595,DO,Moldavian witch who directed the winds.
+,Izakay,-12.3,210.8,10.2,AA,Mari first name.
+,Izudyr,-53.9,135.2,6.6,AA,Mari (Volga Finn) first name.
+,Izumi Patera,50,193.6,74,PE,Sikibu; Japanese writer (974-1036).
+,Jaantje,46.5,123,7.8,AA,Dutch first name.
+,Jacqueline,-70.1,123.6,16.5,AA,First name from French.
+,Jadwiga,68.4,91,12.7,AA,Polish first name.
+,Jael Mons,51.2,120.8,36,MO,Hebrew goddess of dawn.
+,Jalgurik,-42.3,125.1,7.5,AA,Evenk/Tungu first name.
+,Jamila,45.8,134.8,7.9,AA,Afghan first name.
+,Jana Chasma,-12.2,117.9,650,CM,Roman moon goddess.
+,Jane,-60.5,304.8,10.2,AA,Hebrew first name.
+,Janice,87.3,261.9,10,AA,English first name.
+,Janina,-2,135.7,9.3,AA,Polish first name.
+,Janyl,-28,138.8,5.6,AA,Kyrgyz first name.
+,Jarina Corona,13,165,250,CR,Brazilian Earth, tree, and happiness goddess.
+,Jasmin,15.6,61.6,15.1,AA,Arabic first name.
+,Jaszai Patera,32,305,70,PE,Mary; Hungarian actress (1850-1926).
+,Javine Corona,-5.5,251.2,450,CR,Lithuanian harvest goddess.
+,Jeanne,40.1,331.5,19.4,AA,French first name.
+,Jennifer,-4.6,99.8,9.6,AA,First name from Greek.
+,Jerusha,-22,342.7,17.2,AA,Hebrew first name.
+,Jex-Blake,65.4,169.3,31.6,AA,Sophia; British pioneer woman physician (1840-1912).
+,Jhirad,-16.8,105.6,50.2,AA,Jerusha; Indian physician.
+,Jitka,-61.9,70.9,13,AA,Slovakian first name.
+,Jocelyn,-33.2,276.4,14,AA,German first name.
+,Jodi,-35.7,68.7,10.2,AA,English first name.
+,Johanna,19.5,247.3,15.1,AA,Hebrew first name.
+,Johnson,51.8,254.6,24.5,AA,Amy; Australian aviator (1903-1941).
+,Jokwa Linea,-17,210,2200,LI,Japanese Royal Lady of the West who waged war with demons and giants, then set the world in order.
+,Joliot-Curie,-1.6,62.4,91.1,AA,Irene; French physicist, Nobel laureate (1897-1956).
+,Jord Corona,-58.5,349.5,130,CR,Norse earth goddess.
+,Joshee,5.5,288.7,37,AA,Anandibai; Indian pioneer physician (1865-1887).
+,Jotuni Patera,-6.5,214,100,PE,Maria; Finnish writer (1880-1943).
+,Juanita,-62.8,90,19.3,AA,Spanish first name.
+,Judith,-29.1,104.5,16.6,AA,Hebrew first name.
+,Juksakka Corona,-19.5,44.5,320,CR,Lapp goddess of birth.
+,Julie,51,242.6,13.5,AA,Czech, German first name.
+,Jumaisat,-15.1,135.6,7.5,AA,Kumyk (Daghestan) first name.
+,Junkgowa Corona,37,257,280,CR,Yulengor (Australia) fertility goddess.
+,Juno Chasma,-30.5,111.1,915,CM,Roman sky goddess; sister and consort of Jupiter.
+,Jurate Colles,56.8,153.5,418,CO,Lithuanian sea goddess.
+,Justitia Tholus,-28.7,296.5,60,TH,Roman goddess of justice.
+,Jutrzenka Vallis,27,155.8,970,VA,Polish name for planet Venus.
+,Jutta,0,142.6,7,AA,Finnish first name.
+,Juturna Fluctus,-76,350,900,FL,Roman nymph of the brook in Lavinia, wife of Janus, mother of Fons.
+,K?msong Vallis,-59,152.5,700,VA,Korean name for planet Venus.
+,Kaapaau Fluctus,-66.5,181,350,FL,Polynesian goddess of sharks.
+,Kadlu Dorsa,-69.5,188,500,DO,Eskimo thunder deity.
+,Kafutchi,26.7,16.4,7.1,AA,Bantu first name.
+,Kahlo,-59.9,178.9,35.6,AA,Frida; Mexican artist (1910-1954).
+,Kaikilani,-32.8,163.2,19.9,AA,First female ruler of Hawaii (c. 1555).
+,Kaisa,13.5,293.3,12,AA,Finnish first name.
+,Kaiwan Fluctus,-45.5,358,1200,FL,Ethiopian earth mother.
+,Kala,1.5,314.4,17.4,AA,Koryak (Kamchatka) first name.
+,Kalaipahoa Linea,-60.5,336.5,2400,LI,Hawaiian war goddess.
+x,Kali Mons,9.4,29.2,325,MO,Hindu goddess, mother of death.
+,Kallistos Vallis,-51.1,21.5,900,VA,Ancient Greek name for planet Venus.
+,Kalm Dorsa,18,309,300,DO,Mansi (Ob River Ugra) winged messenger from gods to humans.
+,Kalombo,-30.5,34,9.6,AA,Bantu first name.
+,Kaltash Corona,0.5,75,450,CR,Mansi (Ob River Ugra) mother goddess.
+,Kamadhenu Corona,21,136.5,400,CR,Hindu goddess of plenty.
+,Kamari Dorsa,59.2,55.8,589,DO,Georgian sky maiden, daughter of weather god.
+,Kamui-Huci Corona,-63.5,322.5,300,CR,Ainu (Japan) earth goddess.
+,Kanik,-32.5,249.9,16.5,AA,Sakhalin first name.
+,Kanykey Planitia,-10,350,2100,PL,Kyrgyz Manas epic tale heroine, wife of the knight Manas.
+,Kapenopfu Corona,-21.7,271,200,CR,Angami-Naga (Burma/Myanmar) creator goddess.
+,Kara Linea,-44,306,0,LI,Icelandic Valkryie.
+,Karen,-12.4,17.7,10.5,AA,Greek first name.
+,Karo,21.9,37.2,7,AA,Maori first name.
+,Karra-m?hte Fossae,28,342,1800,FO,Latvian warrior goddess.
+,Kartini,57.8,333,23.4,AA,Raden Adjeng; Javanese educator (1879-1904).
+,Kasogonaga Fluctus,-18,268,850,FL,Chaco tribes/Guarani (Argentina) female rain spirit.
+,Kastiatsi Dorsa,-53,245,1200,DO,Acoma (SW USA) name of the rainbow.
+,Kastusha,-28.6,59.9,13,AA,Mordovian (Volga River Finn, Russia) first name.
+,Katieleo Corona,-12.5,327.5,210,CR,Senufo (Burkina Faso) creator goddess.
+,Katl-Imi Mons,-69,126,120,MO,Khanty (Ob River Ugra) sun goddess.
+,Katrya,-29.5,108.7,9.2,AA,Ukranian first name.
+,Katya,57.8,285.7,10.5,AA,Russian first name.
+,Kauffman,49.4,27.1,25.5,AA,Angelica; German painter (1741-1807).
+,Kavtora,59,23.3,9.8,AA,Afghan first name.
+,Kawelu Planitia,32.8,246.5,3910,PL,Hawaiian mythological heroine, died and brought back to life.
+,Kayanu-Hime Corona,33.5,57,150,CR,Shinto grain goddess.
+,Kaygus Chasmata,49.6,52.1,503,CM,Ketian (Siberia) ruler of forest animals.
+,Kelea,8.9,25.6,24.5,AA,Chieftess of Maui (c. 1450).
+,Kelila,52.6,191.8,5,AA,Hebrew first name.
+,Keller Patera,45,274,69,PE,Helen; blind and deaf American writer (1880-1968).
+,Kelly,-4.8,359.2,11.2,AA,Gaelic first name.
+,Kemble,47.7,14.9,23.6,AA,Fanny; English actress (1809-1893).
+,Kenny,-44.4,271.1,52.7,AA,Elizabeth; Australian nurse, therapist (1886-1952).
+,Ketzia,3.9,300.5,14.6,AA,Hebrew first name.
+,Khabuchi Corona,-11,173,285,CR,Avarian/Andalalan (Daghestan) childbirth deity.
+,Khadako,54.2,139.3,7.4,AA,Nenets (Samoyed) first name.
+,Khadne Dorsa,-14,334.5,220,DO,Nenets (Samoyed) snowstorm maiden.
+,Khafiza,6,299.2,7,AA,Arabic first name.
+,Khalanasy Vallis,-51,168.5,320,VA,Azeri river mermaid.
+,Khatun,40.3,87.2,44.1,AA,Mihri; Turkish poet (1456-1514).
+,Khelifa,-1.5,129.9,10.8,AA,Arabic first name.
+,Khosedem Fossae,-13,303,1800,FO,Ketian (Yenisey R.) main evil goddess.
+,Khotal-Ekva Tholi,-9.1,177.8,50,TH,Mansi (Ob River Ugra) sun goddess.
+,Khotun Corona,-46.5,81.5,200,CR,Yakut goddess of plenty.
+,Ki Corona,43.2,227.8,300,CR,Sumerian earth goddess.
+,Kicheda Chasma,-2.5,213,1500,CM,Nganasan (Taymyr Peninsula Samoyed) lunar goddess.
+,Kimitonga,-25.1,48.3,5,AA,Polynesian first name.
+,Kimtinh Vallis,-46.5,67,550,VA,Vietnamese word for planet Venus.
+,Kingsley,-22.6,306.4,26.6,AA,Mary; English explorer, writer (1862-1900).
+,Kinsei Vallis,13.8,140.2,375,VA,Japanese name for planet Venus.
+,Kiris,20.9,98.8,13.3,AA,Latvian first name.
+,Kitna,-28.9,277.3,15.3,AA,Kamchatka first name.
+,Klafsky,-20.7,188.1,25.5,AA,Katherina; Hungarian opera singer (1855-1896).
+,Klenova,78.1,104.5,141,AA,Mariya; Soviet marine geologist (c. 1910-1978).
+,Kodu,0.9,338.7,10.5,AA,Wolof (W. Africa, Senegal) first name.
+,Koidula,64.2,139.6,67,AA,Lydia; Estonian poetess (1843-1886).
+,Koidutäht Vallis,-76.5,130,700,VA,Estonian name for planet Venus.
+,Koinyt,-30.9,293.2,11.7,AA,Nivkhi (E. Siberia) first name.
+,Kokomikeis Chasma,0,85,1000,CM,Blackfoot/Algonquin moon goddess.
+,Kokyanwuti Mons,35.5,212,400,MO,Hopi earth goddess - Spider Woman.
+,Kolias Corona,-16.5,207.9,200,CR,Greek Earth, nature, and foothills goddess.
+,Kollado,-61,53.4,5.5,AA,Fulbe first name.
+,Kollwitz,25.2,133.6,29.1,AA,Kathe; German artist (1867-1945).
+,Kono Mons,19.5,268,350,MO,Senufu (Mali, Cote dÆIvoire) goddess of wild birds.
+,Konopnicka,14.5,166.6,20.1,AA,Marie; Polish author (1842-1910).
+,Kosi,-43.9,54.9,7.7,AA,Ewe first name.
+,Kostroma Coronae,40.6,7.6,230,CR,E. Slavic female deity of spring and fertility.
+,Koti Fluctus,12.5,318,400,FL,Creek (SE USA) water-frog, helpful spirit.
+,Kotsmanyako Dorsa,-76,242,1900,DO,Keresan Pueblo mythological girl who scattered the stars into the sky.
+,Kottauer Patera,36.7,39.6,136,PE,Helena; Austrian historical writer (1410-1471).
+,Kottravey Chasma,30.5,77.9,744,CM,Dravidian (India) hunting goddess.
+,Kov-Ava Chasma,-58.8,21.8,470,CM,Mordovian (Volga River Finn) forest mistress.
+,Kozhla-Ava Chasma,56.2,50.6,581,CM,Marian (Volga Finn) forest goddess.
+,Kristina,-65.2,315.9,9.7,AA,Slavonic form of Christiana, Latin first name.
+,Kruchina Tesserae,36,27,1000,TE,E. Slavic goddess of sadness.
+,Krumine Corona,-5,261.5,300,CR,Lithuanian food goddess.
+,Kshumay Mons,-54.9,58,250,MO,Nuristan (NE Afghanistan) vegetation goddess.
+,Kuanja Chasma,-12,99.5,890,CM,Mbundu goddess of the spirit of the hunt.
+,Kuan-Yin Corona,-4.3,10,310,CR,Chinese fertility goddess.
+,Kubebe Corona,15.5,132.5,125,CR,Hittite mother earth goddess.
+,Kuldurok Dorsa,-50.4,61,1100,DO,Uzbek thunder and lightning goddess.
+,Kulimina Corona,-27.8,261.9,170,CR,Arawakan (Brazil, Venezuela) creator goddess who created women.
+,Kumang Corona,25,11.8,40,CR,Mother goddess of Ibans, the Sea Dayaks of Borneo/Kalimantan, Indonesia.
+,Kumanyefie Vallis,-80.5,335,600,VA,Ewe name for planet Venus.
+,Kumba,26.3,332.7,11.4,AA,Fulbe (W. Africa, Guinea) first name.
+,Kumudu,61.3,154.1,4.4,AA,Singalese first name.
+x,Kunapipi Mons,-33.9,86,220,MO,Australian mother earth goddess. Changed from Kunapipi Corona.
+,Kunhild Corona,19.3,80.1,200,CR,German fertility maiden.
+,Kunkubey Fluctus,-50,207,350,FL,Yakutian/Sakha goddess, wife of supreme god Yuryung.
+,Kupo Patera,-41.9,195.5,100,PE,Irena; Israelite astronomer (1929-1978).
+,Kuro,7.8,57.6,8.8,AA,Fulbe first name.
+,Kurukulla Mons,48.7,103,59,MO,Etan (Tibet) goddess of wealth.
+,Kutue Tessera,39.5,108.8,653,TE,Ulchian (Siberia) folklore toad that brings happiness.
+,Kvasha Patera,-9.5,69,50,PE,Lidiya; Soviet mineralogist, meteorite researcher (1909-1977).
+,Kwannon Tholus,-26.3,296.8,135,TH,Japanese Buddhist goddess of mercy.
+,Kyen,-6.2,64.7,5.2,AA,Bantu first name.
+,Kylli,41.1,67,13.2,AA,Finnish first name.
+,La Fayette,70.2,107.6,39.6,AA,Marie; French novelist (1634-1693).
+,La?ma Dorsa,64.8,190.4,1517,DO,Latvian witch, flies in the sky.
+,Labé Patera,52.1,273.1,83,PE,Louise Charlin Perrin; French poet (1524-1566).
+,Lachappelle,26.7,336.7,36.8,AA,Marie; French medical researcher (1769-1821).
+,Lachesis Tessera,44.4,300.1,664,TE,Greek, one of three Fates.
+,Lada Terra,-62.5,20,8615,TA,Slavic goddess of love.
+,Lagerlöf,81.2,285.2,56,AA,Selma; Swedish novelist (1858-1940).
+,Lahar Mons,14,162,225,MO,Assyro-Babylonian goddess of domestic animals.
+,Lahevhev Tesserae,29,189,1300,TE,Melanesian dead souls goddess.
+,Laidamlulum Vallis,-73,151,2700,VA,Maidu (California) name for morning Venus.
+,Laima Tessera,55,48.5,971,TE,Latvian and Lithuanian goddess of fate.
+,Laimdota Planitia,-58,117,1800,PL,Latvian myth heroine.
+,Laka Mons,79.9,262,220,MO,Hawaiian uncultivated area goddess.
+,Lakshmi Planum,68.6,339.3,2345,PM,Indian goddess of love and war.
+,Lalohonua Corona,-24,250.5,460,CR,The first woman in Hawaiian mythology.
+,Lama Tholus,7.8,266,110,TH,Sumerian protective goddess.
+,Lamashtu Mons,2.8,172.7,260,MO,Sumerian goddess who inflicted children with diseases.
+,Lampedo Linea,62.2,293,800,LI,Scythian Amazon queen.
+,Landowska,84.6,74.3,33,AA,Wanda; Polish pianist (1877-1959).
+,Langtry,-17,155,50.3,AA,Lillie; English actress (1853-1929).
+,Lanig Mons,-68.5,91,400,MO,Semang (Malay Peninsula) creator goddess.
+,Lara,-4.2,2.9,3.4,AA,Latin first name.
+,Larisa                            -,18.47,131.06,3.7,AA,Latin first name.
+,Lasdona Chasma,69.3,36.8,697,CM,Lithuanian main forest goddess.
+,Latmikaik Corona,-64,123,500,CR,Palau (Micronesia) fertility and childbirth goddess.
+,Latona Chasma,26,267.5,530,CM,Roman moon goddess.
+,Latta Corona,-38.6,287,225,CR,Chechen/Ingush (N. Caucasus, Russia) earth goddess.
+,Laufey Regio,7,315,2100,RE,Norse giantess.
+,Laulani,-68.2,121.2,12.4,AA,Hawaiian first name.
+,Laura,48.9,141.2,17.2,AA,Spanish, Italian first name.
+,Laurencin,-15.4,46.5,29.8,AA,Marie; French painter (1885-1956).
+,Laverna Dorsa,-50,132,1100,DO,Roman darkness and income goddess.
+,Lavinia Planitia,-47.3,347.5,2820,PL,Roman; wife of Aeneas.
+,Lazarus,-52.9,127.2,24.2,AA,Emma; American poet (1849-1887).
+,Leah,-34.2,187.8,12,AA,Hebrew first name.
+,Lebedeva,45.2,49.8,37.4,AA,Sarah; Soviet sculptor (1881-1968).
+,Leda Planitia,44,65.1,2890,PL,Mother of Helen, Castor.
+,Ledoux Patera,-9.2,224.8,75,PE,Jeanne; French artist (1767- 1840).
+,Lehmann,-44.1,39.1,21.7,AA,Inge; Danish geophysicist (1888-1993).
+,Leida,-23.3,266.6,18.8,AA,Estonian first name.
+,Leila,-44.2,86.8,18.8,AA,First name from Arabic.
+,Lemkechen Dorsa,18.5,68.5,2000,97,107  DO Berber pole star goddess, holds camel motionless to milk it.
+,Lena,39.5,23,15.2,AA,Russian first name.
+,Lengdin Corona,2.5,223,525,CR,Chinese Earth goddess.
+,Lenore,38.7,292.2,15.5,AA,Greek first name (form of Helen).
+,Leona,-3.1,169,3,AA,Greek first name.
+,Leonard,-73.8,185.2,31.7,AA,Wrexie; American assistant to P. Lowell (1867-1937).
+,Lesavka Chasma,-0.8,215,800,CM,E. Slavic forest deity, daughter of the forest father Leshiy and the swamp deity Kikimora.
+,Leslie,-11.2,13.5,7.2,AA,English first name.
+,Letitia,34.5,288.7,17.5,AA,First name from Latin.
+,Leyster,1,260,45.8,AA,Judith; Dutch painter (1609-1660).
+,Lhagva,-75.8,300.1,7.9,AA,Mongolian first name.
+,Lhamo Tessera,-51,15,800,TE,Tibetan time and fate goddess.
+,Li Qingzhao,23.7,94.6,22.8,AA,Chinese essayist, scholar (1085-1151).
+,Liban Farra,-23.9,353.5,100,FR,Irish water goddess.
+,Libby Patera,-34.5,199.5,90,PE,Leona Woods Marshall; American chemist and physicist (1919-1986).
+,Libera Corona,12.5,24,350,CR,Roman fertility goddess.
+,Libuše Planitia,60,290,1200,PL,Czech tales heroine, wiser of three sisters.
+,Lida,36.6,273.9,20.3,AA,Russian first name.
+,Likho Tesserae,40,134,1200,TE,E. Slavic deity of bad fate.
+,Lilian,25.6,336,13.5,AA,First name from Hebrew.
+,Liliya,30.2,31.1,15,AA,Russian first name.
+,Lilwani Corona,-29.5,271.5,500,CR,Hittite earth goddess.
+,Lind,50.2,355,25.8,AA,Jenny; Swedish singer (1820-1887).
+,Linda,-12.4,2.8,7.1,AA,Latin first name.
+,Lindgren Patera,28.1,241.4,110,PE,Astrid; Swedish author (1907-2002).
+,Lineta,-5,354.1,15.6,AA,Latvian first name.
+,Lisa,29,182,4.5,AA,Short form of Elizabeth, Hebrew first name.
+,Liv,-21.1,303.9,11.2,AA,Norwegian first name.
+,Llorona Planitia,18,145,2600,PL,Mexican/Spanish folktale heroine.
+,Lo Shen Valles,-12.8,89.6,225,VA,Chinese river goddess.
+,Loan,28.3,60,7.4,AA,Vietnamese first name.
+,Lockwood,-32.9,51.6,22,AA,Belva; American lawyer, feminist (1830-1917).
+,Lois,-17.9,214.7,13.5,AA,First name from Greek.
+,Lonsdale,55.6,222.4,43,AA,Kathleen; English physicist, crystallographer (1903-1971).
+,Loo-Wit Mons,-59.5,56,150,MO,Multnomah and Klikitat (NW Coast) volcano goddess, embodied in Mt. St. Helens.
+,Lorelei,55.7,243.9,15,AA,German first name.
+,Loretta,-19.7,202.6,13.5,AA,First name from Latin.
+,Lotta,51.1,335.9,11.8,AA,Swedish first name.
+,Louhi Planitia,80.5,120.5,2440,PL,Karelo-Finn mother of the North.
+,Lowana Planitia,43,98,2700,PL,Australian aboriginal tale heroine; lived alone by the sea weaving baskets.
+,Lu Zhi,-42.6,303.4,8.3,AA,Chinese first name.
+,Lucia,-62.1,67.8,16,AA,First name from Latin.
+,Ludjatako Corona,-12.5,250.5,300,CR,Creek (SE USA) Giant turtle deity. Name changed from Ludjatako Mons.
+,Lukelong Dorsa,73.3,178.8,1566,DO,Polynesian goddess, creator of heavens.
+,Lullin,23,81.3,25.1,AA,Maria; Swiss entomologist (1750-1831).
+,Lumimuut Corona,-11.5,234.5,230,CR,Minahas (N. Sulavesi, Indonesia) ancestor goddess.
+,Lumo Dorsa,24.5,149,500,DO,Tibetan goddess of sky, rain, and mist.
+,Lunang Vallis,68.2,310,250,VA,Nuristan goddess of Parun River.
+,Lusaber Vallis,-47.5,164,500,VA,Armenian name for planet Venus.
+,Lydia,10.7,340.7,15.2,AA,First name from Greek.
+,Lyon,-66.5,270.6,12.4,AA,Mary; American educator, college president (1797-1849).
+,Lyuba,1.6,283.9,12.4,AA,Russian first name.
+,Lyudmila,62.1,329.7,14.1,AA,Russian first name.
+,Ma Corona,-22.5,57,420,CR,Fertility goddess from Asia Minor.
+,Ma Shouzhen,-35.7,92.5,18.9,AA,Chinese poet, painter (1592-1628).
+,Maa-Ema Corona,40.8,102.5,300,CR,Estonian harvest goddess.
+,Maa-Ling,-14.7,359.5,6,AA,Chinese first name.
+x,Maat Mons,0.5,194.6,395,MO,Ancient Egyptian goddess of truth and justice.
+,MacDonald,30,120.7,17.6,AA,Flora; Scottish heroine (1722-1790).
+,Madalait Corona,37.6,206.4,150,CR,Australian creator goddess; Creator of life.
+,Madderakka Corona,9,315.5,220,CR,Lapp goddess of birth.
+,Madeleine,-4.7,293.2,16,AA,French first name.
+,Madina,22.7,58,6.3,AA,Kabarda first name.
+,Mae,-40.5,345.2,7.5,AA,From Margaret, Greek first name.
+,Mafdet Tessera,9.2,38.5,370,TE,Egyptian goddess of judicial authority and executions.
+,Magda,67,329.7,10.1,AA,Danish first name.
+,Magdalena,-11.2,48.7,11.5,AA,Spanish form of Hebrew first name.
+,Magnani,58.6,337.2,26.4,AA,Anna; Italian actress (1908-1973).
+,Mago-Halmi Tesserae,70,157,400,TE,Korean helping goddess.
+,Magu Tessera,-52,305,300,TE,Chinese goddess of immortality.
+,Magura Fossae,-12,332.5,600,FO,E. Slavic winged warrior maiden.
+,Mahina,-2,182.2,15.4,AA,Hawaiian first name.
+,Mahuea Tholus,-37.5,164.7,110,TH,Maori fire goddess.
+,Makh Corona,-48.7,85,200,CR,Assyro-Babylonian goddess of fecundity.
+,Makola,-3.8,106.7,16.6,AA,Hawaiian first name.
+,Malibran Patera,-18.4,224.6,60,PE,Maria Felicia Garcia; Spanish/French singer (1808-1836), sister of Pauline Viardot-Garcia (see Viardot Patera).
+,Malintzin Patera,57,81.5,60,PE,(Malina); Aztec Indian guide, interpreter (1501-1550).
+,Maltby,-23.3,119.7,36.6,AA,Margaret; American physicist (1860-1944).
+,Mama-Allpa Corona,-27,31,300,CR,Peruvian harvest goddess.
+,Mamajan,-65.1,257.3,2,AA,Turkman first name.
+,Mamapacha Fluctus,60,185,900,FL,Inca earthquake goddess.
+,Mamitu Tesserae,22,44,900,TE,Akkadian destiny goddess.
+,Manatum Tessera,-4,64,3800,TE,Semitic goddess of fate.
+,Mansa,-33.9,63.4,8.1,AA,Akan first name.
+,Mansfield Patera,29.5,227.5,80,PE,Cathrin (Cathleen Beauchamp); New Zealand writer (1888-1923).
+,Manto Fossae,63.6,64.9,536,FO,Greek war goddess.
+,Manton,9.3,26.9,20.5,AA,Sidnie; English zoologist (1902-1980) and Irene; botanist (1904-1988).
+,Manzan-Gurme Tesserae,39,359.5,1354,TE,Ancestress who possesses the book of fate in Mongol, Tibetan, Buriat mythologies.
+,Manzolini,25.6,91.3,41.8,AA,Anna; Italian anatomist, teacher (1716-1774).
+,Marake Colles,55.7,217.8,150,CO,Mansi (Ob River Ugra) sea mistress.
+,Maram Corona,-7.5,221.5,600,CR,Oromo (Ethiopia) fertility goddess.
+,Maranda,4.9,169.7,16.8,AA,Latvian first name.
+,Mardezh-Ava Dorsa,32.4,68.6,906,DO,Marian (Volga Finn) wind goddess.
+,Marere,19.6,65.8,6.3,AA,Polynesian first name.
+,Maret,-33.3,280.2,11.7,AA,Estonian first name.
+,Margarita,12.7,9.2,13,AA,Greek first name.
+,Margit,60.1,273.1,14,AA,Hungarian first name.
+,Mari Corona,54,151,200,CR,Cretan goddess of plenty.
+,Maria Celeste,23.4,140.4,97.5,AA,Daughter of Galileo (d. 1634).
+,Marianne,9.3,358,9,AA,From Mary, Greek first name.
+,Marie,-21.7,232.4,14.2,AA,French first name.
+,Mariko,-23.3,132.9,12.9,AA,Japanese first name.
+,Markham,-4.1,155.6,71.8,AA,Beryl; English aviator (1902-1986).
+,Marsh,-63.6,46.6,47.7,AA,Ngaio; New Zealand playwright, novelist (1899-1982).
+,Martinez,-11.7,174.7,23.5,AA,Maria; Pueblo artist, potter (1886-1980).
+,Martuv Vallis,23,156,250,VA,Kyrgyz river deity.
+,Marysya,53.3,75.1,6.3,AA,Belorussian first name.
+,Marzhan,-58.9,248.3,13.8,AA,Karakal first name.
+,Marzyana Corona,-53,67.5,550,CR,West Slavic grain and fertility goddess.
+,Masako,-30.2,53.2,23.8,AA,Hozyo; Japanese ruler (1157-1225).
+,Masateotl Corona,-53,244,180,CR,Aztec goddess of love and fertility.
+,Masha,60.7,88.5,6.4,AA,Russian first name.
+,Maslenitsa Corona,77,202.5,0,CR,Slavonic personification of fertility.
+,Matahina,-72.3,65.9,8.5,AA,Polynesian first name.
+,Matlalcue Vallis,-33,167.5,300,VA,Aztec fresh water goddess.
+,Maurea,-39.5,69.1,9.9,AA,Polynesian first name.
+,Mawu Corona,31.7,241.3,295,CR,Fon (Benin) goddess of fertility.
+x,Maxwell Montes,65.2,3.3,797,MO,James C.; British physicist (1831-1879).
+,Maya Corona,23,98,225,CR,Hindu mother earth goddess.
+,Mayauel Corona,-27.5,154,200,CR,Mexican goddess of plenty.
+,May-Enensi Corona,-42.5,68,330,CR,Teleutan (S. Altay) fertility goddess.
+,Mbokomu Mons,-15.1,215.2,460,MO,Ngombe (Zaire) ancestor goddess.
+,Mbul'di,23.8,74.7,6,AA,Fulbe/Wodabi first name.
+,Mežas-Mate Chasma,51,50.7,506,CM,Latvian forest goddess.
+,Mead,12.5,57.2,270,AA,Margaret; American anthropologist (1901-1978).
+,Medb Fluctus,-56,127,350,FL,Irish mother of gods, wife of Ailil.
+,Medeina Chasma,46.2,89.3,606,CM,Lithuanian forest goddess.
+,Medhavi,-19.4,40.6,30.4,AA,Ramabai; East Indian author, humanitarian (1858-1922).
+,Megan,-61.8,130.6,15.8,AA,Welsh first name.
+,Mehseti Patera,16,311,60,PE,Ganjevi; Azeri/Persian poetess (c. 1050-c. 1100).
+,Meiboia Tholus,-44.7,281.3,85,TH,Greek bee goddess.
+,Meitner,-55.6,321.6,149,AA,Lise; Austrian physicist (1878-1968).
+,Melanie,-62.8,144.3,12.3,AA,First name from Greek.
+,Melanka,34.4,19.2,9,AA,Ukranian first name.
+,Melba,4.7,193.5,21.8,AA,Nellie; Australian opera singer (1861-1931).
+,Melia Mons,62.8,119.3,311,MO,Greek nymph.
+,Melina,-69.9,319.5,12.7,AA,Greek first name.
+,Mem Loimis Mons,9.5,209,300,MO,Wintun (California) goddess.
+,Mena Colles,-52.5,160,850,CO,Roman goddess of menses.
+,Menat Undae,-24.8,339.4,100,UN,Arabian desert goddess.
+,Meni Tessera,48.1,77.9,454,TE,Semitic goddess of fate.
+,Menkerot Dorsa,-20,351.5,770,DO,Ancient Egyptian goddess, mother of the sun.
+,Mentha Tholus,43,237.3,79,TH,Roman goddess, personification of the human mind. Name changed from Mentha Mons.
+,Merak Vallis,-63.5,162,200,VA,Balochi (Pakistan) river deity.
+,Meredith,-14.5,278.9,11.4,AA,English first name.
+,Merian,34.5,76.3,22.2,AA,Maria; Dutch entomologist (1647-1717).
+,Merisa Fluctus,20.5,9,630,FL,Adygan (N. Caucasus) beekeeping goddess.
+,Merit Ptah,11.4,115.6,16.5,AA,Egyptian queen, physician (c. 2700 B.C.).
+,Mert Fluctus,-50.5,230.5,250,FL,Egyptian goddess of music and singing.
+,Mertseger Mons,-38.1,270.3,450,MO,Snake goddess of the Theban necropolis.
+,Mesca Corona,27,342.6,190,CR,Irish fertility goddess.
+,Meskhent Tessera,65.8,103.1,1056,TE,Egyptian goddess of fortune.
+,Metelitsa Dorsa,16,31,1300,DO,E. Slavic snowstorm deity.
+,Metis Mons,71,253,920,MO,Greek Titaness. Note: Name changed from Metis Regio December 9, 2009.
+,Metra Corona,26,97.7,101,CR,Persian fertility/moon goddess.
+,Mezrina Patera,-33.3,68.8,60,PE,Anna; Russian clay toy sculptor (1853-1938).
+,Michelle,-19.6,40.5,15,AA,First name from French.
+,Mielikki Mons,-27.8,280.5,450,MO,Finnish forest goddess.
+,Migazesh Colles,-49,198,230,CO,Adygan (N. Caucasus) daughter of sea goddess.
+,Mikhaylova Patera,-26.8,348.2,70,PE,Dariya (better known as Dasha of Sevastopol); Russian nurse (c. 1830-c. 1915).
+,Milda Mons,52.5,159.4,48,MO,Lithuanian goddess of love.
+,Mildred,-51.7,348.3,12,AA,English first name.
+,Millay,24.4,111.2,48,AA,Edna St. Vincent; American poet (1892-1950).
+,Minerva Fossae,64.5,252.5,0,FO,Roman goddess of war.
+,Minona Corona,23.5,218.5,130,CR,Benin (W. Africa) goddess who grants fertility to both women and the land.
+,Minu-Anni Tessera,-20,30,1300,TE,Assyrian fate goddess.
+,Miovasu,72.1,99.9,4.5,AA,Cheyenne first name.
+,Mirabeau,1.1,284.3,23.8,AA,Sibylle; French writer (d. 1932).
+,Miralaidji Corona,-14,163.8,300,CR,Aborigine fertility goddess.
+,Miriam,36.5,48.2,16.5,AA,First name from Hebrew.
+,Mirizir Corona,-66.4,185,70,CR,Kassitan (Babylonia) earth and fertility goddess.
+,Misne Chasma,78.3,316.5,610,CM,Mansi (Siberia) forest maiden.
+,Mist Chasma,39.5,247.3,244,CM,Norse Valkyrie. Changed from Mist Fossae.
+,Miti Corona,-3.5,259.8,180,CR,Koryak and Itelmen (Kamchatka) the Raven's (world creator) wife.
+,Modron Corona,32.8,23.1,50,CR,Welsh divine mother goddess.
+,Moira Tessera,58.7,310.5,361,TE,Greek fate goddess.
+,Mokosha Mons,57.7,255,270,MO,East Slavic main goddess.
+,Molpadia Linea,-48,355,0,LI,Amazon.
+,Molpe Colles,76,192,548,CO,Greek; mother of Sirens.
+,Momu Coronae,-21,220.3,260,CR,Darghinan (Daghestan) childbirth deity.
+,Mona Lisa,25.6,25.1,79.4,AA,(Lisa Giacondo); Leonardo da Vinci's model (b. c. 1474).
+,Monika,72.3,122.4,25.5,AA,German first name.
+,Monoshi Tholus,-37.7,252,15,TH,Bengal goddess of snakes.
+,Montessori,59.4,280,42.1,AA,Maria; Italian educator (1870-1952).
+,Montez,17.9,266.5,21.1,AA,Lola; Irish dancer (1818-1861).
+,Moombi Corona,-64.5,235.5,100,CR,Gikuyu (Kenya), the first woman, ancestor of nine tribes.
+,Moore,-30.4,248.4,21.1,AA,Marianne; American poet, editor (1887-1972).
+,Morana Chasma,68.9,24.6,317,CM,Czech moon goddess.
+,Morisot,-61.2,211.3,48,AA,Berthe; French artist (1841-1895).
+,Morongo Valles,-20,111.4,660,VA,Makoni (Zimbabwe) name of Venus as evening star.
+,Morrigan Linea,-54.5,311,3200,LI,Celtic war goddess.
+,Mortim-Ekva Fluctus,1,334,1250,FL,Mansi (Ob River Ugra) mistress of Bird's country.
+,Mosaido,17.3,75.2,7.4,AA,Fulbe/Wodabi first name.
+,Moses,34.6,119.9,28,AA,Anna Mary Robertson, Grandma; American painter (1860-1961).
+,Mots Chasma,51.9,56.1,464,CM,Avarian (Caucasus) moon goddess.
+,Mou-nyamy Corona,-49.5,59,200,CR,Nganasan (Samoyed) lifebringing goddess.
+,Mowatt,-14.6,292.3,38.4,AA,Anna; American actress, playwright, author (1819-1870).
+,Mu Guiying,41.2,81,32.3,AA,Chinese warrior.
+,Mugazo Planitia,-69,60,1500,PL,Vietnamese tale heroine.
+,Muhongo Mons,10.6,174.5,175,MO,Mbundu (Angola) ancestor deity.
+,Mukhina,29.5,0.5,24.5,AA,Vera; Soviet sculptor (1889-1953).
+,Mukylchin Corona,-12.5,46,525,CR,Udmurt (Urals Finn, Russia) fertility goddess.
+,Mumtaz-Mahal,30.3,228.4,38.2,AA,Mogul empress, Taj Mahal namesake (1592-1631).
+,Munter,-15.3,39.3,32.1,AA,Gabriele; German painter (1877-1962).
+,Muriel,-41.7,12.4,20.2,AA,First name from Greek.
+,Muru Tholus,-9,305.5,40,TH,Estonian deity of meadows.
+,Muta Mons,55.5,358.3,54,MO,Roman goddess of silence.
+,Muzamuza Corona,65.6,205.4,163,CR,Indian earth goddess.
+,Mykh-Imi Corona,-73,99,150,CR,Khanty (Ob River Ugra) earth goddess.
+,Mylitta Fluctus,-54,355.5,1250,FL,Semitic mother goddess.
+,N?mcová,5.9,125.1,22.9,AA,Bo?ena; Czech novelist, poet (1820-1882).
+,Naatse-elit Dorsa,-66,249,950,DO,Navajo rainbow goddess.
+,Nabuzana Corona,-8.5,47,525,CR,Ganda (Uganda) crop goddess.
+,Nadeyka,-54.8,305.3,9.3,AA,Belorussian first name.
+,Nadia,-27.9,0.6,11.3,AA,Russian first name.
+,Nadine,7.8,359.1,18.6,AA,First name from French.
+,Nadira,44.1,201.5,31.4,AA,Uzbek poet (1791-1842).
+,Nagavonyi Corona,-18.5,259,190,CR,Ganda (Uganda) crop goddess.
+,Naguchitsa Fossae,-35.6,159.3,730,FO,Adygan evil warrior, old woman with iron teeth.
+,Nahas-tsan Mons,14,205,500,MO,Navajo Mother Earth.
+,Nahete Colles,38,241,400,CO,Fon (Benin) wife of sea god Agbe.
+,Nahid Valles,-55.1,171,500,VA,Persian name for planet Venus.
+,Naijok Fossae,-70.2,337,450,FO,Dinka (Sudan) evil deity.
+,Nakai,-61,286.2,4.5,AA,Cheyenne first name.
+,Nalkowska,28.1,290,22.2,AA,Zofia; Polish novelist, playwright (1884-1954).
+,Nalkuta,30.1,307.8,6.5,AA,Ossetian (N. Caucasus) first name.
+,Nalwanga Corona,48.7,247,380,CR,Ganda (Uganda) goddess of childbirth.
+,Nambi Dorsum,-72.5,213,1125,DO,Ugandan sky goddess.
+,Nambubi Fluctus,-61,135,850,FL,Ganda goddess, mother of god Mukasa.
+,Namiko,43.4,56.2,13,AA,Japanese first name.
+,Namjyalma Fossae,2.5,2.7,560,FO,Tibetan victorious mother.
+,Nammu Farra,2.3,169.4,160,FR,Assyro-Babylonian goddess of the waters of creation.
+,Nana,49.8,75.4,8.8,AA,Serbocroatian first name.
+,Nana-Buluku Coronae,39.4,14,230,CR,Dahomean world creator deity, both male and female.
+,Nanen Corona,69.9,198.5,50,CR,Brazilian Earth and nature goddess.
+,Nang Pao Corona,-47,204.5,160,CR,S. Laotian mythical ruler who called for rain, bringing fertility to the rice fields.
+,Nang-byon Chasma,4,316.5,450,CM,Thaichang/White Thai (Vietnam) moon goddess.
+,Nanichi,-44.8,337.8,19,AA,Taino (Puerto Rico) first name.
+,Nantosuelta Vallis,-61.9,193,320,VA,Celtic river goddess.
+,Naomi,6,70.3,17.5,AA,First name from Hebrew.
+,Naotsete Corona,-58.3,249.5,200,CR,Keresan Pueblo ancestor goddess, mother of all foreign (non-Keresan) people.
+,Naran Dorsa,-54,238,600,DO,Mongolian sun goddess.
+,Narina Tholi,-25.8,80,55,TH,Australian wild bird goddess.
+,Narundi Fossae,-66.5,329,700,FO,Elam goddess of victory.
+,Nastya,-49,275.8,12.5,AA,From Anastasiya, Russian first name.
+,Natalia,67.1,272.9,10.8,AA,Romanian first name.
+,Natami Dorsa,-71.5,258,800,DO,Mon (Burma/Myanmar) beauty fairy.
+,Naunet Fluctus,-81,136,200,FL,Ancient Egyptian (Heliopolis) sky goddess.
+,Navka Planitia,-8.1,317.6,2100,PL,East-Slavic mermaid.
+,Navolga Corona,-48.6,296.5,170,CR,Ganda (Uganda) goddess of childbirth.
+,Nayunuwi Montes,2,83,900,MO,Cherokee stone-clad female monster.
+,Nazit Mons,22.5,240,350,MO,Egyptian winged serpent goddess.
+,Ndara Tholus,-57.5,16,70,TH,Toraji (Sulavesi Isl., Indonesia) underworld and earthquake goddess.
+,Ndella,-15.9,60.7,5.9,AA,Wolof first name.
+,Ndoi Corona,-20.3,230.3,225,CR,Mende (Sierra Leone) Earth and nature goddess.
+,Ne Ngam Mons,-43,257.5,200,MO,Lao world creator goddess.
+,Neago Fluct?s,49.3,351,0,FL,Seneca (USA) goddess of silence.
+,Neda,16.7,313.5,7.7,AA,Macedonian first name.
+,Nedko,-8.8,317.6,8.5,AA,Nenets (Samoyed) first name.
+,Nedolya Tesserae,5,294,1200,TE,E. Slavic bad fate goddess.
+,Neegyauks Tholus,-68.6,200,30,TH,Tlingit (SE Alaska) volcano woman and frog princess.
+,Neeltje,12.4,124.4,10,AA,Dutch first name.
+,Nefertiti Corona,35.9,48.2,371,CR,Beautiful Egyptian queen (c. 1390-c. 1354 B.C.).
+,Nehalennia Corona,14,10,345,CR,Teutonic fertility goddess.
+,Nei-Teukez Corona,14.2,258.8,90,CR,Micronesian (Gilbert Islands, Kiribati) mother of gods.
+,Nekhebet Fluctus,0,35,400,FL,Egyptian vulture goddess.
+,Nelike,-26.8,329.2,6.3,AA,Nanay (E. Siberia) first name.
+,Nemesis Tesserae,40,181,355,TE,Greek goddess of fate.
+,Nephele Dorsa,39.7,138.8,1937,DO,Greek cloud goddess.
+,Nepra Vallis,1.4,24.2,350,VA,E. Slavic goddess of Dneper River.
+,Nepret Corona,52.7,6.8,303,CR,Egyptian grain goddess.
+,Nepthys Mons,-33,317.5,350,MO,Egyptian goddess of barren lands.
+,Neringa Regio,-65,288,1100,RE,Lithuanian seacoast giantess.
+,Nertus Tholus,61.2,247.9,66,TH,German/Norse vegetation goddess.
+,Nevelson,-35.3,307.8,69.8,AA,Louise; American artist (1899-1988).
+,Ney-Anki Fluctus,-37,105,950,FL,Khanty (Ob River Ugra) mother of fire.
+,Neyterkob Corona,49.7,204.7,211,CR,Masai earth/fertility goddess.
+,Ngaio,-53.3,61.8,9.5,AA,Maori first name.
+,Ngone,6,331.9,12.2,AA,Wolof (W. Africa, Senegal) first name.
+,Ngyandu Vallis,-62,12,500,VA,Swahili name for planet Venus.
+,Nichka Dorsa,-10,354,550,DO,Ukrainian night deity.
+,Nicole,48.4,259.3,6.4,AA,French first name.
+x,Nightingale Corona,63.6,129.5,471,CR,Florence; English nurse (1820-1910).
+,Nijinskaya,25.8,122.5,36.2,AA,Bronislava; Russian dancer (1891-1972).
+,Nijole Mons,45,185,150,MO,Lithuanian underworld goddess. Spelling changed from Niola Mons.
+,Nike Fossae,-59.5,340,800,FO,Greek goddess of victory.
+,Nikolaeva Patera,33.9,267.5,100,PE,Olga V.; Russian planetologist/geochemist (1941-2000).
+,Nilanti,-38.2,331.4,9.2,AA,Singalese first name.
+,Nilsson,-75.9,277.6,27.3,AA,Christine; Swedish opera singer, violinist (1843-1921).
+,Nimba Corona,32.8,204.5,88,CR,Guinea (West Africa) Earth and mother goddess.
+,Nin,-3.9,266.4,27.1,AA,Anais; French novelist (1903-1977).
+,Nina,-55.5,238.7,24.6,AA,First name from Russian.
+,Ningal Undae,9,60.7,225,UN,Sumerian desert goddess.
+,Ningyo Fluctus,-5.5,206,970,FL,Japanese fish goddess.
+,Ninhursag Corona,-38,23.5,125,CR,Babylonian earth goddess.
+,Ninisinna Mons,25.7,197.5,110,MO,Mesopotamian goddess of health and healing.
+,Ninkarraka Corona,65.3,221,150,CR,Babylonian goddess of childbirth.
+,Ninmah Corona,16.5,49,700,CR,Sumer-Akkadian mother goddess.
+,Nintu Corona,19.2,123.5,75,CR,Akkadian earth goddess.
+,Ninzi,15.9,331.7,7.1,AA,Burma (Myanmar) first name.
+,Niobe Planitia,21,112.3,5008,PL,Greek; her 12 children killed by Artemis and Apollo.
+,Nipa Tholus,8.4,255.7,140,TH,Algonquin moon goddess.
+,Nirmali Corona,-6.3,172.3,60,CR,Nuristan (NE Afghanistan) childbirth goddess.
+,Nishtigri Corona,-24.5,72,275,CR,Hindu earth mother.
+,Nissaba Corona,25.5,355.5,300,CR,Mesopotamian wisdom/fetility goddess.
+,Nofret,-58.8,252.2,22.5,AA,Egyptian queen (c. 1900 B.C.).
+,Nokomis Montes,20,189,486,MO,Algonquin (N. America) earth mother.
+,Nomeda,-49.2,55.5,10.4,AA,Lithuanian first name.
+,Nommo Valles,-40.7,87.3,200,VA,Dogon (Mali) water deities.
+,Nordenflycht Patera,-35,266,140,PE,Hedwig; Swedish poetess (1718-1763).
+,Noreen,33.6,22.7,18.6,AA,Irish first name.
+,Noriko,-5.3,358.3,7.5,AA,Japanese first name.
+,Norna Tesserae,-50,263,700,TE,Norse fate goddess; there are three Nornas weaving fate thread.
+,Norterma Tholus,-77,188,15,TH,Tibetan wealth-giving goddess.
+,Nortia Tesserae,-49,160,650,TE,Etruscan fate goddess.
+,Norwan Dorsa,65,163,450,DO,Wintun (California) light goddess.
+,Nott Corona,-32.3,202,150,CR,Scandinavian earth goddess.
+,Nsele,6.7,64.2,5.1,AA,Mandingo first name.
+,Nsomeka Planitia,-53,195,2100,PL,Bantu culture heroine.
+,Nuahine Tessera,-9,157,1000,TE,Rapanui (Easter Isl.) fate goddess.
+,Nuliayoq Colles,48,224,350,CO,Netsilik Inuit (Hudson Bay Eskimo) sea mistress; similar to Sedna.
+,Nungui Corona,-42.5,245.2,150,CR,Hibaro (Peru/Equador) fertility goddess.
+,Nuon,78.6,336.6,6.5,AA,Khmer first name.
+,Nuptadi Planitia,-73,250,1200,PL,Mandan (US Plains) folk heroine; had magic shell robe.
+,Nuriet,20.6,245.6,17.9,AA,Adygan (N. Caucasus) first name.
+,Nutsa,27.5,341.2,8,AA,Abkhazian (Georgia) first name.
+,Nuvakchin Dorsa,-53,212,2200,DO,Hopi snow maiden ('kachina').
+,Nyakaio Vallis,47.5,339,150,VA,Shilluk (Sudan) semi-crocodile river deity.
+,Nyal'ga,17,64.5,5.5,AA,Fulbe/Wodabi first name.
+,Nyele,-22.7,318.4,11.9,AA,Mandingo (W. Africa, Mali) first name.
+,Nyogari,-46.4,306.4,13,AA,Ewe (W. Africa, Ghana) first name.
+,Nyx Mons,30,48.5,875,MO,Greek goddess of night.
+,Nzambi Corona,-45,287.5,225,CR,Congo (Bantu) ancestor goddess, mother of all beings.
+,Nzingha Corona,68.7,205.7,140,CR,(Ann Zingha) queen, head of Amazon band (1582-1663). Name changed from Nzingha Patera.
+,Oakley,-29.3,310.5,18.4,AA,Annie; American sharpshooter, entertainer (1860-1926).
+,Oanuava Coronae,-32.5,255.5,375,CR,Gaulish Celtic earth goddess.
+,Obasi-Nsi Corona,-53.5,291,230,CR,Ekoi (S. Nigeria) earth/fertility goddess.
+,Obiemi Corona,-31.9,276.6,300,CR,Bini (Nigeria) childbirth goddess.
+,Obilukha Corona,-81.5,19,220,CR,E. Slavic crop protection deity.
+,Obukhova,70.7,289.7,46,AA,Nadezhda; Soviet singer (1886-1961).
+,O'Connor                          -,26,143.9,30.4,AA,Flannery; American novelist (1925-1964).
+,Odarka,40.8,138.2,7,AA,Ukrainian first name.
+,Oddibjord Tessera,82,85,900,TE,Scandinavian fortune deity.
+,Odikha,-41.6,238.1,10.6,AA,Uzbek first name.
+,Odilia,81.2,200.2,20.8,AA,Portuguese first name.
+,Oduduwa Corona,-11,211.5,150,CR,Yoruba (Nigeria) fertility goddess.
+,Odzerchen Dorsa,-72,152,300,DO,Tibetan goddess of boundless light.
+,Ogulbek,2.4,145,6.5,AA,Turkman first name.
+,Ohogetsu Corona,-27,85.7,175,CR,Japanese food goddess.
+,Oilule Fluctus,-22,79,900,FL,West Bulgarian wife of thunder god.
+,Oivit,-73.9,195.5,4.8,AA,Cheyenne first name.
+,Ojuz Dorsa,6,37,400,DO,Tajik deity of frost and cold wind.
+,O'Keeffe,24.5,228.8,76.9,AA,Georgia; American artist (1887-1986).
+,Okhin-Tengri Corona,-70.5,40,400,CR,Kalmykan fertility goddess.
+,Okipeta Dorsa,67.5,240,1200,DO,Greek goddess of whirlwind.
+,Oksana,11.9,352,7.7,AA,Ukrainian first name.
+,Oku,-64.2,232.2,13.3,AA,Karelian first name.
+,Olapa Chasma,-42,208.5,650,CM,Massai (Kenya, Tanzania) moon goddess.
+,Olena,10.9,149,7,AA,Ukrainian first name.
+,Olesnicka,18.3,210.9,33,AA,Zofia; Polish poet (fl. c. 1550).
+,Olesya,5.6,273.3,12,AA,Ukrainian first name.
+,Olga,26.1,283.8,15.5,AA,Russian first name.
+,Olivia,37.2,207.9,10.2,AA,Dutch first name.
+,Olokun Vallis,81.5,269,150,VA,Bini sea and river goddess (also known as a god).
+,Olosa Colles,18,353.3,200,CO,Yoruba (Nigeria) lagoon goddess.
+,Olwen Corona,37.5,67.5,175,CR,Brythonic goddess of spring growth.
+,Olya,51.4,291.8,13.4,AA,Russian first name.
+,Oma,-42.7,329.1,7.6,AA,Sioux first name.
+,Omeciuatl Corona,16.5,119,175,CR,Aztec generative power.
+,Omosi-Mama Corona,64.5,306,480,CR,Manchoo childbirth goddess.
+,Omutnitsa Vallis,33,292,150,VA,E. Slavic river deity.
+,Onatah Corona,49,5.5,298,CR,Iroquois corn spirit.
+,Onenhste Corona,-19,221.5,230,CR,Mohawk/Iroquois corn maiden, the eldest of the Three Sisters, the harvest deities.
+,Ongwuti Mons,-2,194.5,500,MO,Hopi salt-woman deity, predicts seasons.
+,Onissya,-25.6,150.2,8.2,AA,Komi-Permyak (Urals Finn) first name.
+,Opika,-57.1,151.9,9.8,AA,Chuvash (Volga area) first name.
+,Ops Corona,68.8,89,183,CR,Greek fertility goddess.
+,Orbona Corona,-47.8,293.2,150,CR,Roman goddess of children, protects orphans.
+,Orczy,3.7,52.3,26.9,AA,Emmuska; Hungarian novelist, playwright (1865-1947).
+,Orguk,-23.5,198.2,11.7,AA,Nivkhi (Amur River area, E. Siberia) first name.
+,Orlette,-68.1,193.3,12.5,AA,French first name.
+,Orlova,56.5,235,19.6,AA,Lyubov; Soviet actress (1902-1975).
+,Ortensia,7.6,155.7,7,AA,Italian first name.
+,Oshalche,29.7,155.5,8.3,AA,Mari (Volga Finn) first name.
+,Oshumare Dorsa,-58.5,79,550,DO,Yoruba rainbow deity.
+,Oshun Farra,4.2,19.3,80,FR,Yoruba (Nigeria) fresh water goddess.
+,Osipenko,71.2,321,30,AA,Polina; Soviet aviator (1907-1939).
+,Otafuku Tholi,28.7,46.3,80,TH,Japanese goddess of joyfulness.
+,Otau Corona,67.8,298.7,172,CR,Bini (S. Nigeria) goddess of fertility.
+,Otohime Tholus,-32,268.2,20,TH,Japanese goddess of the arts and beauty.
+,Ottavia,-47.5,187.1,12.9,AA,Roman first name.
+,Otygen Corona,-57,30.5,400,CR,Mongolian earth mother.
+,Outi,61.6,267.7,10.5,AA,Finnish first name.
+,Ovda Fluctus,-6.1,95.5,310,FL,Named from regio where feature is located.
+x,Ovda Regio,-2.8,85.6,5280,RE,Marijian; Titaness having supernatural power.
+,Oya Dorsa,21.5,157.5,480,DO,Yoruba (Nigeria) goddess of violent rainstorms.
+,Ozza Mons,4.5,201,507,MO,Persian goddess honored by the Koreishies.
+,Pölöznitsa Corona,0.5,302,675,CR,Finno-Ugric grain goddess.
+,Pachamama Corona,-36,21.8,130,CR,Incan earth goddess.
+,Padma Tholi,-34.7,68.3,100,TH,Hindu lotus goddess.
+,Pahto Mons,-64.5,114.5,300,MO,Yakima/Klickitat (NW Coast) mountain goddess.
+,Paige,-1.2,24.6,6.8,AA,Italian first name.
+,Pajan Yan Tholus,8.3,252.2,80,TH,Cambodian healing goddess whose face appears in markings on the Moon.
+,Pamela,11,238.5,14.2,AA,English first name.
+,Pandrosos Dorsa,58.2,207.7,1254,DO,Greek dew goddess.
+,Pani Corona,19.9,231.5,320,CR,Maori fertility goddess.
+,Panina Patera,-13,309.8,50,PE,Varya; Gypsy/Russian singer (1872-1911).
+,Paoro Tholi,10.5,268,225,TH,Maori (New Zealand) goddess of echoes; she gave voice to the first woman Marikoriko.
+,Parga Chasmata,-20,255,11000,CM,Nenets (Samoyed) forest witch. (Feature extent expanded in 2001.)
+,Parishan,-0.2,146.5,6.8,AA,Kurdian first name.
+,Parma Corona,44.5,17.5,110,CR,Komi-Permyakan (Ural Finn) personification of wilderness, in particular, of the North Ural taiga-covered uplands; mother of the first man, Pera.
+,Parra,20.5,78.5,42.4,AA,Chilean writer.
+,Partula Corona,-49.7,289.2,145,CR,Roman goddess of childbirth who determines the length of gestation.
+,Parvati Corona,-36,276.7,173,CR,Hindu Earth and nature goddess, creator of life, primordial being.
+,Parvina,-62.2,153,7,AA,Tajik first name.
+,Pasha,42.7,156.3,7.2,AA,Russian first name.
+,Pasom-mana Tesserae,-33,49,1200,TE,Hopi goddess of dreams and the insane.
+,Pasu-Ava Corona,29,319,250,CR,Mari (Volga Finn) harvest goddess.
+,Pat,2.9,262.6,10.1,AA,English first name.
+,Patimat,-1.3,156.5,5.1,AA,Avarian (Daghestan) first name.
+,Patti,35,301.6,47,AA,Adelina; Italian singer (1843-1919).
+,Pavlinka,-25.5,158.7,7.5,AA,Belorussian first name.
+,Pavlova Corona,14.3,38.9,37,CR,Anna; Russian ballet dancer (1881-1931).
+,Payne-Gaposchkin Patera,-25.5,196,100,PE,Cecilia Helena; American astronomer (1900-1979).
+,Pazar-ana Corona,-3.2,214.8,300,CR,Gagauzan (Moldova) Sunday mother, protector of women.
+,Pchilka Patera,26.5,234,100,PE,Olena (Olga Kosach); Ukrainian writer and ethnographer (1849-1930).
+,Pe±a,-23.6,190.6,29.6,AA,Tonita (Quah Ah); Pueblo artist (1895-1949).
+,Peck,-28.9,294.3,30.4,AA,Annie; American mountaineer, educator (1850-1935).
+,Peggy,-20.4,357.2,11.9,AA,English first name (form of Margaret).
+,Penardun Linea,-54,344,975,LI,Celtic sky goddess.
+,Penthesilea Fossa,-12,214,1700,FO,Greek amazon queen.
+,Perchta Corona,17,234.5,500,CR,German fertility goddess.
+,Persephone Corona,-36,304.6,120,CR,Greek underworld goddess, daughter of corn goddess Demeter.
+,Perunitsa Fossae,-10,307,1300,FO,E. Slavic winged warrior maiden.
+,Perynya Tholus,-0.7,353.2,110,TH,Slavic goddess, wife of thunderstorm god Perun.
+,Phaedra,35.9,252.7,15.7,AA,First name from Greek.
+,Philomena,-40.7,151.9,14.8,AA,Greek first name.
+x,Phoebe Regio,-6,282.8,2852,RE,Greek Titaness.
+,Phra Naret Corona,-66.6,209.6,150,CR,Thai fertility goddess.
+,Phryne,-46.2,314.7,39.4,AA,Greek model, courtesan (fourth century B.C.).
+,Phyllis,12.3,132.4,11.4,AA,First name from Greek.
+,Piaf,0.8,5.3,39.1,AA,Edith; French singer, songwriter (1915-1963).
+,Pinga Chasma,-20,287,500,CM,Eskimo goddess of hunt; moon god Igaluk is subordinate to her.
+,Piret,37.8,41.7,27,AA,Estonian first name.
+,Pirkko,44.8,254.6,12.3,AA,Finnish first name.
+,Piscopia,1.5,190.9,26.2,AA,Elena; Italian mathemetician, educator (1646-1684).
+,Pocahontas Patera,64.9,49.4,78,PE,Powhatan Indian peacemaker (1595-1617).
+,Podaga Tholus,-56.3,2,40,TH,Slavic weather goddess.
+,Polenova,-45.5,335.5,41,AA,Elena; Russian painter, folk crafts trustee (1850-1898).
+,Polik-mana Mons,24.5,264,600,MO,Hopi butterfly maiden ('kachina').
+,Polina,42.4,148.2,21.6,AA,Russian first name.
+,Poludnitsa Dorsa,5,179.5,1500,DO,E. Slavic witch, corn fields deity.
+,Pomona Corona,79.3,299.4,315,CR,Roman goddess of fruits.
+,Ponmakya Corona,34.3,11.8,280,CR,Burman (Myanmar) fertility goddess.
+,Ponselle,-63,289.1,57.7,AA,Rosa; American opera singer (1897-1981).
+,Poranica Valles,-21,178.5,550,VA,Slovenian name for planet Venus. Name changed from Poranica Vallis.
+,Potanina,31.6,53.1,94.2,AA,Aleksandra; Russian explorer (1843-1893).
+,Potter,7.2,309.1,46.9,AA,Beatrix; English children's author (1866-1943).
+,Praurime Fluctus,16,154,750,FL,Lithuanian fire goddess.
+,Prichard,44,11.5,23.3,AA,Catharina; Australian writer (1884-1969).
+,Prthivi Corona,10.8,248.5,375,CR,Hindu (India) mother goddess.
+,Ptesanwi Mons,2.8,45.4,200,MO,Lakota (Sioux) White Buffalo Woman.
+,Pugos Corona,-19,335,180,CR,Khanty (Ob River Ugra) lifebringing goddess.
+,Puhioia,20.6,69.4,5.5,AA,Maori first name.
+,Pulugu Dorsa,-65,225,650,DO,Andaman Isl. moonsoon wind deity.
+,Purandhi Corona,26.1,343.5,170,CR,Hindu goddess of plenty.
+,Purev,-31.1,46.4,11.6,AA,Mongolian first name.
+,Pychik,-62.4,33.8,10.1,AA,Chukcha (NE Siberia) first name.
+,Qakma Corona,35.5,207.1,130,CR,Bella Coola/Nuxalk (SW Canada) creator of life, the first woman.
+,Qarlygha,-33,162.9,9.3,AA,Kazakh first name.
+,Qetesh Corona,-20.5,343.5,80,CR,Egyptian fertility goddess.
+,Quetzalpetlatl Corona,-68,357,780,CR,Aztec fertility goddess.
+,Quilla Chasma,-23.7,127.3,973,CM,Inca moon goddess.
+,Quimby,-5.7,76.7,23.2,AA,Harriet; American aviatrix (1884-1912).
+,Qulzhan,23.5,165.4,7.9,AA,Kazakh first name.
+,Quslu,6.2,166.8,8.7,AA,Kazakh first name.
+,Rabie Chasma,-10.5,267,950,CM,Wemale (E. Indonesia) moon goddess.
+,Rabzhima Corona,4.9,11,100,CR,Tibetan great mother goddess.
+,Rachel,-48.7,13.5,12.5,AA,First name from Hebrew.
+,Radhika,-30.3,166.4,7.9,AA,Tamil first name.
+,Radka,75.6,96.3,10.5,AA,Bulgarian first name.
+,Radmila,69.1,167,5.2,AA,Serbocroatian first name.
+,Radunitsa Labyrinthus,-8.9,351.3,100,LB,Ancient Slavic goddess, keeper of souls of the deceased.
+,Rae,-8.9,58.4,5.5,AA,From Rachel, Hebrew first name.
+,Rafara Fluctus,-65,159,700,FL,Malagasy (Madagascar) water goddess.
+,Rafiga,62.9,175.6,5.7,AA,Azeri first name.
+,Ragana Dorsa,-69,246,950,DO,Latvian witch.
+,Raisa,27.5,280.3,13.5,AA,Russian first name.
+,Rakapila Mons,-43.7,321.5,130,MO,Malagasy (Madagascar) sacred trees deity.
+,Raki,-49.4,70,7.5,AA,Fulbe first name.
+,Ralk-umgu Chasma,-15,106,840,CM,Nivkhan (Sakhalin Island) lunar woman.
+,Rampyari,50.6,179.3,7.7,AA,Hindu first name.
+,Ran Colles,1,163,400,CO,Scandinavian sea goddess.
+,Rananeida Corona,62.6,263.5,448,CR,Saami-Lapp goddess of spring and fertility.
+,Rand,-63.8,59.5,24.3,AA,Ayn; American writer (1905-1982).
+,Rangrid Fossae,62.7,356.4,243,FO,Norse Valkyrie.
+,Rani,64.1,160.4,10.7,AA,Hindu first name.
+,Raskova Paterae,-51,222.8,80,PE,Marina M.; Russian aviator (1912-1943).
+,Rauni Corona,40.8,271.9,271,CR,Finnish goddess of harvest, earth.
+,Raymonde,48.4,191.5,5.3,AA,French first name.
+,Razia Patera,46.2,197.8,157,PE,Queen of Delhi Sultanate (India) (fl. 1236-1240).
+,Rebecca,-12.1,5.4,9.5,AA,Hebrew first name.
+,Recamier,-12.6,58.1,25.3,AA,Julie; French patriot; defied Napoleon (c. 1777-c. 1849).
+,Regina,30,147.3,24.9,AA,First name from Latin.
+,Reiko,22.6,192.1,9.7,AA,Japanese first name.
+,Reitia Chasma,-51.5,100,400,CM,Italian (Venetian) healthcare and hunting goddess.
+,Renenti Corona,32.7,326.2,200,CR,Egyptian goddess of abundance.
+,Renpet Mons,76,236.2,138,MO,Egyptian goddess of springtime and youth.
+,Repa Corona,-13,218.8,240,CR,Egyptian fertility and underworld goddess.
+,Retno,-52.9,192.3,7.2,AA,Indonesian first name.
+,Rhea Mons,32.4,282.2,217,MO,Greek Titaness.
+,Rhoda,11.4,347.7,12.2,AA,First name from Greek.
+,Rhpisunt Mons,2.5,301.5,250,MO,Haida (NW Coast) Bear Mother deity.
+,Rhys,8.6,298.8,44,AA,Jean; Welsh writer (1894-1979).
+,Richards,2.5,196.1,25,AA,Ellen; founder of science of ecology (1842-1911).
+,Rigatona Corona,-33.5,278.5,300,CR,Celtic fertility goddess.
+,Riley,14.1,72.5,20.2,AA,Margaretta; English botanist (1804-1899).
+,Rind Corona,8.2,247.5,140,CR,Norse Earth's Winter Queen, personification of the frost-covered Earth.
+,Rita,71,334.8,8.3,AA,Italian first name.
+,Rogneda Patera,-2.8,220.5,120,PE,Gorislava; E. Slavic princess, wife of Vladimir 'The Red Sun', duke of Kiev, mother of Yaroslav 'The Wise', grand duke of Kiev (c. 950-1000).
+,Rohina Tholus,-40.6,295.4,30,TH,Hindu cow goddess.
+,Rokapi Dorsa,-55,222,2200,DO,Georgian main witch.
+,Romanskaya,23.2,178.4,30.4,AA,Sofia; Soviet astronomer (1886-1969).
+,Romi-Kumi Corona,-81.2,180,150,CR,Tukano (Colombia) great mother goddess.
+,Romola,9.3,54.2,17.5,AA,Italian first name.
+,Roptyna,62.2,28.9,11.5,AA,Chukcha (NE Siberia) first name.
+,Rosa Bonheur,9.7,288.8,104,AA,French painter (1822-1899).
+,Rose,-35.2,248.2,15.5,AA,German first name.
+,Rosmerta Corona,0,124.5,300,CR,Celtic fertility/luck goddess.
+,Rosna Tholi,-25.5,73.3,130,TH,Chimalateco/Chinanteco (Mexico) mountain goddess.
+,Rossetti,57,6.4,23.4,AA,Christina; English poet (1830-1894).
+,Rowena,10.4,171.4,19.5,AA,Celtic first name.
+,Roxanna,26.5,334.6,9.5,AA,First name from Persian.
+,Royle,-32.7,193.7,6.1,AA,Bashkir first name.
+,Ruad Colles,-68,118,400,CO,Irish female deity, sank into the sea sleeping in her bronze boat.
+,Rudneva,78.4,174.7,29.8,AA,Varvara; Russian physician (1844-1899).
+,Rufina,-74.6,195.1,5,AA,Greek first name.
+,Ruit,-25.5,72.9,6.4,AA,Polynesian first name.
+,Runak,-58.5,196.3,7.6,AA,Kurdian first name.
+,Rusalka Planitia,3,170,3600,PL,Russian mermaid.
+,Ruslanova,83.9,16.6,44.3,AA,Lidiya; Soviet singer (1900-1973).
+,Ruth,43.3,19.9,18.5,AA,Hebrew first name.
+,Rzhanitsa Corona,-17.6,214.6,450,CR,Russian goddess of rye fields.
+,Sabin,-38.5,274.7,33.1,AA,Florence; American medical researcher (1871-1953).
+,Sabira,-5.8,239.9,15.7,AA,Tatar first name.
+,Sacajawea Patera,64.3,335.4,233,PE,Shoshoni Indian woman who served as an interpreter for the Lewis & Clark expedition to the Pacific Northwest (1786-1812).
+,Sachs Patera,49.1,334.2,65,PE,Nelly; German-born Swedish playwright, poet (1891-1970).
+,Safarmo,-10.8,161.4,7.4,AA,Tajik first name.
+,Saga Vallis,76.1,340.6,450,VA,Norse goddess in the form of a waterfall.
+,Saida,28.2,302,9.5,AA,Arabic first name.
+,Sakwap-mana Mons,35,219.5,500,MO,Hopi maiden of blue corn ('kachina').
+,Salika,-5,97.7,12.5,AA,Mari first name.
+,Salme Dorsa,58,25.2,447,DO,Estonian sky maiden.
+,Salofa Colles,-63,167,250,CO,Samoan tale's girl/sea turtle.
+,Salus Tessera,-1.5,48.5,850,TE,Roman health and prosperity goddess.
+,Samantha,45.6,281.7,16.9,AA,First name from Aramaic.
+,Samdzimari Corona,-11,339.5,260,CR,Georgian (Caucasus) abundance deity.
+,Samintang,-39,80.7,25.9,AA,16th century Korean poet.
+,Samodiva Mons,13.6,291,200,MO,Bulgarian winged water deity.
+,Samsing Corona,-23.8,229.5,165,CR,Korean childcare deity, a good grandmother.
+,Samundra Vallis,-24.1,347.1,110,VA,Indian river goddess.
+,Sand Corona,41.7,15.5,181,CR,George (Aurore Dupin); French novelist (1804-1876). Name changed from Sand Patera.
+,Sandel,-45.7,211.7,17.9,AA,Cora; Norwegian author (1880-1974).
+,Sandi,-68.1,315.1,12.6,AA,From Alexandra, Greek first name.
+,Sandugach,59.9,143.5,10,AA,Tartar first name.
+,Sanger,33.8,288.6,83.6,AA,Margaret; American medical researcher (1883-1966).
+,Sanija,33.1,251,18,AA,Tatar first name.
+,Santa Corona,-34.5,288,200,CR,Sabine goddess of fertility and health.
+,Saodat,-2.9,344.6,3.7,AA,Uzbek first name.
+x,Sapas Mons,8.5,188.3,217,MO,Phoenician commerce, travel, and messenger goddess.
+x,Sappho Patera,14.1,16.5,225,PE,Lyric poetess, Lesbos, Asia Minor (fl. between 580-160 B.C.).
+,Sarah,-42.4,1.8,18.5,AA,Hebrew first name.
+,Sarasvati Mons,75.7,354.5,200,MO,Hindu river goddess revered as a great fertilizing and purifying mother.
+,Sarpanitum Corona,-52.3,14.6,170,CR,Babylonian fertility goddess.
+,Sartika,-63.4,67,18.7,AA,Ibu Dewi; Indonesian educator (1884-1942).
+,Sarykyz Linea,-77.3,200,370,LI,Uzbek evil spirit.
+,Sasha,38.3,277.3,4.6,AA,Russian first name.
+,Saskia,-28.6,337.1,37.1,AA,Artist's model, wife of Rembrandt.
+,Sati Vallis,3.2,334.4,225,VA,Egyptian river goddess.
+,Saule Dorsa,-58,206,1375,DO,Lithuanian and Latvian sun goddess.
+,Saunau Corona,-1.3,173,200,CR,Abkhazian goddess of corn milling.
+,Sayers,-67.5,229.8,98,AA,Dorothy L.; English novelist, playwright (1893-1957).
+,Saykal Fossae,73,139,300,FO,Kyrgyz warrior maiden.
+,Sayligul,73.6,172.9,4.3,AA,Tajik first name.
+,Scarpellini,-23.2,34.6,27.1,AA,Caterina; 19th century Italian astronomer.
+,Schumann-Heink Corona,74.3,214.5,122,CR,Ernestine; German singer (1861-1936). Name changed from Schumann-Heink Patera.
+,Sedna Planitia,42.7,340.7,3570,PL,Eskimo; her fingers became seals and whales.
+,Seia Corona,-3,153,225,CR,Roman grain goddess.
+,Seiko,-21,216.6,3.4,AA,Japanese first name.
+,Seiusi Corona,-62,241,150,CR,Tupi/Huarani (Bolivia) fertility goddess.
+,Sekmet Mons,44.5,240.5,285,MO,Ancient Egyptian goddess of war and battle.
+,Selma,68.5,155.9,11.4,AA,First name from Celtic.
+,Selu Corona,-42.5,6,300,CR,Cherokee corn goddess.
+,Semele Tholi,64.3,202.9,194,TH,Frygian (Phoenician) Earth goddess.
+,Semiramus Corona,-37,293,375,CR,Assyrian fertility goddess.
+,Semuni Dorsa,75.9,8,514,DO,Ulchian (Siberia) sky goddess.
+,Senectus Tesserae,50,292,1400,TE,Roman goddess of old age.
+,Seo-Ne Chasma,-63.5,26,430,CM,Korean moon deity, sun's wife.
+,Seoritsu Farra,-30,11,230,FR,Japanese stream goddess.
+,Sephira Mons,-43,28,275,MO,Spanish goddess of intelligence and creativity.
+,Serova Patera,20,247,60,PE,Valentina (Polovikova); Soviet actress (1918-1975).
+,Seseg,-36.3,312.6,9.8,AA,Buryat (Siberia) first name.
+,Seymour,18.2,326.5,63,AA,Jane; English queen (c. 1509-1537).
+,Sezibwa Vallis,-44,37,300,VA,Ganda river spirit.
+,Shait Tessera,-54,173.5,220,TE,Egyptian human destiny goddess.
+,Shakira,3,213.6,17.6,AA,Bashkir first name.
+,Shala Mons,39.4,208,90,MO,Canaanite (Phoenicia) storm goddess.
+,Shamiram Tholus,-6.9,335.2,10,TH,Armenian goddess of love.
+,Shasenem,-44,258.9,9,AA,Turkman first name.
+,Sheila,19.9,50.2,5.6,AA,Irish/Celtic first name.
+,Shelikhova Patera,-75.7,162.5,60,PE,Natalia; Russian explorer of Alaska (c. 1750-c. 1800).
+,Shih Mai-Yu,18.4,318.9,22.3,AA,Chinese physician (1873-1954).
+,Shimti Tessera,31.9,97.7,1275,TE,Babylonian; Ishtar as the goddess of fate.
+,Shirley,31.5,55.4,18,AA,English first name.
+,Shishimora Dorsa,37,297,800,DO,E. Slavic night and dreams deity.
+,Shiwanokia Corona,-42,279.8,500,CR,Zuni fertility goddess.
+,Sholpan Vallis,-63.9,150,590,VA,Kazakh and Karakalpak name of planet Venus.
+,Shulamite Corona,-38.8,284.3,275,CR,Hebrew fertility goddess.
+,Shulzhenko Patera,6.5,264.5,60,PE,Klavdiya; Soviet singer (1906-1984).
+,Shushan,-43.8,70.2,8.5,AA,Armenian first name.
+,Shyv-Amashe Corona,-57,63,410,CR,Chuvash (Volga Region) main water goddess.
+,Sicasica Fluctus,-52,180.4,175,FL,Aymara (Bolivia) mountain goddess.
+,Siddons Patera,61.6,340.6,47,PE,Sarah; English actress (1755-1831).
+,Sidney,13.4,199.6,20.2,AA,Mary; Elizabethan dramatist (1561-1621).
+,Siduri Mons,-42.3,297.3,105,MO,Babylonian goddess of wine and wisdom.
+x,Sif Mons,22,352.4,200,MO,Teutonic goddess; Thor's wife.
+,Sige Dorsa,31.2,106.9,478,DO,Babylonian sky goddess.
+,Sigrid,63.6,314.4,16.2,AA,Scandinavian first name.
+,Sigrun Fossae,50.5,18,970,FO,Norse Valkyrie.
+,Siksaup Dorsa,-73,228,650,DO,Kachin (Burma/Myanmar) sun goddess.
+,Silvia Corona,12.6,355.7,270,CR,Roman earth goddess.
+,Simbya,-74.4,130,4,AA,Nganasan (Samoyed) first name.
+,Simonenko,-26.9,97.6,31.9,AA,Soviet astronomer.
+,Simoting Corona,41.2,21.5,270,CR,Naga (Tibetan people in NE India) ancestor of all people.
+,Sinanevt Dorsa,66.5,171,1800,DO,Itelmen (Kamchatka) Raven's daughter, wife of sky man.
+,Sinann Vallis,-49,270,425,VA,Irish river goddess.
+,Sinlaku Corona,17.3,260.3,300,CR,Micronesian (Kosrae Island, Caroline Islands) breadfruit tree goddess.
+,Sirani,-31.5,230.4,28.3,AA,Elisabetta; Italian painter, etcher, printmaker (1638-1665).
+,Sirona Dorsa,-43.5,193.5,700,DO,Celtic sky goddess.
+,Sitapi Coronae,-36.5,246.8,270,CR,Indonesian earth, nature, and creator goddess.
+,Sith Corona,-10.2,176.5,350,CR,Norse harvest goddess.
+,Sitwell,16.6,190.4,32.8,AA,Edith; English poet, critic (1887-1964).
+,Skadi Mons,64,4,40,MO,Norse mountain goddess.
+,Snegurochka Planitia,86.6,328,2775,PL,Snow maiden in Russian folktales, melted in spring.
+,Snotra Tesserae,24,134,1000,TE,Scandinavian goddess of wisdom.
+,Sobra Fluctus,6,248,700,FL,Marindanim (New Guinea and Melanesia) creator goddess.
+,Sogbo Dorsa,-40,237,900,DO,Fon (Benin) thunder goddess/god.
+,Sogolon Planitia,8,107,1600,PL,Mandingo (Mali) epic heroine, buffalo-woman, mother of giant.
+,Solace,35.9,317.2,5.3,AA,Latin first name.
+,Somagalags Montes,9.3,348.5,105,MO,Bella Coola earth mother. Name changed from Somagalags Corona.
+,Sonmunde Fluctus,-60,120,400,FL,Korean mountain goddess.
+,Sopdet Tesserae,-45,243,500,TE,Egyptian goddess of Sirius star and the forthcoming year.
+,Sophia,-28.6,18.8,17.6,AA,First name from Greek.
+,Sovadi,-44.8,225.5,12.4,AA,Khmer (Cambodia) first name.
+,Spandarmat Mons,-16.5,255,400,MO,Iranian mother goddess.
+,Spidola Dorsa,-73.5,325,950,DO,Latvian witch.
+,Stanton,-23.3,199.3,107,AA,Elizabeth C.; American suffragist (1815-1902).
+,Stefania,51.3,333.3,11.7,AA,Romanian first name.
+,Stein,-30.1,345.5,13.3,AA,Gertrude; American writer (1874-1946).
+,Steinbach,-41.4,256.9,20.3,AA,Sabina; German sculptor (c. 1250).
+,Stina,37.4,22.8,10.4,AA,Swedish first name.
+,Stopes Patera,42.6,46.5,169,PE,Marie; English paleontologist (1880-1959).
+,Storni,-9.8,245.6,21.7,AA,Alfonsina; Argentine poet (1892-1938).
+x,Stowe,-43.2,233.2,80,AA,Harriet B.; American novelist (1811-1896).
+,Strenia Fluctus,41,250,490,FL,Roman goddess of New Year festivities.
+x,Stuart,-30.8,20.2,68.6,AA,Mary; Queen of Scots (1542-1587).
+,Su-Anasy Corona,-78,39,300,CR,Tartar/Kumyk/Karachay mother of water.
+,Sudenitsa Tesserae,33,270,4200,TE,Slavic fate deities (three sisters).
+,Sudice Tessera,-37,112,500,TE,Czech goddess of fate.
+,Sui-ur Linea,-61,260,700,LI,Mansi (Ob River Ugra) wife of war god.
+,Suliko,9.6,214.6,14.9,AA,Georgian first name.
+,Sulis Corona,44.3,14.2,136,CR,British goddess of springs and healing waters.
+,Sullivan,-1.4,110.9,32,AA,Anne; American teacher of Helen Keller (1866-1936).
+,Sumerla Tholi,-13.8,252.2,90,TH,E. Slavic underworld goddess.
+,Sunna Dorsa,-53,134,500,DO,Norse sun goddess.
+,Sunrta Corona,8.3,11.7,170,CR,Hindu fertility goddess.
+,Surija,5.3,178.2,15.3,AA,Azeri first name.
+,Surupa Dorsa,71.7,209,981,DO,Hindu sky goddess, bringer of rain.
+,Susanna,6,93.3,13.3,AA,First name from Hebrew.
+,Sus-Khotin Corona,-54,241,110,CR,Tajik and Uzbek fertility and rain goddess.
+,Sutkatyn Chasmata,-64,11,350,CM,Kumyk (Daghestan) forest spirit.
+,Sveta,82.5,273.2,21,AA,Russian first name.
+,Syvne Fluctus,-36,72,900,FL,Nenets (Samoyed) winter maiden.
+,Szél-anya Dorsa,79.4,81.3,975,DO,Hungarian wind mother. Note: Spelling changed from Sel-Anya June 25, 2008.
+,Sévigné,52.6,326.5,29.6,AA,Marie; French writer (1626-1696).
+,Tacoma Corona,-37,288,500,CR,Earth goddess of Salish, Puyallup & Yakima Indians.
+,Tadaka Corona,-4,210.5,260,CR,Indian Earth and nature goddess.
+,Taglioni,41.7,122.6,31,AA,Maria; Italian ballet dancer (1804-1884).
+,Tahia,44.3,73.7,6.1,AA,Polynesian first name.
+,Tahmina Planitia,-23,80,3000,PL,Iranian (Farsi) epic heroine, wife of knight Rustam.
+,Tai Shan Corona,-32.5,95,175,CR,Chinese fertility goddess.
+,Tai-pe Valles,11,156.5,400,VA,Chinese name for planet Venus.
+,Taira,-1.6,296.8,19.6,AA,Osset first name.
+,Tako,25.1,285.3,10.7,AA,Fulbe first name.
+,Takus Mana Corona,-19.6,345.3,125,CR,Hopi (USA) fertility goddess.
+,Talakin Mons,-11,355.4,175,MO,Navajo (USA) goddess.
+,Talvikki,41.9,22,12.6,AA,Finnish first name.
+,Tamara,61.6,317.2,11,AA,Georgian first name.
+,Tamfana Corona,-36.3,6,400,CR,Norse fertility goddess.
+,Tamiyo Corona,-36,298.5,400,CR,Jpanese goddess of abundance.
+,Tangba Corona,-47,258,200,CR,Lobi (Burkina Faso) earth goddess.
+,Tanya,-19.3,282.7,14,AA,Russian first name.
+,Tan-yondozo Vallis,-41.5,87,800,VA,Bashkir name for planet Venus.
+,Tapati Vallis,27,304,150,VA,Indian Tapti (Tapi) River goddess.
+,Taranga Corona,16.5,251.5,525,CR,Polynesian fertility goddess.
+,Tarbell Patera,-58.2,351.5,80,PE,Ida; American author, editor (1857-1944).
+,Tari Pennu Corona,0.3,264.3,180,CR,Khonds (India) Earth goddess.
+,Tatyana,85.4,212.4,19,AA,Russian first name.
+,Ta'urua Vallis                    -,80.2,247.5,525,VA,Tahitian word for the planet Venus.
+,Taussig,-9.2,229,25.8,AA,Helen; American pediatrician, heart researcher (1898-1986).
+,Tawera Vallis,-11.6,67.5,500,VA,Maori name for planet Venus.
+,Teasdale Patera,-67.6,189.1,75,PE,Sara; American poet (1884- 1933).
+,Tefnut Mons,-38.6,304,182,MO,Ancient Egyptian goddess of dew or rain.
+,Tehina,-30.4,76.4,5.4,AA,Polynesian first name.
+,Tekarohi,21.2,76.4,9.3,AA,Polynesian first name.
+,Tellervo Chasma,-60,125,600,CM,Finnish maiden of woods.
+x,Tellus Tessera,42.6,76.8,2329,TE,Greek Titaness
+,Temou,-10,83.4,9.3,AA,Polynesian first name.
+,Tenisheva Patera,-1.4,254.8,80,PE,Mariya; Russian painter and art collector (1867-1928).
+x,Tepev Mons,29,44.3,301,MO,Quiche Mayan creator goddess.
+,Teresa,-42.5,10,14.8,AA,First name from Greek.
+,Terhi,45.7,253.1,10.7,AA,Finnish first name.
+,Teroro,-75.8,88.1,9.2,AA,Polynesian first name.
+,Teteoinnan Corona,-38.5,149.5,125,CR,Aztec fertility goddess.
+,Tethus Regio,66,120,0,RE,Greek Titaness.
+,Teumere,-38.3,88.1,5.4,AA,Polynesian first name.
+,Teura,-12.3,90.2,9.3,AA,Polynesian first name.
+,Tey Patera,-17.8,349.1,20,PE,Josephine; Scottish author (1897-1952).
+,Tezan Dorsa,81.4,47.1,1079,DO,Etruscan dawn goddess.
+,Thallo Mons,74.5,231,40,MO,Greek goddess of vegetation flowering (Spring Hora).
+,Thaukhud Linea,-24,232,900,LI,Adygan (N. Caucasus) brave female warrior, a good spirit.
+,Theia Mons,22.7,281,226,MO,Greek Titaness.
+,Themis Regio,-37.4,284.2,1811,RE,Greek Titaness.
+,Thermuthis Corona,-8,33,330,CR,Egyptian fertility/harvest goddess.
+x,Thetis Regio,-11.4,129.9,2801,RE,Greek Titaness.
+,Thomas,-13,272.5,25.2,AA,Martha; American college president (1857-1935).
+,Thouris Corona,-6.5,12.9,190,CR,Egyptian fertility goddess .
+,Tie Fluctus,21,159,550,FL,Egyptian goddess of intelligence and wisdom.
+,T'ien Hu Colles,30.7,15.1,947,CO,Chinese sea goddess.
+,Tiffany,-8.7,22.9,7,AA,Greek first name.
+,Tikoiwuti Dorsa,56,225,1000,DO,Hopi goddess of darkness.
+,Tilli-Hanum Planitia,54,120,2300,PL,Azeri Ker-ogly epic tale heroine.
+,Tinatin Planitia,-2,16,2500,PL,Georgian epic heroine.
+,Tingoi Vallis,6,318.6,250,VA,Mande (Sierra Leone) river spirit.
+,Tinianavyt Dorsa,-51,239,1500,DO,Koryak (Kamchatka) wife of sky man.
+,Tinyl,9.7,132.1,12.8,AA,Chukcha (NE Siberia) first name.
+,Tipporah Patera,38.9,43,99,PE,Hebrew medical scholar (1500 B.C.).
+,Tituba Corona,42.4,214.7,163,CR,Nurse who started Salem witch hunt (c. 1692). Name changed from Tituba Patera.
+,Tkashi-mapa Chasma,13,206,1100,CM,Georgian forest goddess.
+,Tünde,76.8,193,16.3,AA,Hungarian first name.
+,Toci Tholus,29.5,355.1,300,TH,Aztec earthquake goddess.
+,Toklas,0.7,273.1,17.5,AA,Alice; American writer, art patron (1877-1967).
+,Tolgonay,68.8,271.1,4.6,AA,Kyrgyz first name.
+,Toma Mons,-12.9,232,80,MO,Tibetan goddess of intelligence and creativity.
+,Tomem Dorsa,31.2,7.2,970,DO,Ketian (Siberia) Mother of the hot; lives in the sky, near the Sun.
+,Tonatzin Corona,-53,164,400,CR,Aztec earth and childbirth goddess.
+,Toyo-uke Corona,-62.5,41.5,300,CR,Shinto fertility goddess.
+,Triglava Corona,-53.5,95,400,CR,Ancient Slavic earth goddess.
+,Trollope,-54.8,246.4,27.2,AA,Frances; English novelist (1780-1863).
+,Trotula Corona,41.3,18.9,146,CR,Italian physician (A.D. 1097). Name changed from Trotula Patera.
+,Truth,28.7,287.8,47.3,AA,Sojourner; American abolishionist (1797-1883).
+,Ts'an Nu Mons                     -,27.2,272.9,310,MO,Chinese goddess of silkworms.
+,Tsects Chasma,-61.6,35,600,CM,Haida (NW Coast) friendly spirit of forest underworld - grandma mouse.
+,Tseraskaya,28.6,79.2,30.3,AA,Lidiya; Soviet astronomer (1855-1931).
+,Tsetsa,31.3,317.7,9.9,AA,Mordovian (Volga Finn) first name.
+,Tsiala,2.9,100,16.5,AA,Georgian first name.
+,Tsovinar Dorsa,-46,254,1100,DO,Armenian lightning deity.
+,Tsunghi Fluctus,-67,130,800,FL,Hibaro (Ecuador) water goddess.
+,Tsvetayeva,64.6,147.4,42.9,AA,Marina; Soviet poet (1892-1941).
+,Tsyrma,-14.1,318.5,7.8,AA,Buryat (Siberia) first name.
+,Tubman,23.6,204.6,42.9,AA,Harriet; American abolishionist (1820-1913).
+,Tukwunag Dorsa,-69,155,1000,DO,Hopi cumulus cloud maiden ('kachina').
+,Tuli Mons,13.3,314.6,750,MO,Samoan goddess of creation.
+,Tumas Corona,-16.3,351.2,200,CR,Hopi (USA) fertility goddess.
+,Tunehakwe Corona,-33.4,303.6,290,CR,Onondaga/Iroquois deities of crops (The Three Sisters).
+,Turan Planum,-13,116.5,800,PM,Etruscan goddess of love, health, and fertility.
+,Tureshmat Corona,-51.5,289.5,150,CR,Ainu (Japan) creator goddess, created Hokkaido Island.
+,Turgmam Fluctus,56,220,500,FL,Nivkhi (Sakhalin Isl.) fire mistress.
+,Turi Tholus,-66.9,222.3,15,TH,Polynesian goddess, created islands' relief.
+,Tursa Tholus,-35.4,205.2,75,TH,Italian goddess of terror.
+,Tursunoy,80.9,229.3,4.7,AA,Uzbek first name.
+,Tushita Tesserae,-42,54,1400,TE,Hindu deity of resignation to fate. Name changed from Hikuleo Tesserae.
+,Tusholi Corona,69.5,101.2,350,CR,Chechen and Ingush (Caucasus) goddess of fertility.
+,Tussaud,21.7,221,16,AA,Marie; Swiss wax artist (1760-1850).
+,Tutelina Corona,29,348,180,CR,Roman harvest goddess.
+,Tuulikki Mons,10.3,274.7,520,MO,Finnish wood goddess.
+,Tuyara,-62.9,15.5,13.2,AA,Yakut first name.
+,Tuzandi Mons,-42.5,41.5,200,MO,Palaun (Mon-Khmer of Burma/Myanmar) ancestor deity.
+,Tyche Tessera,-44,14.5,575,TE,Greek goddess of fate.
+,Ualinka,13.2,168.6,8.1,AA,Ossetian (N. Caucasus) first name.
+,Ua-ogrere Mons,40.5,117,200,MO,Kivai (New Guinea) ancestor deity, old woman who ever existed.
+,Ubastet Fluctus,-48,27,550,FL,Egyptian cat goddess.
+,Udagan,10.7,206.9,11.5,AA,Yakut first name.
+,Udaltsova,-20.3,275.3,26.7,AA,Nadezhda; Russian artist (1885-1961).
+,Udyaka,30.9,172.9,7.7,AA,Orochi (Amur River) first name.
+,Ugatame Corona,-76.5,255,370,CR,Kapauku (Papua/Melanesia) Great Mother goddess.
+,Ugne,34.9,205.8,10.3,AA,Lithuanian first name.
+,Uilata Fluctus,17,314,700,FL,Cherokee stone-clad female monster.
+,Ukemochi Corona,-39,296.1,300,CR,Japanese fertility goddess.
+,Uleken,33.7,185.1,10.9,AA,Nanay (Amur River area, E. Siberia) first name.
+,Ulfrun Regio,27,225,3954,RE,Norse giantess.
+,Ulgen-ekhe Coronae,-14.2,224,300,CR,Buryatan Earth mother.
+,Ulla,-51.5,184.5,10.4,AA,Swedish first name.
+,Ulpu,-35.7,179,7,AA,Finnish first name.
+,Ulrique,75.9,55.6,19.6,AA,French first name.
+,Uluk,-62.2,178.6,10.3,AA,Neghidalian (Amur River area, E. Siberia) first name.
+,Ul'yana,24.3,253,12.5,AA,Russian first name.
+,Umaga Valles,-49,152,400,VA,Old Tagal name for planet Venus.
+,Umaima,-23.3,195.4,6.9,AA,Arabic first name.
+,Umay-ene Corona,-27.5,50.5,370,CR,Kazakh childcare goddess.
+,Umkana,-53.3,198.6,6.2,AA,Eskimo (Chukotka) first name.
+,Unay,53.5,172.7,11.4,AA,Mari first name.
+,Undine Planitia,13,303,2800,PL,Lithuanian water nymph, mermaid.
+,Undset,51.7,60.8,20,AA,Sigrid; Norwegian author (1882-1949).
+,Unelanuhi Dorsa,12,87,2600,DO,Cherokee sun goddess.
+,Uni Dorsa,33.7,114.3,800,DO,Etruscan goddess, same as Hera or Juno.
+,Unitkak,40.8,199.5,8,AA,Eskimo (Chukotka) first name.
+,Unuk Dorsa,-4.5,351.5,400,DO,Eskimo (Chukotka) night maiden.
+,Uorsar Rupes,76.8,341.2,820,RU,Adygan (Caucasus) goddess of hearth.
+,Uottakh-sulus Valles,12.5,239,1100,VA,Yakutian/Saha name for planet Venus.
+,Upunusa Tholus,66.2,252.4,223,TH,Earth goddess of Leti and Babar (Southwestern islands, eastern Indonesia).
+,Urash Corona,43.2,282,360,CR,Sumerian-Akkadian earth goddess, wife of sky god Anu.
+,Urazbike,-9,202.5,7,AA,Tartar first name.
+,Urd Tessera,-40,174.5,250,TE,Norse fate goddess.
+,Uretsete Mons,-12,261,500,MO,Keresan Pueblo ancestor goddess.
+,Urkuk Dorsa,-12,320,600,DO,Nivkhi (Sakhalin Isl.) night maiden.
+,Urutonga Colles,10,154,500,CO,Maori sea goddess.
+,Ushas Mons,-24.3,324.6,413,MO,Indian goddess of dawn.
+,Ustinya,-41.2,251.6,11.8,AA,Russian first name.
+,Ustrecha Tesserae,-43,265,450,TE,Old Russian goddess of chance.
+,Ut Rupes,55.3,321.9,676,RU,Siberian; Turco-Tatar goddess of the hearth fire.
+,Uti Hiata Mons,16,69,500,MO,Pawnee Mother Corn deity.
+,Utrenitsa Vallis,55,280,700,VA,Old Russian name for planet Venus.
+,Utset Corona,-55.5,167,150,CR,Zia (SW USA) the First Mother.
+,Uvaysi,2.3,198.3,38.9,AA,Uzbek poet (c. 1780-c. 1850).
+,Uyengimi,-76.9,204.9,8.9,AA,Khanty, Mansi (Ob River Finn) first name.
+,Uzume Fluctus,28.6,220.3,700,FL,Japanese goddess of cheerfulness.
+,V?c?rescu,-63,199.8,31.5,AA,Helene; Rumanian poet, novelist (1866-1947).
+,Vacuna Corona,60.4,96,448,CR,Sabinian (Ancient Italy) goddess of harvest.
+,Vaidilute Rupes,-43.5,22,2000,RU,Lithuanian hearth goddess.
+,Vaiva Dorsum,-53.2,204,520,DO,Lithaunian rainbow goddess.
+,Vaka,-41.4,8.9,11.8,AA,Bulgarian first name.
+,Vakarine Vallis,5,336.4,625,VA,Lithuanian word for planet Venus.
+,Vako-nana Tesserae,27,40,1200,TE,Adygan wise predictor.
+,Valadon,-49,167.7,25.2,AA,Suzanne; French painter (1865-1940).
+,Valborg,75.5,272.1,20,AA,Danish first name.
+,Valentina,46.4,144.1,24.6,AA,Latin first name.
+,Valerie,-6.4,30.9,13.6,AA,French first name.
+,Valkyrie Fossae,58.2,7,357,FO,Norse battle maidens.
+,Vallija,26.3,120,15.2,AA,Latvian first name.
+,Vanessa,-6,1.9,10,AA,Greek first name.
+,Var Mons,1.2,316.2,1000,MO,Scandinavian love goddess.
+,Vard,17.5,314.5,6.1,AA,Armenian first name.
+,Varma-Ava Dorsa,62.3,268.8,767,DO,Mordvinian (Volga Finn) wind goddess.
+,Varya,2.8,211.8,14.3,AA,Russian first name.
+,Varz Chasma,71.3,27,346,CM,Lezghin (Caucasus) moon goddess.
+,Vashti,-6.8,43.7,17,AA,Persian first name.
+,Vasilisa Regio,-11,332,1200,RE,Russian tale heroine.
+,Vasilutsa,16.5,334.4,5.7,AA,Moldavian first name.
+,Vassi,34.4,346.5,8.5,AA,Karelian first name.
+,Vasudhara Corona,43.2,2.7,160,CR,Buddhist female Bodhisattva ofabundance.
+,Ved-Ava Corona,33,143,200,CR,Mordovian (Volga Finn) water mother.
+,Veden-Ema Vallis,-15,141,300,VA,Finnish goddess of fishing.
+,Vedma Dorsa,42,159,3345,DO,East Slav witch.
+,Vejas-mate Dorsa,-70.5,245,1600,DO,Latvian wind mother.
+,Veleda Linea,-10,213,1350,LI,Warrior goddess of the continental Celts.
+,Vellamo Planitia,45.4,149.1,2155,PL,Karelo-Finn mermaid.
+,Venilia Mons,32.7,238.8,320,MO,Ancient Italian sea goddess.
+,Verdandi Corona,-5.5,65.2,180,CR,Norse bestower of blessings.
+,Veriko,20.4,350.1,5.2,AA,Georgian first name.
+,Veronica,-38.1,124.6,17.9,AA,First name from Latin.
+,Verpeja Tesserae,-58,160,600,TE,Lithuanian life thread goddess.
+,Vesna,-60.3,220.5,14.9,AA,Slavic first name.
+,Vesper Vallis,-59.3,180,610,VA,Latin name for evening Venus.
+,Vesta Rupes,58.3,323.9,788,RU,Roman hearth goddess.
+,Vesuna Corona,-65.5,275,200,CR,Italian (Umbrian) vegetation goddess.
+,Veta,42.6,349.5,6.4,AA,Romanian first name.
+,Vetsorgo Dorsum,-6.5,163,700,DO,Mordovian/Erzya (Volga Finn) daughter of the supreme sky god Nishke.
+,Viardot Patera,-7,254.3,55,PE,(Viardot-Garcia) Pauline; French singer and composer (1821-1910).
+,Vibert-Douglas Patera,-11.6,194.3,45,PE,Allie; Canadian astronomer (1894-1988).
+,Vigée-Lebrun,17.3,141.4,57.8,AA,Marie; French painter (1755-1842). Spelling changed from Vigier Lebrun.
+,Vilakh Tholus,-6.5,176.5,15,TH,Lakian/Kazikumukhan (Daghestan) fire goddess.
+,Villepreux-Power Patera,-22,210,100,PE,Jeannette; French marine biologist (1794-1871).
+,Vinmara Planitia,53.8,207.6,1635,PL,Swan maiden whom sea god Qat kept on Earth by hiding her wings (New Hebrides).
+,Viola,-36.1,240.5,10,AA,English first name.
+,Vir-ava Chasma,-16.5,124,1700,CM,Mordvinian forest mother.
+,Vires-Akka Chasma,75.6,341.6,742,CM,Saami-Lapp forest goddess.
+,Virga,-26.9,7.7,10.3,AA,Lithuanian first name.
+,Virginia,-52.9,185.9,18.5,AA,First name from Latin.
+,Virilis Tesserae,56.1,239.7,782,TE,One of the names of Fortuna, Roman goddess of chance.
+,Viriplaca Planum,-20,112,1200,PM,Roman goddess of matrimonial love and happiness.
+,Virtus Linea,12,21,500,LI,Roman war goddess.
+,Virve,-5.1,346.9,18,AA,Estonian first name.
+,Vishera Vallis,-33.1,161.6,300,VA,Komi-Permyakan (Ural Finn) girl who turned into a river with the same name.
+,Vlasta,28.4,250.1,10.7,AA,Czech first name.
+,Volkova,75.2,242.2,47.5,AA,Anna; Russian chemist (1800-1876).
+,Volyana,60.6,359.9,5.3,AA,Gypsy first name.
+,von Paradis,-32.2,314.9,37.5,AA,Maria; Austrian pianist (1759-1834).
+,von Schuurman,-5,191,29.1,AA,Anna; Dutch linguist, writer, artist (1607-1678).
+,Von Siebold,-52,36.6,32.4,AA,Regina; German physician, educator (1771-1849).
+,von Suttner,-10.6,234.9,24,AA,Bertha; Austrian journalist, pacifist (1843-1914).
+,Vostrukha Mons,-6.3,299.4,180,MO,Belorussian deity of home.
+,Vovchok Patera,-38,310,80,PE,Marko (Mariya Vilinskaya-Markovich); Ukrainian/Russian writer (1833-1907).
+,Voynich,35.4,56.1,48.7,AA,Lilian; English writer (1864-1960).
+,Vupar Tholus,-13.5,306,100,TH,Chuvash (Volga area) evil spirit causing lunar and solar eclipses.
+,Vut-Ami Fluctus,-38,67,1300,FL,Chuvash (Volga Region) fire goddess.
+,Waka Mons,26.3,207.7,60,MO,Polynesian lizard goddess.
+,Wala Dorsa,-17,62,500,DO,Fox (US Plains) name of the dawn.
+,Wanda,71.3,323.1,21.7,AA,Polish first name.
+,Wang Zhenyi,13.2,217.8,23.4,AA,Chinese astronomer, geophysicist (18th century).
+,Warren,-11.7,176.5,50.9,AA,Mercy; American colonial poet, playwright, historian (1728-1814).
+,Wawalag Planitia,-30,217,2600,PL,Yulengor (Arnhemland) tale heroines, two sisters who evolved language.
+,Wazata,33.6,298.3,13.9,AA,Hausa (Nigeria) first name.
+,Weil,19.4,283.1,24.2,AA,Simone; French author (1909-1943).
+,Wen Shu,-5,303.7,31.5,AA,Chinese painter (1595-1634).
+,Wendla,22.5,207.6,5.7,AA,Swedish first name.
+,West,26.1,303,28.8,AA,Rebecca; Irish novelist, critic, actress (1892-1983).
+,Wharton,55.7,61.9,50.5,AA,Edith; American writer (1862-1937).
+,Whatitiri Corona,-83,140,300,CR,Maori ancestor goddess, great mother.
+,Wheatley,16.6,268,74.8,AA,Phillis; first black writer of note in America (1753-1784).
+,Whiting,-6.1,128,35.7,AA,Sarah; American physicist, astronomer (1847-1927).
+,Whitney,-30.2,151.3,42.5,AA,Mary; American astronomer (1847-1921).
+,Wieck,-74.2,244.8,20.2,AA,Clara; German pianist, composer (1819-1896).
+,Wilde Patera,-21.3,266.3,75,PE,Lady Jane Francesca; Irish poet (1821-1891).
+,Wilder,17.4,122.6,35.1,AA,Laura Ingalls; American author (1867-1957).
+,Willard,-24.6,296.1,48.4,AA,Emma; American educator (1787-1870).
+,Wilma,36.7,1.7,12.5,AA,English first name.
+,Winema,3,168.6,21.7,AA,Modoc Indian heroine, peacemaker (c. 1848-1932).
+,Winnemucca,-15.4,121.1,30.3,AA,Sarah; Piute interpreter, activist (c. 1844-1891).
+,Witte Patera,-25.8,247.65,35,PE,Wilhelmine; German astronomer (1777-1854).
+,Wiwi-yokpa,-73.8,228.4,4.5,AA,Abenaki/Algonquin (Canada) first name.
+,Wohpe Tholus,41.4,288.1,40,TH,Lakota goddess of order, beauty, and happiness.
+,Wollstonecraft,-39.1,260.8,44.1,AA,Mary; English author (1759-1797).
+,Woolf,-37.7,27.2,24.5,AA,Virginia; British writer (1882-1941).
+,Workman,-12.9,299.9,17.4,AA,Fanny; American mountaineer, author (1859-1925).
+,Wu Hou,-25.5,317.4,27.5,AA,Chinese empress (c. 624-705).
+,Wurunsemu Tholus,40.6,209.9,83,TH,Hatti (proto-Hittite) sun goddess and mother of gods.
+,Wynne,55,53.6,10,AA,English first name.
+,Wyrd Mons,14,247.2,150,MO,Anglo-Saxon weaving goddess.
+,Xantippe,-10.9,11.8,40.4,AA,Wife of Socrates (5th century B.C.).
+,Xaratanga Chasma,-54,70,1300,CM,Tarascan (Mexico) moon goddess.
+,Xcacau Corona,-56,131,200,CR,Quiche (Guatemala) cacao goddess.
+,Xcanil Corona,-37,43,200,CR,Aztec and Quiche maiz goddess.
+,Xenia,-30.3,249.4,13.5,AA,Greek first name.
+,Xi Wang,14,208,7.7,AA,Chinese first name.
+,Xi Wang-mu Tessera,-30,62,1300,TE,Chinese goddess of west, keeper of medicine for eternal life.
+,Xiao Hong,-43.5,101.7,38.7,AA,Chinese novelist (1911-1942).
+,Xilonen Corona,51,321,300,CR,Aztec maize (fertility) goddess.
+,Ximena,-68.2,243.6,12.8,AA,Portuguese first name.
+,Xmukane Corona,-28.2,269.5,200,CR,Mayan mother and fertility goddess.
+,Xochiquetzal Mons,3.5,270,80,MO,Aztec goddess of flowers.
+,Xquiq Corona,38.1,14.6,55,CR,Mayan fertility and motherhood divinity.
+,Xtoh Mons,39.7,194.2,110,MO,Quiche (Guatemala) goddess of weather and rain.
+,Xulab Vallis,-57.5,186,820,VA,Mayan name for planet Venus.
+,Yablochkina,48.3,195.3,64.3,AA,Aleksandra; Soviet actress (1866-1964).
+,Yagami Fluctus,-80.6,152,260,FL,Japanese goddess, bride of god O-kuninusi.
+,Yakyt,2.1,170.2,13.8,AA,Karakalpak first name.
+,Yale,-13.4,271.2,18.5,AA,Caroline; American educator of the deaf (1848-1933).
+,Yalyane Dorsa,7,177,1200,DO,Nenets (Samoyed) maiden of light.
+,Yambika,32.6,208.7,6.5,AA,Mari (Volga Finn) first name.
+,Yanbike Corona,-1.5,328.5,200,CR,Bashkir mythical first woman.
+,Yansa Tholus,76.1,232.2,20,TH,Brazilian goddess of wind and fire.
+,Yaroslavna Corona,38.8,21.2,112,CR,Russian, wife of Price Igor; patiently waited for his return from captivity (12th century). Name changed from Yaroslavna Patera.
+,Yasuko,-26.1,169,10.6,AA,Japanese first name.
+,Ya-Yerv Corona,-9,214,275,CR,Nenets (Samoyed) Earth mother.
+,Yazruk,21.2,160.2,10.5,AA,Nivkhi (Amur River area, E. Siberia) first name.
+,Yelya,-47.5,211.7,8.6,AA,Nenets (Samoyed) first name.
+,Yemysh,11.9,214.7,6,AA,Mari (Volga Finn) first name.
+,Yenkhoboy Fossae,-48,7,900,FO,Buryatian warrior sisters.
+,Yenlik,-16,225.4,8.6,AA,Kazakh first name.
+,Yerguk,42.7,226.8,6.3,AA,Neghidalian (Amur River) first name.
+,Yeska,27.4,230.1,9.1,AA,Selkup (Samoyed) first name.
+,Yetta,58.6,185.4,9,AA,From Henrietta, German first name.
+,Ymoja Vallis,-71.6,204.8,390,VA,Yoruba (Nigeria) river goddess.
+,Yokhtik,-50.1,158.1,11.4,AA,Nivkhi (Amur River area, E. Siberia) first name.
+,Yoko,-5.7,232,5,AA,Japanese first name.
+,Yolanda,7.8,152.7,11.4,AA,Greek first name.
+,Yolkai-Estsan Mons,17,194,600,MO,Navajo myth female deity.
+,Yomile,-27.3,138.7,13.6,AA,Bashkir first name.
+,Yonge,-14,115.1,42.8,AA,Charlotte; English writer (1823-1901).
+,Yonok,-65.1,234.1,9.5,AA,Korean first name.
+,Yonsuk,-34,234.8,8.5,AA,Korean first name.
+,Yoshioka,-32.4,59,16.6,AA,Yayoi; Japanese physician, college founder (c. 1871-1959).
+,Ytunde,49.9,81.1,6.1,AA,Yoruba first name.
+,Yuki-Onne Tessera,39,261,1200,TE,Japanese spirit of death.
+,Yumyn-Udyr Dorsa,81.4,164.7,1086,DO,Marian (Volga Finn) daughter of main god.
+,Yunya-mana Mons,-18,285,500,MO,Hopi prickly pear cactus maiden.
+,Yurt-Ava Tholus,-13.8,341.5,15,TH,Mordovian (Volga Finn) home's mother deity.
+,Yuvkha Valles,10.5,239.5,200,VA,Turkman river spirit.
+,Yuzut-Arkh Fossae,48,224,550,FO,Khakas (S. Siberia) evil deity.
+,Yvette,7.5,249.6,10.6,AA,French first name.
+,Yvonne,-56,298.4,14.5,AA,French first name.
+,Zakiya,-66.5,234.1,7.5,AA,Arabic first name.
+,Zaltu Mons,18,163.5,220,MO,Assyro-Babylonian goddess.
+,Zamin Corona,31.5,258.3,315,CR,Persian earth goddess.
+,Zamudio,9.6,189.3,19,AA,Adela; Bolivian poet (1854-1928).
+,Zaramama Corona,-22,240.5,240,CR,Quechua (Peru) maize deity.
+,Zarema,16.8,235.2,5,AA,Avarian (Daghestan) first name.
+,Zaryanitsa Dorsa,0,170,1100,DO,E. Slavic night lightning goddess.
+,Zdravka,65.1,299,12.5,AA,Bulgarian first name.
+,Zeinab,-2.2,159.6,12.5,AA,Persian first name.
+,Žemaite Patera,-35,263,60,PE,Julia; Lithuanian writer (1845-1921).
+,Zemfira,-46.2,157.7,11.4,AA,Gypsy first name.
+,Žemina Corona,-11.7,186,530,CR,Lithuanian fertility goddess.
+,Zemire Corona,31.5,312.5,200,CR,Kumyk (Daghestan) fertility goddess.
+,Zemlika Corona,-33.5,50,150,CR,Latvian earth goddess.
+,Zenobia,-29.3,28.6,39.1,AA,Queen of Palmyra (Syria) (third century A.D.).
+,Zerine,-29.6,258.6,6.5,AA,Persian first name.
+,Zewana Chasma,9,212,900,CM,W. Slavic/Polish hunting goddess.
+,Zheztyrnak Fossae,-67.5,182,180,FO,Kazakh evil deity, copper claw maiden.
+,Zhibek Planitia,-40,157,2000,PL,Kazakh Kyz-Zhibek epic tale heroine.
+,Zhilova,66.3,125.7,53,AA,Maria; Russian astronomer (1870-1934).
+,Zhivana Corona,13,287.5,180,CR,Slavic goddess of life.
+,Zhu Shuzhen,-26.5,356.5,29.4,AA,Chinese poet (1126-1200).
+,Zija,-3.5,265,16.8,AA,Azeri first name.
+,Zimcerla Dorsa,-47.5,73.5,850,DO,W. Slavic dawn goddess.
+,Zina,41.9,320.1,9,AA,Romanian first name.
+,Zipaltonal Fluctus,37.7,251.3,290,FL,Nicaraguan creator goddess.
+,Zirka Tessera,33,300,450,TE,Belorussian happiness goddess.
+,Zisa Corona,12,221,850,CR,German harvest goddess.
+,Zlata,64.6,333.9,7,AA,Serbocroatian first name.
+,Zorile Dorsa,39.9,338.4,1041,DO,Moldavian dawn goddess.
+,Zorya Tholus,-9.4,335.3,22,TH,Slavic dawn goddess.
+,Zosia,-18.9,109.2,10.5,AA,Polish first name.
+,Zoya,69.1,236.2,20,AA,Russian first name.
+,Zuhrah,34.7,357,5.8,AA,Arabic first name.
+,Zula,7.3,282,5,AA,Chechen first name.
+,Zulfiya,18.4,101.9,12.9,AA,Uzbek first name.
+,Zulma,-7.7,102,11,AA,Spanish firast name.
+,Zumrad,32.1,94.8,12.9,AA,Uzbek first name.
+,Zurka,-12.8,275.2,5.5,AA,Gypsy first name.
+,Zvereva,45.4,283.1,22.9,AA,Lidiya; Russian aviator (1890-1916).
+,Žverine Chasma,18.5,271,1300,CM,Lithuanian hunting goddess.
+,Zywie Corona,-38.6,291.2,200,CR,Polish goddess of life.
+,[Amalasthuna],-11.5,342.4,15.4,AA,Ostrogoth queen (c. 498-535 A.D.). Changed to Amalasuntha.
+,[Anala Corona],11,14,240,CR,Hindu fertility goddess. Name changed to Anala Mons.
+,[Anqet Farrum],33.6,311.5,125,FR,Egyptian goddess of fertile waters. Changed to Anqet Farra.
+,[Aspasia Patera],56.4,189,200,PE,One of most outstanding women of ancient Greece (c. 470-429 B.C.). Name changed to Aspasia Corona.
+,[Ba'het Patera],48.4,0.1,145,PE,Egyptian who defeated Portugese. Changed to Ba'het Corona.
+,[Breksta Dorsa],35.9,304,700,DO,Lithuanian night darkness goddess. (Name changed to Breksta Linea August 2004.)
+,[Brigit Tholus],49,246,0,TH,Celtic goddess of wisdom, doctoring, smithing.
+,[Carriera Patera],48.6,48.8,97,PE,Rosalba; Italian portrait painter (1675-1757).
+,[Cassatt Patera],65.6,207.7,152.1,PE,Mary; American Impressionist painter (1844-1926). Name changed to Cassatt Corona.
+,[Cavell Patera],37.9,18.7,76,PE,Edith; British nurse, heroine (1865-1915). (Changed to Cavell Corona.)
+,[Ciuacoatl Corona],53,150.9,100,CR,Aztec earth goddess. Changed to Ciuacoatl Mons.
+,[Cleopatra Patera],66,6.9,119,PE,Egyptian queen c. 69-30 B.C. Changed to Cleopatra as crater name.
+,[Colette],65,322,0,AA,Changed to Colette Patera.
+,[Colonna],64.7,216.8,28,AA,Vittoria; Italian poet (c. 1490-1547).
+,[Corday Patera],62.7,40.2,135,PE,Charlotte; French patriot (1768-1798).
+,[Cotis Mons],44.1,233.1,62,MO,Thracian goddess, mother of gods, similar to Cybele. Name changed to Cotis Tholus.
+,[Earhart],72,136,0,AA,Name changed to Earhart Corona.
+,[Eve],-32,0.1,23,AA,Hebrew first name; Pioneer-Venus longitude setting feature.
+,[Fedosova],45,171.8,24,AA,Irina; Russian folk poet (1831-1899). Changed to Fedsova Patera.
+,[Furachoga Corona],-38,258,550,CR,Chibcha/Muiska earth goddess.  Note: Name dropped 2/5/2007. Detailed geologic mapping revealed that this feature is not a corona.
+,[Furki Mons],35.9,236.4,79,MO,Chechen and Ingush (Caucasus) goddess, wife of thunder god Sela. Name changed to Furki Tholus.
+,[Gerda],45.9,91,30,AA,Danish, German first name.
+,[Goppert-Mayer],59.7,26.8,33.5,AA,Maria; Polish physicist, Nobel laureate (1907-1972).
+,[Graham],-6,6,75,AA,Martha; American dancer, choreographer (1894-1991). Name changed to Graham Patera.
+,[Hariasa Linea],19,15,0,LI,German war goddess.
+,[Hikuleo Tesserae],-42,54,1400,TE,Tonga underworld goddess.
+,[Hildr Fossa],45.4,159.4,677,FO,Norse mythological warrior.
+,[Josefina],44.9,32.3,26,AA,Portuguese first name.
+,[Juno Dorsum],-31,95.6,1652,DO,Roman sky goddess; sister and consort of Jupiter.
+,[Kunapipi Corona],-33.9,86,220,CR,Australian mother earth goddess. Changed to Kunapipi Mons.
+,[Lida],-29.2,94.5,12.5,AA,First name from Greek. Name changed to Amanda.
+,[Lilinau Corona],34,22,200,CR,Native American fertility maiden.
+,[Ludjatako Mons],-12,251,500,MO,Creek (SE USA) Giant Turtle deity. Changed to Ludjatako Corona.
+,[Masha],63,88,16,AA,Russian first name.
+,[Mentha Mons],43,237.3,79,MO,Roman goddess, personification of the human mind. Name changed to Mentha Tholus.
+,[Metis Regio],70.9,251.8,729,RE,Greek Titaness. Note: Name changed to Metis Mons December 9, 2009.
+,[Mist Fossae],39.5,247.3,244,FO,Norse Valkyrie. Changed to Mist Chasma.
+,[Mnemosyne Regio],65.8,277.9,0,RE,Greek Titaness. Note: Name dropped December 9, 2009 because mapping from newer data shows that the descriptor term 'regio' is not appropriate for this area.
+,[Montagu],36.9,177.7,20,AA,Mary; English medical pioneer, poet, writer (1689-1762).
+,[Nightingale],62,132,0,AA,Name changed to Nightingale Corona.
+,[Nzingha Patera],68.7,205.7,85.5,PE,(Ann Zingha) queen, head of Amazon band (1582-1663). Name changed to Nzingha Corona.
+,[Pavlova],14.6,39.2,38,AA,Anna; Russian ballerina (1881-1931). Name changed to Pavlova Corona.
+,[Sand Patera],41.7,15.5,181,PE,George (Aurore Dupin); French novelist (1804-1876). Name changed to Sand Corona.
+,[Schumann-Heink Patera],74.3,214.5,121.7,PE,Ernestine; German singer (1861-1936). Name changed to Schumann-Heink Corona.
+,[Seshat Mons],26.3,33.2,62,MO,Egyptian goddess of writing.
+,[Siddons],61.6,340.6,47,AA,Sarah; English actress (1755-1831). Changed to Siddons Patera.
+,[Simone],59.5,82,14,AA,French first name.
+,[Somagalags Corona],9.3,348.5,105,CR,Bella Coola earth mother. Name changed to Somagalags Montes.
+,[Theodora Patera],23,280,0,PE,Famous Byzantine woman. Feature resolved to be part of chasma.
+,[Tituba Patera],42.4,214.7,163,PE,Nurse who started Salem witch hunt (c. 1692). Name changed to Tituba Corona.
+,[Trotula Patera],41.3,18.9,146,PE,Italian physician (A.D. 1097). Name changed to Trotula Corona.
+,[Vihansa Linea],54,20,0,LI,German war goddess.
+,[Woodhull Patera],37.4,305.4,83,PE,Victoria; American-English lecturer (1838-1927).
+,[Yaroslavna Patera],38.8,21.2,112,PE,Russian, wife of Price Igor; patiently waited for his return from captivity (12th century). Name changed to Yaroslavna Corona.
+

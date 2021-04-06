@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\Kaguya\SELENE Data Archive\Extracted\LALT_GT_SP_IMG.IMG
+
+Number of lines (latitudes) : 1280 in steps of -0.007813°
+Number of samples per line (longitudes) : 11520 in steps of 0.031250°
+
+Longitude range (edge to edge) : 0.000000° left to 360.000000° right
+Latitude range (edge to edge) : -80.000000° top to -90.000000° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 1.000
+Scaled no data value : 99.999
+
+Minimum height deviation: -6.659 km; found at Line 226, Sample 6405
+Maximum height deviation: 6.976 km; found at Line 597, Sample 1261
+

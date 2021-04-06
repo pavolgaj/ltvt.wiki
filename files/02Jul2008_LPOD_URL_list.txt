@@ -1,0 +1,25 @@
+* URL's of files mentioned in "02Jul08_LPOD_LTVT_Calibrations.txt"
+*  prepared 2 Jul 2008; Jim Mosher (jimmosher@yahoo.com)
+
+* July 2, 2008 LPOD image (144 kb):
+http://the-moon.us/wiki/space/showimage/LPOD-July2-08.jpg
+
+* Original image (2.4 MB):
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080627.jpg
+
+* A similar Mare Orientale image by Michael Theusner (133 kb)
+http://www.muk.uni-hannover.de/~theusner/mond/20031019/mare_orientale_20031019_0404-0435utc_s.jpg
+
+* A similar full disk image by Michael Theusner (818 kb)
+http://www.muk.uni-hannover.de/~theusner/mond/20031019/mond_20031019_0404-0435utc_55tb_s.jpg
+
+* Mare Orientale image by Paolo Lazzarotti (68 kb)
+http://lpod.org/coppermine/albums/userpics/mareorientale20050101_0225_lazz.jpg
+
+* Two Lunar Orbiter views -- these need to be decompressed to TIF format - then converted to JPG
+
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4187_med_raw.tif.gz, 4187_med_raw.jpg
+
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4188_med_raw.tif.gz, 4188_med_raw.jpg
+
+

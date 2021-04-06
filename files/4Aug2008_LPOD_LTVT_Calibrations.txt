@@ -1,0 +1,26 @@
+* LTVT Photo Calibration Data
+
+* Extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by Jim Mosher (jimmosher@yahoo.com)
+
+* For the calibration data file to work without editing place the files in the folder C:\LTVT\
+* If files are placed in another folder please edit the lines accordingly.
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* Bob Pilz photo:
+U0, 2008/7/28, 10:23:00, -82.55, 35.6, 850, 582, 796, -0.927, -5.895, -126.909, 0.339, 379, 789, -48.804, -54.592, 245, 365, -59.301, -65.598, 1, C:\LTVT\101086072.1jQPQKNq.MoonBailly042807CRT.jpg
+
+
+* Michael Theusner photo:
+U0, 2003/10/19, 04:20:00, 9.7, 52.3, 100, 3407, 5027, -6.499, -6.083, -104.234, 0.686, 1786, 424, -17.824, 57.273, 2376, 4585, -42.090, -59.613, 1, C:\LTVT\mond_20031019_0404-0435utc_55tb_s.jpg

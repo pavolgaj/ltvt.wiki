@@ -1,0 +1,113 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters
+
+* This is an LTVT-readable version of the GLR Consolidated Lunar Dome Catalog:
+
+*   http://digilander.libero.it/glrgroup/domesdata.xls
+
+* downloaded on 27 Dec 2009 ("Last revision: April 27 2009")
+
+* For additional information about these features see the containing webpages:
+*   http://digilander.libero.it/glrgroup/consolidatedlunardomecatalogue.htm
+*   http://digilander.libero.it/glrgroup/cldc.htm
+
+* Blank lines and lines starting with a star (*) are treated as comments
+* Only those columns relevant to LTVT have been retained
+* The FT (Feature Type) = GD code has been added to allow LTVT to recognize these as GLR Domes
+* The flag character at the start of each row tells LTVT to display these 
+*   even when the Feature Size Threshold is set to -1
+
+* Prepared by Jim Mosher (jimmosher@yahoo.com) -- 28 Dec 2009
+
+* Flag,ID,Latitude [°],Longitude [°],D [km],FT code
+x,A1,7.66,21.96,5.6,GD
+x,A2,7.56,21.70,25.4,GD
+x,A3,6.24,20.07,23.6,GD
+x,A4,8.65,21.27,11.1,GD
+x,A5,8.88,20.96,8.4,GD
+x,A6,9.22,20.79,9.5,GD
+x,A7,11.29,24.15,6.2,GD
+x,Ar1,55.71,0.71,33.0,GD
+x,Ar2,56.52,-2.71,11.0,GD
+x,B1,-20.73,-9.66,16.0,GD
+x,B2,-20.39,-9.98,7.8,GD
+x,C1,7.11,37.48,8.1,GD
+x,C10,10.00,35.19,19.2,GD
+x,C11,11.06,36.75,12.2,GD
+x,C12,12.37,37.20,6.3,GD
+x,C13,13.50,39.32,11.0,GD
+x,C2,7.23,38.32,12.2,GD
+x,C3,7.58,36.73,17.0,GD
+x,C4,8.85,36.78,13.3,GD
+x,C5,10.56,33.02,11.1,GD
+x,C6,10.76,31.97,7.7,GD
+x,C7-G,14.23,35.86,8.0,GD
+x,C8,14.40,30.72,12.5,GD
+x,C9,7.06,34.66,13.3,GD
+x,Ca1,10.10,27.08,8.6,GD
+x,CH1,34.76,-32.57,16.8,GD
+x,Co1,7.05,70.30,9.7,GD
+x,Co2,6.72,70.30,10.3,GD
+x,Co3,6.78,70.64,11.2,GD
+x,Co4,6.67,70.93,11.1,GD
+x,D,14.31,35.57,6.1,GD
+x,Do1,-30.08,-41.92,16.9,GD
+x,Do2,-30.66,-43.42,12.6,GD
+x,Du3,5.54,71.30,11.7,GD
+x,G1,36.43,-40.38,19.0,GD
+x,G2,36.11,-39.42,27.0,GD
+x,G3,36.92,-40.86,7.5,GD
+x,Ga1,-0.75,-14.84,30.0,GD
+x,H1,7.18,-28.41,8.5,GD
+x,H2,7.12,-28.01,7.6,GD
+x,H3,7.59,-27.78,12.3,GD
+x,H4,7.47,-27.51,6.8,GD
+x,H5,7.87,-27.54,8.5,GD
+x,H6,7.82,-27.34,12.5,GD
+x,H7,6.07,-25.17,7.8,GD
+x,He1,20.21,-50.00,14.4,GD
+x,Hy3,10.52,8.26,9.3,GD
+x,K1,-26.84,-24.18,13.6,GD
+x,Ke1,8.88,-39.53,13.9,GD
+x,L5,47.17,-28.66,9.0,GD
+x,L6,47.08,-29.16,10.0,GD
+x,M1,12.76,-31.58,13.4,GD
+x,M10,14.06,-31.70,19.0,GD
+x,M11,14.77,-31.08,6.0,GD
+x,M12,10.08,-31.20,9.7,GD
+x,M13,11.68,-31.53,27.8,GD
+x,M14,12.76,-32.13,14.8,GD
+x,M15,10.10,-25.20,21.0,GD
+x,M2,12.79,-30.05,20.1,GD
+x,M3,13.78,-30.43,15.6,GD
+x,M4,12.04,-27.39,15.3,GD
+x,M5,13.24,-31.01,15.3,GD
+x,M6,11.48,-32.74,19.7,GD
+x,M7,13.75,-30.96,5.2,GD
+x,M8,14.06,-29.50,4.3,GD
+x,M9,13.98,-29.40,4.0,GD
+x,MC1,10.70,-31.70,1.8,GD
+x,Me10,-2.50,50.42,7.5,GD
+x,Me13,-1.95,43.47,7.7,GD
+x,Mee1,-43.50,-42.92,25.0,GD
+x,NTA1,14.73,35.05,17.1,GD
+x,NTA2,14.36,35.30,5.7,GD
+x,NTA3,14.01,36.13,9.2,GD
+x,NTA4,13.68,36.47,8.3,GD
+x,NTA5,13.57,36.72,5.7,GD
+x,NTA6,13.07,37.49,7.0,GD
+x,Pa1,-26.63,-47.88,13.5,GD
+x,Pe1,-26.80,60.40,19.8,GD
+x,Pi1,-27.46,28.56,14.0,GD
+x,R1,41.50,-58.80,8.4,GD
+x,R2,41.30,-58.00,9.1,GD
+x,R3,40.30,-58.30,9.1,GD
+x,R4,40.10,-58.00,7.3,GD
+x,R5,41.00,-57.30,5.5,GD
+x,R6,40.60,-58.70,6.9,GD
+x,SC1,18.60,27.60,2.3,GD
+x,SC2,18.90,27.50,1.7,GD
+x,V1,30.70,10.20,30.0,GD
+x,V2,31.89,10.26,11.0,GD
+x,Ve1,-15.74,57.83,16.8,GD
+x,Ve2,-17.75,59.00,13.5,GD
+x,Y1,14.82,49.96,9.6,GD

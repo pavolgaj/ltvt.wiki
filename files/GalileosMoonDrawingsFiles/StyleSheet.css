@@ -1,0 +1,66 @@
+/* Style sheet for Galilean Telescope Website */
+
+/* dark blue ruler lines */
+HR {border-style:solid; border-width:1px; border-color:#00008b;}
+
+H2, H3 {color:#191970;}
+
+/* this draws bluish headings with no extra space above or below -- 
+   it is used for all H3 headings and for the H2 heading at the top
+   of the Site Map and on the Accessing_Manuscripts page.  In most
+   other locations H2 headings follow a single ruler line and the normal
+   spacing is desired, so this is not set as the default for H2 */
+H3, .TightHeading {line-height:100%; margin:0; padding:0;}
+
+/* images are rendered with Border=0 set in the HTML, this gives a horizontal 
+   spacing both between adjacent images and between images and text. */
+IMG {margin-right:10px; }
+
+IMG.ExtraTopBottom {margin-top:10px; margin-bottom:10px; }
+
+/* highlight text in red and bold */
+SPAN.BoldRedText {font-weight:bold;color:#ff0000;}
+
+/* default style for tables is with text in center of cells */
+TABLE {text-align:center;}
+
+/* this makes the outer ruling around the navigation menu at the bottom of each page */
+TABLE.BlueBorder {border-style:solid; border-width:1px; border-color:#00008b;}
+
+/* this makes the interior button-like rulings.  different browsers are inconsistent
+   about their rendering of inner and outer borders.  to get a button-like effect in
+   all browsers in seems both have to be requested. */
+TD.BlueBorder {border-style:solid; border-width:1px; border-color:#00008b;}
+
+/* book citations are rendered in italics by default, this allows titles in
+   foreign languages to be made bold as well */
+CITE.Foreign {font-weight:bold;}
+
+/* indented paragraphs are used in the descriptions of websites */
+.Indented {margin-left:0.3in;}
+
+/* used to add half-line space after list items */
+.ExtraBottom {margin-bottom:0.5em;}
+
+
+/*
+     FILE ARCHIVED ON 19:36:56 Dec 21, 2006 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 23:23:26 Oct 10, 2018.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  LoadShardBlock: 367.621 (3)
+  esindex: 0.005
+  captures_list: 388.361
+  CDXLines.iter: 14.556 (3)
+  PetaboxLoader3.datanode: 288.565 (4)
+  exclusion.robots: 0.253
+  exclusion.robots.policy: 0.236
+  RedisCDXSource: 1.87
+  PetaboxLoader3.resolve: 135.603 (3)
+  load_resource: 64.568
+*/

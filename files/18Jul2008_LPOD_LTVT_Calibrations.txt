@@ -1,0 +1,23 @@
+* LTVT Photo Calibration Data
+
+* Extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by Jim Mosher (jimmosher@yahoo.com)
+
+* For the calibration data file to work without editing place the files in the folder C:\Lunar_Orbiter\
+* If files are placed in another folder please edit the lines accordingly.
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+U1, 1967/8/15, 04:16:05,-11.6,-42.21,220.06,5900,4375,-11.7,-42.9,64.73,1.442,465,3903,-7.622,-40.918,3158,658,-12.79,-44.707,1,C:\LTVT\Lunar_Orbiter\vhr_5125_med_raw.jpg
+
+U1, 1967/8/15, 04:16:05, -11.60, -42.21, 220.061, 16300, 4375, -11.697, -42.901, 64.730, 1.442, 4020, 2055, -10.7846, -42.7906, 15291, 2734, -13.302, -42.448, 1, C:\Lunar_Orbiter\vhr_5125_h1_h2_h3.jpg

@@ -1,0 +1,1166 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+
+*This is an LTVT-readable version of the GLR Lunar Dome Catalog (May 2005 Edition) by Charles Kapral and Robert Garfinkle
+* downloaded from:
+
+* http://www.glrgroup.org/domes/kapralcatalog.htm
+
+*The fields necessary for plotting the feature positions in LTVT have been extacted from the Microsoft Word version
+* of this document:
+
+* http://www.glrgroup.org/download/kapral.doc
+
+*Decimal latitudes and longitudes have been computed from the Xi-Eta values in the catalog using the following formulas:
+
+*  Latitude = ArcSin(Eta)
+*  Longitude = ArcSin(Xi/Cos(Latitude))
+
+* they may or may not agree with the decimal latitudes and longitudes listed in the catalog.
+
+*No other alterations of the data have been made.
+
+*A code of "V" in the flag field means the feature is listed as a verified dome.  The status of all other features is
+* either "unverified" or "not a dome" or a "lava swell".
+
+*[flag field], GLR_name, Latitude [deg N], Longitude [deg E], Radius [km], FT [USGS feature type code]
+,Alexander 1,40.39,13.44,17,GD
+V,Alexander 2,44.35,22.36,8,GD
+,Alexander 3,41.30,21.72,5x7,GD
+,Alexander 4,41.15,21.26,7x9,GD
+,Alexander 5,40.77,21.29,7,GD
+,Alexander 6,36.02,17.41,8,GD
+,Alexander 7,35.59,17.02,4,GD
+,Almanon 1,-16.98,15.28,,GD
+,Almanon 2,-16.86,14.71,,GD
+,Alphonsus 1,-13.41,-0.77,4,GD
+,Alphonsus 2,-2.92,-3.50,,GD
+,Appolonius 1,3.15,65.01,13,GD
+V,Arago 1,6.08,19.93,20x23.3,GD
+V,Arago 2,7.47,21.41,24,GD
+V,Arago 3,8.57,21.23,8.2,GD
+V,Arago 4,8.92,20.94,9.6,GD
+V,Arago 5,9.26,20.71,6.8,GD
+V,Arago 6,11.24,24.07,4.5x8,GD
+,Arago 7,9.61,21.48,8.2,GD
+V,Arago 8,8.51,23.98,,GD
+V,Arago 9,9.38,20.78,5.75,GD
+V,Arago 10,8.34,24.16,,GD
+,Arago 11,6.03,22.28,4.7,GD
+V,Arago 12,6.20,22.16,4.6,GD
+V,Arago 13,5.91,22.09,4.7,GD
+V,Arago 14,5.74,21.95,5,GD
+V,Arago 15,5.45,22.01,3x5,GD
+,Arago 16,5.51,21.70,4.7,GD
+,Arago 17,8.51,20.66,,GD
+,Arago 18,6.14,19.63,2.8,GD
+V,Arago 19,0.01,0.02,5.6,GD
+,Aratus 1,26.17,8.84,,GD
+,Archimedes 1,27.13,0.77,6.2,GD
+V,Archimedes 2,20.67,-4.35,10,GD
+,Archimedes 3 ,26.30,-2.56,40x30,GD
+,Archimedes 4,24.52,-3.53,,GD
+V,Archytas 1,55.79,1.22,17,GD
+V,Ariadaeus 1,5.91,15.75,5.2,GD
+,Ariadaeus 2,5.97,16.11,6,GD
+,Ariadaeus 3,6.20,16.00,14x28,GD
+,Aristillus 1,34.40,1.04,6.3,GD
+,Aristillus 2,34.19,0.69,9.25,GD
+,Aristillus 3,33.30,3.91,1,GD
+,Aristillus 4,34.82,4.96,2,GD
+,Autolycus 1,30.93,1.47,6.3,GD
+,Autolycus 2,30.80,1.20,5.6,GD
+,Autolycus 3,30.80,3.94,35,GD
+,Autolycus 4,30.26,3.65,28,GD
+,Beaumont 1,-19.39,28.63,13.7,GD
+,Beer 1,25.47,-8.73,8,GD
+,Beer 2,25.79,-8.69,7.85,GD
+,Beer 3,25.09,-8.25,7.6-13,GD
+,Beer 4,24.77,-8.36,13,GD
+,Beer 5,24.20,-8.19,5.6,GD
+V,Beer 6,26.55,-8.87,6.2,GD
+,Beer 7,25.34,-8.53,7x13,GD
+,Beer 8,26.62,-9.14,,GD
+,Beer 9,26.81,-9.48,,GD
+V,Bellot 1,-12.53,49.02,4,GD
+,Bessarion 1 ,12.71,-35.68,4 (12?),GD
+,Bessarion 2,14.89,-40.37,,GD
+,Bessarion 3,19.27,-42.77,4.3,GD
+V,Bessel 1,21.16,15.23,,GD
+V,Bessel 2,21.78,14.98,,GD
+V,Bessel 3,21.78,14.66,,GD
+V,Bessel 4,21.22,13.78,,GD
+V,Bessel 5,21.41,13.99,,GD
+,Bessel 6,21.16,14.85,,GD
+,Billy 1,-13.24,-47.09,11.1,GD
+,Billy 2,-15.66,-49.58,9x17,GD
+,Billy 3,-15.13,-49.95,3x5, 3x2,GD
+,Biot 1,-20.79,51.14,30,GD
+,Birmingham 1,60.46,-10.52,,GD
+V,Birt 1,-20.67,-9.60,12.3,GD
+V,Birt 2,-20.30,-9.95,4,GD
+,Birt 3,-23.33,-7.13,,GD
+,Birt 4,-20.43,-9.89,10,GD
+,Birt 5,-20.30,-9.51,6x10,GD
+,Bode N1,10.89,-4.50,4.2,GD
+,Bode N2,11.24,-4.50,2.8-5.9,GD
+,Bonpland 1,-11.60,-19.87,5x14,GD
+,Boscovich 1,8.63,12.92,15,GD
+,Brayley B1,21.53,-34.66,4.9,GD
+,Brayley B2,21.35,-34.83,4.3,GD
+,Brayley 1,21.28,-34.37,8,GD
+,Brayley 2,21.10,-32.70,2x2,GD
+,Brayley 3,20.92,-33.02,2x4,GD
+,Brayley 4,19.69,-32.58,14,GD
+,Brayley 5,19.33,-32.57,14,GD
+,Briggs 1,27.45,-63.33,43,GD
+V,Bruce 1,2.35,0.23,12,GD
+,Burg 1,47.14,28.54,25x40 BAA(10),GD
+,Burg 2,46.30,29.77,,GD
+,Byrgius 1,-24.71,-65.55,,GD
+,C. Herschel 1,37.45,-31.77,3,GD
+V,C. Mayer 1,65.64,13.32,,GD
+,Campanus 1,-25.98,-29.60,2x3,GD
+,Capuanus 1,-33.78,-25.82,7,GD
+,Capuanus 2,-34.12,-26.16,9-10,GD
+,Capuanus 3,-34.19,-26.73,6.95,GD
+,Capuanus 4,-34.06,-27.15,10x15,GD
+,Capuanus 5,-33.71,-27.57,10x12,GD
+,Capuanus 6,-33.64,-26.77,9x9,GD
+,Capuanus 7,-33.30,-26.12,,GD
+,Capuanus 8,-31.80,-25.21,,GD
+,Capuanus 9,-33.50,-26.19,,GD
+,Capuanus 10,-32.28,-25.20,,GD
+,Capuanus 11,-31.80,-24.47,,GD
+,Capuanus 12,-31.80,-24.25,,GD
+,Capuanus 13,-33.78,-24.83,,GD
+,Capuanus 14,-34.19,-26.03,,GD
+,Capuanus 15,-35.45,-27.49,,GD
+,Capuanus 16,-33.30,-26.89,,GD
+,Capuanus 17,-33.23,-26.71,,GD
+,Capuanus 18,-34.26,-26.60,5.6,GD
+,Carlini 1,34.06,-18.44,6x12,GD
+,Carlini 2,32.07,-24.25,,GD
+,Carlini 3,33.23,-24.13,2.4,GD
+,Carlini 4,33.23,-24.51,2.4x3,GD
+,Carlini 5,34.12,-25.62,,GD
+,Carlini 6,35.03,-24.76,4.5,GD
+,Carlini 7,35.52,-25.94,4.2,GD
+,Carlini 8,38.68,-28.71,3.9,GD
+,Carlini 9,38.17,-28.08,4.1,GD
+,Carlini 10,35.59,-24.95,4.2,GD
+,Cassini 1,41.45,5.67,9,GD
+,Cassini 2,38.24,3.80,,GD
+,Catharina 1,-16.38,22.17,2(14x15),GD
+V,Cauchy 1,7.24,38.31,9.6,GD
+V,Cauchy 2,7.53,36.74,10.3,GD
+V,Cauchy 3,8.40,37.78,6,GD
+V,Cauchy 4,8.68,37.08,150,GD
+,Cauchy 5,7.12,37.64,4,GD
+V,Cauchy 6,7.64,35.11,6.9-17,GD
+,Cauchy 7,6.78,37.32,12x14,GD
+,Cauchy 8,7.70,36.83,2(8),GD
+,Cauchy 9,10.54,37.54,,GD
+,Cauchy 10,10.20,37.71,2,GD
+,Cauchy 11,9.96,38.19,,GD
+,Cauchy 12,11.07,36.74,,GD
+,Cauchy 13,7.01,38.22,8.7,GD
+,Cavalerius 1,8.28,-65.43,5x9,GD
+,Cavalerius 2,8.28,-65.02,14,GD
+,Cavalerius 3,8.05,-69.93,,GD
+,Cavalerius 4,9.09,-65.43,5,GD
+,Cichus 1,-33.64,-23.35,,GD
+,Clausius 1,-36.94,-41.73,,GD
+,Clausius 2,-38.32,-41.51,,GD
+,Clavius 1,-53.61,-13.65,13.9,GD
+,Cook 1,-17.76,53.04,,GD
+,Cook 2,-18.54,55.04,30,GD
+,Cook 3,-18.18,53.22,,GD
+,Cook 4,-20.67,55.71,,GD
+,Cook 5 ,-20.37,54.79,,GD
+,Copernicus 1,7.12,-23.77,7,GD
+,Cyrillus 1,-15.49,23.03,,GD
+,Cyrillus 2,-14.95,22.84,,GD
+,Daguerre 1,-11.77,33.69,5.6,GD
+V,Damoiseau 1A,-5.51,-54.66,,GD
+V,Damoiseau 1B,-5.51,-54.66,,GD
+V,Damoiseau 1C,-5.39,-53.76,,GD
+,Damoiseau 2 ,-6.78,-57.55,8.7,GD
+,Daniell 1,37.37,24.93,12.3,GD
+,Darney 1,-14.83,-25.95,3.5,GD
+,Darney 2,-14.89,-27.75,,GD
+,Darney 3,-14.18,-26.86,4x5,GD
+,Darney 4,-11.36,-26.08,12.3,GD
+,Darwin 1,-19.03,-69.24,45,GD
+,Darwin 2,-19.45,-71.46,26,GD
+,Davy 1,-12.94,-7.67,8.35,GD
+,Dawes 1,18.48,26.56,,GD
+,Dawes 2,18.48,26.83,,GD
+,Dawes 3,16.26,26.61,,GD
+,Dawes 4,18.06,26.22,,GD
+,Delisle 1,28.69,-34.43,,GD
+,Delisle 2,28.49,-35.79,5.9,GD
+,Delisle 3,28.42,-36.01,,GD
+,Delisle 4,27.39,-35.45,6.3,GD
+,Delisle 5,28.29,-37.66,15x24,GD
+,Delisle 6,28.69,-36.35,,GD
+,Delisle 7,28.95,-36.21,12x18,GD
+,Delisle 8,28.95,-36.70,19,GD
+,Delisle 9,28.75,-37.69,,GD
+,Delisle 10,29.08,-37.99,6.8,GD
+,Delisle 11,29.74,-38.20,,GD
+,Delisle 12,29.74,-38.62,<2,GD
+,Democritus 1,60.46,29.80,5.6,GD
+,Democritus 2,61.28,30.80,7.6,GD
+,DeVico 1,-21.41,-59.72,14,GD
+V,Dionysius 1,3.04,18.21,5,GD
+,Diophantus 1,28.23,-34.26,,GD
+,Diophantus 2,26.04,-34.28,7.5,GD
+,Diophantus 3,26.17,-35.64,<2,GD
+V,Diophantus 4,27.19,-34.99,10,GD
+,Diophantus 5,26.49,-36.87,,GD
+,Diophantus 6,27.39,-35.06,,GD
+,Diophantus 7,27.26,-35.09,6.3,GD
+,Diophantus 8,29.01,-35.11,9,GD
+,Dolland 1,-7.59,16.23,10,GD
+V,Dopplemayer 1,-26.30,-43.31,8,GD
+,Dopplemayer 2,-24.65,-41.90,5-6,GD
+,Draper 1,17.46,-22.37,,GD
+,Draper 2,17.76,-21.95,,GD
+,Draper 3,18.06,-21.93,8,GD
+,Draper 4,19.51,-23.64,6.2,GD
+,Dubiago 1,1.43,64.73,34.5,GD
+,Dubiago 2,1.43,66.25,27,GD
+,Egede 1,52.28,11.50,,GD
+V,Egede 2,50.99,10.06,6,GD
+V,Egede 3,50.81,9.20,,GD
+V,Egede 4,50.81,8.65,,GD
+V,Egede 5,50.71,8.35,,GD
+V,Egede 6,49.82,7.57,8,GD
+V,Egede 7,44.91,8.77,,GD
+,Egede 8,47.90,10.49,,GD
+,Egede 9,47.56,10.16,,GD
+,Egede 10,50.17,8.08,8,GD
+,Egede 11,50.17,8.35,10x14,GD
+,Egede 12,49.91,9.65,7,GD
+,Eimmart 1,23.52,62.86,,GD
+V,Eratosthenes 1,17.70,-8.57,19x28,GD
+,Eratosthenes 2,18.72,-7.22,19,GD
+V,Eratosthenes 3,22.02,-4.52,13,GD
+V,Eratosthenes 4,18.42,-6.54,,GD
+,Eratosthenes 5,18.66,-11.63,,GD
+V,Eratosthenes 6,20.12,-11.24,10x6,GD
+,Eratosthenes 7,18.42,-7.75,17x22,GD
+,Euclides 1,-4.70,-29.32,,GD
+,Euclides 2,-7.18,-28.93,8,GD
+,Euclides 3,-5.74,-26.25,23,GD
+,Euclides 4,-11.83,-31.34,10x17,GD
+,Euclides 5,-12.30,-32.16,29x42,GD
+,Euclides 6,-11.89,-31.69,17.8,GD
+,Euclides 7 ,-12.24,-32.77,,GD
+,Euclides 8,-10.02,-30.72,,GD
+,Eudoxus 1,47.65,20.05,10x12,GD
+,Euler 1,18.97,-30.50,5x6,GD
+,Flammarion 1,-2.69,-3.27,,GD
+,Flammarion 2,-3.21,-3.45,,GD
+,Flammarion 3,-3.44,-3.45,8,GD
+,Flammarion 4,-3.27,-3.79,,GD
+,Flammarion 5,-4.01,-4.02,14,GD
+,Flammarion 6,-3.78,-4.48,6,GD
+,Flammarion 7,-3.38,-4.48,9,GD
+,Flammarion 8,-3.10,-4.48,,GD
+,Flammarion 9,-3.44,-4.42,9,GD
+,Flammarion 10,-2.87,-3.85,,GD
+,Flammarion 11,-3.04,-4.31,9,GD
+,Flamsteed 1,-8.34,-43.33,,GD
+,Fontenelle 1,60.00,-17.22,16x32,GD
+,Fontenelle 2,59.66,-17.51,18?,GD
+,Fracastorius 1,-19.27,33.06,,GD
+,Fracastorius 2 ,-19.03,33.23,18x24,GD
+,Fracastorius 3,-19.33,33.44,,GD
+V,Fracastorius 4,-19.57,33.79,24,GD
+,Fracastorius 5,-19.51,33.70,21,GD
+,Fracastorius 6,-22.27,33.96,,GD
+,Fracastorius 7,-22.89,29.31,,GD
+,Fracastorius 8,-19.76,31.23,,GD
+,Fracastorius 9,-19.51,32.25,,GD
+,Fracastorius 10,-19.51,32.32,,GD
+,Fracastorius 11,-18.84,31.82,,GD
+,Fracastorius 12,-19.27,32.56,2(8),GD
+,Fracastorius 13,-17.94,32.13,3(21),GD
+,Galilaei 1,8.16,-60.91,9.3,GD
+,Galilaei 2,8.16,-58.83,6.9-10,GD
+,Galilaei 3,9.26,-58.22,7x11,GD
+,Galilaei 4,10.78,-60.15,6.8,GD
+,Galilaei 5,13.59,-57.42,7x10,GD
+,Galilaei 6,13.24,-56.42,10,GD
+,Galilaei 7,13.24,-55.89,7,GD
+,Galilaei 8,12.01,-57.51,12,GD
+,Galilaei 9,8.28,-60.70,12x13,GD
+,Galilaei 10,10.84,-60.40,8x10,GD
+,Gambart 1,2.35,-12.37,13.5,GD
+,Gambart 2,1.20,-16.68,4.17,GD
+,Gambart 3,0.29,-11.07,13,GD
+,Gambart 4,1.72,-14.90,20,GD
+,Gambart 5,4.70,-14.11,,GD
+,Gambart 6,66.21,-39.02,7,GD
+V,Gambart 7,3.73,-12.85,12x12,GD
+,Gambart 8,3.96,-12.33,,GD
+,Gambart 9,3.55,-12.38,,GD
+,Gambart 10,2.81,-12.25,21,GD
+,Gambart 11,2.41,-12.60,9x11 (8x13?),GD
+,Gambart 12,3.15,-11.44,,GD
+,Gambart 13,1.20,-14.48,10,GD
+,Gambart 14,2.41,-11.96,,GD
+,Gambart 15,2.46,-11.78,,GD
+,Gambart 16,2.29,-11.78,,GD
+,Gambart 17,2.12,-11.72,,GD
+,Gambart 18,0.74,-14.30,13,GD
+,Gambart 19,-0.23,-9.73,,GD
+,Gambart 20,0.17,-10.20,,GD
+,Gambart 21,-0.29,-10.54,,GD
+,Gambart 22,-0.69,-14.60,13,GD
+,Gambart 23,0.52,-15.96,6.2,GD
+,Gambart 24,0.46,-16.86,,GD
+,Gambart 25,0.92,-17.16,3.8,GD
+,Gambart 26,1.09,-17.52,,GD
+V,Gardner 1,16.74,33.89,60.9,GD
+,Gassendi 1,-20.30,-41.22,,GD
+,Gassendi 2,-19.15,-40.86,,GD
+,Gassendi 3,-18.66,-41.20,,GD
+,Gauss 1,36.44,76.73,,GD
+,Gauss 2,37.23,76.74,,GD
+,Geminus 1,34.54,54.31,1,GD
+,Geminus 2,34.82,54.70,,GD
+,Gemma Friscius 1,-37.30,12.78,16,GD
+,Glyden 1,-5.22,0.29,2.5,GD
+,Glyden 2,-5.68,0.06,6,GD
+,Glyden 3,-5.22,0.06,2.5,GD
+,Glyden 4,-4.93,0.17,2.5,GD
+,Goclenius 1,-8.28,47.88,18x20,GD
+,Goclenius 2,-8.34,49.65,14.3,GD
+,Goclenius 3,-9.44,49.85,16x21,GD
+,Goclenius 4,-9.67,51.27,,GD
+,Goclenius 5,-9.90,47.65,24,GD
+,Goclenius 6,-9.90,48.34,25.9,GD
+,Goclenius 7,-9.90,49.05,24,GD
+,Goclenius 8,-10.95,47.08,35x15,GD
+,Goclenius 9,-10.08,45.15,33,GD
+,Goclenius 10,-6.49,45.03,24,GD
+,Godin A1,2.46,9.16,6.3,GD
+,Godin A2,2.75,8.93,6.9,GD
+,Grimaldi 1,-5.05,-69.82,20,GD
+,Grimaldi 2,-4.47,-68.57,17,GD
+,Grimaldi 3,-3.50,-67.48,,GD
+,Grimaldi 4,-3.38,-66.87,6.6,GD
+,Grimaldi 5,-3.33,-67.60,4.8,GD
+,Grimaldi 6,-2.98,-67.41,4.8,GD
+,Grimaldi 7,-2.81,-65.38,7,GD
+,Grimaldi 8,-9.61,-67.06,,GD
+,Grimaldi 9,-4.07,-68.96,(28km & 17km),GD
+,Grimaldi 10,-4.70,-69.42,,GD
+,Grimaldi 11,-2.92,-63.40,10,GD
+V,Gruithuisen 1,36.02,-39.55,31.2,GD
+V,Gruithuisen 2,36.58,-40.45,23.6,GD
+,Gruithuisen 3,35.59,-39.39,3,GD
+,Gruithuisen 4,36.37,-44.96,40,GD
+,Gruithuisen 5,36.37,-41.16,5,GD
+,Gruithuisen 6,37.09,-41.06,8,GD
+V,Gruithuisen 7,36.37,-40.32,20x25,GD
+,Gutenberg 1,-9.67,38.90,7,GD
+,Gutenberg 2,-9.61,38.81,13,GD
+,Gutenberg 3,-8.97,39.03,6.2,GD
+V,Hadley 1,25.72,1.02,2,GD
+,Hadley 2,25.98,1.40,21,GD
+,Hadley 3,25.98,0.13,,GD
+,Hadley 4,26.36,1.53,14x22,GD
+,Hahn 1,31.67,68.34,,GD
+,Hall 1,34.89,34.96,5,GD
+,Hall 2,35.10,34.98,3,GD
+,Hall 3,35.31,35.60,,GD
+,Hall 4,36.30,35.85,40,GD
+V,Hansteen 1,-8.05,-55.09,11,GD
+,Helicon 1,40.47,-24.13,7,GD
+,Helicon 2,40.47,-25.62,5,GD
+,Helicon 3,40.77,-25.41,,GD
+,Helicon 4,41.68,-24.78,7,GD
+,Helicon 5,42.07,-24.26,5x8,GD
+,Helicon 6,42.69,-23.75,5,GD
+,Heraclides 1,41.84,-33.57,,GD
+,Heraclides 2,43.16,-33.25,3,GD
+,Heraclides 3,41.07,-32.95,27.4,GD
+,Heraclides 4,39.20,-30.73,4.1,GD
+,Heraclides 5,40.24,-33.29,14,GD
+,Hercules 1,44.99,36.43,,GD
+,Hercules 2,47.31,34.60,,GD
+V,Herigonius 1,-16.86,-31.50,60,GD
+V,Herodotus 1,20.18,-49.81,8x12,GD
+,Herodotus 2,21.04,-50.58,9.2,GD
+,Herodotus 3,19.27,-53.42,,GD
+,Herodotus 4,21.96,-53.03,,GD
+V,Herodotus 5A,23.64,-54.09,7.4x8.6,GD
+V,Herodotus 5B,23.52,-54.23,6.1x9.8,GD
+,Herodotus 6,25.47,-50.84,209,GD
+,Herodotus 7,28.16,-49.66,,GD
+,Herodotus 8,25.47,-50.84,7x10,GD
+,Hesiodus 1,-27.84,-15.41,15-20,GD
+,Hesiodus 2,-29.01,-20.55,10.5,GD
+,Hesiodus 3,-28.36,-19.72,15x22,GD
+,Hevelius D1,2.01,-60.29,4.2-14,GD
+,Hevelius D2,1.66,-60.39,4.2-11,GD
+,Hevelius D3,1.32,-60.37,3.8,GD
+,Hevelius 1,2.06,-66.29,4.2,GD
+,Hevelius 2,2.06,-66.15,2.1,GD
+,Hevelius 3,2.29,-66.17,2.2,GD
+,Hevelius 4,2.29,-66.31,3.15,GD
+,Hevelius 5 ,2.18,-67.17,2,GD
+,Hevelius 6,3.38,-63.71,12,GD
+,Hevelius 7,3.15,-62.79,13,GD
+,Hevelius 8,4.19,-60.50,5x9,GD
+,Hevelius 9,2.64,-62.37,10,GD
+,Hevelius 10,0.69,-64.17,15,GD
+,Hevelius 11,0.69,-67.38,6,GD
+,Hipparchus 1,-6.72,5.26,8,GD
+,Hipparchus 2,-3.44,3.50,2,GD
+,Hipparchus 3,-3.04,4.31,,GD
+,Hipparchus 4,-3.38,4.48,,GD
+V,Hortensius 1,7.18,-28.41,6.3,GD
+V,Hortensius 2,7.12,-28.01,6.6,GD
+V,Hortensius 3,7.59,-27.78,10,GD
+V,Hortensius 4,7.47,-27.51,7.3,GD
+,Hortensius 5,7.87,-27.54,7.3,GD
+V,Hortensius 6,7.82,-27.34,9,GD
+,Hortensius 7,8.97,-29.01,~1,GD
+,Hortensius 8,7.82,-27.01,14,GD
+,Hortensius 9,5.62,-28.25,5,GD
+,Hortensius 10,7.64,-27.98,8,GD
+,Hortensius 11,7.93,-27.15,,GD
+,Hortensius 12,7.53,-27.12,,GD
+V,Hortensius 13,7.59,-26.93,3.3,GD
+V,Hortensius 14,7.07,-27.29,6x10,GD
+,Hortensius 15,6.60,-26.61,12.2,GD
+,Hortensius 16,5.34,-27.91,5,GD
+,Hortensius 17,5.62,-27.92,5,GD
+,Hortensius 18,5.39,-28.10,5,GD
+,Hortensius 19,5.68,-28.12,5.5,GD
+,Hortensius 20,7.18,-28.28,6.34,GD
+,Hortensius 21,7.12,-28.21,6,GD
+,Hortensius 22,7.35,-28.16,,GD
+,Hortensius 23,4.93,-27.69,6.5,GD
+V,Hortensius 24,6.08,-25.18,8.25,GD
+,Hyginus H1,5.68,6.81,3.48,GD
+,Hyginus H2,4.82,7.03,3.48,GD
+,Hyginus H3,4.93,7.03,2.8,GD
+,Hyginus H4,5.05,6.92,3.48,GD
+,Hyginus H5,5.51,6.81,2.8,GD
+,Hyginus H6,4.01,7.26,3.48,GD
+,Hyginus N,11.83,6.75,7.6-12,GD
+,Hyginus S1,6.60,8.80,3.48,GD
+,Hyginus S2,6.72,8.75,4.2,GD
+,Hyginus 1,8.22,9.42,,GD
+,Hyginus 2,8.80,4.99,6.2,GD
+,Hyginus 3,10.54,8.25,2.4,GD
+,Isidorus G1,-6.83,30.97,4.9,GD
+,Isidorus G2,-6.60,31.23,6.3,GD
+,Isidorus 1,-9.56,31.82,,GD
+,Isidorus 2,-8.86,31.48,,GD
+,Isidorus 3,-8.74,31.34,,GD
+,Isidorus 4,14.30,34.80,30,GD
+,Jansen F1,14.30,32.24,6,GD
+,Jansen F2,14.12,32.43,7x10,GD
+,Jansen 1,12.94,31.55,5.7,GD
+,Jansen 2,12.06,30.14,4.5,GD
+,Jansen 3,11.71,30.91,4.8,GD
+,Jansen 4,11.89,31.27,5.5,GD
+,Jansen 5,12.47,32.39,6,GD
+,Jansen 6,11.89,32.31,16x12.5,GD
+V,Jansen 7,11.77,33.20,14x17,GD
+V,Jansen 8,14.83,28.82,,GD
+,Jansen 9,13.24,29.27,15,GD
+,Jansen 10,13.24,29.41,5.6,GD
+V,Jansen 11,13.36,31.68,,GD
+V,Jansen 12,12.71,28.60,5.6-10.4,GD
+V,Jansen 13,13.00,28.51,3.1,GD
+,Jansen 14,9.44,26.04,,GD
+,Jansen 15,9.61,25.73,,GD
+,Jansen 16,9.79,25.42,,GD
+,Jansen 17,9.61,25.21,,GD
+,Jansen 18,10.08,25.38,,GD
+,Jansen 19,11.89,25.81,,GD
+,Jansen 20,13.30,27.74,3.48,GD
+,Jansen 21,13.53,27.44,3.48,GD
+V,Jansen 22,13.41,27.56,4.52,GD
+V,Jansen 23,15.25,27.27,4.9,GD
+,Jansen 24,15.55,27.24,4.52,GD
+V,Jansen 25,16.32,28.17,,GD
+,Jansen 26,10.20,30.80,29,GD
+,Jansen 27,16.62,29.17,,GD
+,Jansen 28,16.50,29.70,,GD
+,Janssen 1,-46.89,40.74,,GD
+V,Julius Caesar 1,8.80,15.61,,GD
+,Julius Caesar 2,8.11,16.01,5.5,GD
+,Julius Caesar 3,17.70,14.96,,GD
+,Julius Caesar 4,8.92,14.96,,GD
+V,Julius Caesar 5,9.50,14.38,,GD
+,Julius Caesar 6,11.01,13.79,7x19,GD
+,Julius Caesar 7,11.48,13.57,7x15,GD
+,Julius Caesar 8,11.60,13.46,6x13,GD
+,Julius Caesar 9,11.60,14.66,10x14,GD
+,Julius Caesar 10,12.01,14.51,4,GD
+,Julius Caesar 11,12.12,13.00,5x20,GD
+,Julius Caesar 12,11.19,12.78,5,GD
+V,Kane 1,60.00,22.46,16,GD
+V,Kepler 1,8.92,-39.62,14,GD
+V,Kies 1,-26.94,-24.24,12,GD
+,Kies 2,-27.39,-25.62,11-14,GD
+,Kies 3,-26.17,-22.95,7,GD
+,Kies 4,-25.66,-22.57,4.5,GD
+,Kies 5,-26.17,-22.26,4,GD
+,Kies 6,-26.04,-25.30,28x15,GD
+,Kies 7,-28.16,-23.82,2x5,GD
+,Kies 8,-27.39,-24.06,11x12,GD
+,Kies 9,-27.19,-24.16,,GD
+,Kies 10,-27.32,-24.47,,GD
+,Kies 11,-26.23,-25.35,16x20,GD
+,Kies 12,-26.42,-25.32,8.2,GD
+,Kies 13,-25.98,-24.94,,GD
+,Kies 14,-24.83,-25.31,,GD
+,Kies 15,-25.59,-25.97,5,GD
+,Kies 16,-25.66,-25.64,5,GD
+,Kies 17,-25.66,-24.86,,GD
+,Konig 1,-25.28,-25.62,5,GD
+,Konig 2,-24.71,-25.91,,GD
+,Konig 3,-23.64,-26.24,,GD
+,Krieger 1,29.87,-46.21,,GD
+,Kunowsky 1,4.01,-32.77,22x35,GD
+,La Condamine 1,58.65,-20.83,10,GD
+,La Condamine 2,58.32,-20.74,,GD
+,La Hire 1,27.32,-29.69,35,GD
+,Lacus Mortis 1,46.89,27.92,34.8,GD
+,Lacus Mortis 2,45.40,25.56,5.3-9.7,GD
+,Lacus Mortis 3,44.75,25.88,5.3,GD
+,Lacus Mortis 4,45.07,26.31,4.2,GD
+,Lade 1,-0.86,10.02,5.2,GD
+,Lade 2,-0.86,9.91,4.9,GD
+,Lade 3,-0.97,10.20,2.6,GD
+,Lalande 1,-5.34,-12.65,,GD
+,Lalande 2,-5.16,-12.64,,GD
+,Lalande 3,-3.44,-9.17,4,GD
+,Lalande 4,-3.55,-8.82,4,GD
+,Lalande 5,-3.33,-8.87,5,GD
+,Lalande 6,-2.98,-8.75,6,GD
+,Lambert 1,27.45,-19.28,43,GD
+,Lambert 2,25.34,-24.72,,GD
+,Langrenus 1,-8.80,60.49,3.8,GD
+,Langrenus 2,-8.51,60.64,4.2,GD
+,Langrenus 3,-8.34,60.60,3.8,GD
+,Langrenus 4,-9.79,60.42,4.5,GD
+,Langrenus 5,-9.85,60.55,3.5,GD
+V,Lansberg D1,-3.55,-29.80,25,GD
+,Lansberg D2,-3.90,-30.21,34,GD
+,Lansberg D3,-4.07,-30.22,17,GD
+,Lansberg M,-3.44,-24.13,30.0,GD
+,Lansberg l,-4.53,-29.57,,GD
+V,Lansberg 2,-4.47,-29.97,15,GD
+,Lansberg 3,-0.74,-24.33,,GD
+,Lansberg 4,-1.03,-23.96,,GD
+,Lansberg 5,-1.15,-23.83,,GD
+,Lansberg 6,-1.32,-23.65,,GD
+,Lansberg 7,-1.43,-24.28,,GD
+,Lansberg 8,-3.61,-29.34,,GD
+,Lansberg 9,0.69,-25.34,,GD
+,Lansberg 10,-0.86,-24.21,,GD
+,Laplace 1,50.00,-20.39,,GD
+,Laplace 2,49.55,-20.01,,GD
+,Laplace 3,50.00,-19.44,,GD
+,Laplace 4,44.51,-24.43,7,GD
+,Lassell 1,-17.88,-8.76,10x20,GD
+,Lassell 2,-15.37,-8.83,9x12,GD
+,Le Monnier 1,24.65,28.02,5x10,GD
+V,Lick 1,12.18,52.84,,GD
+V,Lick 2,12.53,52.65,,GD
+,Lick 3,12.47,52.92,19,GD
+,Lick 4,12.89,52.08,4,GD
+V,Linné 1,30.73,11.27,,GD
+V,Linné 2,30.66,10.18,35,GD
+V,Linné 3,31.87,10.24,11x14,GD
+,Linné 4,27.71,11.80,,GD
+,Linné 5,29.14,10.76,19x38,GD
+,Linné 6,30.66,9.64,38,GD
+,Lohrmann 1,0.29,-64.16,20x25,GD
+,Lohrmann 2,-1.72,-65.84,9,GD
+,Longomontanus 1,-50.44,-23.21,,GD
+,Lubbock 1,-4.53,42.00,9.5,GD
+,Lubbock 2,-4.30,44.34,40.2,GD
+,Lubiniezky 1,-17.82,-23.85,5 or <,GD
+,Lubiniezky 2,-16.32,-22.87,6,GD
+,Lubiniezky 3,-17.34,-22.09,6x12,GD
+,Lubiniezky 4,-18.72,-24.25,4.6,GD
+,Luther 1,32.96,25.18,8.2 BAA (12),GD
+,Luther 2,33.37,25.84,6.6,GD
+,Luther 3,33.30,25.29,2.8,GD
+,Luther 4,33.37,25.08,6,GD
+,Luther 5,33.30,24.83,8,GD
+,Luther 7,33.16,26.54,17x30,GD
+,Luther 8,32.82,26.58,17x30,GD
+,Luther 9,35.17,19.73,11,GD
+V,Maclear 5,9.15,21.57,6.4,GD
+,Macrobius 1,20.49,41.61,2,GD
+,Macrobius 2,21.10,39.47,6x7,GD
+,Macrobius 3,21.35,38.99,2,GD
+,Macrobius 4,22.27,38.89,2,GD
+,Macrobius 5,22.33,43.78,,GD
+,Macrobius 6,22.27,44.79,5,GD
+,Madler 1,-9.21,29.76,,GD
+,Magelhaens 1,-12.12,44.07,18x22,GD
+,Mairan T,41.68,-48.23,10,GD
+,Manilius D2,13.89,6.68,4.5,GD
+,Manilius 1,16.14,10.80,20,GD
+,Manilius 2,15.19,5.71,12.5,GD
+,Manilius 3,15.01,7.44,6x7,GD
+,Manilius 4,14.60,6.82,2x3,GD
+,Manilius 5,13.47,6.67,8x19.3,GD
+,Manilius 6,13.77,6.09,4.5,GD
+,Manilius 7,13.47,6.08,~2 each,GD
+,Manilius 8,13.77,6.68,7x11,GD
+,Manilius 9,13.47,4.90,3x6,GD
+V,Manilius 10,14.42,7.48,4x4,GD
+,Manilius 11,14.48,8.31,3x5,GD
+,Manilius 12,14.42,7.18,6,GD
+,Manilius 13,14.48,7.84,3.8,GD
+,Manilius 14,14.77,5.16,3.48,GD
+,Manilius 15,14.89,5.05,3.4,GD
+,Manilius 16,15.13,5.77,9x12,GD
+,Manilius 17,14.95,4.93,2x3,GD
+,Manilius 18,15.07,5.05,3.4,GD
+,Manners 1,4.47,20.86,13x14,GD
+,Maraldi B2,14.00,35.61,4.19,GD
+,Maraldi B4,13.95,36.19,3.8,GD
+,Maraldi 1,20.24,35.51,18,GD
+,Maraldi 2,19.09,37.40,3,GD
+,Maraldi 3,18.91,38.43,,GD
+,Maraldi 4,18.72,38.77,,GD
+,Maraldi 5,18.60,38.73,,GD
+,Maraldi 6,17.52,37.69,7.0,GD
+,Maraldi 7,17.58,36.50,14,GD
+,Maraldi 8,15.96,38.16,1,GD
+,Maraldi 9,15.96,38.08,5,GD
+,Maraldi 10,13.71,36.80,4x6,GD
+,Maraldi 11,13.47,36.69,5x7,GD
+,Maraldi 12,13.77,36.45,8,GD
+,Maraldi 13,15.49,35.31,9,GD
+V,Maraldi 14,14.30,35.67,6.0,GD
+,Maraldi 15,15.55,35.10,14,GD
+,Maraldi 16,14.77,35.32,13,GD
+,Maraldi 17,14.12,35.85,6.9,GD
+V,Maraldi 18,14.06,35.62,,GD
+,Maraldi 19,15.60,36.06,4,GD
+,Maraldi 20,12.89,33.64,,GD
+,Maraldi 21,13.59,36.49,6x7,GD
+V,Mare Crisium 1,16.86,63.44,11,GD
+V,Mare Crisium 2,16.86,63.98,14,GD
+V,Mare Crisium 3,18.24,62.18,5x6,GD
+V,Mare Crisium 4,19.27,61.05,3x4,GD
+V,Marius 1,11.95,-52.48,8,GD
+V,Marius 2,12.01,-52.98,8x12,GD
+V,Marius 3,11.01,-53.59,4x6,GD
+V,Marius 4,10.54,-53.57,4x6,GD
+V,Marius 5,9.90,-52.45,3x6,GD
+V,Marius 6,8.92,-51.49,11x15,GD
+V,Marius 7,14.48,-49.84,4x9,GD
+V,Marius 8,15.07,-47.86,3,GD
+,Marius 9,13.47,-50.37,7,GD
+,Marius 10,15.01,-50.10,5,GD
+,Marius 11,13.00,-50.33,6,GD
+,Marius 12,14.24,-49.95,3,GD
+,Marius 13,12.24,-49.85,,GD
+,Marius 14,10.54,-50.08,8,GD
+,Marius 15,7.59,-50.06,5x7,GD
+,Marius 16,6.83,-50.31,4x6,GD
+,Marius 17,7.24,-50.37,6x9,GD
+,Marius 18,6.43,-50.43,5,GD
+,Marius 19,7.30,-51.20,3x5,GD
+,Marius 20,10.02,-51.16,6,GD
+,Marius 21,7.93,-51.21,5.6,GD
+,Marius 22,9.67,-43.29,7x12,GD
+,Marius 23,8.97,-51.59,10x15,GD
+,Marius 24,8.22,-52.29,4x9,GD
+,Marius 25,8.11,-52.46,4x10,GD
+,Marius 26,10.66,-51.40,6,GD
+,Marius 27,8.74,-52.77,4x12,GD
+,Marius 28,10.78,-51.42,7,GD
+,Marius 29,9.44,-53.11,4x7,GD
+,Marius 30,9.38,-53.10,8,GD
+,Marius 31,10.60,-52.33,6,GD
+,Marius 32,11.24,-51.54,8x15,GD
+,Marius 33,10.95,-52.03,5,GD
+,Marius 34,11.24,-52.11,9,GD
+,Marius 35,9.90,-55.11,5x12,GD
+,Marius 36,11.07,-52.64,4,GD
+,Marius 37,10.02,-55.55,6x14,GD
+,Marius 38,11.19,-52.38,9,GD
+,Marius 39,11.01,-53.20,14,GD
+,Marius 40,11.24,-52.49,2,GD
+,Marius 41,11.48,-52.26,8,GD
+,Marius 42,11.01,-54.99,45x60,GD
+,Marius 43,11.36,-53.00,,GD
+,Marius 44,11.83,-51.88,,GD
+,Marius 45,13.12,-54.01,5,GD
+,Marius 46,14.00,-55.12,6,GD
+,Marius 47,13.00,-52.98,9,GD
+,Marius 48,13.30,-52.49,7x12,GD
+,Marius 49,14.89,-55.14,7x14,GD
+,Marius 50,13.65,-52.51,5x9,GD
+,Marius 51,14.24,-53.68,5,GD
+,Marius 52,15.07,-54.49,3,GD
+,Marius 53,14.66,-53.43,4,GD
+,Marius 54,15.19,-53.32,5,GD
+,Marius 55,14.00,-52.23,4x7,GD
+,Marius 56,14.95,-52.65,10x18,GD
+,Marius 57,13.47,-51.68,4x10,GD
+,Marius 58,14.24,-51.64,8x17,GD
+,Marius 59,13.47,-51.02,,GD
+,Marius 60,14.00,-51.00,5x10,GD
+V,Marius 61,14.00,-48.17,14x35,GD
+,Maskelyne D1,2.41,33.81,7,GD
+,Maskelyne D2,2.98,33.97,7.7-13,GD
+,Maskelyne D3,1.83,34.42,1.39,GD
+,Maskelyne F1,5.68,34.88,3.48,GD
+,Maskelyne F2,4.65,35.30,3.4,GD
+,Maskelyne H1,4.76,32.81,2.44,GD
+,Maskelyne H2,4.59,30.97,2.78,GD
+,Maskelyne H3,6.03,30.18,7,GD
+,Maskelyne H4,5.11,31.88,3.48,GD
+,Maskelyne H5,5.85,31.92,2.1,GD
+,Maskelyne H6,5.28,30.81,3.5,GD
+,Maskelyne 1,6.43,30.21,8.7,GD
+,Maskelyne 2,4.30,30.83,20.9,GD
+,Maskelyne 3,6.49,34.10,10,GD
+,Maskelyne 4,4.30,33.54,21,GD
+,Maskelyne 5,6.14,35.97,10.0,GD
+,Maskelyne 6 ,4.47,34.24,11,GD
+,Maskelyne 7,5.91,36.52,3,GD
+,Maskelyne 8,3.90,38.20,16,GD
+,Maskelyne 9,3.15,36.58,30,GD
+,Maskelyne 10,3.73,38.05,25 (BAA 35) ,GD
+V,Maskelyne 11,2.58,38.36,25x22,GD
+,Maskelyne 12,2.41,37.63,30,GD
+,Maskelyne 13,0.52,38.32,,GD
+V,Maskelyne 14,3.15,36.94,0.7,GD
+V,Maskelyne 15,8.74,32.29,,GD
+,Mason 1,40.92,29.67,6.2,GD
+,Mason 2,40.92,30.37,4.9,GD
+,Maurolycus 1,-41.30,14.89,5x7,GD
+,Maury 1,34.54,41.33,7x17,GD
+,Maury 2,38.61,38.55,,GD
+,McClure 1,-13.71,52.23,14,GD
+,McClure 2 ,-13.41,52.63,,GD
+,McClure 3,-13.00,52.89,,GD
+,McClure 4,-13.77,52.74,9,GD
+,McClure 5,-13.77,53.13,10,GD
+V,McClure 6,-14.00,53.60,5,GD
+,McClure 7,-14.60,53.61,,GD
+V,Menelaus 1,17.70,15.46,6,GD
+V,Menelaus 2,17.46,16.38,12,GD
+V,Menelaus 3,17.46,16.69,10,GD
+,Menelaus 4,17.40,16.56,,GD
+,Menelaus 5,17.88,15.73,,GD
+,Menelaus 6,17.94,15.73,8,GD
+,Messier L1,-2.12,51.31,8.7,GD
+,Messier L2,-2.24,50.86,5.5,GD
+,Messier 1,-2.69,49.01,2(16x12),GD
+,Messier 2,-4.24,49.21,10.9,GD
+,Messier 3,-1.72,49.67,5.6,GD
+,Messier 4,-4.24,49.12,2(15),GD
+,Messier 5,-4.88,47.62,14.3,GD
+,Messier 6,-3.44,46.83,8.2,GD
+,Messier 7,-1.66,49.49,8x9,GD
+,Messier 8,-1.78,49.76,4.6,GD
+,Messier 9,-2.29,51.59,6.3,GD
+,Messier 10,-2.52,50.42,5.7,GD
+,Messier 11,-2.87,51.08,5,GD
+,Messier 12,-4.59,44.29,20,GD
+V,Meton 1,73.14,19.53,8,GD
+,Meton 2,71.81,20.43,9,GD
+,Meton 3,72.94,21.18,,GD
+,Milichius l,11.36,-33.28,15,GD
+,Milichius 2,10.49,-31.52,8,GD
+,Milichius 3,10.37,-31.98,10.5,GD
+,Milichius 4,12.18,-29.48,15,GD
+V,Milichius 5,10.89,-32.60,13,GD
+,Milichius 6,9.03,-29.28,8.4,GD
+,Milichius 7,7.82,-32.75,7.2,GD
+,Milichius 8,14.00,-29.24,3,GD
+,Milichius 9,8.16,-27.17,,GD
+,Milichius 10,8.22,-28.15,,GD
+,Milichius 11,7.70,-28.51,,GD
+,Milichius 12 ,8.11,-32.16,3x5,GD
+,Milichius 13,9.56,-32.65,3,GD
+,Milichius 14,9.90,-31.11,,GD
+V,Milichius 15,10.08,-31.20,8.9,GD
+V,Milichius 16,10.54,-32.14,10.8,GD
+,Milichius 17,11.42,-32.87,17,GD
+,Milichius 18,11.77,-33.27,5,GD
+,Milichius 19,11.54,-32.75,12,GD
+,Milichius 20,10.72,-31.34,18x20,GD
+,Milichius 21,11.54,-31.23,30,GD
+,Mitchell 1,52.19,21.63,8x15,GD
+,Mitchell 2,52.19,25.30,5.5,GD
+,Moltke 1,0.00,24.65,,GD
+,Mons Tenerife 1,47.56,-14.85,11x16,GD
+,Murchison 1,4.59,-0.06,5,GD
+V,Murchison 2,5.05,0.12,4.9,GD
+,Murchison 3,4.82,-0.29,2.1,GD
+,Murchison 4,4.88,0.00,1.4,GD
+,Nicollet 1,-20.67,-11.47,,GD
+,Noggerath 1,-46.14,-42.48,,GD
+,Opelt 1,-13.47,-18.03,57-60,GD
+,Orontius 1,-40.17,-4.13,10.5,GD
+,Orontius 2,-39.79,-4.03,5.7,GD
+,Pallas 1,5.16,-1.44,1.75,GD
+,Pallas 2,5.62,-1.32,2.8,GD
+,Pallas 3,2.81,-2.87,,GD
+,Petavius 1,-26.81,60.39,,GD
+,Petavius 2,-18.42,56.92,,GD
+,Petavius 3,-18.36,58.70,,GD
+V,Piccolomini 1,-27.52,28.56,14,GD
+,Piccolomini 2,-27.52,28.71,11.4x9.8,GD
+V,Pico 1,42.07,-9.38,20x30,GD
+,Pico 2,42.45,-9.44,34,GD
+,Pico 3,42.84,-9.74,,GD
+V,Pitatus 1,-30.26,-14.00,5-10,GD
+V,Pitatus 2,-28.95,-14.02,4,GD
+V,Pitatus 3,-29.01,-14.37,7,GD
+V,Pitatus 4,-30.46,-14.38,10,GD
+,Pitatus 5,-30.26,-13.53,,GD
+,Pitatus 6,-30.60,-14.05,,GD
+,Pitatus 7,-30.20,-13.79,,GD
+,Pitatus 8,-28.75,-13.86,,GD
+,Pitatus 9,-28.36,-8.30,,GD
+,Pitiscus 1,-48.85,28.40,,GD
+,Plato 1,57.67,-8.60,19,GD
+,Plato 2,58.32,-7.33,6,GD
+,Plato 3,57.46,-7.16,19,GD
+,Plato 4,56.10,-2.05,2,GD
+V,Plato 5,46.89,-1.59,8x10 (BAA 4),GD
+,Plato 6,51.63,-7.13,8,GD
+,Plato 7,51.26,-10.50,30x40,GD
+,Plato 8,57.46,-7.48,,GD
+,Plinius 1,15.84,22.81,,GD
+,Plinius 2,16.08,22.58,,GD
+,Plinius 3,16.02,23.03,,GD
+,Plinius 4,16.26,23.45,,GD
+,Plinius 5,13.83,25.83,,GD
+,Polybius 1,-21.22,26.09,,GD
+,Polybius 2,-23.70,27.59,,GD
+,Pontanus 1,-31.47,16.06,6x12,GD
+,Posidonius 1,32.34,29.73,13x5,GD
+,Posidonius 2,32.21,30.07,9.1,GD
+,Posidonius 3,32.68,32.72,,GD
+,Posidonius 4,32.89,33.22,29x31,GD
+,Posidonius 5,32.14,34.37,,GD
+,Posidonius 6,30.73,29.48,7.0,GD
+,Posidonius 7,32.14,29.58,,GD
+,Posidonius 8,32.41,29.52,9.0,GD
+V,Prinz 1,26.87,-43.76,16,GD
+,Prinz 2,28.29,-43.58,4.9,GD
+,Prinz 3,26.81,-43.29,18,GD
+,Prinz 4,25.34,-42.71,3.8,GD
+,Prinz 5,25.40,-43.61,5.3,GD
+,Prinz 6,24.96,-43.76,3.9-9.4,GD
+,Prinz 7,25.09,-43.90,5.0,GD
+,Prinz 8,25.47,-44.43,3x5,GD
+,Prinz 9,25.85,-44.16,5.6,GD
+,Prinz 10,25.59,-44.67,,GD
+,Prinz 11,26.42,-44.17,13,GD
+,Ptolemaeus 1,-10.08,-0.93,,GD
+,Ptolemaeus 2,-10.31,-0.47,5x6,GD
+,Ptolemaeus 3,-10.31,-0.64,5x6,GD
+,Ptolemaeus 4,-10.43,-1.11,,GD
+,Ptolemaeus 5,-10.43,-1.05,,GD
+,Ptolemaeus 6,-10.31,-1.40,,GD
+,Ptolemaeus 7,-10.25,-1.28,,GD
+,Ptolemaeus 8,-10.08,-1.34,,GD
+,Ptolemaeus 9,-10.25,-0.87,,GD
+,Ptolemaeus 10,-9.15,-3.48,4,GD
+,Ptolemaeus 11,-8.80,-3.60,4,GD
+,Ptolemaeus 12,-8.86,-3.37,5,GD
+,Ptolemaeus 13,-8.74,-3.02,6,GD
+,Pytheas 1,19.57,-14.51,5,GD
+,Pytheas 2,16.86,-18.27,,GD
+,Ramsden 1,-35.03,-32.75,7x10 (17),GD
+,Reaumur 1,-2.64,1.03,1x2.5,GD
+,Reaumur 2,-2.75,0.75,3x4,GD
+,Reaumur 3,-1.83,0.75,,GD
+,Reiner H1,9.09,-54.31,4x6,GD
+,Reiner H2,8.16,-55.32,8.5,GD
+,Reiner 1,8.11,-54.50,8,GD
+,Reiner 2,7.99,-53.30,3x5,GD
+,Reiner 3,7.64,-53.14,5x3.5,GD
+,Reiner 4,7.18,-52.87,,GD
+,Reiner 5,6.89,-52.06,5,GD
+V,Reiner 6,6.83,-51.96,7,GD
+,Reiner 7,4.42,-51.01,5x10,GD
+,Reiner 8,3.27,-51.10,5,GD
+,Reiner 9,7.70,-55.74,,GD
+,Reinhold 1,2.41,-25.81,7x12,GD
+,Reinhold 2,2.41,-25.49,2.8,GD
+,Reinhold 3,3.44,-24.82,5.6,GD
+,Reinhold 4,3.04,-25.32,11,GD
+,Reinhold 5,3.27,-25.45,8.0,GD
+,Reinhold 6,4.47,-24.22,10,GD
+,Reinhold 7,4.47,-24.28,28,GD
+,Rheita 1,-34.89,45.50,10.5,GD
+,Rocca 1,-9.67,-66.79,,GD
+,Rocca 2,-9.79,-66.40,,GD
+,Rocca 3,-10.14,-66.68,,GD
+,Rocca 4,-9.67,-66.06,,GD
+,Rocca 5,-10.08,-66.22,,GD
+,Rocca 6,-10.25,-66.29,,GD
+,Rocca 7,-9.85,-65.84,,GD
+,Rocca 8,-10.66,-66.61,,GD
+,Rocca 9,-10.66,-65.75,,GD
+,Rocca 10,-11.48,-66.39,,GD
+,Rocca 11,-10.49,-64.98,,GD
+,Rocca 12,-10.84,-65.26,,GD
+V,Ross 1,12.12,24.34,,GD
+V,Ross 2,13.12,24.44,,GD
+,Rothmann 1,-29.21,24.72,8,GD
+,Rothmann 2,-28.55,23.48,,GD
+,Rothmann 3,-28.69,24.16,,GD
+,Rothmann 4,-28.55,24.34,,GD
+,Rothmann 5,-28.29,23.63,,GD
+V,Rumker 1,40.62,-57.90,62,GD
+V,Rumker 2,41.30,-57.98,12.5,GD
+V,Rumker 3,42.14,-55.77,,GD
+V,Rumker 4,40.09,-58.03,,GD
+,Rumker 5,40.32,-58.48,11x7,GD
+,Rumker 6,41.53,-58.90,11,GD
+V,Sabine 1,0.86,19.64,3.48-6.9,GD
+V,Santbech 1,-19.63,41.33,3,GD
+V,Santbech 2,-20.73,41.20,9,GD
+V,Santbech 3,-22.40,41.20,4.1,GD
+V,Santbech 4,-22.33,40.69,5.5,GD
+V,Santbech 5,-20.12,39.64,5.3,GD
+,Santbech 6,-22.33,46.14,,GD
+,Santbech 7,-22.89,40.48,9.6,GD
+,Santbech 8,-21.78,41.80,,GD
+,Santbech 9,-22.09,41.01,9,GD
+V,Santbech 10,-20.98,40.95,9,GD
+,Santbech 11,-20.12,40.76,4,GD
+,Schickard 1,-44.59,-52.90,9x11,GD
+,Schroter 1,7.99,-8.77,1.7,GD
+,Schroter 2,8.40,-9.42,10x12,GD
+,Secchi A1,3.33,41.08,3.48,GD
+,Secchi A2,3.44,41.31,3.48,GD
+,Secchi A3,3.55,41.09,2.68,GD
+,Secchi 1,-0.86,45.24,15,GD
+,Secchi 2,-0.23,45.07,15,GD
+,Seeliger 1,-1.89,2.58,2x4,GD
+,Sinas A,7.99,33.74,2.78,GD
+V,Sinas 1,10.54,33.04,7.5,GD
+,Sinas 2,12.01,32.32,12.5,GD
+,Sinus 3,12.89,32.45,8,GD
+V,Sinas 4,11.89,32.24,2(5) BAA(15),GD
+V,Sinas 5,10.78,33.91,14.8,GD
+,Sinas 6,10.08,35.09,8.05,GD
+,Sinas 7,12.59,32.13,4.86,GD
+V,Sinas 8,10.72,31.95,9,GD
+V,Sinas 9,10.60,31.05,10,GD
+V,Sinas 10,11.54,31.37,6.8,GD
+V,Sinas 11,10.72,31.89,7,GD
+V,Sinas 12,10.84,32.31,8,GD
+,Sinas 13,10.43,32.19,7,GD
+,Sinas 14,11.30,32.86,8,GD
+,Sinas 15,11.36,33.28,,GD
+,Sinas 16,10.72,32.92,6.5,GD
+,Sinas 17,11.83,33.84,11,GD
+,Sinas 18,8.28,32.11,,GD
+,Sinas 19,7.76,32.34,,GD
+,Sinas 20,6.95,32.89,,GD
+,Sinas 21,6.72,32.73,,GD
+,Sinas 22,8.05,31.95,,GD
+,Sinas 23,7.82,32.07,,GD
+,Sinas 24,6.95,32.13,,GD
+,Sinas 25,7.12,31.94,,GD
+,Sinas 26,7.24,31.82,,GD
+,Sinas 27,7.01,31.73,9,GD
+V,Sinas 28,7.47,31.36,10x31,GD
+,Sinas 29,9.90,30.43,,GD
+V,Sinas 30,10.08,30.52,,GD
+,Sinas 31,11.07,30.22,5.5,GD
+,Sinas 32,11.54,30.75,10,GD
+,Sinas 33,11.30,31.20,6,GD
+,Sinas 34,11.01,32.20,8,GD
+,Sinas 35,10.37,31.57,7,GD
+,Sinas 36,12.94,33.44,,GD
+V,Sinas 37,10.60,33.88,7,GD
+,Sirsalis 1,-10.14,-61.25,,GD
+,Sommering 1,0.97,-6.66,5.6,GD
+,Sommering 2,1.66,-6.49,3.1,GD
+,Sommering 3,1.20,-0.63,0.69,GD
+,Sommering 4,1.32,-0.69,1.05,GD
+,Sommering 5,1.38,-0.57,0.69,GD
+,Sommering 6,1.49,-0.57,1.05,GD
+,Sommering 7,1.49,-0.46,0.69,GD
+,Sommering 8,0.57,-2.87,25,GD
+,Sosigenes 1,7.64,17.20,9.75,GD
+,Spitzbergen 1,34.12,-6.17,16x24,GD
+,Stadius 1,10.37,-12.33,,GD
+,Stadius 2,9.32,-14.50,5,GD
+,Suess 1,4.88,-49.35,8.0,GD
+,Suess 2,4.93,-48.48,,GD
+V,Suplicius Gallus 1,20.12,11.24,12x114 (BAA 12),GD
+V,Suplicius Gallus 2,20.67,11.40,4x4,GD
+V,Suplicius Gallus 3,19.03,12.28,4x5,GD
+,Suplicius Gallus 4,20.12,10.74,10x16,GD
+,Suplicius Gallus 5,22.77,8.48,14,GD
+,Taruntius F,4.01,38.87,3.48,GD
+,Taruntius 1,5.05,52.19,,GD
+,Taruntius 2,4.47,48.18,,GD
+,Taruntius 3,4.47,50.84,,GD
+,Taruntius 4,3.33,50.74,13,GD
+,Taruntius 5,1.49,48.35,20x8,GD
+,Theaetetus 1,35.59,6.71,15,GD
+,Thebit 1,-21.90,-6.37,11,GD
+,Thebit 2,-20.55,-6.32,6x12,GD
+,Thebit 3,-22.09,-6.82,,GD
+,Thebit 4,-20.12,-8.45,,GD
+,Thebit 5,-20.00,-8.81,,GD
+,Theophilus 1,-7.64,28.97,,GD
+,Theophilus 2,-8.34,24.10,,GD
+,Theophilus 3,-8.40,24.68,,GD
+,Timaeus 1,65.23,-1.23,4.9,GD
+,Timaeus 2,65.64,-0.83,3.5,GD
+,Timaeus 3,65.23,-1.78,3.5,GD
+,Timaeus 4,1.49,-0.57,2.8,GD
+,Timaeus 5,64.29,-0.26,3.5,GD
+,Timocharis 1,32.68,-12.35,28,GD
+,Timocharis 2,31.94,-12.18,,GD
+,Timocharis 3,32.01,-11.56,,GD
+,Timocharis 4,25.09,-12.17,10,GD
+,Timocharis 5,24.14,-11.57,,GD
+,Timocharis 6,24.33,-12.55,70,GD
+,Timocharis 7,24.08,-14.20,,GD
+,Timocharis 8,24.77,-14.22,,GD
+,Timocharis 9,23.83,-15.21,,GD
+,Timocharis 10,29.21,-13.04,4,GD
+,Timocharis 11,51.54,-14.43,,GD
+,Tobias Mayer 1,12.71,-31.25,14,GD
+V,Tobias Mayer 2,14.00,-31.02,6,GD
+,Tobias Mayer 3,13.65,-30.49,14x18,GD
+,Tobias Mayer 4,12.83,-30.10,16.5,GD
+,Tobias Mayer 5,12.30,-29.42,10.5,GD
+,Tobias Mayer 6,12.59,-29.53,20x25,GD
+V,Tobias Mayer 7,11.95,-27.38,12.3,GD
+,Tobias Mayer 8,14.00,-31.43,10,GD
+,Tobias Mayer 9,14.00,-29.51,3,GD
+,Tobias Mayer 10,14.00,-29.65,3.1,GD
+,Tobias Mayer 11,14.18,-29.54,4.0,GD
+,Tobias Mayer 12,13.59,-26.13,,GD
+,Tobias Mayer 13,13.41,-26.04,8x18,GD
+,Tobias Mayer 14,14.00,-27.37,,GD
+,Tobias Mayer 15,14.00,-28.70,,GD
+,Tobias Mayer 16 ,12.18,-28.41,,GD
+,Tobias Mayer 17,14.12,-29.33,3,GD
+,Tobias Mayer 18,13.77,-29.35,3,GD
+,Tobias Mayer 19,15.07,-29.33,,GD
+,Tobias Mayer 20,12.65,-29.87,7,GD
+,Tobias Mayer 21,13.59,-29.93,,GD
+,Tobias Mayer 22,12.53,-30.06,16x20,GD
+,Tobias Mayer 23,12.59,-30.61,8.6,GD
+V,Tobias Mayer 24,13.12,-31.03,12,GD
+V,Tobias Mayer 25,12.71,-31.52,4 (12?),GD
+,Tobias Mayer 26,13.18,-31.38,14,GD
+,Tobias Mayer 27,12.83,-31.95,15,GD
+,Tobias Mayer 28,12.65,-32.00,10,GD
+,Tobias Mayer 29,12.89,-31.68,,GD
+,Tobias Mayer 30,13.77,-30.91,14,GD
+,Tobias Mayer 31,12.18,-32.56,15?,GD
+V,Tobias Mayer 32,13.24,-31.60,9.6,GD
+,Tobias Mayer 33,13.00,-32.12,10,GD
+,Tobias Mayer 34,13.00,-32.25,10,GD
+,Tobias Mayer 35,13.18,-31.93,15,GD
+,Tobias Mayer 36,12.71,-32.77,4,GD
+,Tobias Mayer 37,12.94,-32.59,5,GD
+,Tobias Mayer 38,12.89,-32.38,8,GD
+,Tobias Mayer 39,13.12,-32.48,15,GD
+V,Tobias Mayer 40,14.77,-31.07,6.6,GD
+,Tobias Mayer 41,14.30,-33.02,12,GD
+V,Torricelli 1,-5.97,26.84,7.0,GD
+,Torricelli 2,-5.91,29.51,,GD
+,Torricelli 3,-6.37,29.54,,GD
+,Torricelli 4,-1.72,26.69,17x30,GD
+,Torricelli 5,-1.55,26.18,6x10,GD
+,Triesnecker D,3.15,5.17,3.48,GD
+,Triesnecker 1,2.58,0.40,10.7,GD
+,Triesnecker 2,3.73,3.96,,GD
+V,Triesnecker 3,3.90,3.51,3x5.1,GD
+,Triesnecker 4,4.99,2.99,6.9-12,GD
+,Turner 1,-3.96,-11.86,8x11,GD
+,Vendelinus 1,-17.76,61.63,,GD
+V,Vendelinus 2,-18.06,58.08,17,GD
+V,Vendelinus 3,-15.72,57.85,16.8x18,GD
+V,Vendelinus 4,-17.76,58.96,13.5,GD
+,Vendelinus 5,-17.64,57.53,20,GD
+V,Vendelinus 6,-18.00,59.80,5,GD
+,Veris Alpha 1,-18.24,-85.64,8x10,GD
+,Vitello 1 ,-27.19,-34.99,10,GD
+,Vitello 2,-33.57,-43.17,,GD
+,Vitruvius 1,14.42,35.62,8.5,GD
+,Vitruvius 2,14.60,35.21,6.5,GD
+,Vitruvius 3,14.89,34.91,10.5,GD
+,Vitruvius 4,14.48,34.61,5,GD
+,Vitruvius 5,14.30,33.87,8.7,GD
+,Vitruvius 6,14.18,33.21,6,GD
+,Vitruvius 7,14.77,32.18,7,GD
+,Vitruvius 8,15.01,32.50,6.5,GD
+,Vitruvius 9,14.18,32.23,5,GD
+,Vitruvius 10,14.60,32.57,9.5,GD
+,Vitruvius 11,15.78,35.51,6,GD
+,Vitruvius 12,15.19,37.69,5,GD
+,Vitruvius 13,15.25,37.93,10,GD
+,Vitruvius 14,13.59,39.40,12,GD
+,Vitruvius 15,15.01,34.64,8x13,GD
+,Vitruvius 16,14.77,34.88,,GD
+,Vitruvius 17,14.60,34.28,2.5,GD
+,Vitruvius 18,14.89,33.83,4.6,GD
+,Vitruvius 19,14.36,34.59,5,GD
+,Vitruvius 20,14.12,34.26,13,GD
+,Vitruvius 21 ,14.18,33.85,,GD
+,Vitruvius 22,14.00,33.39,6,GD
+,Vitruvius 23,13.83,33.22,,GD
+,Vitruvius 24,13.71,32.99,,GD
+,Vitruvius 25,13.65,32.77,,GD
+,Vitruvius 26,14.54,32.42,13x18,GD
+,Vitruvius 27,13.89,32.39,13,GD
+,Vitruvius 28,13.71,32.43,,GD
+,Vitruvius 29,17.04,29.24,,GD
+,Vitruvius 30,16.98,33.58,,GD
+,W. Bond 1,64.56,6.68,12,GD
+,Wallace T1,20.98,-4.61,8,GD
+,Wallace T2,21.41,-4.19,5.9,GD
+,Wallace 1,18.48,-6.05,32-34.8,GD
+,Wallace 2,18.06,-5.73,10.5,GD
+,Wallace 3,17.70,-5.72,2.8,GD
+,Wallace 4,18.00,-8.89,14,GD
+,Wallace 5,22.89,-5.11,,GD
+,Wallace 6,20.98,-11.87,,GD
+,Webb S1,-2.01,57.09,7.3,GD
+,Webb S2,-1.83,56.35,4,GD
+,Whewell 1,4.24,13.39,,GD
+,Wichmann 1,-8.05,-37.30,60,GD
+,Wichmann 2,-7.53,-34.81,10,GD
+,Wolf 1,-23.89,-17.44,,GD
+,Wollaston 1,-30.20,-47.97,6,GD
+,Wrottsley 1,-23.27,52.83,,GD
+V,Yerkes 1,15.37,50.59,20,GD
+V,Yerkes 2,15.07,49.75,6,GD
+V,Yerkes 3,14.83,49.95,8.5,GD
+,Yerkes 4,14.83,50.14,10,GD
+,Yerkes 5,15.07,50.40,10,GD
+,Zagut 1,-31.87,22.43,,GD
+,Zagut 2,-31.74,21.96,,GD
+,Zagut 3,-31.33,21.64,,GD
+,Zuchius 1,-60.58,-47.46,,GD
+,Zupus 1,-16.14,-50.39,2(9),GD
+,Zupus 2,-17.16,-50.38,3x3,GD

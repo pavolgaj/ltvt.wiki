@@ -1,0 +1,30 @@
+* LTVT Photo Calibration Data
+*  Please edit this file only with a plain text processor.
+*  The first item in each line is a code telling LTVT the expected contents of the subsequent items in that line.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*  Prepared and corrected by Jim Mosher (jimmosher@yahoo.com) -- 25 June 2008
+
+* The provided calibration data assumes the downloaded image files are placed in a folder called C:\LTVT\Images\
+* If the image files are placed in another folder the calibration lines will need to be edited accordingly.
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* Stefan's 144% enlarged wide field view
+U0, 2008/4/11, 19:58:00, -0.4, 51.5, 100, 1513, 1118, 4.935, -4.229, 107.182, 1.277, 1232, 1014, 20.115, 31.647, 357, 82, 18.770, 45.432, 1, C:\LTVT\Images\98975415_zvLFNLmD_AlexnderEudoxus.jpg
+
+* Stefan's 180% enlarged detail
+U0, 2008/4/11, 19:58:00, -0.4, 51.5, 100, 1482, 1398, 4.935, -4.229, 107.182, 1.277, 1461, 912, 24.146, 33.202, 39, 101, 18.770, 45.432, 1, C:\LTVT\Images\99148633_6xhDWPWf_DaniellRilles.jpg
+
+* Cropped LPOD detail
+U0, 2008/4/11, 19:58:00, -0.4, 51.5, 100, 1230, 780, 4.935, -4.229, 107.182, 1.277, 1113, 632, 23.970, 34.286, 5, 26, 19.670, 43.527, 1, C:\LTVT\Images\LPOD-June25-08.jpg
+
+* Stefan's earlier image (this was originally listed as 03:42 UT;  02:42 UT is the correct time)
+U0, 2006/10/12, 02:42:00, -0.4, 51.5, 100, 1402, 1067, 7.908, -6.408, -59.188, -0.680, 274, 375, 23.503, 42.722, 451, 992, 22.780, 36.031, 1, C:\LTVT\Images\73742676.JLfUnOoX.video0012061012034217_hn9996.12003c_filtered.jpg
+
+

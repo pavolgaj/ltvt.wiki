@@ -1,0 +1,22 @@
+* URL list for Lunar Map series chart retrieval
+
+*  prepared by Jim Mosher, 9 June 2008
+
+* This list can be used with the LTVT frame grabber to download the 150 dpi version 
+*   of each map in the USGS series.
+
+* Ref: http://www.lpi.usra.edu/resources/mapcatalog/LM/
+
+* Note: there are 11 charts, approx. 3-5 MB each, 40 MB total
+
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm38/150dpi.jpg, LM38.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm39/150dpi.jpg, LM39.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm41/150dpi.jpg, LM41.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm42/150dpi.jpg, LM42.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm60/150dpi.jpg, LM60.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm62/150dpi.jpg, LM62.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm76/150dpi.jpg, LM76.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm77/150dpi.jpg, LM77.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm78/150dpi.jpg, LM78.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm103/150dpi.jpg, LM103.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LM/lm104/150dpi.jpg, LM104.jpg

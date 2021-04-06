@@ -1,0 +1,30 @@
+* URL's of files mentioned in "Hyginus_Resolution_LTVT_Calibrations.txt"
+*  prepared 23 Jul 2008; Jim Mosher (jimmosher@yahoo.com)
+
+*Rik Hill (183 kb):
+http://www.lpl.arizona.edu/~rhill/images_moon/Tries_nofilt_07Feb25_0252d.jpg
+
+*CLA (2.83 MB, needs to be manually converted to JPEG format after download):
+http://www.lpi.usra.edu/resources/cla/images/hires/fullframe/d14.tif, D14.jpg
+
+*Bart Declercq:
+http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/Rimae_20080215_18h00UT.jpg
+
+*Stefan Lammel (844 kb):
+http://i.pbase.com/o6/88/715088/1/83960073.meAWIY66.070326231327hygtriesx1.5.jpg
+
+*Bob Pilz (394 kb):
+http://i.pbase.com/o6/98/602698/1/100556021.8KByjcPp.MoonHyginus2xForSmallCraters.jpg
+
+* Ed Roach
+http://www.edwardroach.com/uploads/Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg
+
+*Francois Emond (337 kb):
+http://www.lpod.org/wp-content/uploads/2007/10/Tries-LPOD.jpg
+
+*Wes Higgins (834 kb):
+http://higginsandsons.com/astro/images/Rima-Hyginus-08-03-07.jpg
+
+*Lunar Orbiter (7.2 MB):
+http://ltvt.wikispaces.com/space/showimage/4097_h1_h2_h3.JPG
+

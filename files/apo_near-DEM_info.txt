@@ -1,0 +1,20 @@
+File name: D:\Download\Moon Project\USGS\Lunar Consortium\Topo\apo_near.img
+
+Number of lines (latitudes) : 3840 in steps of -0.015625°
+Number of samples per line (longitudes) : 9920 in steps of 0.015625°
+
+Longitude range (edge to edge) : -65.000000° left to 90.000000° right
+Latitude range (edge to edge) : 30.000000° top to -30.000000° bottom
+
+Base height : 1738.000 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -32.768
+
+Minimum height deviation: -6.542 km (as listed in file header)
+Maximum height deviation: 2.778 km (as listed in file header)
+
+
+
+
+
+

@@ -1,0 +1,30 @@
+* Test List for LTVT Image Grabber
+* (rev. June 7, 2008)
+
+* -------------------------------------------------------------
+* Blank lines and lines with '*' in first column are ignored
+
+* Data lines consist of one or two items.
+* If the second item is present, a comma is used to separate it from the first:
+
+* The format is (without the brackets):
+*  [Item 1 = URL of image on web], [Item 2 = name under which to store it, if different]
+
+* -------------------------------------------------------------
+
+* Amateur image from Paolo Lazzarotti website. 
+*  372 kb download :
+
+http://www.lazzarotti-hires.com/images/moon/arago-ritter-sabine20070423_lazz.jpg
+
+* Image from LPI Apollo Image Atlas (with name change requested) 
+*  3.5 MB download :
+
+http://www.lpi.usra.edu/resources/apollo/images/print/AS16/M/0161.jpg, AS16-M-0161.jpg
+
+* Image from USGS Lunar Orbiter Digitization Project 
+*  (needs decompression and image type conversion to match calibration data). 
+*  10 MB download :
+
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4009_med_raw.tif.gz, 4009_med_raw.gz
+

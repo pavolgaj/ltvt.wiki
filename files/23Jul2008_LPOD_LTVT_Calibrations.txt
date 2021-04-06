@@ -1,0 +1,21 @@
+* LTVT Photo Calibration Data
+
+* Extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by Jim Mosher (jimmosher@yahoo.com)
+
+* For the calibration data file to work without editing place the files in the folder C:\LTVT\
+* If files are placed in another folder please edit the lines accordingly.
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+U0, 2008/6/9, 15:45:00, 27.5, 54, 300, 3319, 4424, 7.674, 2.603, 108.985, 1.361, 1039, 714, 36.686, -51.266, 2627, 4072, 35.220, 67.546, 1, C:\LTVT\Moon_20080609_1545UT.jpg

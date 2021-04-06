@@ -1,0 +1,100 @@
+USGS1  <-- this line tells LTVT the format of the data 
+
+* Lunar domes from Table 1 of Head and Gifford (1980); manually copied to LTVT dot-file format
+
+* Blank lines and lines starting with a star (*) are treated as comments
+* The FT (Feature Type) = GD code has been added to allow LTVT to recognize these as domes 
+*   although they will be displayed as 'GLR domes'
+
+* Domes with reliabiity codes of A and B in Head and Gifford are flagged in the first column
+* Reliability codes C (poorly defined) and D (questionable) are not flagged
+* Misspellings (Manilus; Mashelyne) have been preserved
+* Notes field is from Head and Gifford -- entries in that column are ignored by LTVT
+
+* Transcribed by Jim Mosher (jimmosher@yahoo.com)  21 Jun 2008
+
+* Ref: J. W. Head and A. Gifford. Lunar Mare Domes: Classification and Modes of Orgin. /The Moon and Planets/ Vol. 22 pp. 235-258. (1980)
+
+
+*Flag,Name,Lat (deg),Lon (deg),Diam (km),FT,Notes
+A,Arago 1,6.2,19.9,18, GD,
+A,Arago 2,7.6,21.5,13x21, GD,
+B,Arago 3,8.5,21.2,7, GD,
+B,Arago 4,9,20.9,8, GD,
+B,Arago 5,9.3,20.7,8, GD,
+B,Arago 6,11.3,24.1,5, GD,
+A,Aristarchus 1,20.3,-50,11, GD,Herodotus OMEGA
+A,Cauchy 1,7.7,38.5,10, GD,
+A,Cauchy 2,7.8,36.7,9.5, GD,
+B,Cauchy 3,8.5,37.7,6, GD,
+B,Cauchy 4,8.7,37.1,5.5, GD,
+A,Cauchy 5,7.2,37.6,5, GD,
+,Eratosthenes 1,18,-8.5,19x28, GD,
+B,Eratosthenes 2,18.7,-7.2,19, GD,
+B,Eratosthenes 3,21,-4.6,8, GD,
+B,Eratosthenes 4,22.3,-4.6,15, GD,
+B,Euler 1,18.9,30.5,15, GD,
+B,Gambart 1,2.8,-12.4,13.5, GD,
+,Gambart 2,2.5,-12.6,5, GD,
+,Gambart 3,0.3,-11.3,14, GD,
+A,Hortensius 1,7.1,-28.4,7.9, GD,
+A,Hortensius 2,7.1,-28,5.6, GD,
+A,Hortensius 3,7.6,-27.8,8, GD,
+A,Hortensius 4,7.6,-27.5,6.8, GD,Hortensius SIGMA
+A,Hortensius 5,7.9,-27.6,6.8, GD,
+A,Hortensius 6,7.9,-27.3,7, GD,
+,Hortensius 7,9,-29,1, GD,
+,Hortensius 8,7.8,-27,3, GD,Grp of 2
+,Hortensius 9,5.5,-28,4, GD,Grp of 4
+B,Jansen 1,11.8,31.4,5.7, GD,
+B,Jansen 2,11.2,30.2,4.5, GD,
+B,Jansen 3,11.7,30.9,4, GD,
+B,Jansen 4,11.9,31.3,5.5, GD,
+B,Jansen 5,12.5,32.4,6, GD,
+A,Jansen 6,11.9,32.3, 16x12.5, GD,
+A,Jansen 7,11.8,33.1, 11x14.7, GD,
+B,Jansen 8,10.7,33.9,4.5, GD,
+A,Kies 1,-26.7,-24.4,11, GD,
+A,M. Serenitatis 1,30.8,10.2,29, GD,Linne ALPHA
+A,Manilus 1,15.3,5.6,12.5, GD,
+,Manilus 2,15.1,7.6,4.5, GD,
+B,Manilus 3,15,7.4,6.5, GD,
+A,Manilus 4,14.6,6.7,5.5, GD,
+B,Manilus 5,13.5,6.7,19.3x8, GD,
+B,Manilus 6,13.8,6.1,4.5, GD,
+B,Manilus 7,13.5,6.1,2, GD,Grp of 3
+A,Mashelyne 1,2.7,33.5,6x8, GD,
+A,Milichius 1,10.1,-31.2,9, GD,
+,Milichius 2,10.5,-31.5,8, GD,
+B,Milichius 3,10.4,-32,10.5, GD,
+A,Milichius 4,10.9,-32.6,13, GD,
+,Milichius 5,8.4,-32.6,6.5, GD,
+A,Orientale 1,-18,-85,8, GD,
+B,Reinhold 1,2,-25.5,8, GD,Reinhold DELTA
+A,Rümker 1,40.5,-58.2,9, GD
+A,Rümker 2,42,-57.8,3.5, GD
+A,Sinas 1,10.6,32.9,10.5, GD
+B,Sinas 2,10.7,32.9,6.5, GD
+A,Sinas 3,11,32.2,8, GD
+B,T. Mayer 1,12.9,-31.3,13, GD
+B,T. Mayer 2,13.1,-31.1,13, GD
+B,T. Mayer 3,13.6,-30.5,13, GD
+B,T. Mayer 4,12.7,-30.1,16, GD
+,T. Mayer 5,12.3,-39.4,10.5, GD
+,T. Mayer 6,12,-27.4,10, GD
+,T. Mayer 7,14,-31.4,10, GD
+,Triesnecker 1,2.6,0.4,10.7, GD
+A,Vitruvius 1,14.4,35.6,8.5, GD
+A,Vitruvius 10,14.6,32.6,9.5, GD
+A,Vitruvius 11,15.8,35.5,6, GD
+B,Vitruvius 12,15.2,37.7,5, GD
+A,Vitruvius 13,13.6,39.4,12, GD
+B,Vitruvius 2,14.6,35.2,6.5, GD
+A,Vitruvius 3,14.9,34.9,10.5, GD
+A,Vitruvius 4,14.5,34.6,5, GD
+A,Vitruvius 5,14.3,33.9,8.7, GD
+A,Vitruvius 6,14.2,33.2,6, GD
+A,Vitruvius 7,14.8,32.2,7, GD
+A,Vitruvius 8,15,32.5,6.5, GD
+A,Vitruvius 9,14.2,32.2,5, GD
+A,Wollaston 1,30.2,-48,6, GD

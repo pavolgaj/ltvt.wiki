@@ -1,0 +1,24 @@
+Librations and Moon/Sun positions calculated for observer at 74.0000°W  42.0000°N  100 m
+Center Dist(ance) and Sun Angle calculated for feature at 102.7400°E  35.9200°N
+  Feature is 100.2877° from disk center at zero libration.
+  "Libr(ation)" is how much closer feature is to disk center at time of observation.
+  "%Illum" is percent illumination of the full lunar disk.
+
+Times being searched at interval of 5 minutes subject to constraints:
+  *  Sun angle at feature >0.0° and <90.0°
+  *  Distance of feature from apparent lunar disk center <90.00°
+  *  Center of Moon >0.00° and center of Sun <0.00° above observer's horizon
+
+                      Center                      Sun Angle       Librations      Center of Moon    Center of Sun
+   Date      Time UT   Dist.   Libr.  %Illum  Altitude Azimuth   Long.    Lat.     Alt.     Azi.     Alt.     Azi
+11/28/2003  21:25:00  89.900  10.388   30.91  50.2855  152.513   7.304   7.619    25.34   176.68    -0.56   241.25
+11/28/2003  22:00:00  89.989  10.299   31.08  50.3947  152.944   7.215   7.589    25.32   185.41    -6.41   246.93
+
+11/29/2003  21:25:00  89.525  10.763   41.40  53.3123  171.650   7.790   7.597    28.06   162.81    -0.63   241.07
+11/30/2003  00:05:00  89.991  10.296   42.18  53.4468  173.906   7.358   7.392    26.63   204.89   -28.94   266.18
+
+11/30/2003  21:25:00  89.715  10.573   51.92  52.9671  191.995   7.836   7.213    29.42   148.92    -0.69   240.89
+11/30/2003  22:55:00  89.996  10.292   52.35  52.8309  193.235   7.572   7.096    35.05   173.55   -16.17   255.11
+
+               *** search completed ***
+

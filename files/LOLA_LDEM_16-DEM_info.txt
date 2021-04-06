@@ -1,0 +1,17 @@
+File name: D:\Download\Moon Project\LRO\LOLA MIT site\LDEM_16.IMG
+
+Data format: 16-bit signed integers (LSB first)
+Number of header bytes: 0
+
+Number of lines (latitudes) : 2880 in steps of -0.062500°
+Number of samples per line (longitudes) : 5760 in steps of 0.062500°
+
+Longitude range (edge to edge) : 0.000000° left to 360.000000° right
+Latitude range (edge to edge) : 90.000000° top to -90.000000° bottom
+
+Base height : 1728.216 km
+Scale factor (raw height deviation data to kilometers) : 0.000500
+Scaled no data value : -500.000
+
+Minimum height deviation: -9.047 km; found at Line 2566, Sample 3001
+Maximum height deviation: 10.614 km; found at Line 1354, Sample 3221

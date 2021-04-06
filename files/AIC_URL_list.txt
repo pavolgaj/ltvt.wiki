@@ -1,0 +1,51 @@
+* URL list for Apollo Intermediate Chart retrieval
+
+*  prepared by Jim Mosher, 9 June 2008
+
+* This list can be used with the LTVT frame grabber to download the 150 dpi version 
+*   of each map in the USGS series.
+
+* Ref: http://www.lpi.usra.edu/resources/mapcatalog/AIC/
+
+* Note: there are 40 charts, approx. 3-15 MB each, 333 MB total
+
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC57C/150dpi.jpg, AIC57C.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC57Cr/150dpi.jpg, AIC57CR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC57D/150dpi.jpg, AIC57D.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC57Dr/150dpi.jpg, AIC57DR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC58C/150dpi.jpg, AIC58C.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC58Cr/150dpi.jpg, AIC58CR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC58D/150dpi.jpg, AIC58D.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC58Dr/150dpi.jpg, AIC58DR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC59C/150dpi.jpg, AIC59C.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC59Cr/150dpi.jpg, AIC59CR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC59D/150dpi.jpg, AIC59D.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC59Dr/150dpi.jpg, AIC59DR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC60C/150dpi.jpg, AIC60C.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC60Cr/150dpi.jpg, AIC60CR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC60D/150dpi.jpg, AIC60D.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC60Dr/150dpi.jpg, AIC60DR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC61C/150dpi.jpg, AIC61C.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC61Cr/150dpi.jpg, AIC61CR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC61D/150dpi.jpg, AIC61D.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC61Dr/150dpi.jpg, AIC61DR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC75A/150dpi.jpg, AIC75A.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC75Ar/150dpi.jpg, AIC75AR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC75B/150dpi.jpg, AIC75B.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC75Br/150dpi.jpg, AIC75BR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC76A/150dpi.jpg, AIC76A.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC76Ar/150dpi.jpg, AIC76AR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC76B/150dpi.jpg, AIC76B.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC76Br/150dpi.jpg, AIC76BR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC77A/150dpi.jpg, AIC77A.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC77Ar/150dpi.jpg, AIC77AR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC77B/150dpi.jpg, AIC77B.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC77Br/150dpi.jpg, AIC77BR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC78A/150dpi.jpg, AIC78A.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC78Ar/150dpi.jpg, AIC78AR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC78B/150dpi.jpg, AIC78B.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC78Br/150dpi.jpg, AIC78BR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC79A/150dpi.jpg, AIC79A.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC79Ar/150dpi.jpg, AIC79AR.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC79B/150dpi.jpg, AIC79B.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/AIC/AIC79Br/150dpi.jpg, AIC79BR.jpg

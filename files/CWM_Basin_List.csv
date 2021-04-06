@@ -1,0 +1,75 @@
+USGS1 <-- First line must begin with these five characters
+
+* Lunar basin list from Chuck Wood's Moon; 
+*  Ref: http://www.lpod.org/cwm/DataStuff/Lunar%20Basins.htm
+
+* Diameter is for principal ring [km]
+
+* Flag,Basin Name,Lat,Long,Dia,FT Code,
+x,Al-Khwarizmi-King,1,112,590,AA,
+x,Amundsen-Ganswindt,-81,120,335,AA,
+x,Antoniadi,-69,-172,140,AA,
+x,Apollo,-36,-151,480,AA,
+x,Australe,-52,95,880,AA,
+x,Bailly,-67,-68,300,AA,
+x,Bailly-Newton,-73,-57,330,AA,
+x,Balmer-Kapteyn,-15,70,500,AA,
+x,Birkhoff,59,-147,325,AA,
+x,Compton,56,104,175,AA, <- copy coords from prev line -- was same as Birkhoff
+x,Compton,56,104,162,AA,
+x,Coulomb-Sarton,52,-123,490,AA,
+x,Coulomb-Sarton,52,-123,440,AA,
+x,Coulomb-Sarton,52,-123,530,AA,
+x,Crisium,18,59,740,AA,
+x,Dirichlet-Jackson,14,-158,470,AA,
+x,Fecunditatis,-4,52,690,AA,
+x,Flamsteed-Billy,-7,-45,570,AA,
+x,Freundlich-Sharonov,18.5,175,600,AA,
+x,Grimaldi,-6,-68,440,AA,
+x,Grissom-White,-44,-161,600,AA, <- remove ? on diam
+x,Hertzsprung,2,-128,570,AA,
+x,Humboldtianum,59,82,650,AA,
+x,Humorum,-24,-39,425,AA,
+x,Imbrium,35,-17,1160,AA,
+x,Ingenii,-34,165,315,AA,<- correct -43 to -34
+x,Ingenii,-34,165,560,AA,<- correct -43 to -34
+x,Insularum,9,-18,600,AA,
+x,Keeler-Heaviside,-10,162,500,AA,
+x,Korolev,-4,-158,440,AA,
+x,Lomonosov-Fleming,19,105,620,AA,
+x,Lorentz,34,-97,365,AA,
+x,Marginis,20,84,580,AA,
+x,Mendeleev,6,141,365,AA,
+x,Mendeleev,6,141,330,AA,
+x,Mendel-Rydberg,-50,-94,630,AA,
+x,Mendel-Rydberg,-50,-94,630,AA,
+x,Milne,-31,113,262,AA,
+x,Moscoviense,26,148,420,AA,
+x,Moscoviense,26,148,445,AA,
+x,Mutus-Vlacq,-52,21,700,AA,
+x,Nectaris,-16,34,860,AA,
+x,Nubium,-21,-15,690,AA,
+x,Orientale,-19,-95,930,AA,
+x,Pingre-Hausen,-56,-82,300,AA, <- remove ? on diam
+x,Planck,-58,136,325,AA,
+x,Poincare,-57,164,325,AA,<- correct 146 to 164
+x,Procellarum,23,-15,3200,AA, <- no coords for Procellarum given; substitute ones from Whitaker article
+x,Schiller-Zucchius,-56,-45,335,AA,
+x,Schrodinger,-75.5,136,320,AA, <- average 2 entries
+x,Schrodinger-Zeeman,-81,-165,250,AA,
+x,Serenitatis,26,18,920,AA,
+x,Sikorsky-Rittenhouse,-68,111,310,AA,
+x,Smythii,-2,87,740,AA,
+x,South Pole-Aitken,-56,180,2500,AA, <- remove duplicate entry
+* break Sylvester-Nansen into two entries
+x,Sylvester-Nansen,83,45,300,AA,
+x,Sylvester-Nansen,83,45,500,AA,
+x,Tranquillitatis,7,30,700,AA,
+x,Tsiolkovsky-Stark,-15,128,700,AA
+x,Werner-Airy,-24,12,500,AA
+x,U1,50,165,450,AA
+x,U2,-20,-70,300,AA
+x,U3,30,165,330,AA
+x,U4,45,55,350,AA
+x,U5,60,139,400,AA
+x,U6,55,-30,700,AA

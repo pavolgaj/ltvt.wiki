@@ -1,0 +1,9 @@
+*List of observatory locations for LTVT
+*  Important:  use '.' (period) for decimal point
+*  (blank lines and lines with '*' in first column are ignored)
+*  The observatory name can include any characters, including commas
+
+* List items in this format (using commas to separate items):
+*ObservatoryEastLongitude, ObservatoryNorthLatitude, ObservatoryElevation_meters,ObservatoryName
+
+-155.47220, 19.82612, 4212.4, Hawaii - Mauna Kea (Horizons)

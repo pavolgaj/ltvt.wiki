@@ -1,0 +1,15 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+
+* [flag field -- characters can be added by user to mark special features], Name [IAU], Latitude [deg N], Longitude [deg E],Radius [km], FT [USGS feature type code]
+x,1,-9.192,-91.507,30,SF
+x,2,-10.475,-88.611,30,SF
+x,3,-9.406,-93.527,20,SF
+x,4,-11.851,-94.222,30,SF
+x,5,-13.76,-91.20,50,SF
+x,6,-14.457,-84.92,40,SF
+x,7,-20.126,-86.857,30,SF
+x,8,-15.769,-89.333,30,SF
+x,9,-15.17,-97.70,30,SF
+x,10,-13.77,-94.61,40,SF
+x,10a,-14.507,-93.89,51,SF
+x,11,-9.802,-98.174,35,SF

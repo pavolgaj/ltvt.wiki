@@ -1,0 +1,149 @@
+*-------------------------------------------------------------
+*** COMBINED LTVT USER PHOTO CALIBRATION DATA AND URL LIST *** 
+*-------------------------------------------------------------
+
+* This machine-readable text file contains links to lunar images posted by: 
+
+*Name:   Dr. Elia Cozzi 
+
+* on on his New Millennium Observatory webpage at:
+
+*Page:   http://www.webalice.it/new.millennium/sun_&_moon.htm
+
+* and LTVT calibration data for those images.
+
+
+************************** IMPORTANT NOTICE *****************************
+****  Using images at the URL's listed below  for any purpose other  ****
+****  than personal viewing requires permission of the image author  ****
+*************************************************************************
+
+
+* LTVT calibrations and list preparation by Jim Mosher (jimmosher@yahoo.com); 12 Aug 2009
+
+* The images can be automatically downloaded, and a new calibration data file created using  
+* this file in conjunction with the LTVT Image Grabber (v1.7 or later):
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* It can also be used directly as an LTVT calibration file if the images already exist in the directory indicated;
+* or, alternatively, as a URL list for downloading the images only (without the calibration data).
+
+
+*-------------------------------------------------------------------------------------------------------------------------
+*  Please edit this file only with a plain text processor.
+*  The first item in each line of the following list is a code telling LTVT the expected contents of the subsequent items.
+*  In the "U0" format (user photo), items up to the file name are separated by commas.
+*  File names and URLs may contain any characters other than comma.
+*  Commas in file names and URLs must be replaced by the equivalent ASCII sequence: %2C 
+*  Numeric entries in the calibration data *must* use periods (.) to represent the decimal point.
+*  Dates in the calibration data *must* be in YYYY/MM/DD format.
+*  Lines beginning with "*URL:" (without quotes) contain URL's for calibrated images of the same file name.
+*  A comma in a URL line indicates the file should be saved to disk under the substitute name following the comma.
+*  URL lines do not have to be adjacent to or in the same sequence as the cal data.
+*  Comments can be inserted by starting the line with an asterisk (*).
+*  When treated as a cal file, blank lines and all lines begining with an asterisk, including URL lines, are ignored.
+*-------------------------------------------------------------------------------------------------------------------------
+
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon%2020050418_2206UT.jpg
+U0, 2005/4/18, 22:06:00, 8.94811, 45.67531, 240.5, 640, 480, -2.928, -5.274, 61.773, 0.140, 180, 97, -18.297, 6.883, 568, 215, -19.648, 14.013, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon%2020050418_2206UT.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon%2020050518_2155UT_03b.jpg
+U0, 2005/5/18, 21:55:00, 8.94811, 45.67531, 240.5, 640, 480, -5.739, -2.201, 55.665, 0.904, 341, 442, -15.399, -53.223, 315, 121, -12.121, -62.331, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon%2020050518_2155UT_03b.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0144UT_47-53.jpg
+U0, 2005/3/20, 01:44:00, 8.94811, 45.67531, 240.5, 800, 1203, 0.017, -6.101, 65.669, -0.675, 622, 199, 8.362, -75.837, 436, 1148, -11.565, -11.565, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0144UT_47-53.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0144UT_47-53_a.jpg
+U0, 2005/3/20, 01:44:00, 8.94811, 45.67531, 240.5, 665, 445, 0.017, -6.101, 65.669, -0.675, 424, 127, -12.121, -62.331, 417, 426, -10.084, -52.479, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0144UT_47-53_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0144UT_47-53_b.jpg
+U0, 2005/3/20, 01:44:00, 8.94811, 45.67531, 240.5, 789, 513, 0.017, -6.101, 65.669, -0.675, 665, 30, -10.084, -52.479, 368, 340, -17.996, -44.167, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0144UT_47-53_b.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0146UT_60-64.jpg
+U0, 2005/3/20, 01:46:00, 8.94811, 45.67531, 240.5, 800, 1203, 0.017, -6.099, 65.652, -0.675, 445, 52, -7.405, -2.735, 632, 944, -2.027, 55.180, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0146UT_60-64.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0146UT_60-64_a.jpg
+U0, 2005/3/20, 01:46:00, 8.94811, 45.67531, 240.5, 949, 629, 0.017, -6.099, 65.652, -0.675, 147, 7, -19.855, 45.543, 765, 231, -2.027, 55.180, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0146UT_60-64_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0150UT_83-90.jpg
+U0, 2005/3/20, 01:50:00, 8.94811, 45.67531, 240.5, 800, 1203, 0.015, -6.095, 65.618, -0.675, 665, 1134, -11.301, 43.471, 617, 122, -6.885, -15.130, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0150UT_83-90.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050320_0150UT_83-90_a.jpg
+U0, 2005/3/20, 01:50:00, 8.94811, 45.67531, 240.5, 905, 789, 0.015, -6.095, 65.618, -0.675, 748, 86, -11.830, 3.312, 394, 735, -21.511, 17.062, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050320_0150UT_83-90_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2152UT_MG.jpg
+U0, 2005/9/15, 21:52:00, 8.94811, 45.67531, 240.5, 800, 1203, -0.818, 6.106, 29.745, 0.564, 783, 198, -23.427, -60.462, 565, 1182, -38.099, -7.536, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2152UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2152UT_MG_a.jpg
+U0, 2005/9/15, 21:52:00, 8.94811, 45.67531, 240.5, 1173, 757, -0.818, 6.106, 29.745, 0.564, 1094, 50, -33.273, -49.508, 519, 717, -49.324, -37.949, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2152UT_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2153UT_MG.jpg
+U0, 2005/9/15, 21:53:00, 8.94811, 45.67531, 240.5, 800, 1203, -0.819, 6.104, 29.736, 0.564, 590, 318, 11.343, -62.124, 248, 1147, -23.479, -16.521, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2153UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2155UT_MG.jpg
+U0, 2005/9/15, 21:55:00, 8.94811, 45.67531, 240.5, 800, 1203, -0.822, 6.101, 29.719, 0.564, 721, 12, -28.675, -45.270, 707, 1104, -39.083, 8.283, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2155UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2155UT_MG_a.jpg
+U0, 2005/9/15, 21:55:00, 8.94811, 45.67531, 240.5, 793, 881, -0.822, 6.101, 29.719, 0.564, 491, 41, -45.733, -33.587, 514, 860, -44.629, -16.746, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2155UT_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2158UT_MG.jpg
+U0, 2005/9/15, 21:58:00, 8.94811, 45.67531, 240.5, 800, 1203, -0.827, 6.095, 29.694, 0.564, 142, 111, -21.511, 17.062, 563, 859, -31.490, 66.567, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2158UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050915_2158UT_MG_a.jpg
+U0, 2005/9/15, 21:58:00, 8.94811, 45.67531, 240.5, 1517, 637, -0.827, 6.095, 29.694, 0.564, 35, 184, -53.418, 53.841, 1450, 178, -6.790, 70.609, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050915_2158UT_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2127UT_MG.jpg
+U0, 2005/9/20, 21:27:00, 8.94811, 45.67531, 240.5, 1203, 800, 6.944, -1.807, -30.886, 0.396, 427, 226, 48.651, -64.360, 256, 762, 6.825, -33.175, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2127UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2131UT_MG.jpg
+U0, 2005/9/20, 21:31:00, 8.94811, 45.67531, 240.5, 800, 1203, 6.942, -1.816, -30.920, 0.396, 49, 167, 44.468, -37.953, 618, 1175, 53.439, 19.355, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2131UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2131UT_MG_a.jpg
+U0, 2005/9/20, 21:31:00, 8.94811, 45.67531, 240.5, 891, 651, 6.942, -1.816, -30.920, 0.396, 256, 77, 53.131, -37.715, 619, 527, 52.216, -25.717, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2131UT_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2134UT_MG.jpg
+U0, 2005/9/20, 21:34:00, 8.94811, 45.67531, 240.5, 800, 1203, 6.939, -1.822, -30.946, 0.396, 263, 67, 46.319, -3.589, 176, 1136, 35.175, 50.997, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2134UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2136UT_MG.jpg
+U0, 2005/9/20, 21:36:00, 8.94811, 45.67531, 240.5, 800, 1203, 6.938, -1.826, -30.963, 0.396, 186, 89, 29.661, 11.500, 110, 951, 19.610, 62.097, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2136UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2136UT_MG_a.jpg
+U0, 2005/9/20, 21:36:00, 8.94811, 45.67531, 240.5, 588, 487, 6.938, -1.826, -30.963, 0.396, 14, 54, 36.420, 44.109, 197, 473, 52.885, 58.994, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2136UT_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2140UT_MG.jpg
+U0, 2005/9/20, 21:40:00, 8.94811, 45.67531, 240.5, 800, 1203, 6.935, -1.835, -30.996, 0.396, 212, 13, 51.686, -17.317, 151, 1155, 31.806, 36.592, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2140UT_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050920_2140UT_MG_a.jpg
+U0, 2005/9/20, 21:40:00, 8.94811, 45.67531, 240.5, 637, 1117, 6.935, -1.835, -30.996, 0.396, 47, 10, 45.995, 14.213, 249, 1090, 53.131, 38.140, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050920_2140UT_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2255_MG.jpg
+U0, 2005/9/22, 22:55:00, 8.94811, 45.67531, 240.5, 800, 1203, 7.429, -4.600, -55.985, 0.338, 179, 238, 2.602, -68.453, 357, 1168, 15.682, -10.251, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2255_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2255_MG_a.jpg
+U0, 2005/9/22, 22:55:00, 8.94811, 45.67531, 240.5, 949, 515, 7.429, -4.600, -55.985, 0.338, 54, 222, -15.291, -73.054, 714, 451, 22.759, -63.525, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2255_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2255_MG_b.jpg
+U0, 2005/9/22, 22:55:00, 8.94811, 45.67531, 240.5, 764, 489, 7.429, -4.600, -55.985, 0.338, 55, 8, 2.602, -68.453, 688, 368, 26.990, -55.537, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2255_MG_b.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2258_MG.jpg
+U0, 2005/9/22, 22:58:00, 8.94811, 45.67531, 240.5, 800, 1203, 7.425, -4.606, -56.010, 0.338, 332, 61, 22.637, -33.377, 298, 1124, 20.590, 21.135, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2258_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2258_MG_a.jpg
+U0, 2005/9/22, 22:58:00, 8.94811, 45.67531, 240.5, 539, 581, 7.425, -4.606, -56.010, 0.338, 15, 28, 19.854, -19.937, 87, 467, 21.052, -11.160, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2258_MG_a.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2258_MG_b.jpg
+U0, 2005/9/22, 22:58:00, 8.94811, 45.67531, 240.5, 525, 551, 7.425, -4.606, -56.010, 0.338, 118, 18, 21.552, -30.292, 387, 511, 26.499, -19.948, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2258_MG_b.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2300_MG.jpg
+U0, 2005/9/22, 23:00:00, 8.94811, 45.67531, 240.5, 800, 1203, 7.423, -4.610, -56.027, 0.338, 414, 86, 20.797, 3.435, 242, 941, 18.115, 57.038, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2300_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2303_MG.jpg
+U0, 2005/9/22, 23:03:00, 8.94811, 45.67531, 240.5, 800, 1203, 7.420, -4.616, -56.052, 0.338, 399, 1120, 27.131, 32.824, 200, 96, 12.940, -20.542, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2303_MG.jpg
+
+*URL: http://www.webalice.it/new.millennium/photo/Moon_20050922_2305_MG.jpg
+U0, 2005/9/22, 23:05:00, 8.94811, 45.67531, 240.5, 800, 1203, 7.418, -4.620, -56.069, 0.338, 319, 58, 25.586, -41.785, 251, 1181, 19.201, 16.659, -1, D:\Download\Moon Project\Moon Pics\New Millenium Observatory\Moon_20050922_2305_MG.jpg
+

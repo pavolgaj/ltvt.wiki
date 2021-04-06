@@ -1,0 +1,35 @@
+* LTVT Photo Calibration Data
+
+* Extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by Jim Mosher (jimmosher@yahoo.com)
+
+* For the calibration data file to work without editing place the files in the folder C:\LTVT\Images\
+* If files are placed in another folder please edit the lines accordingly.
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+U0, 2008/6/27, 01:15:00, 27.5, 54, 300, 1279, 484, -6.515, -4.487, -103.347, 1.080, 146, 347, -69.297, -32.517, 1095, 341, -71.148, -7.746, 1, C:\LTVT\Images\LPOD-July2-08.jpg
+U0, 2008/6/27, 01:15:00, 27.5, 54, 300, 3315, 4646, -6.515, -4.487, -103.347, 1.080, 1847, 616, -36.176, -60.919, 813, 4300, -29.771, 59.345, 1, C:\LTVT\Images\Moon_20080627.jpg
+
+U0, 2003/10/19, 04:20:00, 9.7, 52.3, 100, 1280, 1024, -6.499, -6.083, -104.234, 0.686, 220, 791, -52.631, -27.052, 1108, 550, -65.052, -7.353, 1, C:\LTVT\Images\mare_orientale_20031019_0404-0435utc_s.jpg
+U0, 2003/10/19, 04:20:00, 9.7, 52.3, 100, 3407, 5027, -6.499, -6.083, -104.234, 0.686, 1786, 424, -17.824, 57.273, 2376, 4585, -42.090, -59.613, 1, C:\LTVT\Images\mond_20031019_0404-0435utc_55tb_s.jpg
+
+U0, 2005/1/1, 02:25:00, 10.2, 44.1, 100, 791, 834, -5.389, -4.549, -65.449, -1.497, 352, 344, -84.146, -14.344, 746, 724, -80.838, -22.382, 1, C:\LTVT\Images\Mare Orientale\mareorientale20050101_0225_lazz.jpg
+
+
+U1, 1967/5/25, 05:33:34,-89.49,-14.36,2722.79,5900,4375,-89.06,-14.96,-13.733,0.746,982,3106,-61.389,-47.41,4168,3788,-61.967,13.928,1,C:\LTVT\Lunar_Orbiter\4187_med_raw.jpg
+
+U1, 1967/5/25, 06:04:09,-87.19,13.92,2675.46,5900,4375,-89.22,13.39,-13.992,0.747,1099,3607,-68.101,-17.896,4025,3492,-61.494,33.275,1,C:\LTVT\Lunar_Orbiter\4188_med_raw.jpg
+
+
+
+
+

@@ -1,0 +1,55 @@
+* URL list for Lunar Astronautical Chart retrieval
+
+*  prepared by Jim Mosher, 9 June 2008
+
+* This list can be used with the LTVT frame grabber to download the 150 dpi version 
+*   of each map in the USGS series.
+
+* Ref: http://www.lpi.usra.edu/resources/mapcatalog/LAC/
+
+* Note: there are 44 charts, approx. 2-4 MB each, 121 MB total
+
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac11/150dpi.jpg, LAC11.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac12/150dpi.jpg, LAC12.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac13/150dpi.jpg, LAC13.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac23/150dpi.jpg, LAC23.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac24/150dpi.jpg, LAC24.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac25/150dpi.jpg, LAC25.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac26/150dpi.jpg, LAC26.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac27/150dpi.jpg, LAC27.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac38/150dpi.jpg, LAC38.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac39/150dpi.jpg, LAC39.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac40/150dpi.jpg, LAC40.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac41/150dpi.jpg, LAC41.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac42/150dpi.jpg, LAC42.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac43/150dpi.jpg, LAC43.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac44/150dpi.jpg, LAC44.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac56/150dpi.jpg, LAC56.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac57/150dpi.jpg, LAC57.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac58/150dpi.jpg, LAC58.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac59/150dpi.jpg, LAC59.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac60/150dpi.jpg, LAC60.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac61/150dpi.jpg, LAC61.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac62/150dpi.jpg, LAC62.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac74/150dpi.jpg, LAC74.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac75/150dpi.jpg, LAC75.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac76/150dpi.jpg, LAC76.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac77/150dpi.jpg, LAC77.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac78/150dpi.jpg, LAC78.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac79/150dpi.jpg, LAC79.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac80/150dpi.jpg, LAC80.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac92/150dpi.jpg, LAC92.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac93/150dpi.jpg, LAC93.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac94/150dpi.jpg, LAC94.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac95/150dpi.jpg, LAC95.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac96/150dpi.jpg, LAC96.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac97/150dpi.jpg, LAC97.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac98/150dpi.jpg, LAC98.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac110/150dpi.jpg, LAC110.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac111/150dpi.jpg, LAC111.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac112/150dpi.jpg, LAC112.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac113/150dpi.jpg, LAC113.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac114/150dpi.jpg, LAC114.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac125/150dpi.jpg, LAC125.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac126/150dpi.jpg, LAC126.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/LAC/lac127/150dpi.jpg, LAC127.jpg

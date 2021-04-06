@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\USGS\Lunar Consortium\Topo\apo_lalt.img
+
+Number of lines (latitudes) : 400 in steps of -0.250000°
+Number of samples per line (longitudes) : 1440 in steps of 0.250000°
+
+Longitude range (edge to edge) : -180.000000° left to 180.000000° right
+Latitude range (edge to edge) : 50.000000° top to -50.000000° bottom
+
+Base height : 1730.000 km
+Scale factor (raw height deviation data to kilometers) : 0.063
+Scaled no data value : 0.000
+
+Minimum height deviation: 2.320 km (as listed in file header)
+Maximum height deviation: 14.735 km (as listed in file header)
+

@@ -1,0 +1,50 @@
+* ------------------------------------------------------------- 
+* ATLAS OF FULL DISK LUNAR IMAGES:  LTVT Photo Calibration Data
+* ------------------------------------------------------------- 
+
+* Supplemental data for use with LTVT ( http://ltvt.wikispaces.com )
+* List prepared by Jim Mosher (jimmosher@yahoo.com) -- 11 Mar 2009
+
+* This list is part of a larger set at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* where the URL's for these and additional full disk images can be found.
+
+
+* For the calibration data file to work without editing, 
+* place the files in a folder called:
+*   C:\LTVT\Images\
+* If files are placed in another folder the folder designation 
+* will need to be edited accordingly.
+
+* Alternatively, this file can be used in conjunction with the LTVT Image Grabber
+* in which case a new file of calibration lines will be generated automatically
+* substituting the destination directory to which the files were saved.
+
+* See: http://ltvt.wikispaces.com/Image+Grabber 
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* Full disk images by various amateurs:
+
+U0, 2007/10/20, 18:30:00, 3.79, 50.87, 25, 1931, 2485, -7.624, 3.362, 65.406, -1.195, 1561, 245, -12.121, -62.331, 922, 2130, -2.027, 55.180, 1, C:\LTVT\Images\MoonMosaic_20071020_18h30UT.jpg
+U0, 2007/9/24, 19:14:00, 3.79, 50.87, 25, 1555, 1600, -5.392, 1.309, 22.047, -0.634, 958, 204, -2.027, 55.180, 462, 1374, -15.399, -53.223, 1, C:\LTVT\Images\Moon_20070924.jpg
+U0, 2008/2/19, 00:30:00, 3.79, 50.87, 25, 3332, 3332, 3.958, -2.229, 30.562, 0.071, 1230, 336, -2.027, 55.180, 1530, 2990, -15.399, -53.223, 1, C:\LTVT\Images\Moon_20080219_big.jpg
+U0, 2009/1/5, 21:00:00, 3.79, 50.87, 25, 5733, 8275, -7.523, -6.308, 65.558, -0.678, 2000, 585, -2.027, 55.180, 984, 7105, -15.399, -53.223, 1, C:\LTVT\Images\Moon_Mosaic_20090105_21hUT.jpg
+U0, 2008/2/10, 17:30:00, 3.79, 50.87, 25, 3510, 4640, -4.079, -3.733, 131.401, -0.214, 2262, 205, 55.060, -59.077, 793, 4061, 52.885, 58.994, 1, C:\LTVT\Images\MoonMosaic_20080210_17h30UT.jpg
+U0, 2008/2/16, 23:30:00, 3.79, 50.87, 25, 2397, 2782, 2.285, -4.925, 55.355, -0.002, 1488, 2560, -2.027, 55.180, 1527, 238, -12.121, -62.331, 1, C:\LTVT\Images\MoonMosaic_20080216_23h30UT.jpg
+U0, 2009/1/3, 17:50:00, 25.9978, 44.3228, 60, 1362, 1980, -8.242, -5.098, 91.467, -0.739, 512, 164, 18.115, 57.038, 573, 1761, 27.506, -59.870, 1, C:\LTVT\Images\Almost%20a%20quarter%20of%20a%20Moon_.jpg
+U0, 2008/8/21, 00:10:00, 7.99139, 43.88528, 20, 1624, 1551, -3.901, -5.266, -54.928, -0.267, 811, 285, -2.027, 55.180, 878, 1242, -12.121, -62.331, 1, C:\LTVT\Images\MosaicMoon21Ago08UT0010.jpg
+U0, 2007/10/21, 19:29:00, 12.56076, 41.94195, 25, 1368, 1600, -7.474, 1.636, 52.740, -1.212, 710, 1407, -2.027, 55.180, 648, 314, -12.121, -62.331, -1, C:\LTVT\Images\mosaicoluna.jpg
+U0, 2009/3/6, 19:00:00, 3.79, 50.87, 25, 4242, 5058, -0.210, -1.801, 56.729, 0.951, 2139, 138, 7.210, -77.028, 2849, 4526, -2.027, 55.180, 1, C:\LTVT\Images\Moon_20090306_19h00UT.jpg
+U0, 2009/3/8, 03:29:00, -118.3, 33.8, 25, 1141, 1187, 1.609, 0.202, 40.279, 0.993, 494, 1055, -12.121, -62.331, 482, 169, -2.027, 55.180, 1, C:\LTVT\Images\MoonGRGBMar8.jpg
+

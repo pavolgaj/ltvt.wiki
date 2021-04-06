@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\USGS\FTP Files - PigPen\Apollo Historic\littrow_dem_dd\litt_dem.bil
+
+Number of lines (latitudes) : 4308 in steps of -0.000340°
+Number of samples per line (longitudes) : 4619 in steps of 0.000340°
+
+Longitude range (edge to edge) : 29.904445° left to 31.477203° right
+Latitude range (edge to edge) : 20.853697° top to 19.386834° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : 0.000
+
+Minimum height deviation: 1.420 km (as listed in file header)
+Maximum height deviation: 4.109 km (as listed in file header)
+

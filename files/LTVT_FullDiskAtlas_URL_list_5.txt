@@ -1,0 +1,85 @@
+* ------------------------------------------ 
+* ATLAS OF FULL DISK LUNAR IMAGES:  URL LIST
+* ------------------------------------------ 
+
+* This is a list of URL's for downloading calibrated full disk images of the Earth's Moon
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* with or without the associated calibration data.
+
+* It is part of a larger set at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* where the Calibration data for these and additional full disk images can be found.
+
+
+* Please note that the persons who have made their images available for personal viewing 
+* and downloading at the URL's listed below retain all rights to their work.
+
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 March 28
+
+
+* ------------------------------------------------------------------ 
+* Calibrated Full Disk images by various amateurs:
+* ------------------------------------------------------------------ 
+
+* Pete Lawrence
+* from: http://www.moonwatching.co.uk/
+http://www.digitalsky.org.uk/moonwatching/moonphases/album/2005-05-10-002.jpg
+http://www.digitalsky.org.uk/moonwatching/moonphases/album/2006-08-12_00-15-57-flat.jpg
+
+* Antonello Medugno
+* from: http://www.astroimaging.it/index.php?option=com_content&view=section&id=8&Itemid=76&lang=en
+http://www.astroimaging.it/images/stories/images/moon/celestron/fullmoon_20061006_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/borg101/fullmoon_20080419_medugno_1.jpg
+http://www.astroimaging.it/images/stories/images/moon/reflex/moon350d_20061029_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/miniborg/moon_microborg_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/miniborg/moonb_20070323_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/borg101/moonborg_20070525_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/borg101/moonborg_20070525pmx_medugn.jpg
+http://www.astroimaging.it/images/stories/images/moon/celestron/mooncel_20061201_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/celestron/mooncel_20061227_medugno.jpg
+http://www.astroimaging.it/images/stories/images/moon/celestron/colorized_20070105_medugno.jpg
+
+* Christian Viladrich
+* from: http://viladric.club.fr/astro/moon/phase/lunarphase.html
+http://viladric.club.fr/astro/moon/phase/lune_STL_210706.jpg
+
+* Dominique Dierek
+* from: http://www.astronomie.be/dodi/astro/2008/ilog.html
+http://www.astronomie.be/dodi/astro/2008/moon20080210.jpg
+http://www.astronomie.be/dodi/astro/2007/mm20071006s.jpg
+http://www.astronomie.be/dodi/astro/2006/moon20061129.jpg
+
+* Mario Weigand
+* from pages linked to from: http://www.skytrip.de/mond.htm 
+http://www.skytrip.de/mond/mond2004-04-01a.jpg
+http://www.skytrip.de/mond/mond2004-09-04d.jpg
+http://www.skytrip.de/mond/mond2004-09-09a.jpg
+http://www.skytrip.de/mond/mond2005-03-15a.jpg
+http://www.skytrip.de/mond/mond2005-06-08a.jpg
+http://www.skytrip.de/mond/mond2005-06-09a.jpg
+http://www.skytrip.de/mond/mond2005-09-01a.jpg
+http://www.skytrip.de/mond/mond2005-11-09a.jpg
+http://www.skytrip.de/mond/mond2005-12-10a.jpg
+http://www.skytrip.de/mond/mond2006-01-23a.jpg
+http://www.skytrip.de/mond/mond2006-05-07a.jpg
+http://www.skytrip.de/mond/mond2007-01-25a.jpg
+http://www.skytrip.de/mond/mond2007-03-25a.jpg
+http://www.skytrip.de/mond/mond2007-03-26a.jpg
+http://www.skytrip.de/mond/mond2009-01-10a.jpg
+http://www.skytrip.de/mond/mond2009-01-10-fc-a.jpg
+http://www.skytrip.de/mond/mond-airliner1a.jpg
+http://www.skytrip.de/mond/mond-mars2006-01-08a.jpg
+http://www.skytrip.de/mond/mond-mars2006-01-08fc-a.jpg
+
+* Oliver Pettenpaul
+* from: http://www.astro-imaging.de/astro/moon_gallery.html
+* and:  http://www.astro-imaging.de/astro/moonphases.html 
+http://www.astro-imaging.de/astro/images/mosaic_06.06.2003_full.jpg
+http://www.astro-imaging.de/astro/images/mosaic_10.07.2003_grey_1024.jpg
+http://www.astro-imaging.de/astro/images/moonmosaic_11.06_bw_1024.jpg

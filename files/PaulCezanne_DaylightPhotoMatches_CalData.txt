@@ -1,0 +1,40 @@
+* --------------------------- 
+* LTVT Photo Calibration Data
+* --------------------------- 
+
+* Calibration data for use with LTVT ( http://ltvt.wikispaces.com )
+* List prepared by Jim Mosher (jimmosher@yahoo.com) -- 26 Mar 2009
+
+* For the calibration data file to work without editing, 
+* place the files in a folder called:
+*   C:\LTVT\Images\
+* If files are placed in another folder the folder designation 
+* will need to be edited accordingly.
+
+* Alternatively, this file can be used in conjunction with the LTVT Image Grabber
+* in which case a new file of calibration lines will be generated automatically
+* substituting the destination directory to which the files were saved.
+
+* See: http://ltvt.wikispaces.com/Image+Grabber 
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* Paul Cézanne daytime photo
+U0, 2009/3/21, 12:30:00, -70.0958, 42.0333, 14, 800, 800, -2.431, 1.590, -122.416, 1.257, 175, 262, -40.200, 45.700, 411, 698, -50.300, -61.400, 1, C:\LTVT\Images\moonprocessed-labeled800.jpg
+
+* European Southern Observatory photo
+U0, 1999/1/12, 10:00:00, -70.73375, -29.25883, 2345, 3000, 4667, -0.017, -7.195, -120.907, 0.818, 949, 479, -43.757, 56.250, 1972, 4077, -42.090, -59.613, 1, C:\LTVT\Images\phot-02c-99-hires.jpg
+
+* AstronoMinsk photo
+U0, 2008/5/30, 04:00:00, 27.5, 54, 300, 1766, 2958, -7.273, -3.667, -122.595, 1.454, 737, 289, -59.301, -65.598, 632, 2631, -43.757, 56.250, 1, C:\LTVT\Images\Moon_20080530.jpg
+
+* Christian Viladrich photo
+U0, 2006/7/21, 03:30:00, 5.761, 45.913153, 900, 2412, 3408, 6.194, -5.743, -126.390, 1.313, 1207, 422, -59.301, -65.598, 1137, 3009, -45.250, 55.582, 1, C:\LTVT\Images\lune_STL_210706.jpg

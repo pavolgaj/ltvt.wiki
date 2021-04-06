@@ -1,0 +1,9 @@
+* URL's of files mentioned in "19Jul08_LPOD_LTVT_Calibrations.txt"
+*  prepared 19 Jul 2008; Jim Mosher (jimmosher@yahoo.com)
+
+
+* Medium resolution Lunar Orbiter view (14 MB compressed; needs to be unzipped and converted from TIFF to JPEG)
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5125_med_raw.tif.gz, vhr_5125_med_raw.jpg
+
+* High resolution Lunar Orbiter composite strip (6.8 MB)
+http://ltvt.wikispaces.com/space/showimage/vhr_5125_h1_h2_h3.JPG

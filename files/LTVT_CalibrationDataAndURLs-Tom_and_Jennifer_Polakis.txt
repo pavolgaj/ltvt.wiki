@@ -1,0 +1,95 @@
+*-------------------------------------------------------------
+*** COMBINED LTVT USER PHOTO CALIBRATION DATA AND URL LIST *** 
+*-------------------------------------------------------------
+
+* This machine-readable text file contains links to lunar images posted by: 
+
+*Name:   Tom and Jennifer Polakis 
+
+* on their webpage at:
+
+*Page:   http://www.pbase.com/polakis/moon
+
+* and LTVT calibration data for those images.
+
+
+************************** IMPORTANT NOTICE *****************************
+****  Using images at the URL's listed below  for any purpose other  ****
+****  than personal viewing requires permission of the image author  ****
+*************************************************************************
+
+
+* LTVT calibrations and list preparation by Jim Mosher (jimmosher@yahoo.com); 12 Aug 2009
+
+* The images can be automatically downloaded, and a new calibration data file created using  
+* this file in conjunction with the LTVT Image Grabber (v1.7 or later):
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* It can also be used directly as an LTVT calibration file if the images already exist in the directory indicated;
+* or, alternatively, as a URL list for downloading the images only (without the calibration data).
+
+
+*-------------------------------------------------------------------------------------------------------------------------
+*  Please edit this file only with a plain text processor.
+*  The first item in each line of the following list is a code telling LTVT the expected contents of the subsequent items.
+*  In the "U0" format (user photo), items up to the file name are separated by commas.
+*  File names and URLs may contain any characters other than comma.
+*  Commas in file names and URLs must be replaced by the equivalent ASCII sequence: %2C 
+*  Numeric entries in the calibration data *must* use periods (.) to represent the decimal point.
+*  Dates in the calibration data *must* be in YYYY/MM/DD format.
+*  Lines beginning with "*URL:" (without quotes) contain URL's for calibrated images of the same file name.
+*  A comma in a URL line indicates the file should be saved to disk under the substitute name following the comma.
+*  URL lines do not have to be adjacent to or in the same sequence as the cal data.
+*  Comments can be inserted by starting the line with an asterisk (*).
+*  When treated as a cal file, blank lines and all lines begining with an asterisk, including URL lines, are ignored.
+*-------------------------------------------------------------------------------------------------------------------------
+
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*URL: http://i.pbase.com/o3/64/297864/1/90065021.Rw4pE56P.straightwall3.jpg
+U0, 2007/11/19, 02:35:00, -111.9086, 33.4147, 363, 630, 600, -7.393, -0.293, 68.238, -1.513, 22, 27, -13.574, -20.145, 441, 374, -4.656, -23.117, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\90065021.Rw4pE56P.straightwall3.jpg
+
+*URL: http://66.179.240.12/o3/64/297864/1/90065027.Y6aSUuls.plato2.jpg
+U0, 2007/11/19, 02:37:00, -111.9086, 33.4147, 363, 630, 600, -7.399, -0.298, 68.221, -1.513, 41, 293, -14.167, 46.875, 599, 163, -2.027, 55.180, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\90065027.Y6aSUuls.plato2.jpg
+
+*URL: http://i.pbase.com/o3/64/297864/1/90520951.DsnkLbPQ.plato2.jpg
+U0, 2007/12/19, 03:48:00, -111.9086, 33.4147, 363, 630, 600, -5.126, -4.695, 62.760, -1.381, 531, 327, -6.301, 52.139, 200, 15, -11.281, 54.628, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\90520951.DsnkLbPQ.plato2.jpg
+
+*URL: http://k53.pbase.com/o3/64/297864/1/90520954.hXfjQ6ua.alpine.jpg
+U0, 2007/12/19, 03:46:00, -111.9086, 33.4147, 363, 630, 600, -5.121, -4.692, 62.777, -1.381, 585, 189, 6.229, 50.796, 151, 264, 1.651, 48.121, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\90520954.hXfjQ6ua.alpine.jpg
+
+*URL: http://66.179.240.12/o4/64/297864/1/90587298.TaLgz7Qg.copernicus2.jpg
+U0, 2007/11/19, 03:46:00, -111.9086, 33.4147, 363, 630, 600, -7.593, -0.465, 67.639, -1.513, 303, 433, -18.297, 6.883, 399, 5, -19.648, 14.013, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\90587298.TaLgz7Qg.copernicus2.jpg
+
+*URL: http://k43.pbase.com/o4/64/297864/1/91893662.m5BlpXlu.aristarchus.jpg
+U0, 2008/1/20, 01:37:00, -111.9086, 33.4147, 363, 630, 600, 2.414, -5.657, 34.871, -0.760, 89, 417, -52.176, 21.519, 595, 247, -42.882, 23.723, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\91893662.m5BlpXlu.aristarchus.jpg
+
+*URL: http://i.pbase.com/o4/64/297864/1/92087113.bQSEDav9.tycho.jpg
+U0, 2008/1/23, 05:45:00, -111.9086, 33.4147, 363, 630, 600, 5.687, -1.769, -3.600, -0.664, 79, 35, -22.847, -28.780, 566, 344, 4.172, -49.623, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\92087113.bQSEDav9.tycho.jpg
+
+*URL: http://k43.pbase.com/o4/64/297864/1/92090122.w3TrtWwV.neper.jpg
+U0, 2008/1/23, 05:34:00, -111.9086, 33.4147, 363, 630, 600, 5.712, -1.781, -3.507, -0.664, 211, 444, 73.017, 6.529, 174, 90, 76.865, 11.135, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\92090122.w3TrtWwV.neper.jpg
+
+*URL: http://k43.pbase.com/g1/64/297864/2/94272002.SZUFP9cv.jpg
+U0, 2008/3/15, 05:06:00, -111.9086, 33.4147, 363, 800, 560, 3.399, -5.122, 83.802, 0.726, 724, 414, 5.785, 49.355, 732, 129, 8.265, 65.694, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\94272002.SZUFP9cv.jpg
+
+*URL: http://k53.pbase.com/o6/64/297864/1/94369060.alIQdemy.gassendi.jpg
+U0, 2008/3/18, 06:39:00, -111.9086, 33.4147, 363, 478, 562, 4.821, -0.859, 46.515, 0.829, 278, 414, -41.792, -20.401, 302, 14, -37.198, -15.430, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\94369060.alIQdemy.gassendi.jpg
+
+*URL: http://66.179.240.12/o6/64/297864/1/94395049.sz3G6fN2.iridium.jpg
+U0, 2008/3/18, 06:55:00, -111.9086, 33.4147, 363, 611, 568, 4.777, -0.820, 46.380, 0.829, 342, 43, -32.787, 46.687, 295, 272, -32.766, 43.014, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\94395049.sz3G6fN2.iridium.jpg
+
+*URL: http://66.179.240.12/o2/64/297864/1/96184597.BnE4CkRP.orientale.jpg
+U0, 2008/4/26, 11:00:00, -111.9086, 33.4147, 363, 623, 584, -4.909, 5.235, -70.985, 1.491, 164, 44, -71.222, -1.247, 218, 399, -71.151, -20.519, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\96184597.BnE4CkRP.orientale.jpg
+
+*URL: http://66.179.240.12/o2/64/297864/1/96187047.WGlyjpHT.waning_gibbous.jpg
+U0, 2008/4/26, 11:02:00, -111.9086, 33.4147, 363, 623, 584, -4.917, 5.234, -71.002, 1.491, 40, 131, -31.032, 66.557, 349, 455, 3.749, 41.369, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\96187047.WGlyjpHT.waning_gibbous.jpg
+
+*URL: http://k53.pbase.com/o2/64/297864/1/97750874.zldeVGi6.appenines.jpg
+U0, 2008/5/27, 10:43:00, -111.9086, 33.4147, 363, 590, 537, -7.347, 0.026, -89.347, 1.496, 86, 10, -20.885, 30.386, 88, 365, -13.630, 11.821, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\97750874.zldeVGi6.appenines.jpg
+
+*URL: http://66.179.240.12/o2/64/297864/1/97750937.2P4DeKXj.highlands.jpg
+U0, 2008/5/27, 10:46:00, -111.9086, 33.4147, 363, 590, 554, -7.356, 0.022, -89.372, 1.496, 146, 31, -26.616, -47.390, 126, 267, -39.345, -70.432, 1, D:\Download\Moon Project\Moon Pics\Tom and Jennifer Polakis\97750937.2P4DeKXj.highlands.jpg
+

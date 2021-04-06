@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\USGS\FTP Files - PigPen\Apollo Historic\hadley_rille_dem_dd\hdrl_dem.bil
+
+Number of lines (latitudes) : 3658 in steps of -0.000330°
+Number of samples per line (longitudes) : 3658 in steps of 0.000330°
+
+Longitude range (edge to edge) : 2.446179° left to 3.652510° right
+Latitude range (edge to edge) : 26.829999° top to 25.623668° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -32.768
+
+Minimum height deviation: 9.550 km (as listed in file header)
+Maximum height deviation: 11.200 km (as listed in file header)
+

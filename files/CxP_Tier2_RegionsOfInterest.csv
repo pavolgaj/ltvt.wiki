@@ -1,0 +1,35 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+
+* Tier 2 Regions of Interest for NASA Constellation Program
+* from: http://ser.sese.asu.edu/LSM/files/Cx-LROC-Tier2-FINAL.pdf
+* (downloaded 2010 Jan 09)
+
+* Dot file prepared by Jim Mosher (jimmosher@yahoo.com) -- 2010 Jan 10
+
+*The format of this file is: 
+* [flag field -- characters can be added by user to mark special features], Name [IAU], Latitude [deg N], Longitude [deg E], Diam [km -- arbitrarily assigned a value of 40], FT [USGS feature type code]
+x,Balmer Basin,-18.69,69.82,40,LF
+x,Compton/Belkovich Th Anomaly,61.11,99.45,40,LF
+x,Dante Crater,26.14,177.7,40,LF
+x,Flamsteed Crater,-2.45,-43.22,40,LF
+x,Hortensius Domes,7.48,-27.67,40,LF
+x,Humboldtianum Basin,54.54,77.14,40,LF
+x,Ina (‘D-caldera’),18.65,5.29,40,LF
+x,Ingenii,-35.48,164.42,40,LF
+x,Lichtenberg Crater,31.65,-67.23,40,LF
+x,Mare Frigoris,59.8,26.1,40,LF
+x,Mare Moscoviense,26.19,150.47,40,LF
+x,Mare Smythii,2.15,85.33,40,LF
+x,Mare Tranquillitatis,6.93,22.06,40,LF
+x,Marius Hills,13.58,-55.8,40,LF
+x,Mendel-Rydberg Cryptomare,-51.14,-93.07,40,LF
+x,Montes Pyrenaeus,-15.91,40.81,40,LF
+x,Orientale 2,-18.04,-87.91,40,LF
+x,Plato Ejecta,53.37,-5.21,40,LF
+x,Reiner Gamma,7.53,-58.56,40,LF
+x,Riccioli Crater,-3.04,-74.28,40,LF
+x,Rimae Prinz,27.41,-41.72,40,LF
+x,Schrödinger,-75.4,138.77,40,LF
+x,South Pole-Aitken Rim,-51,170.92,40,LF
+x,Tsiolkovsky Crater,-19.35,128.51,40,LF
+x,Van De Graaf Crater,-26.92,172.08,40,LF

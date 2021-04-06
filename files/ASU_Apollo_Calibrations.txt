@@ -1,0 +1,13 @@
+* LTVT Photo Calibration Data
+
+* Automatically extracted from: C:\Program Files\Borland\Delphi6\Projects\MyProjects\Astron\Henrik Terminator\PhotoCalibrationData.txt
+*  by CalibrationData_Lister_Unit -- 6/10/2008 12:04:15 PM
+
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+,,,,,,,,,,,,,,,,,,,,,
+U1, 1971/7/30, 02:20:25,167.05,-23.38,96.84,5806,5806,167.05,-23.38,90.489,0.26,3959,602,165.254,-22.166,109,3082,166.81,-25.855,1, C:\LTVT\ASU\AS15-M-0081.sml.jpg
+U1, 1971/7/30, 02:21:05,164.86,-22.95,95.81,5806,5806,164.86,-22.95,90.483,0.26,2824,631,162.847,-22.653,3590,4825,166.741,-22.779,1, C:\LTVT\ASU\AS15-M-0083.sml.jpg
+U1, 1971/7/30, 02:31:46,162.68,-22.5,94.74,5806,5806,162.68,-22.5,90.392,0.26,2145,693,160.644,-22.743,4745,5326,165.197,-21.473,1, C:\LTVT\ASU\AS15-M-0085.sml.jpg
+U1, 1971/7/31, 02:14:19,-1.9,25.8,100.5,4048,4048,-1.9,25.8,78.321,0.24,2542,429,-1.234,27.9,2404,3173,-1.325,24.384,1, C:\LTVT\ASU\AS15-M-0418_MED.jpg
+U1, 1971/7/31, 13:59:43,11.1,25.2,103.8,4048,4048,11.1,25.2,72.338,0.23,2060,149,11.33,27.769,2271,2585,11.321,24.493,1, C:\LTVT\ASU\AS15-M-0580_MED.jpg
+U1, 1971/7/31, 23:56:22,351.2,25.9,100.5,4048,4048,351.2,25.9,67.278,0.221,1704,1007,-9.298,27.193,1846,3143,-9.063,24.457,1, C:\LTVT\ASU\AS15-M-1002_MED.jpg

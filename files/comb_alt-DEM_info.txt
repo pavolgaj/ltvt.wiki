@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\USGS\Lunar Consortium\Topo\comb_alt.img
+
+Number of lines (latitudes) : 720 in steps of -0.250000°
+Number of samples per line (longitudes) : 1440 in steps of 0.250000°
+
+Longitude range (edge to edge) : -180.000000° left to 180.000000° right
+Latitude range (edge to edge) : 90.000000° top to -90.000000° bottom
+
+Base height : 1720.000 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -32.768
+
+Minimum height deviation: 12.792 km (as listed in file header)
+Maximum height deviation: 27.418 km (as listed in file header)
+

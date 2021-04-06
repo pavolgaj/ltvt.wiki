@@ -1,0 +1,52 @@
+* URL list for Topophotomap chart retrieval
+
+*  prepared by Jim Mosher, 9 June 2008
+
+* This list can be used with the LTVT frame grabber to download the 150 dpi version 
+*   of each map in the USGS series.
+
+* Ref: http://www.lpi.usra.edu/resources/mapcatalog/topophoto/
+
+* Note: there are 41 charts, approx. 13-49 MB each, 837 MB total
+
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/40A4S1/150dpi.jpg, 40A4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/41C3S1/150dpi.jpg, 41C3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42A4S1/150dpi.jpg, 42A4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42A4S2/150dpi.jpg, 42A4S2.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C3S1/150dpi.jpg, 42C3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C3S2/150dpi.jpg, 42C3S2.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/77D1S1/150dpi.jpg, 77D1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/104A1S1/150dpi.jpg, 104A1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/39B2S1/150dpi.jpg, 39B2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/39B2S2/150dpi.jpg, 39B2S2.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/40B3S1/150dpi.jpg, 40B3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/38B2S1/150dpi.jpg, 38B2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/39A1S1/150dpi.jpg, 39A1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/39A3S1/150dpi.jpg, 39A3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/39B3S1/150dpi.jpg, 39B3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/39C2S1/150dpi.jpg, 39C2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/40A1S1/150dpi.jpg, 40A1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/41A3S1/150dpi.jpg, 41A3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/41B4S1/150dpi.jpg, 41B4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/41B4S2/150dpi.jpg, 41B4S2.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/41B4S3/150dpi.jpg, 41B4S3.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C2S1/150dpi.jpg, 42C2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C3S3/150dpi.jpg, 42C3S3.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C3S4/150dpi.jpg, 42C3S4.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C4S1/150dpi.jpg, 42C4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/42C4S2/150dpi.jpg, 42C4S2.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/43D1S1/150dpi.jpg, 43D1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/61A2S1/150dpi.jpg, 61A2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/61B2S1/150dpi.jpg, 61B2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/61D2S1/150dpi.jpg, 61D2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/65C1S1/150dpi.jpg, 65C1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/65C1S2/150dpi.jpg, 65C1S2.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/65D2S1/150dpi.jpg, 65D2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/75C1S1/150dpi.jpg, 75C1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/75C4S1/150dpi.jpg, 75C4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/77A4S1/150dpi.jpg, 77A4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/77D3S1/150dpi.jpg, 77D3S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/78D2S1/150dpi.jpg, 78D2S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/83B4S1/150dpi.jpg, 83B4S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/100C1S1/150dpi.jpg, 100C1S1.jpg
+http://www.lpi.usra.edu/resources/mapcatalog/topophoto/102A1S1/150dpi.jpg, 102A1S1.jpg

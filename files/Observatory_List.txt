@@ -1,0 +1,16 @@
+* List of observatory locations for use by LTVT
+*   (blank lines and lines with '*' in the first column are ignored)
+
+*   The observatory name can include any characters -- including commas
+*   Longitudes and latitudes must be in decimal degrees (NOT degrees-minutes-seconds)
+*   Important: you must use '.' (period) for for the decimal point
+
+* List items in this format (using commas to separate items):
+* ObservatoryEastLongitude_degrees, ObservatoryNorthLatitude_degrees, ObservatoryElevation_meters, ObservatoryName
+
+* 00.0000, 00.0000, 0, Your Backyard
+* 00.0000, 00.0000, 0, Your Remote Dark Site
+11.7858, 55.2858, 40, Henrik's UCLA
+-117.894079, 33.643879, 22.59, Jim's house 
+11.871500, 45.4003, 49, Galileo's house in Padua
+249.2680, 32.4167, 2520, Catalina Station, Tucson (Consolidated Lunar Atlas site) 

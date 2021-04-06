@@ -1,0 +1,25 @@
+* LTVT Photo Calibration Data
+
+* Extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by Jim Mosher (jimmosher@yahoo.com)
+
+* For the calibration data file to work without editing place the files in the folder C:\LTVT\Images\
+* If files are placed in another folder please edit the lines accordingly.
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* LPOD image:
+U0, 2008/2/17, 22:57:00, 10.103, 44.042, 100, 900, 743, 3.197, -3.894, 43.488, 0.033, 820, 85, 36.882, 35.460, 188, 718, 10.701, 16.920, 1, C:\LTVT\Images\LPOD-June29-08.jpg
+U0, 2008/2/17, 22:57:00, 10.103, 44.042, 100, 2400, 1980, 3.197, -3.894, 43.488, 0.033, 2188, 228, 36.882, 35.460, 501, 1911, 10.701, 16.920, 1, C:\LTVT\Images\mareserenitatis20080217_lazz.jpg
+
+
+
+

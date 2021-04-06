@@ -1,0 +1,62 @@
+* ------------------------------------------ 
+* ATLAS OF FULL DISK LUNAR IMAGES:  URL LIST
+* ------------------------------------------ 
+
+* Supplemental list prepared by Jim Mosher (jimmosher@yahoo.com), 2009 March 13
+
+* URL's for downloading calibrated full disk images of the Earth's Moon
+
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber  
+
+* with or without the associated calibration data.
+
+* Calibration data is available separately at:
+
+*   FullDiskAtlas_CalibrationData.txt
+
+* NOTE: the times at which these images were taken have not been preserved.
+*  The calibrations assign times based on comparison with other photos.
+*  These times may be in error by two hours or more.
+
+* ----------------------------------------------- 
+* Calibrated Full Disk images by Torsten Edelmann
+* ----------------------------------------------- 
+
+* All the following images are posted on the website:
+
+* http://www.wonderplanets.de/mond_e.html
+
+* They were taken by German amateur Torsten Edelmann
+
+http://www.wonderplanets.de/Mond/2006/Mosaik_120906_full.jpg
+
+http://www.wonderplanets.de/Mond/2006/Mosaik_110906_full.jpg
+
+http://www.wonderplanets.de/Mond/2006/Mosaik_030206_full.jpg
+
+http://www.wonderplanets.de/Mond/2006/Mosaik_020206_full.jpg
+
+http://www.wonderplanets.de/Mond/2006/Mosaik_010206_full.jpg
+
+http://www.wonderplanets.de/Mond/2005/Mosaik_310805_Full.jpg
+
+http://www.wonderplanets.de/Mond/2004/Mosaik_060904_Full.jpg
+
+http://www.wonderplanets.de/Mond/2004/Mosaik_220404_Half.jpg
+
+http://www.wonderplanets.de/Mond/2004/Mosaik_220404_Half.jpg
+
+http://www.wonderplanets.de/Mond/2003/Mosaik_120103_Big.jpg
+
+http://www.wonderplanets.de/Mond/2003/Mosaik_130403_Big.jpg
+
+
+* No calibration is available for the following mosaic since, based on 
+* the librations, it does not appear to have been taken on the stated 
+* date (2002 Nov 27), and a plausible alternative could not be determined
+* The observed librations appear to be approximately -5 (lon)/ +3 (lat)
+* with a colongitude of 177 deg:
+
+http://www.wonderplanets.de/Mond/2002/Mosaik_271102_Big.jpg

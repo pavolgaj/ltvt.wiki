@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\NASA\PDS\MOLA\megr90n000fb.img
+
+Number of lines (latitudes) : 5760 in steps of -0.031250°
+Number of samples per line (longitudes) : 11520 in steps of 0.031250°
+
+Longitude range (edge to edge) : 0.000000° left to 360.000000° right
+Latitude range (edge to edge) : 90.000000° top to -90.000000° bottom
+
+Base height : 3396.000 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -999.999
+
+Minimum height deviation: -23.202 km; found at Line 418, Sample 6883
+Maximum height deviation: 21.293 km; found at Line 2326, Sample 7262
+

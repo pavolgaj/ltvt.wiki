@@ -1,0 +1,173 @@
+USGS1 <-- First line must begin with these five characters
+* Rev. 4 August 2008;  Jim Mosher (jimmosher@yahoo.com)
+
+* Lunar basin list based on spreadsheet tabulation in Chuck Wood's Moon; 
+*  Ref: http://www.lpod.org/cwm/DataStuff/Lunar%20Basins.htm
+
+* This version includes all the ring diameters in kilometers.
+* Which ring is being referred to is indicated by the number after the basin name.  The numbers followi the ring numbering scheme in the spreadsheet.
+* The flagged entries (with supplementary number) refer to the principal ring (ring #4 in the spreadsheet system).
+* Some basins have more than one entry in the spreadsheet giving ring diameters from different authors -- for the secondary rings the different sets are distinguished by letters after the ring number.
+
+* For clarity certain notes flagging minor corrections made to the spreadsheet list have been deleted.
+* They can be found in the original version which did not list the secondary rings.
+
+* Flag,Basin Name,Lat,Long,Dia,FT Code
+,Al-Khwarizmi-King 3,1,112,250,AA
+x,Al-Khwarizmi-King,1,112,590,AA
+,Amundsen-Ganswindt 3,-81,120,175,AA
+x,Amundsen-Ganswindt,-81,120,335,AA
+,Antoniadi 3,-69,-172,65,AA
+x,Antoniadi,-69,-172,140,AA
+,Apollo 3,-36,-151,240,AA
+x,Apollo,-36,-151,480,AA
+,Apollo 5,-36,-151,720,AA
+,Australe 3,-52,95,550,AA
+x,Australe,-52,95,880,AA
+,Bailly 3,-67,-68,150,AA
+x,Bailly,-67,-68,300,AA
+x,Bailly-Newton,-73,-57,330,AA
+,Balmer-Kapteyn 3,-15,70,260,AA
+x,Balmer-Kapteyn,-15,70,500,AA
+,Balmer-Kapteyn 5,-15,70,750,AA
+,Balmer-Kapteyn 6,-15,70,1000,AA
+,Birkhoff 3,59,-147,150,AA
+x,Birkhoff,59,-147,325,AA,
+,Compton 3,56,104,80,AA, 
+x,Compton,56,104,175,AA, 
+x,Compton,56,104,162,AA,
+,Coulomb-Sarton 3a,52,-123,200,AA,
+x,Coulomb-Sarton,52,-123,490,AA,
+,Coulomb-Sarton 2b,52,-123,160,AA,
+,Coulomb-Sarton 3b,52,-123,250,AA,
+x,Coulomb-Sarton,52,-123,440,AA,
+,Coulomb-Sarton 5b,52,-123,670,AA,
+,Coulomb-Sarton 2c,52,-123,180,AA,
+,Coulomb-Sarton 3c,52,-123,400,AA,
+x,Coulomb-Sarton,52,-123,530,AA,
+,Crisium 2,18,59,360,AA,
+,Crisium 3,18,59,540,AA,
+x,Crisium,18,59,740,AA,
+,Crisium 5,18,59,1080,AA,
+,Crisium 6,18,59,1600,AA,
+x,Dirichlet-Jackson,14,-158,470,AA,
+x,Fecunditatis,-4,52,690,AA,
+,Flamsteed-Billy 3,-7,-45,320,AA,
+x,Flamsteed-Billy,-7,-45,570,AA,
+x,Freundlich-Sharonov,18.5,175,600,AA,
+,Grimaldi 2,-6,-68,230,AA,
+,Grimaldi 3,-6,-68,300,AA,
+x,Grimaldi,-6,-68,440,AA,
+x,Grissom-White,-44,-161,600,AA, 
+,Hertzsprung 1,2,-128,150,AA,
+,Hertzsprung 2,2,-128,255,AA,
+,Hertzsprung 3,2,-128,380,AA,
+x,Hertzsprung,2,-128,570,AA,
+,Humboldtianum 1,59,82,250,AA,
+,Humboldtianum 2,59,82,340,AA
+,Humboldtianum 3,59,82,460,AA
+x,Humboldtianum,59,82,650,AA
+,Humboldtianum 5,59,82,1050,AA
+,Humboldtianum 6,59,82,1350,AA
+,Humorum 2,-24,-39,210,AA
+,Humorum 3,-24,-39,340,AA
+x,Humorum,-24,-39,425,AA
+,Humorum 5,-24,-39,570,AA
+,Humorum 6,-24,-39,800,AA
+,Humorum 7,-24,-39,1195,AA
+,Imbrium 2,35,-17,550,AA
+,Imbrium 3,35,-17,790,AA
+x,Imbrium,35,-17,1160,AA
+,Imbrium 5,35,-17,1700,AA
+,Imbrium 6,35,-17,2250,AA
+,Imbrium 7,35,-17,3200,AA
+,Ingenii 3,-34,165,165,AA
+x,Ingenii,-34,165,315,AA
+,Ingenii 5,-34,165,450,AA
+,Ingenii 6,-34,165,660,AA
+x,Ingenii,-34,165,560,AA
+x,Insularum,9,-18,600,AA
+,Insularum 5,9,-18,1000,AA
+,Keeler-Heaviside 3,-10,162,325,AA
+x,Keeler-Heaviside,-10,162,500,AA
+,Keeler-Heaviside 5,-10,162,750,AA
+,Keeler-Heaviside 6,-10,162,1000,AA
+,Korolev 3,-4,-158,220,AA
+x,Korolev,-4,-158,440,AA
+,Korolev 5,-4,-158,590,AA
+,Korolev 6,-4,-158,810,AA
+x,Lomonosov-Fleming,19,105,620,AA
+,Lorentz 3,34,-97,170,AA
+x,Lorentz,34,-97,365,AA
+x,Marginis,20,84,580,AA
+,Mendeleev 1,6,141,140,AA
+x,Mendeleev,6,141,365,AA
+x,Mendeleev,6,141,330,AA
+,Mendel-Rydberg 1a,-50,-94,200,AA
+,Mendel-Rydberg 2a,-50,-94,300,AA
+,Mendel-Rydberg 3a,-50,-94,420,AA
+x,Mendel-Rydberg,-50,-94,630,AA
+,Mendel-Rydberg 2b,-50,-94,200,AA
+,Mendel-Rydberg 3b,-50,-94,460,AA
+x,Mendel-Rydberg,-50,-94,630,AA
+,Milne 3,-31,113,125,AA
+x,Milne,-31,113,262,AA
+,Moscoviense 1,26,148,140,AA
+,Moscoviense 2,26,148,220,AA
+,Moscoviense 3,26,148,300,AA
+x,Moscoviense,26,148,420,AA
+,Moscoviense 5,26,148,630,AA
+x,Moscoviense,26,148,445,AA
+,Mutus-Vlacq 3,-52,21,500,AA
+x,Mutus-Vlacq,-52,21,700,AA
+,Nectaris 1,-16,34,240,AA
+,Nectaris 2,-16,34,400,AA
+,Nectaris 3,-16,34,620,AA
+x,Nectaris,-16,34,860,AA
+,Nectaris 5,-16,34,1320,AA
+x,Nubium,-21,-15,690,AA
+,Orientale 1,-19,-95,320,AA
+,Orientale 2,-19,-95,480,AA
+,Orientale 3,-19,-95,620,AA,
+x,Orientale,-19,-95,930,AA,
+,Orientale 5,-19,-95,1300,AA,
+,Orientale 6,-19,-95,1900,AA,
+x,Pingre-Hausen,-56,-82,300,AA, 
+,Planck 3,-58,136,160,AA,
+x,Planck,-58,136,325,AA,
+,Poincare 3,-57,164,160,AA,
+x,Poincare,-57,164,325,AA,
+x,Procellarum,23,-15,3200,AA, 
+,Schiller-Zucchius 3,-56,-45,175,AA,
+x,Schiller-Zucchius,-56,-45,335,AA,
+,Schrodinger 3,-76,134,150,AA, 
+x,Schrodinger,-76,134,320,AA, 
+x,Schrodinger,-75,138,320,AA, 
+,Schrodinger-Zeeman 3,-81,-165,150,AA,
+x,Schrodinger-Zeeman,-81,-165,250,AA,
+,Serenitatis 2,26,18,410,AA,
+,Serenitatis 3,26,18,620,AA,
+x,Serenitatis,26,18,920,AA,
+,Serenitatis 5,26,18,1300,AA,
+,Serenitatis 6,26,18,1800,AA,
+x,Sikorsky-Rittenhouse,-68,111,310,AA,
+,Smythii 1,-2,87,260,AA,
+,Smythii 2,-2,87,370,AA,
+,Smythii 3,-2,87,540,AA,
+x,Smythii,-2,87,740,AA,
+,Smythii 5,-2,87,1130,AA,
+,South Pole-Aitken 3,-56,180,2000,AA, 
+x,South Pole-Aitken,-56,180,2500,AA, 
+x,Sylvester-Nansen,83,45,300,AA,
+x,Sylvester-Nansen,83,45,500,AA,
+x,Tranquillitatis,7,30,700,AA
+,Tranquillitatis 5,7,30,950,AA
+x,Tsiolkovsky-Stark,-15,128,700,AA
+x,Werner-Airy,-24,12,500,AA
+,U1 3,50,165,225,AA
+x,U1,50,165,450,AA
+x,U2,-20,-70,300,AA
+x,U3,30,165,330,AA
+x,U4,45,55,350,AA
+x,U5,60,139,400,AA
+x,U6,55,-30,700,AA

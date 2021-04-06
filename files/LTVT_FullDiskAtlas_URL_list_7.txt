@@ -1,0 +1,60 @@
+* ------------------------------------------ 
+* ATLAS OF FULL DISK LUNAR IMAGES:  URL LIST
+* ------------------------------------------ 
+
+* This is a list of URL's for downloading calibrated full disk images of the Earth's Moon
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* with or without the associated calibration data.
+
+* It is part of a larger set at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* where the Calibration data for these and additional full disk images can be found.
+
+
+* Please note that the persons who have made their images available for personal viewing 
+* and downloading at the URL's listed below retain all rights to their work.
+
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 June 07
+
+
+* ------------------------------------------------------------------ 
+* Calibrated Full Disk images by various amateurs:
+* ------------------------------------------------------------------ 
+
+*Name: Astrohawk
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24796
+http://www.astrohawk.com/Discoverer/Q1Moon.jpg
+
+*Name: Astrohawk
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3147325
+http://www.astrohawk.com/Discoverer/Moon20090604-0135.jpg
+
+*Name: Peter Lloyd
+* from: http://www.madpc.net/~peterl/Moon/Phases.html
+
+*Page: http://www.madpc.net/~peterl/Moon/Day3.html
+http://www.madpc.net/~peterl/Moon/Moon050511Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day7.html
+http://www.madpc.net/~peterl/Moon/Moon030509Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day13.html
+http://www.madpc.net/~peterl/Moon/Moon031107Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day16.html
+http://www.madpc.net/~peterl/Moon/Moon031110Mosaic_G0.7W1=5.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day17.html
+http://www.madpc.net/~peterl/Moon/Moon040901Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/MosaicDay20.html
+http://www.madpc.net/~peterl/Moon/MosaicDay20.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day24.html
+http://www.madpc.net/~peterl/Moon/ByDay/Day24.5_050829IRMosaic.jpg

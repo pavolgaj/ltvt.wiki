@@ -1,0 +1,15 @@
+File name: D:\Download\Moon Project\NASA\PDS\HiRise DEMs\DTEEC_007018_1255_007229_1255_A01.IMG
+
+Number of lines (latitudes) : 10129 in steps of -0.000017°
+Number of samples per line (longitudes) : 3948 in steps of 0.000026°
+
+Longitude range (edge to edge) : -347.113777° left to -347.010147° right
+Latitude range (edge to edge) : -54.213721° top to -54.384608° bottom
+
+Base height : 3384.420 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -3.40282264241239845E35
+
+Minimum height deviation: 0.057 km (as listed in file header)
+Maximum height deviation: 0.647 km (as listed in file header)
+

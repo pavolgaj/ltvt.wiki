@@ -1,0 +1,62 @@
+* URL list for downloading /System of Lunar Craters/ Quad Maps
+
+*  prepared by Jim Mosher, 9 June 2008; corrected 24 June 2008
+*  URLs corrected 23 Feb 2009
+
+* Ref: http://www.glrgroup.eu/old/domes/lunardomes.htm
+
+* Note: this list directs the LTVT /Image Grabber/ to rename the
+*   downloaded files as indicated in the final column.
+*   This is to avoid confusion with the similarly named
+*   image files in the /Consolidated Lunar Atlas/
+
+http://www.glrgroup.eu/old/domes/mapdome/A2.jpeg, SLC_a2.jpg
+http://www.glrgroup.eu/old/domes/mapdome/a3.jpg, SLC_a3.jpg
+http://www.glrgroup.eu/old/domes/mapdome/a4.jpg, SLC_a4.jpg
+http://www.glrgroup.eu/old/domes/mapdome/a5.jpg, SLC_a5.jpg
+http://www.glrgroup.eu/old/domes/mapdome/a6.jpg, SLC_a6.jpg
+http://www.glrgroup.eu/old/domes/mapdome/a7.jpg, SLC_a7.jpg
+
+http://www.glrgroup.eu/old/domes/mapdome/b1.jpg, SLC_b1.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b2.jpg, SLC_b2.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b3.jpg, SLC_b3.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b4.jpg, SLC_b4.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b5.jpg, SLC_b5.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b6.jpg, SLC_b6.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b7.jpg, SLC_b7.jpg
+http://www.glrgroup.eu/old/domes/mapdome/b8.jpg, SLC_b8.jpg
+
+http://www.glrgroup.eu/old/domes/mapdome/c1.jpg, SLC_c1.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c2.jpg, SLC_c2.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c3.jpg, SLC_c3.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c4.jpg, SLC_c4.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c5.jpg, SLC_c5.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c6.jpg, SLC_c6.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c7.jpg, SLC_c7.jpg
+http://www.glrgroup.eu/old/domes/mapdome/c8.jpg, SLC_c8.jpg
+
+http://www.glrgroup.eu/old/domes/mapdome/d1.jpg, SLC_d1.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d2.jpg, SLC_d2.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d3.jpg, SLC_d3.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d4.jpg, SLC_d4.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d5.jpg, SLC_d5.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d6.jpg, SLC_d6.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d7.jpg, SLC_d7.jpg
+http://www.glrgroup.eu/old/domes/mapdome/d8.jpg, SLC_d8.jpg
+
+http://www.glrgroup.eu/old/domes/mapdome/e1.jpg, SLC_e1.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e2.jpg, SLC_e2.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e3.jpg, SLC_e3.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e4.jpg, SLC_e4.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e5.jpg, SLC_e5.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e6.jpg, SLC_e6.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e7.jpg, SLC_e7.jpg
+http://www.glrgroup.eu/old/domes/mapdome/e8.jpg, SLC_e8.jpg
+
+http://www.glrgroup.eu/old/domes/mapdome/f2.jpg, SLC_f2.jpg
+http://www.glrgroup.eu/old/domes/mapdome/f3.jpg, SLC_f3.jpg
+http://www.glrgroup.eu/old/domes/mapdome/f4.jpg, SLC_f4.jpg
+http://www.glrgroup.eu/old/domes/mapdome/f5.jpg, SLC_f5.jpg
+http://www.glrgroup.eu/old/domes/mapdome/f6.jpg, SLC_f6.jpg
+http://www.glrgroup.eu/old/domes/mapdome/f7.jpg, SLC_f7.jpg
+

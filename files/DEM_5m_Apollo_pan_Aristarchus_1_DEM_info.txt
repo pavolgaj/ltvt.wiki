@@ -1,0 +1,14 @@
+File name: C:\Documents and Settings\adultall\Desktop\LTVT\DEM_5m_Apollo_pan_Aristarchus_1.cub
+
+Number of lines (latitudes) : 16182 in steps of -0.000165°
+Number of samples per line (longitudes) : 10532 in steps of 0.000165°
+
+Longitude range (edge to edge) : -49.778733° left to -48.042062° right
+Latitude range (edge to edge) : 26.103563° top to 23.435323° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -3.40282264241239845E35
+
+Minimum height deviation: -2.818 km; found at Line 3765, Sample 1118
+Maximum height deviation: 0.491 km; found at Line 10263, Sample 4039

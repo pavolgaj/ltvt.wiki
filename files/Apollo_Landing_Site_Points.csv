@@ -1,0 +1,76 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.,,,,,
+
+* List of Landing Site Features from:
+* Davies and Colvin (2000)  Lunar coordinates in the regions of the Apollo landers - J. Geophys. Res. 105 - pp. 20277�20280.
+* See: http://the-moon.us/wiki/ULCN#Fundamental_points
+
+* Radius/Diam is the feature diameter if the Feature Type Code = LF (Landing Site Feature)
+* Radius/Diam is the radial distance from the Moon's center if Feature Type Code = CN (Control Point) 
+
+* [flag field -- characters can be added by user to mark special features], Name, Latitude [deg N], Longitude [deg E],Radius/Diam [km], FT [USGS feature type code]
+
+*Davies and Colvin List
+
+x,Lunakhod 2 LRRR,25.83223,30.92201,1734.638,CN,0,0
+,Apollo 11 LRRR,0.67337,23.47293,1735.472,,CN,0,0
+x,Apollo 11 Lunar module,0.67408,23.47297,0,LF
+,Little West Crater,0.67489,23.47509,0.032,LF
+,Double Crater,0.67373,23.47241,0.014,LF
+,Apollo 12 ALSEP,-3.00942,-23.42458,1736.014,CN,0,0
+x,Apollo 12 Lunar module,-3.01239,-23.42157,0,LF
+,Surveyor Crater,-3.0151,-23.41946,0.158,LF
+,Head Crater,-3.01368,-23.42673,0.126,LF
+,Bench Crater,-3.01959,-23.42904,0.046,LF
+,Apollo 14 LRRR,-3.64421,-17.4788,1736.335,CN,0,0
+,Apollo 14 ALSEP,-3.64398,-17.47748,1736.343,CN,0,0
+x,Apollo 14 Lunar module,-3.6453,-17.47136,0,LF
+,Cone Crater,-3.63252,-17.43119,0.375,LF
+,North Triplet Crater,-3.64772,-17.46791,0.124,LF
+,Center Triplet Crater,-3.64982,-17.46663,0.08,LF
+,South Triplet Crater,-3.65484,-17.46624,0.09,LF
+,North Doublet Crater,-3.64009,-17.48293,0.055,LF
+,South Doublet Crater,-3.64174,-17.48128,0.075,LF
+,Apollo 15 LRRR,26.13333,3.62837,1735.476,CN,0,0
+,Apollo 15 ALSEP,26.13407,3.62981,1735.477,CN,0,0
+x,Apollo 15 Lunar module,26.13222,3.63386,0,LF
+, North Complex - West,26.22301,3.57314,0.51,LF
+, North Complex - East,26.2306,3.60773,0.72,LF
+,Last,26.12595,3.63754,0.2,LF
+,Index,26.10251,3.65886,0.4,LF
+,Rhysling,26.07213,3.62467,0.14,LF
+,Earthlight,26.05959,3.65205,0.205,LF
+,Dune,26.03516,3.66399,0.435,LF
+,Elbow,26.02822,3.60079,0.35,LF
+,Bridge,26.03648,3.51261,0.74,LF
+,St. George,25.96946,3.54022,2.15,LF
+,Spur,25.98035,3.66691,0.095,LF
+,Apollo 16 ALSEP,-8.97537,15.49812,1737.453,CN,0,0
+x,Apollo 16 Lunar module,-8.97301,15.50019,0,LF
+,North Ray,-8.81076,15.4835,1.15,LF
+,Kiva,-8.83846,15.4503,0.89,LF
+,Rivine,-8.83616,15.55692,1.1,LF
+,Palmetto,-8.91827,15.49885,0.91,LF
+,Gator,-8.94333,15.54526,0.9,LF
+,Flag,-8.97037,15.44744,0.48,LF
+,Spook,-8.98059,15.4754,0.44,LF
+,Trap,-9.05117,15.4334,0.87,LF
+,Wreck,-9.0637,15.45678,0.87,LF
+,South Ray,-9.14845,15.37861,0.7,LF
+,Apollo 17 ALSEP,20.19209,30.76492,1734.814,CN,0,0
+x,Apollo 17 Lunar module,20.1908,30.77168,0,LF
+,Bowen-Apollo,20.27469,30.79316,0.4,LF
+,Cochise,20.25157,30.84209,0.56,LF
+,Shakespeare,20.24133,30.79245,0.4,LF
+,Van Serg,20.23374,30.83081,0.1,LF
+,Sherlock,20.18386,30.81391,0.42,LF
+,Sten-Apollo,20.14654,30.79666,0.55,LF
+,Emory,20.11913,30.78645,0.64,LF
+,Hess-Apollo,20.09238,30.75902,0.64,LF
+,Shorty,20.21491,30.6133,0.115,LF
+,Camelot,20.19509,30.73191,0.7,LF
+,Horatio,20.18386,30.70975,0.46,LF
+,Lara,20.16966,30.59083,0.48,LF
+,Bronte,20.17065,30.67422,0.23,LF
+,Powell,20.15942,30.76394,0.47,LF
+,Mackin-Apollo,20.10493,30.72737,0.55,LF
+

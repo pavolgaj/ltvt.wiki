@@ -1,0 +1,39 @@
+* ------------------------------------------ 
+*   URL LIST
+* ------------------------------------------ 
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 March 26
+
+* URL's for downloading calibrated full disk images of the Earth's Moon
+
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber  
+
+* with or without the associated calibration data.
+
+* Calibration data is available separately at:
+
+*   
+
+
+*|| moonprocessed-labeled800.jpg || || 2009 Mar 21 - 12:30 UT ||
+* http://notthepainter.com/2009/03/daytime-moon-jupiter-and-vega/
+http://notthepainter.com/wp-content/uploads/2009/03/moonprocessed-labeled800.jpg
+
+*|| phot-02c-99-hires.jpg || || 1999 Jan 12 - 10:00 UT ||
+* European Southern Observatory
+* http://www.eso.org/public/outreach/press-rel/pr-1999/pr-02-99.html
+http://www.eso.org/public/outreach/press-rel/pr-1999/phot-02c-99-hires.jpg
+
+*|| Moon_20080530.jpg || || 2008 May 30 - 04:00 UT ||
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080530_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080530.jpg
+
+*|| lune_STL_210706.jpg || || 2006 Jul 21 - 03:30 UT ||
+* Christian Viladrich
+* http://viladric.club.fr/astro/moon/phase/lunarphase.html
+http://viladric.club.fr/astro/moon/phase/lune_STL_210706.jpg
+
+

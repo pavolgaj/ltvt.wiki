@@ -1,0 +1,149 @@
+*-------------------------------------------------------------
+*** COMBINED LTVT USER PHOTO CALIBRATION DATA AND URL LIST *** 
+*-------------------------------------------------------------
+
+* This machine-readable text file contains links to lunar images posted by: 
+
+*Name:   Carmelo Zannelli 
+
+* to the LPOD Photo Gallery website at:
+
+*Page:   http://www.lpod.org/coppermine/
+
+* and LTVT calibration data for those images.
+
+
+************************** IMPORTANT NOTICE *****************************
+****  Using images at the URL's listed below  for any purpose other  ****
+****  than personal viewing requires permission of the image author  ****
+*************************************************************************
+
+
+* LTVT calibrations and list preparation by Jim Mosher (jimmosher@yahoo.com); 26 Aug 2009
+
+* The images can be automatically downloaded, and a new calibration data file created using  
+* this file in conjunction with the LTVT Image Grabber (v1.7 or later):
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* It can also be used directly as an LTVT calibration file if the images already exist in the directory indicated;
+* or, alternatively, as a URL list for downloading the images only (without the calibration data).
+
+
+*-------------------------------------------------------------------------------------------------------------------------
+*  Please edit this file only with a plain text processor.
+*  The first item in each line of the following list is a code telling LTVT the expected contents of the subsequent items.
+*  In the "U0" format (user photo), items up to the file name are separated by commas.
+*  File names and URLs may contain any characters other than comma.
+*  Commas in file names and URLs must be replaced by the equivalent ASCII sequence: %2C 
+*  Numeric entries in the calibration data *must* use periods (.) to represent the decimal point.
+*  Dates in the calibration data *must* be in YYYY/MM/DD format.
+*  Lines beginning with "*URL:" (without quotes) contain URL's for calibrated images of the same file name.
+*  A comma in a URL line indicates the file should be saved to disk under the substitute name following the comma.
+*  URL lines do not have to be adjacent to or in the same sequence as the cal data.
+*  Comments can be inserted by starting the line with an asterisk (*).
+*  When treated as a cal file, blank lines and all lines begining with an asterisk, including URL lines, are ignored.
+*-------------------------------------------------------------------------------------------------------------------------
+
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Sharp%2C%20Sharp%20A%20-%20B%2C%20Rima_03082009_2118ut_MelZan.jpg
+U0, 2009/8/3, 21:18:00, 13.341681, 38.115181, 25, 1120, 825, 1.117, 2.201, 24.427, -0.319, 928, 299, -38.069, 46.986, 270, 740, -44.605, 44.627, 1, C:\LTVT\Images\Zanelli\Sharp%2C%20Sharp%20A%20-%20B%2C%20Rima_03082009_2118ut_MelZan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Sirsalis_Rima%20Sirsalis%28beginning%29_Damoiseau-BA_20090407_2236ut_zann.jpg
+U0, 2009/4/7, 22:36:00, 13.341681, 38.115181, 25, 1190, 910, 4.205, 5.766, 25.079, 1.487, 45, 91, -57.454, -13.231, 727, 779, -59.139, -8.261, 1, C:\LTVT\Images\Zanelli\Sirsalis_Rima%20Sirsalis%28beginning%29_Damoiseau-BA_20090407_2236ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Copernicus_20090404_2054ut_zann_2a_FINAL_new_elab.jpg
+U0, 2009/4/4, 20:53:00, 13.341681, 38.115181, 25, 1395, 1058, 1.964, 1.406, 62.455, 1.432, 1168, 67, -17.716, 11.875, 227, 921, -22.267, 7.587, 1, C:\LTVT\Images\Zanelli\Copernicus_20090404_2054ut_zann_2a_FINAL_new_elab.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Capuanus_Palus-Epidemiarum_Cichus_Rupes-Mercator_Rima-Hesiodus_20090404_2104_zann.jpg
+U0, 2009/4/4, 21:04:00, 13.341681, 38.115181, 25, 1133, 888, 1.940, 1.432, 62.362, 1.432, 263, 151, -26.054, -31.047, 849, 750, -22.684, -35.018, 1, C:\LTVT\Images\Zanelli\Capuanus_Palus-Epidemiarum_Cichus_Rupes-Mercator_Rima-Hesiodus_20090404_2104_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Archimedes_20090404_2112ut_zann.jpg
+U0, 2009/4/4, 21:12:00, 13.341681, 38.115181, 25, 1200, 906, 1.922, 1.450, 62.294, 1.432, 837, 72, -2.715, 32.199, 830, 677, -2.435, 28.509, 1, C:\LTVT\Images\Zanelli\Archimedes_20090404_2112ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Copernicus_20090404_2054ut_zann.jpg
+U0, 2009/4/4, 20:54:00, 13.341681, 38.115181, 25, 1395, 1058, 1.962, 1.408, 62.446, 1.432, 227, 925, -22.267, 7.587, 1173, 70, -17.716, 11.875, 1, C:\LTVT\Images\Zanelli\Copernicus_20090404_2054ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/From_Tycho_to_Moretus_%26_South_Pole_20081108_2120_Zann_.jpg
+U0, 2008/11/8, 21:20:00, 13.5, 38.1, 50, 1433, 2000, -7.905, -3.322, 50.816, -1.540, 22, 527, 2.602, -68.453, 1336, 1710, -26.616, -47.390, 1, C:\LTVT\Images\Zanelli\From_Tycho_to_Moretus_%26_South_Pole_20081108_2120_Zann_.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/From_Tycho_to_Moretus_%26_South_Pole_20081108_2120_Zann_new.jpg
+U0, 2008/11/8, 21:20:00, 13.341681, 38.115181, 25, 2000, 1451, -7.903, -3.321, 50.816, -1.540, 253, 499, -11.992, -45.688, 1315, 74, -0.813, -64.279, 1, C:\LTVT\Images\Zanelli\From_Tycho_to_Moretus_%26_South_Pole_20081108_2120_Zann_new.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Fracastorius_Rosse_Polybius-A_20070107_0224ut_zann_BEST_1.jpg
+U0, 2007/1/7, 02:24:00, 13.341681, 38.115181, 25, 1355, 1172, 3.958, -1.907, -37.657, -1.384, 321, 80, 28.238, -22.008, 1136, 931, 37.418, -19.601, 1, C:\LTVT\Images\Zanelli\Fracastorius_Rosse_Polybius-A_20070107_0224ut_zann_BEST_1.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Santbech_Monge_Borda_20070107_0209ut_zann.jpg
+U0, 2007/1/7, 02:09:00, 13.341681, 38.115181, 25, 1340, 1170, 4.011, -1.937, -37.530, -1.385, 207, 188, 48.636, -18.938, 1299, 553, 42.300, -24.933, 1, C:\LTVT\Images\Zanelli\Santbech_Monge_Borda_20070107_0209ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Taruntius_Cameron_Secchi_Montes%20Secchi_Da%20Vinci_Watts_%20Asada_20070107_0214ut_zann.jpg
+U0, 2007/1/7, 02:14:00, 13.341681, 38.115181, 25, 1350, 1130, 3.993, -1.927, -37.573, -1.385, 184, 179, 41.510, 3.661, 1016, 698, 49.895, 7.248, 1, C:\LTVT\Images\Zanelli\Taruntius_Cameron_Secchi_Montes%20Secchi_Da%20Vinci_Watts_%20Asada_20070107_0214ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Janssen_Rimae-Janssen_Fabricius_Metius_20070107_0201ut_zann.jpg
+U0, 2007/1/7, 02:01:00, 13.341681, 38.115181, 25, 1322, 987, 4.039, -1.953, -37.463, -1.385, 607, 621, 38.960, -42.753, 1256, 179, 46.459, -50.353, 1, C:\LTVT\Images\Zanelli\Janssen_Rimae-Janssen_Fabricius_Metius_20070107_0201ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Rheita_Metius_Vallis-Rheita_20070107_0156_zann.jpg
+U0, 2007/1/7, 01:56:00, 13.341681, 38.115181, 25, 1266, 990, 4.057, -1.963, -37.421, -1.385, 497, 917, 46.460, -42.541, 537, 124, 45.263, -36.036, 1, C:\LTVT\Images\Zanelli\Rheita_Metius_Vallis-Rheita_20070107_0156_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Borda_Santbech_Monge_Cook_Colombo_Magelhaens_Goclenius_Rimae-Goclenius.jpg
+U0, 2007/1/7, 02:15:00, 13.341681, 38.115181, 25, 2011, 872, 3.990, -1.925, -37.581, -1.385, 540, 396, 47.877, -10.507, 1984, 345, 42.309, -24.934, 1, C:\LTVT\Images\Zanelli\Borda_Santbech_Monge_Cook_Colombo_Magelhaens_Goclenius_Rimae-Goclenius.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Neander_Weinek_20070107_0207ut_MelZan.jpg
+U0, 2007/1/7, 02:27:00, 13.341681, 38.115181, 25, 1013, 752, 3.947, -1.901, -37.682, -1.384, 111, 404, 38.180, -34.605, 914, 689, 36.529, -26.009, -1, C:\LTVT\Images\Zanelli\Neander_Weinek_20070107_0207ut_MelZan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/North%20Polar%20Region_20061227_1730ut_zann.jpg
+U0, 2006/12/27, 17:30:00, 13.341681, 38.115181, 25, 2000, 610, -0.540, -1.542, 88.177, -1.467, 355, 436, 8.265, 65.694, 1735, 528, 39.919, 58.581, 1, C:\LTVT\Images\Zanelli\North%20Polar%20Region_20061227_1730ut_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Eraclitus_Licetus_Cuvier_20061227_1745_zann.jpg
+U0, 2006/12/27, 17:45:00, 13.341681, 38.115181, 25, 1309, 1000, -0.576, -1.577, 88.051, -1.467, 43, 190, 13.952, -54.512, 994, 888, 3.117, -46.002, 1, C:\LTVT\Images\Zanelli\Eraclitus_Licetus_Cuvier_20061227_1745_zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Hercules_Atlas_Keldish_20061227_1735_MelZann.jpg
+U0, 2006/12/27, 17:35:00, 13.341681, 38.115181, 25, 1330, 1105, -0.552, -1.553, 88.135, -1.467, 269, 219, 42.127, 51.665, 1261, 989, 44.726, 42.423, 1, C:\LTVT\Images\Zanelli\Hercules_Atlas_Keldish_20061227_1735_MelZann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Poisson_Aliacensis_Werner_Blanchinus_Krusenstern_Apianus_20061227_1755ut_MelZan.jpg
+U0, 2006/12/27, 17:55:00, 13.341681, 38.115181, 25, 1100, 860, -0.600, -1.600, 87.966, -1.467, 40, 424, 10.842, -29.116, 710, 822, 4.993, -24.807, 1, C:\LTVT\Images\Zanelli\Poisson_Aliacensis_Werner_Blanchinus_Krusenstern_Apianus_20061227_1755ut_MelZan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Aliacensis_Werner_Walter_20061227_1743_zann%20.jpg
+U0, 2006/12/27, 17:43:00, 13.341681, 38.115181, 25, 1355, 1196, -0.571, -1.572, 88.067, -1.467, 84, 995, 8.979, -27.402, 565, 159, 4.685, -33.373, 1, C:\LTVT\Images\Zanelli\Aliacensis_Werner_Walter_20061227_1743_zann%20.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Aristoteles_Eudoxus_Mitchell_Egede_20061227_1722_MelZan.jpg
+U0, 2006/12/27, 17:22:00, 13.5, 38.1, 50, 1346, 1080, -0.522, -1.524, 88.245, -1.467, 179, 164, 12.556, 52.031, 945, 992, 16.335, 42.360, 1, C:\LTVT\Images\Zanelli\Aristoteles_Eudoxus_Mitchell_Egede_20061227_1722_MelZan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Strabo_De%20La%20Rue_Hayn_Belkovich_Endymion_Keldish_Mare%20Humdoldtianum_20061227_1735ut_zann_BEST.jpg
+U0, 2006/12/27, 17:35:00, 13.341681, 38.115181, 25, 1298, 963, -0.552, -1.553, 88.135, -1.467, 315, 395, 52.885, 58.994, 1265, 755, 62.810, 50.534, 1, C:\LTVT\Images\Zanelli\Strabo_De%20La%20Rue_Hayn_Belkovich_Endymion_Keldish_Mare%20Humdoldtianum_20061227_1735ut_zann_BEST.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/From_Kircher_%26_Blancanus_to_Moretus_%26_Curtius_to_Drygalski_%26_Montes_Leibnitz_20061112_0222ut.jpg
+U0, 2006/11/12, 02:22:00, 13.341681, 38.115181, 25, 1800, 1041, 6.711, -4.170, -76.547, -1.328, 179, 235, 8.362, -75.837, 1381, 688, -39.345, -70.432, 1, C:\LTVT\Images\Zanelli\From_Kircher_%26_Blancanus_to_Moretus_%26_Curtius_to_Drygalski_%26_Montes_Leibnitz_20061112_0222ut.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Albufeda_Catena%20Albufeda_Almanon_Geber_Abenezra_Tacitus_20061110_0036ut_MelZan.jpg
+U0, 2006/11/10, 00:36:00, 13.341681, 38.115181, 25, 1390, 1215, 7.695, -5.951, -51.333, -1.294, 907, 260, 15.790, -13.787, 398, 907, 12.940, -20.542, 1, C:\LTVT\Images\Zanelli\Albufeda_Catena%20Albufeda_Almanon_Geber_Abenezra_Tacitus_20061110_0036ut_MelZan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/RIMA_ARIADAEUS_RITTER_B_C_DIONYSIUS_D_ARREST_JULIUS_CAESAR_BOSCOVICH_20061110_0003ut.jpg
+U0, 2006/11/10, 00:03:00, 13.341681, 38.115181, 25, 1220, 1058, 7.778, -5.942, -51.054, -1.294, 305, 323, 17.043, 4.908, 1053, 805, 8.306, 7.684, 1, C:\LTVT\Images\Zanelli\RIMA_ARIADAEUS_RITTER_B_C_DIONYSIUS_D_ARREST_JULIUS_CAESAR_BOSCOVICH_20061110_0003ut.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Stofler_Faraday_Licetus_Maurolicus_20061110_0015ut_zann2.jpg
+U0, 2006/11/10, 00:15:00, 13.341681, 38.115181, 25, 1220, 1058, 7.749, -5.946, -51.156, -1.294, 77, 497, 1.873, -43.863, 1117, 721, 16.851, -43.278, 1, C:\LTVT\Images\Zanelli\Stofler_Faraday_Licetus_Maurolicus_20061110_0015ut_zann2.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Taylor_Taylor%20A_B_C_D_Alfraganus_Zollner_Hypatia_20061110_0041ut_zann2.jpg
+U0, 2006/11/10, 00:41:00, 13.341681, 38.115181, 25, 1420, 1232, 7.682, -5.952, -51.375, -1.294, 305, 480, 15.692, -5.327, 822, 760, 20.818, -6.528, 1, C:\LTVT\Images\Zanelli\Taylor_Taylor%20A_B_C_D_Alfraganus_Zollner_Hypatia_20061110_0041ut_zann2.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Capella_Isidorus_Vallis-Capella_Rimae%20Gutemberg_Leakey_20061109_2352_melzan.jpg
+U0, 2006/11/9, 23:52:00, 13.341681, 38.115181, 25, 1400, 1200, 7.804, -5.937, -50.962, -1.294, 1153, 218, 31.536, -7.954, 850, 982, 32.165, -0.774, 1, C:\LTVT\Images\Zanelli\Capella_Isidorus_Vallis-Capella_Rimae%20Gutemberg_Leakey_20061109_2352_melzan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/From_Euler_to_Brayley_%26_MONS_VINOGRADOV_20081108_2128ut_Zann.jpg
+U0, 2008/11/8, 21:28:00, 13.341681, 38.115181, 25, 1800, 1332, -7.922, -3.336, 50.748, -1.540, 94, 567, -32.019, 15.595, 1721, 656, -34.748, 27.291, 1, C:\LTVT\Images\Zanelli\From_Euler_to_Brayley_%26_MONS_VINOGRADOV_20081108_2128ut_Zann.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Moretus_Short_Newton_Monts-Leibnitz_Cabeus_Shakleton-sunset_20051023_0250_MelZan.jpg
+U0, 2005/10/23, 02:50:00, 13.341681, 38.115181, 25, 1384, 1272, 4.902, -6.658, -63.653, -0.498, 305, 919, 4.345, -69.343, 1202, 758, -20.324, -73.921, 1, C:\LTVT\Images\Zanelli\Moretus_Short_Newton_Monts-Leibnitz_Cabeus_Shakleton-sunset_20051023_0250_MelZan.jpg
+
+*URL: http://www.lpod.org/coppermine/albums/userpics/Schickard_20050322_2150_zann.jpg
+U0, 2005/3/22, 21:50:00, 13.341681, 38.115181, 25, 720, 600, -2.758, -5.217, 31.149, -0.616, 81, 115, -55.384, -49.223, 518, 430, -50.829, -40.278, 1, C:\LTVT\Images\Zanelli\Schickard_20050322_2150_zann.jpg
+
+* times are not available for the following images:
+*URL: http://www.lpod.org/coppermine/albums/userpics/There_s%20a%20Moon...jpg
+*URL: http://www.lpod.org/coppermine/albums/userpics/Triade_C11_2006_Zann.jpg
+
+* the following image has been deformed to simulate an oblique view:
+*URL: http://www.lpod.org/coppermine/albums/userpics/Cyrillus%20comparison_Apollo_C11_20061110_0032ut_zann.jpg

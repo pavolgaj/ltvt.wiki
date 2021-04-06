@@ -1,0 +1,28 @@
+*List of observatory locations for LTVT
+*  Important:  use '.' (period) for decimal point
+*  (blank lines and lines with '*' in first column are ignored)
+*  The observatory name can include any characters, including commas
+
+* List items in this format (using commas to separate items):
+*ObservatoryEastLongitude, ObservatoryNorthLatitude, ObservatoryElevation_meters,ObservatoryName
+
+153.117, -27.483, 30, Zac Pujic - Brisbane Australia
+139.7, 35.7, 20, Tokyo
+114, 22.4, 100, Hong Kong
+37.6156, 55.7522, 124, Moscow Russia
+31, 51, 1000, Kiev
+27.5, 54, 300, AstronMinsk Imagers - Minsk Belarus
+25.9978, 44.3228, 60, Max Teodorescu - Dumitrana Romania 
+13.65, 51.10, 108, Radebeul Germany
+11.7858, 55.2858, 40, Henrik Bondo - Fensmark Denmark
+9.7, 52.3, 100, Michael Theusner - Hannover Germany
+8.7, 50.1, 100, Mario Weigand - Offenbach am Main Germay
+4.014, 50.885, 25, Bart Declercq - Haaltert Belgium
+3.79, 50.87, 25, Bart Declercq - Zottegem Belgium 
+0, 51.5, 100, Mick Hyde - UK
+-0.8, 50.7, 20, Pete Lawrence - Selsey UK
+-0.4, 51.5, 100, Stefan Lammel - London UK
+-70.73133, -29.26117, 2400, European Southern Observatory - La Silla Chile
+-105, 39.8, 2000, Vern Raben - Colorado
+-117.90, 33.64, 22.59, Dave Erickson - Huntington Beach CA
+-122.2, 47.8, 100, Tom Talbott - Seattle

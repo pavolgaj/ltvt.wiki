@@ -1,0 +1,66 @@
+SubSolarPoint, 81.0, 1.1
+DEM
+SaveImage,0
+SubSolarPoint, 80.5, 1.1
+DEM
+SaveImage,1
+SubSolarPoint, 80.0, 1.1
+DEM
+SaveImage,2
+SubSolarPoint, 79.5, 1.1
+DEM
+SaveImage,3
+SubSolarPoint, 79.0, 1.1
+DEM
+SaveImage,4
+SubSolarPoint, 78.5, 1.1
+DEM
+SaveImage,5
+SubSolarPoint, 78.0, 1.1
+DEM
+SaveImage,6
+SubSolarPoint, 77.5, 1.1
+DEM
+SaveImage,7
+SubSolarPoint, 77.0, 1.1
+DEM
+SaveImage,8
+SubSolarPoint, 76.5, 1.1
+DEM
+SaveImage,9
+SubSolarPoint, 76.0, 1.1
+DEM
+SaveImage,10
+SubSolarPoint, 75.5, 1.1
+DEM
+SaveImage,11
+SubSolarPoint, 75.0, 1.1
+DEM
+SaveImage,12
+SubSolarPoint, 74.5, 1.1
+DEM
+SaveImage,13
+SubSolarPoint, 74.0, 1.1
+DEM
+SaveImage,14
+SubSolarPoint, 73.5, 1.1
+DEM
+SaveImage,15
+SubSolarPoint, 73.0, 1.1
+DEM
+SaveImage,16
+SubSolarPoint, 72.5, 1.1
+DEM
+SaveImage,17
+SubSolarPoint, 72.0, 1.1
+DEM
+SaveImage,18
+SubSolarPoint, 71.5, 1.1
+DEM
+SaveImage,19
+SubSolarPoint, 71.0, 1.1
+DEM
+SaveImage,20
+SubSolarPoint, 70.5, 1.1
+DEM
+SaveImage,21

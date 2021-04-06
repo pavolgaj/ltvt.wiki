@@ -1,0 +1,14 @@
+File name: C:\Documents and Settings\adultall\Desktop\LTVT\Tsiolkovskiy_DEM_5m.cub
+
+Number of lines (latitudes) : 16770 in steps of -0.000165°
+Number of samples per line (longitudes) : 14347 in steps of 0.000165°
+
+Longitude range (edge to edge) : 127.361377° left to 129.727076° right
+Latitude range (edge to edge) : -18.305942° top to -21.071138° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -3.40282264241239845E35
+
+Minimum height deviation: -1.526 km; found at Line 1509, Sample 9335
+Maximum height deviation: 2.554 km; found at Line 12198, Sample 7551

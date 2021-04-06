@@ -1,0 +1,86 @@
+* ------------------------------------------ 
+* ATLAS OF FULL DISK LUNAR IMAGES:  URL LIST
+* ------------------------------------------ 
+
+* This is a list of URL's for downloading calibrated full disk images of the Earth's Moon
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* with or without the associated calibration data.
+
+* It is part of a larger set at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* where the Calibration data for these and additional full disk images can be found.
+
+
+* Please note that the persons who have made their images available for personal viewing 
+* and downloading at the URL's listed below retain all rights to their work.
+
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 March 20
+
+
+* ------------------------------------------------------------------ 
+* Calibrated Full Disk images by various amateurs:
+* ------------------------------------------------------------------ 
+
+* Oliver Pettenpaul
+* from: http://www.astro-imaging.de/astro/moonmosaic_2004.05.21.html
+http://www.astro-imaging.de/astro/images/mosa_levels_37.5perc_2004.05.21.jpg
+
+* Oliver Pettenpaul
+* from: http://www.astro-imaging.de/astro/moonmosaic_2004.04.27.html
+http://www.astro-imaging.de/astro/images/mosa_2004.27.04_75percent.jpg
+
+* Wolfgang Sorgenfrey
+* from: http://www.sorgenfreyfotografien.de/Mond/03%20Mond%20mit%20dem%20Falt-Refraktor/slides/Zunehmender%20Mond%20mit%20EOS%2020D.html
+http://www.sorgenfreyfotografien.de/Mond/03%20Mond%20mit%20dem%20Falt-Refraktor/Zunehmender%20Mond%20mit%20EOS%2020D.jpg
+
+* Christian Ahlers
+* from: http://home.arcor.de/c.ahlers/Mondseite.html
+http://home.arcor.de/c.ahlers/EigeneBilder/2004/2503_Mond.JPG
+
+* Mick Hyde
+http://mickhyde.googlepages.com/blue-sky-120408L.jpg
+
+* Pete Lawrence
+* from: http://www.moonwatching.co.uk/
+http://www.digitalsky.org.uk/moonwatching/moonphases/album/2008-04-08_19-38-43_Red_Flat.jpg
+http://www.digitalsky.org.uk/moonwatching/moonphases/album/2005-05-10-002.jpg
+http://www.digitalsky.org.uk/moonwatching/moonphases/album/2006-08-12_00-15-57-flat.jpg
+
+* Francois Emond
+* from: http://www.astronomie-passion.fr/index.php?option=com_datsogallery&Itemid=55&func=detail&catid=75&id=184
+http://www.astronomie-passion.fr/components/com_datsogallery/img_originals/lune_100508_19h50tu_foyer-c8_pl1m.jpg
+
+* Ole Nielsen 
+* from: http://www.ngc7000.org/ccd/sol-moon.html
+http://www.ngc7000.org/ccd/moon-20041120-800.jpg
+http://www.ngc7000.org/ccd/moon-20040929.jpg
+http://www.ngc7000.org/ccd/moon-20040905.jpg
+
+* Ole Nielsen 
+* from: http://www.ngc7000.org/cam/moon.html
+http://www.ngc7000.org/cam/moon-20050410.jpg
+http://www.ngc7000.org/cam/moon-2003feb05.jpg
+http://www.ngc7000.org/cam/moon-2001jan31.jpg
+http://www.ngc7000.org/cam/term-2001jan31.jpg
+http://www.ngc7000.org/cam/term-2001may02-mono.jpg
+http://www.ngc7000.org/cam/moon-2002mar24.jpg
+http://www.ngc7000.org/cam/moon-2003feb13.jpg
+http://www.ngc7000.org/cam/moon-2002dec18.jpg
+http://www.ngc7000.org/cam/moon-2002nov22-mono.jpg
+
+* Dmitry Makolkin 
+* links to the following images were announced on the Cloudy Nights Solar System Imaging & Processing
+* message board: http://www.cloudynights.com/ubbthreads/postlist.php/Cat/0/Board/Imaging
+http://www.makolkin.ru/Images/070905/moon_070905_50.jpg
+http://www.makolkin.ru/Images/081108/Moon_Tal-250K_742_VAC-135_081108_dvmak.jpg
+http://www.makolkin.ru/Images/080922/Moon_TAL-250K_KC15_VAC-135_080922_66.jpg
+http://www.makolkin.ru/Images/080216/Moon_080216_66.jpg
+http://www.makolkin.ru/Images/090303/Moon_TAL-250K_R_DMK31_090303_dvmak_001.jpg
+
+

@@ -1,0 +1,35 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+
+* Tier 1 Regions of Interest for NASA Constellation Program
+* from: http://ser.sese.asu.edu/LSM/files/Cx-LROC-Tier1-FINAL.pdf
+* (downloaded 2010 Jan 09)
+
+* Dot file prepared by Jim Mosher (jimmosher@yahoo.com) -- 2010 Jan 10
+
+*The format of this file is: 
+* [flag field -- characters can be added by user to mark special features], Name [IAU], Latitude [deg N], Longitude [deg E], Diam [km -- arbitrarily assigned a value of 40], FT [USGS feature type code]
+x,Aitken Crater,-16.76,173.48,40,LF
+x,Alphonsus Crater,-12.56,-2.16,40,LF
+x,Anaxagoras Crater,73.48,-9.3,40,LF
+x,Apollo 15,26.08,3.66,40,LF
+x,Apollo 16,-9,15.47,40,LF
+x,Apollo Basin,-37.05,-153.72,40,LF
+x,Aristarchus 1,24.56,-48.95,40,LF
+x,Aristarchus 2,27.7,-52.4,40,LF
+x,Bullialdus Crater,-20.7,-22.5,40,LF
+x,Copernicus Crater,9.85,-20.01,40,LF
+x,Gruithuisen Domes,36.03,-40.14,40,LF
+x,Hertzsprung,0.09,-125.56,40,LF
+x,King Crater,6.39,119.91,40,LF
+x,Malapert Massif,-85.99,-2.93,40,LF
+x,Mare Crisium,10.68,58.84,40,LF
+x,Murchison Crater,4.74,-0.42,40,LF
+x,North Pole,89.6,76.19,40,LF
+x,Orientale 1,-26.2,-95.38,40,LF
+x,Peary Crater,88.5,30,40,LF
+x,Rima Bode,12.9,-3.8,40,LF
+x,South Pole,-89.3,-130,40,LF
+x,South Pole-Aitken Basin Interior,-60,-159.94,40,LF
+x,Stratton,-2.08,166.88,40,LF
+x,Sulpicius Gallus,19.87,10.37,40,LF
+x,Tycho Crater,-42.99,-11.2,40,LF

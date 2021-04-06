@@ -1,0 +1,1826 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+*          They inform the program reading it of the file format.
+
+* Lines (such as the present one) beginning with an asterisk (*) are regarded as comments.
+* Blank lines are ignored.
+
+*---------------------------------------------------------------------------------------------
+* Listed prepared by Jim Mosher (jimmosher@yahoo.com)  17 Dec 2012
+* for use with LTVT:  http://ltvt.wikispaces.com/
+*---------------------------------------------------------------------------------------------
+
+*---------------------------------------------------------------------------------------
+* This is an LTVT-readable list of all IAU-approved names for surface features on Mars
+* appearing in the database maintained by the United States Geological Survey (USGS) at:
+*
+*  http://planetarynames.wr.usgs.gov/
+*
+* based on a download of the IAU database made on 15 Dec 2012 (Control Network: MDIM 2.1)
+*---------------------------------------------------------------------------------------
+
+* The names are sorted alphabetically with no distinction for feature type.
+* Discontinued names in (square brackets) are segregated at the end.
+
+* Accented Unicode letters that cannot be predictably displayed with standard 256-
+* character (ANSI) fonts have been replaced with their unaccented equivalents.
+
+* These include:
+
+* Rup?s --> Rupes
+* Fluct?s --> Fluctus
+
+* Bato? --> Batos
+* Changs?ng --> Changsong
+* Frigor?s --> Frigores
+* Hara? --> Harad
+* H?t --> Hit
+* Hs?anch'eng --> Hsuanch'eng
+* Jez?a --> Jezza
+* K?id --> Kaid
+* Kifr? --> Kifri
+* Manz? --> Manzi
+* Milankovi? --> Milankovic
+* ?mura --> Omura
+* Qib? --> Qiba
+* Sr?pur --> Sripur
+* S?f --> Suf
+* [T?no] --> [Tono]
+* ?ulanka --> Zulanka
+
+* The data are in comma-separated (CSV) format:  data fields are separated by commas and
+* fields which contain embedded commas must be delimited by quotation marks.
+
+* Entries flagged with an 'x' (or other non-blank character) in the field before the first comma
+* are displayed by LTVT when the Feature Size Threshold (in the LTVT main window) is set to -1
+* In the present list a somewhat arbitrary set of prominent features has been flagged.
+
+* If modifications are made the (planetocentric) latitude and (east) longitude fields must be
+* valid decimal numbers writtten using a period (.) for the decimal point (where necessary).
+* All other fields are treated as strings.
+
+* The *Name origin* field is regarded as *Additional information* that can be displayed by
+* LTVT with a right-click of the mouse at a plotted dot. The *IAU_ID_num* field is used
+* in that display for linking to the IAU Gazetteer web page for the feature.  It is
+* the number assigned to the feature in the IAU database.
+
+* For compatibility with spreadsheet programs such as Microsoft Excel opertating in
+* North American CSV format all information containing commas or double quotation marks
+* has been bracketed with double quotes (with each internal double quote represented by a repeated pair).
+
+* The fields that have been retained have the following meanings:
+
+* [flag field -- characters can be added by user to mark special features], Name [IAU], Latitude [deg N], Longitude [deg E], Diameter [km], FT [USGS feature type code], Name origin, IAU_ID_num [Number in IAU database]
+
+,Abalos Colles,76.83,288.35,235.83,CO,"Named for classical albedo feature at 72N, 70W.",4
+,Abalos Mensa,81.17,284.4,129.18,MN,Classical albedo feature name.,14147
+,Abalos Scopuli,80.72,283.44,109.16,SC,Classical albedo feature name.,14148
+,Abalos Undae,78.52,272.5,442.74,UN,"Classical albedo feature at 72N, 70W.",5
+,Aban,15.91,111.1,4.28,AA,Town in Russia.,6
+,Abus Vallis,-5.49,212.8,60.99,VA,Classical name for Humber River in England.,25
+,Achar,45.43,123.16,5.36,AA,Town in Uruguay.,31
+,Acheron Catena,37.47,259.2,421.77,CA,"Named for classical albedo feature at 35N, 140W.",34
+,Acheron Fossae,38.27,224.98,703.11,FO,"From classical albedo feature at 35N, 140W.",35
+,Acidalia Colles,50.34,336.91,356.3,CO,From classical albedo feature name.,36
+,Acidalia Mensa,46.69,334.66,226.86,MN,From classical albedo feature name.,37
+x,Acidalia Planitia,49.76,339.26,3362.97,PL,"From classical albedo feature at 44N, 21W.",38
+,Ada,-3.06,356.78,2.09,AA,"Town in Oklahoma, USA.",14182
+,Adamas Labyrinthus,35.7,105.12,853,LB,"Classical albedo feature name; ""A River of Diamonds""; today's River Sarbarnarekha in India.",45
+,Adams,30.91,163.1,90.22,AA,Walter S.; American astronomer (1876-1956).,46
+,Aeolis,-4.94,145,0,AL,Floating island where winds were kept in a cave.,65
+,Aeolis Dorsa,-5.05,152.63,459.17,DO,Classical albedo feature name.,15019
+,Aeolis Mensae,-3.25,140.63,785.09,MN,Classical albedo feature name.,66
+,Aeolis Mons,-5.08,137.85,88.99,MO,Classical albedo feature name.,15000
+,Aeolis Palus,-4.47,137.42,111.63,PA,Classical albedo feature name.,15001
+,Aeolis Planum,-1.14,144.76,852.81,PM,Classical albedo feature name.,14165
+,Aeolis Serpens,-1.38,149.57,538.55,SE,Classical albedo feature name.,15031
+,Aeria,9.88,50,0,AL,"Greek name for Egypt; ""far land of mist"".",68
+,Aesacus Dorsum,36.82,153.15,276.69,DO,"From albedo feature at 45N, 205W.",69
+,Aetheria,39.67,130,0,AL,Upper world; land of living.,71
+,Aethiopis,9.88,130,0,AL,Countries of the Ethiopians on southern edge of the Earth.,72
+,Aganippe Fossa,-8.49,234,537.16,FO,Classical albedo feature name.,79
+,Agassiz,-69.88,271.11,108.77,AA,Jean L.; American naturalist (1807-1873).,81
+,Airy,-5.14,0.05,43.05,AA,George B.; British astronomer (1801-1892).,114
+x,Airy-0,-5.07,0,0.79,AA,Small crater within crater Airy that defines zero degrees longitude on Mars.,115
+,Ajon,16.49,103.14,8.08,AA,Town in Russia.,124
+,Aki,-35.46,299.76,7.87,AA,Town in Japan.,131
+,Aktaj,20.41,313.51,5.01,AA,Town in Russia.,139
+,Alamos,23.48,322.88,6.44,AA,Town in Mexico.,14183
+,Alba Catena,35.04,245.42,144.86,CA,Classical albedo name.,157
+,Alba Fossae,49.39,253.18,2072.02,FO,Classical albedo name.,158
+x,Alba Mons,41.08,249.29,548.02,MO,Classical albedo feature name. Note: Name introduced to represent the entire edifice. See the entry for Alba Patera.,14306
+,Albany,22.96,310.98,2.15,AA,American colonial town (New York).,160
+,Alba Patera,39.53,250.82,65.98,PE,"Classical albedo name. Note: Size changed Sept. 19, 2007 to correspond only to the central depression.",159
+,Albi,-41.47,324.99,9.07,AA,Town in France.,164
+,Albor Fossae,18.09,150.78,155,FO,"From albedo feature at 20N, 205W.",165
+x,Albor Tholus,18.87,150.47,158.38,TH,Classical albedo feature name.,166
+,Alexey Tolstoy,-47.44,125.34,93.04,AA,Aleksey; Soviet writer (1882-1945).,178
+,Alga,-24.34,333.32,18.72,AA,Town in Kazakhstan.,182
+,Alitus,-34.91,321.86,50,AA,Town in Lithuania.,189
+,Allegheny Vallis,-9.01,306.1,171.08,VA,"River in Pennsylvania, USA.",193
+,Alpheus Colles,-39.38,61.53,633.03,CO,"From albedo feature at 45S, 292W.",205
+,Al-Qahira Vallis,-18.23,162.41,600,VA,"Word for 'Mars' in Arabic, Indonesian, Malay.",151
+,Amazonis,0,220,0,AL,Land of the Amazons; on the island Hesperia.,218
+,Amazonis Mensa,-1.98,213.1,414.04,MN,Classical albedo feature name.,219
+x,Amazonis Planitia,25.75,197.09,2809.04,PL,Classical albedo feature name; home of the Amazons.,220
+,Amazonis Sulci,-2.15,216.29,250.59,SU,Albedo feature name; home of the Amazons.,221
+,Amenthes,4.94,110,0,AL,Egyptian name for place where souls of the dead go.,226
+,Amenthes Cavi,16.23,114.52,1330.5,CB,Classical albedo feature name.,6960
+,Amenthes Fossae,9.07,102.68,850,FO,Classical albedo feature name.,227
+,Amenthes Planum,3.4,105.92,0,PM,Classical albedo feature name.,228
+,Amenthes Rupes,1.51,110.68,335.25,RU,Classical albedo feature name.,229
+,Amphitrites Patera,-58.7,60.87,129.8,PE,Mare Amphitrites; classical albedo feature name.,242
+,Amsterdam,23,313,1.66,AA,Dutch port.,246
+,Angu,20.01,105.64,2.08,AA,Town in Zaire.,273
+,Angustus Labyrinthus,-81.62,296.61,67.52,LB,Classical albedo feature name.,14177
+,Aniak,-31.84,290.44,50.97,AA,"Town in Alaska, USA.",277
+,Anio Valles,37.75,55.89,54,VA,Classical river in Italy; modern Aniene and Teverone rivers.,279
+,Annapolis,23.16,312.27,1.11,AA,American colonial town (Maryland).,281
+,Anseris Mons,-29.81,86.65,52.51,MO,From albedo feature Anseris Fons.,288
+,Antoniadi,21.38,60.83,400.95,AA,Eugène Michael; Turkish-born French astronomer (1870-1944).,297
+,Aonia Planum,-57.9,281.33,563.45,PM,Classical albedo feature name.,310
+,Aonia Terra,-60.2,262.95,3873.48,TA,Classical albedo feature name.,311
+,Aonium Sinus,-44.66,255,0,AL,"Named for Aonides, or Muses.",312
+,Apia,-37.28,89.02,10.06,AA,Town in Samoa.,319
+x,Apollinaris Mons,-9.17,174.79,275.4,MO,Classical albedo feature name. Note: Name introduced to represent the entire edifice. See the entry for Apollinaris Patera.,14307
+,Apollinaris Patera,-8.57,174.18,89.6,PE,"Classical albedo feature name. Note: Size changed Sept. 19, 2007 to correspond only to the central depression.",323
+,Apollinaris Sulci,-11.06,177.47,188.64,SU,"Albedo feature at 5S, 187W.",324
+,Apollinaris Tholus,-17.64,175.75,32.39,TH,Albedo feature name.,325
+,Apsus Vallis,34.91,134.99,121.56,VA,"Classical river in ancient Macedonia, present-day Greece.",332
+,Apt,39.88,350.53,9.57,AA,Town in France.,333
+,Arabia,19.78,30,0,AL,Country bordering on Aeria (Egypt).,335
+,Arabia Terra,21.25,5.72,4851.74,TA,Classical albedo feature name.,336
+,Arago,10.22,29.93,152.35,AA,Dominique F.; French astronomer (1786-1853).,338
+x,Aram Chaos,2.52,337.61,283.81,CH,Classical albedo feature name.,339
+,Arandas,42.41,344.97,24.76,AA,Town in Mexico.,342
+,Arcadia,44.66,260,0,AL,Mountainous region in southern Greece.,346
+,Arcadia Dorsa,55.9,222.44,1952.65,DO,"Named for classical albedo feature at 45N, 120W.",347
+x,Arcadia Planitia,47.19,184.31,1871.97,PL,"From classical albedo feature at 45N, 120W.",348
+,Arda Valles,-20.4,327.69,173.67,VA,Ancient European river (Bulgaria).,352
+,Arena Colles,24.63,82.93,580.12,CO,"Classical albedo feature at 13N, 294W.",356
+,Arena Dorsum,12.71,68.94,372.03,DO,Classical albedo feature name.,357
+,Ares Vallis,10.29,334.39,1757.67,VA,Word for 'Mars' in Greek.,358
+,Argas,23.33,309.83,3.55,AA,Town in Russia.,362
+,Argentea Planum,-72.49,298.33,1370.64,PM,Classical albedo feature name.,364
+,Argyre,-44.66,335,0,AL,"""Silver"" Island at mouth of Ganges River; present-day Arakan, Burma.",369
+,Argyre Cavi,-48.31,319.88,72.33,CB,Albedo name.,370
+x,Argyre Planitia,-49.84,316.69,892.93,PL,Classical albedo feature name.,371
+,Argyre Rupes,-62.15,291.25,335.42,RU,Classical albedo feature name.,372
+,Ariadnes Colles,-34.5,172.78,188.01,CO,Classical albedo feature name.,375
+,Arica,-23.8,110.24,15.77,AA,Town in Colombia.,377
+,Arima,-15.84,296.32,53.59,AA,Town in Trinidad and Tobago.,14927
+,Arimanes Rupes,-9.84,212.3,192.67,RU,Albedo feature; classical Persian deity of wickedness.,378
+,Arkhangelsky,-41.09,335.21,116.83,AA,A.D.; Russian geologist.,384
+,Arnon,47.66,25,0,AL,"Classical name for present El-Mojib River, Jordan.",388
+,Arnus Vallis,13.97,70.61,311.61,VA,"Classical and present day Arno River in Tuscany, Italy (previously named Arena Rupes).",389
+,Aromatum Chaos,-1.03,317.03,72.8,CH,Classical albedo feature name.,390
+,Arrhenius,-40.04,122.71,122.72,AA,Svante; Swedish physical chemist (1859-1927).,392
+,Arsia Chasmata,-7.47,240.65,97.06,CM,Albedo name.,393
+x,Arsia Mons,-8.26,239.91,470,MO,Arsia Silva-classical albedo feature name.,394
+,Arsia Sulci,-6.29,230.19,500,SU,Albedo name.,395
+,Arsinoes Chaos,-7.66,332.08,200.08,CH,Daughter of Ptolomy Lagun and Bernice.,396
+,Arta,21.38,305.71,3.96,AA,Town in Russia.,397
+,Artynia Catena,47.69,240.55,279.28,CA,"Named for classical albedo feature at 54N, 137W.",406
+,Ascraeus Chasmata,8.77,254.37,105.2,CM,Classical albedo name.,415
+,Ascraeus Mensa,11.72,252.11,34.86,MN,Classical albedo name.,416
+x,Ascraeus Mons,11.92,255.92,456.4,MO,Ascraeus Lacus-classical albedo feature name.,417
+,Ascraeus Sulci,12.06,251.25,138.7,SU,Classical albedo name.,418
+,Ascuris Planum,40.59,279.22,617.66,PM,Classical albedo name.,419
+,Asimov,-46.97,4.93,80.82,AA,Isaac; American biochemist and writer (1920-1992).,14567
+,Asopus Vallis,-4.29,210.39,40.82,VA,"Classical name for modern Hagios River, Greece.",432
+,Aspen,-21.39,336.85,18.48,AA,"Town in Colorado, USA.",434
+,Aspledon Undae,73.06,309.65,215.2,UN,Classical albedo feature name.,14279
+,Astapus Colles,35.46,88.08,597,CO,"From albedo feature at 35N, 269W.",436
+,Athabasca Valles,8.54,155.01,270,VA,River in Canada. (Changed from Athabasca Vallis.),453
+,Atlantis Chaos,-34.28,182.69,181.37,CH,"From albedo feature at 30N, 173W.",457
+,Atrax Dorsum,38.19,271,33.86,DO,Classical town.,460
+,Auqakuh Vallis,30.25,60.41,347,VA,Word for 'Mars' in Quechua (Inca).,471
+,Aureum Chaos,-3.89,333.04,351.03,CH,Classical albedo feature name.,473
+,Aurorae Chaos,-8.47,325.19,713.92,CH,Classical albedo name.,475
+,Aurorae Planum,-10.41,311.38,564.49,PM,Classical albedo feature name.,476
+,Aurorae Sinus,-14.83,310,0,AL,"""Bay of Rosy Dawn""; Aurora held back the dawn.",477
+,Ausonia,-39.67,110,0,AL,Country of the Aruncii (Ausones in Greek).,479
+,Ausonia Cavus,-31.92,96.55,49.5,CB,Albedo feature Ausonia.,480
+,Ausonia Mensa,-30.02,97.72,102.51,MN,Albedo feature name.,481
+,Ausonia Montes,-25.42,99.04,333.13,MO,"Albedo feature name. Note: Feature boundary extended May 18, 2012 to include mountains to the northwest as well as the feature formerly called Tyrrhena Mons.",482
+,Australe Lingula,-84.05,68.56,436.33,LN,Classical albedo feature name.,484
+,Australe Mensa,-86.88,357.24,172,MN,Classical albedo feature name.,485
+,Australe Montes,-80.19,14.05,411.67,MO,Classical albedo feature name.,486
+,Australe Scopuli,-83.48,247.06,504.58,SC,Classical albedo feature name.,487
+,Australe Sulci,-84.99,133.06,357.91,SU,Classical albedo feature name.,488
+,Auxo Dorsum,-55.72,318.24,82.05,DO,One of the Graces.,496
+,Avarua,-35.93,109.66,49.99,AA,Town in the Cook Islands.,14740
+,Aveiro,21.28,281.03,9.11,AA,Town in Portugal.,501
+,Avernus Cavi,-3.72,172.52,115,CB,"Named for albedo feature at 10S, 195W.",503
+,Avernus Colles,-1.73,171.02,238.7,CO,"Named for albedo feature at 10S, 195W.",504
+,Avernus Dorsa,-6.03,170.9,296.59,DO,"From albedo feature at 4S, 190W.",505
+,Avernus Rupes,-9.2,172.8,223.32,RU,"From albedo feature Avernus at 10S, 195W.",506
+,Avire,-40.82,200.24,6.85,AA,Town in the Republic of Vanuatu.,14402
+,Axius Valles,-54.53,70.72,435.95,VA,Ancient European River (Vardar River of Greece).,515
+,Ayacucho,38.18,267.97,2.59,AA,Town in Bolivia.,517
+,Ayr,-38.98,91.58,12.74,AA,"Town in Queensland, Australia.",521
+,Azul,-42.07,317.49,19.53,AA,Town in Argentina.,525
+,Azusa,-5.48,319.68,39.25,AA,"Town in California, USA.",526
+,Babakin,-36,288.56,76.66,AA,Soviet builder of unmanned space stations (1914-1970).,532
+,Bacht,18.66,102.7,7.86,AA,Town in Uzbekistan.,539
+,Bacolor,32.99,118.6,21.58,AA,Town in the Philippines.,544
+,Bada,20.35,309.31,2.52,AA,Town in Russia.,546
+,Baetis Chaos,-0.17,299.6,66.66,CH,Classical albedo feature name.,14149
+,Baetis Chasma,-4.29,295.13,92.21,CM,"From classical albedo feature at 5S, 60W; changed from Iamunae Chasma.",551
+,Baetis Mensa,-5.17,287.55,181.1,MN,"From albedo feature at 7S, 63W.",552
+,Bahn,-3.5,316.68,11.93,AA,Town in Liberia.,557
+,Bahram Vallis,20.42,302.86,269.68,VA,Word for 'Mars' in Persian.,558
+,Bak,18.05,103.78,3.13,AA,Town in Hungary.,563
+,Bakhuysen,-22.97,15.73,152.9,AA,Hendrik G.; Dutch astronomer (1838-1923).,566
+,Balboa,-3.82,326.12,21.95,AA,Town in the Panama Canal zone.,571
+,Baldet,22.76,65.48,181.31,AA,Fernand; French astronomer (1885-1964).,575
+,Balta,-23.82,333.45,17.28,AA,Town in Ukraine.,582
+,Baltia,59.71,310,0,AL,Name of large island in northern Europe where amber was found.,583
+,Baltisk,-42.27,305.34,50.75,AA,Town in Russia.,585
+,Balvicar,16.2,306.76,20.35,AA,Town in Scotland.,586
+,Bamba,-3.36,318.41,22.57,AA,Town in Zaire.,588
+,Bamberg,39.71,356.9,55.7,AA,Town in Germany.,589
+,Banff,17.51,329.29,5,AA,"Town in Alberta, Canada.",595
+,Banh,19.42,304.5,14.4,AA,Town in Burkina Faso (formerly Upper Volta).,596
+,Baphyras Catena,38.83,275.84,95.52,CA,Classical river.,599
+,Bar,-25.25,340.5,2.06,AA,Town in Ukraine.,600
+,Barabashov,47.33,291.25,120.66,AA,Nikolay P.; Russian astronomer (1894-1971).,601
+,Barnard,-61.06,61.59,121.11,AA,Edward E.; American astronomer (1857-1923).,609
+,Baro,-24.8,110.7,16.93,AA,Town in Nigeria.,612
+,Barsukov,7.97,330.98,68.45,AA,Valery L.; Soviet geochemist and planetologist (1928-1992).,620
+,Basin,17.82,107,15.53,AA,"Town in Wyoming, USA.",629
+,Batoka,-7.55,323.35,14.96,AA,Town in Zambia.,637
+,Batos,21.5,330.5,17.33,AA,Town in Romania.,638
+,Baucau,-28.37,304.9,17.94,AA,Town in Timor-Leste.,14926
+,Baykonyr,46.41,132.68,3.9,AA,Soviet launch site.,647
+,Bazas,-27.78,93.38,16.43,AA,Town in France.,648
+,Becquerel,21.89,352.06,165.23,AA,Antoine H.; French physicist (1852-1908).,655
+,Beer,-14.47,351.83,85.5,AA,Wilhelm; German astronomer (1797-1850).,659
+,Beloha,-39.58,56.71,31.74,AA,Town in Madagascar.,7023
+,Beltra,18.01,102.4,7.17,AA,Town in Ireland.,680
+,Belz,21.57,316.77,10.21,AA,Town in Ukraine.,683
+,Bend,-22.4,332.26,3.7,AA,"Town in Oregon, USA.",687
+,Bentham,-55.78,319.45,11.36,AA,Town in England.,693
+,Bentong,-22.31,340.96,10.32,AA,Town in Malaysia.,694
+,Bernard,-23.24,205.79,128.1,AA,P.; French atmospheric scientist.,705
+,Berseba,-4.4,322.4,36.83,AA,Town in Namibia.,712
+,Beruri,5.27,81.24,45.12,AA,Town in Brazil.,14184
+,Bhor,41.75,134.53,5.73,AA,Town in India.,730
+,Bianchini,-63.85,264.71,70.71,AA,Francesco; Italian astronomer (1662-1729).,735
+,Biblis Patera,2.36,236.18,53.65,PE,"Classical albedo feature name. Note: Size changed Spet. 19, 2007 to correspond only to the central depression.",737
+,Biblis Tholus,2.52,235.62,168.6,TH,Classical albedo feature name. Note: Name introduced to represent the entire edifice. See the entry for Biblis Patera.,14308
+,Bigbee,-24.78,325.25,20.86,AA,"Town in Mississippi, USA.",741
+,Bira,25.1,314.46,2.7,AA,Town in Russia.,751
+,Bise,20.22,303.17,9.21,AA,Town in Okinawa.,757
+,Bison,-26.31,330.85,15.28,AA,"Town in Kansas, USA.",758
+,Bjerknes,-43.01,171.48,88.64,AA,Vilhelm F.; Norwegian physicist (1862-1951).,760
+,Bland,18.3,108.76,6.63,AA,"Town in Missouri, USA.",771
+,Bled,21.58,328.54,7.69,AA,Town in Yugoslavia.,774
+,Blitta,-25.9,339.04,12.95,AA,Town in Togo.,777
+,Blois,23.6,304.15,11.58,AA,Town in France.,780
+,Bluff,23.47,110.03,6.75,AA,Town in New Zealand.,781
+,Boeddicker,-14.82,162.49,107.12,AA,Otto; German astronomer (1853-1937).,791
+,Bogia,-44.31,83.27,37.68,AA,Town in Papua New Guinea.,14500
+,Bogra,-24.16,331.2,21.31,AA,Town in Bangladesh.,795
+,Bok,20.58,328.4,7.34,AA,Town in New Guinea.,801
+,Bole,25.35,306.01,8.54,AA,Town in Ghana.,802
+,Bombala,-27.6,106.13,37.14,AA,"Town in New S. Wales, Australia.",807
+,Bond,-32.79,324.06,104.69,AA,George P.; American astronomer (1825-1865).,811
+,Bonestell,42,329.61,40.67,AA,Chesley; American space artist (1888-1986).,814
+,Boola,81.26,254.81,17.25,AA,Town in Guinea.,14150
+,Bopolu,-2.96,353.7,18.89,AA,Town in Liberia.,14185
+,Bor,18.17,326.32,4.28,AA,Town in Russia.,819
+,Bordeaux,23.13,311.11,2.01,AA,French port.,821
+,Boreales Scopuli,88.88,269.84,1.13,SC,Classical albedo feature name.,6964
+,Boreosyrtis,54.68,70,0,AL,"Northern continuation of Nilosyrtis; ""Syrtis of the north.""",825
+,Boreum Cavus,84.64,339.85,62.13,CB,Classical albedo feature name.,6962
+,Boru,-24.34,332.13,10.87,AA,Town in Russia.,830
+,Bosporos Planum,-33.87,295.51,729.58,PM,Classical albedo feature name.,834
+,Bosporos Rupes,-42.74,302.45,531.42,RU,Classical albedo feature name.,835
+,Bouguer,-18.46,27.27,107.78,AA,Pierre; French physicist-hydrographer (1698-1758).,840
+,Boulia,-22.89,111.32,9.99,AA,"Town in Queensland, Australia.",842
+,Bozkir,-44.14,327.82,79.89,AA,Town in Turkey.,853
+,Brashear,-53.81,240.97,77.45,AA,John A.; American astronomer (1840-1920).,865
+,Brazos Valles,-6.08,18.7,387.51,VA,"River in Texas, USA.",867
+,Bremerhaven,23.7,311.36,2.69,AA,German port.,872
+,Briault,-9.98,89.68,93.06,AA,P.; French astronomer (d. 1922).,876
+,Bridgetown,21.9,312.92,1.57,AA,Port of Barbados.,878
+,Bristol,22.09,313.07,3,AA,English port.,884
+,Broach,23.51,303.11,11.31,AA,Town in India.,886
+,Bronkhorst,-10.7,304.79,17.75,AA,Town in The Netherlands.,888
+,Brush,21.7,111.34,6.49,AA,"Town in Colorado, USA.",901
+,Bulhar,50.36,134.52,18.24,AA,Town in Somalia.,915
+,Bunge,-33.82,311.41,70.83,AA,"Andrey Aleksandrovich; Russian zoologist, permafrost investigator (Late 19th century), and Nicolai A.; Russian chemist.",919
+,Burroughs,-72.29,117.1,112.69,AA,Edgar R.; American novelist (1875-1950).,928
+,Burton,-13.88,203.67,119.26,AA,Charles E.; British astronomer (1846-1882).,929
+,Buta,-23.25,327.59,11.27,AA,Town in Zaire.,931
+,Butte,-5.08,321.09,12.55,AA,"Town in Montana, USA.",936
+,Buvinda Vallis,33.17,151.96,134.17,VA,"Classical river in Hibernia; present Boyne River, Ireland.",938
+,Byrd,-65.22,127.83,123.27,AA,Richard Edwin; American aviator-explorer (1888-1975).,942
+,Byske,-4.97,326.05,12.56,AA,Town in Sweden.,945
+,Cádiz,23.15,310.97,1.38,AA,"Spanish port. Note: Spelling changed from Cadiz to Cádiz March 9, 2009.",1375
+,Cairns,23.56,312.54,8.73,AA,Town in Australia.,961
+,Calahorra,26.46,321.35,34.22,AA,Town in Spain.,966
+,Calamar,18.27,305.13,7.21,AA,Town in Colombia.,969
+,Calbe,-25.14,331.13,13.14,AA,Town in Germany.,970
+,Calydon Fossa,-7.43,272.02,351.25,FO,The son of Ares and Astynome.,981
+,Camargo,17.7,109.64,4.77,AA,Town in Bolivia.,982
+,Camichel,2.26,308.39,65.26,AA,Henri; French astronomer (1907-2003).,15066
+,Camiling,-0.71,322,21.91,AA,Town in the Philippines.,987
+,Camiri,-44.65,317.83,31.36,AA,Town in Bolivia.,988
+,Campbell,-54.25,165.58,125.26,AA,John W.; Canadian physicist (1889-1955). William W.; American astronomer (1862-1938).,991
+,Campos,-21.8,332.19,8.25,AA,Town in Brazil.,992
+,Can,48.21,345.41,8.62,AA,Town in Turkey.,995
+,Canala,24.35,279.92,12,AA,Town in New Caledonia.,14793
+,Cañas,-31.19,89.86,41.52,AA,Town in Puerto Rico.,1094
+,Canaveral,46.83,135.83,3.18,AA,American launch site.,996
+,Canberra,47.2,132.66,3.1,AA,Australian tracking site.,997
+,Candor,2.96,285,0,AL,"Means ""Blaze"" or ""White"" in Latin.",998
+,Candor Chaos,-6.94,287.42,0,CH,"From albedo feature at 5N, 75W.",999
+,Candor Chasma,-6.53,289.22,810.61,CM,Classical albedo feature name.,1000
+,Candor Colles,-6.63,284.43,37.38,CO,Classical albedo feature name.,15034
+,Candor Labes,-4.79,284.01,134.94,LA,"From classical albedo feature at 5N, 75W.",1001
+,Candor Mensa,-6.26,286.48,116.56,MN,Classical albedo feature.,1002
+,Cangwu,41.85,270.41,13.64,AA,Town in China.,1003
+,Canillo,10.23,116.48,33.93,AA,Town in Andorra.,14569
+,Cankuzo,-19.42,52.03,48.45,AA,Town in Burundi.,14651
+,Canso,21.36,299.38,26.42,AA,"Town in Nova Scotia, Canada.",1006
+,Cantoura,14.84,308.28,51.59,AA,Town in Venezuela. Note: Double crater.,1009
+,Capen,6.58,14.31,68.99,AA,"Charles F., Jr; American astronomer (1926-1986).",14327
+,Capri Chasma,-8.27,317.93,1471.56,CM,Classical albedo feature name.,1012
+,Capri Mensa,-13.73,312.81,282.35,MN,Classical albedo feature name.,1013
+,Cartago,-23.25,342.03,36.57,AA,Town in Costa Rica.,1034
+,Casius,39.67,100,0,AL,Epithet of Zeus; for his two sanctuaries in Egypt/Arabia and Syria.,1041
+x,Cassini,23.35,32.11,408.23,AA,Giovanni; Italian astronomer (1625-1712).,1046
+,Castril,-14.7,175.3,2.19,AA,Town in Spain.,1051
+,Cave,21.61,324.36,8.2,AA,Town in New Zealand.,1084
+,Cavi Angusti,-78.16,285.25,640.04,CB,Classical albedo feature name.,1088
+,Caxias,-28.95,259.32,25.88,AA,Town in Brazil.,1091
+,Cayon,-35.93,113.62,27.31,AA,Town in Saint Kitts and Nevis.,15029
+,Cebrenia,49.67,150,0,AL,Main country of the Trojan Plain.,1095
+,Cecropia,59.71,40,0,AL,Old name for Acropolis; used to mean Athens.,1096
+,Cefalù,23.64,321.11,5.53,AA,Town in Sicily.,14186
+,Centauri Montes,-38.67,95.52,271,MO,Albedo feature Centauri Lacus.,1100
+,Ceraunius,19.78,267,0,AL,"""Thunderclap""; named for Ceraunii Mountains on coast of Epirus, Greece.",1103
+,Ceraunius Catena,37.1,251.91,50.49,CA,Named for classical albedo feature at 35N 96W.,1104
+,Ceraunius Fossae,27,249.85,1166.63,FO,Classical albedo feature name,1105
+,Ceraunius Tholus,24,262.75,128.58,TH,Classical albedo feature name.,1106
+,Cerberus,14.83,155,0,AL,Hound who had 3 heads; guarded gates of hell.,1107
+,Cerberus Dorsa,-13.74,105.29,623.05,DO,Classical albedo feature name.,1108
+,Cerberus Fossae,11.28,166.37,1235,FO,"From albedo feature at 10n, 212W. Changed from Cerberus Rupes. Note: Extent of this feature expanded 10/11/2007.",1109
+,Cerberus Palus,5.78,148.15,466.68,PA,Classical albedo feature name.,14162
+,Cerberus Tholi,4.48,164.41,698,TH,Classical albedo feature name.,14168
+,Cerulli,32.2,22.12,114.28,AA,Vicenzo; Italian astronomer (1859-1927).,1112
+,Ceti Chasma,-5.03,291.63,49.77,CM,"From albedo feature at 10S, 74W.",1114
+,Ceti Labes,-6.78,284.27,11.05,LA,Classical albedo feature name.,15035
+,Ceti Mensa,-5.85,283.68,48.8,MN,Albedo feature Ceti Lacus.,1115
+,Chafe,15.1,102.41,4.67,AA,Town in Nigeria.,1119
+,Chalce,-49.67,360,0,AL,"Old name of island of Khalki, west of Rhodes.",1122
+,Chalce Fossa,-51.67,320.41,33.97,FO,Albedo name.,1123
+,Chalce Montes,-53.72,322.35,100,MO,Albedo name.,1124
+,Chalcoporos Rupes,-55.64,20.57,404.98,RU,"From albedo feature at 50S, 6W.",1125
+,Chaman,-60.86,50.96,47.92,AA,Town in Pakistan.,14265
+,Chamberlin,-65.84,235.71,120.25,AA,Thomas C.; American geologist (1843-1928).,1130
+,Changsong,23.47,302.66,33.54,AA,Town in the Democratic People's Republic of Korea.,1137
+,Chapais,-22.35,339.45,36.67,AA,"Town in Quebec, Canada.",1141
+,Charis Dorsum,-55.86,318.53,251,DO,One of the Graces.,1148
+,Charitum Montes,-58.1,319.71,933.54,MO,Classical albedo feature name.,1149
+,Charleston,22.63,312.2,1.96,AA,American colonial town (South Carolina).,1152
+,Charlier,-68.56,191.53,106.28,AA,Carl V.; Swedish astronomer (1862-1934).,1154
+,Charlieu,38.15,276.01,18.63,AA,Town in France.,1155
+,Charybdis Scopulus,-24.14,20.08,551.26,SC,"From albedo feature at 19S, 320W.",1157
+,Chasma Australe,-82.35,95.03,352.61,CM,Classical albedo feature name.,1160
+,Chasma Boreale,82.54,312.36,459.88,CM,Classical albedo feature name.,1161
+,Chatturat,35.38,265.06,7.84,AA,Town in Thailand.,1162
+,Chauk,23.35,304.09,9.97,AA,Town in Burma.,1164
+,Cheb,-24.2,340.56,8.28,AA,Town in Czechoslovakia.,1166
+,Chefu,-22.91,112.24,11.27,AA,Town in Mozambique.,1169
+,Chekalin,-24.28,333.19,87.78,AA,Town in Turkmenistan.,1170
+,Chersonesus,-49.67,100,0,AL,Gallipoli Peninsula.,1175
+,Chia,1.57,300.35,91.91,AA,Town in Spain.,1177
+,Chico Valles,-66.77,207.77,446.35,VA,River in Argentina.,1179
+,Chimbote,-1.42,320.32,62.86,AA,Town in Peru.,1181
+,Chincoteague,41.2,124.12,34.03,AA,"Town in Virginia, USA.",1183
+,Chinju,-4.52,317.86,65.71,AA,Town in the Republic of Korea.,1185
+,Chinook,22.5,304.54,18.1,AA,"Town in Alberta, Canada.",1186
+,Chive,21.68,303.99,9.1,AA,Town in Bolivia.,1188
+,Choctaw,-41.19,322.76,23.96,AA,"Town in Ohio, USA.",1193
+,Chom,38.57,357.48,5.58,AA,Town in China (Tibet).,1195
+,Chronius Mons,-61.49,178.01,56.14,MO,Classical albedo feature name.,14180
+,Chryse,9.88,330,0,AL,Island rich in gold; region of Thailand/Malacca.,1202
+,Chryse Chaos,9.86,322.81,658.89,CH,Classical albedo feature name.,14386
+,Chryse Colles,8.15,318.14,48.66,CO,Classical albedo feature name.,14152
+x,Chryse Planitia,28.43,319.69,1542.44,PL,Classical albedo feature name.,1203
+,Chrysokeras,-49.67,250,0,AL,"""Golden Horn""; Byzantine Peninsula (now Turkey), or its inlet.",1204
+,Chupadero,6.13,83.43,8.04,AA,"Village in New Mexico, USA.",14187
+,Chur,16.93,330.69,4.39,AA,Town in Russia.,1212
+,Circle,-22.17,334.47,11.8,AA,"Town in Montana, USA.",1221
+,Clanis Valles,33.24,58.47,58,VA,"Classical river in Etruria; present Chiana River, Italy.",1227
+,Claritas,-34.68,250,0,AL,"Latin, meaning ""bright.""",1229
+,Claritas Fossae,-27.89,255.76,2030.64,FO,Classical albedo feature name.,1230
+,Claritas Rupes,-25.04,254.74,952.87,RU,"From albedo feature at 25S, 110W.",1231
+,Clark,-55.14,226.8,97.5,AA,Alvan; American optician-astronomer (1804-1887).,1233
+,Clasia Vallis,33.77,57.04,147,VA,"Classical river in Umbria, Italy.",1234
+,Cleia Dorsum,-54.86,314.01,131.69,DO,One of the Graces.,1237
+,Clogh,20.56,312.33,11.2,AA,Town in Ireland.,1247
+,Clota Vallis,-25.59,339.5,114.36,VA,"Ancient name for present River Clyde, Scotland.",1249
+,Clova,21.47,307.95,7.75,AA,"Town in Quebec, Canada.",1251
+,Cluny,-23.86,332.7,14.84,AA,Town in France.,1252
+,Cobalt,-25.79,332.97,10.53,AA,"Town in Connecticut, USA.",1255
+,Coblentz,-54.9,269.69,101.75,AA,William W.; American physicist (1873-1962).,1257
+,Cobres,-11.7,206.4,93.76,AA,Village in Argentina.,1258
+,Coimbra,4.18,354.69,34.53,AA,Town in Portugal.,14328
+,Colles Nili,38.72,62.88,653.67,CO,"From classical albedo feature Portus Nili, at 38N, 295W.",1270
+,Coloe Fossae,36.65,56.78,575.89,FO,Classical albedo feature name.,1272
+,Colón,22.75,312.93,1.36,AA,"Port of Panama. Note: Spelling changed from Colon to Colón March 9, 2009.",1275
+,Columbia Valles,-9.44,317.1,84.82,VA,"River in Washington, USA.",14151
+,Columbus,-29.29,194.02,112.6,AA,Christopher; Italian explorer (1451-1506).,1274
+,Comas Sola,-19.59,201.49,120.24,AA,Jose; Spanish astronomer (1868-1937).,1276
+,Conches,-4.22,325.8,20.89,AA,Town in France.,1283
+,Concord,16.53,325.98,20.46,AA,"Town in Massachusetts, USA.",1284
+,Coogoon Valles,17.19,338.26,300,VA,River in Australia.,1291
+,Cooma,-23.69,251.65,17.85,AA,"Town in New South Wales, Australia.",1293
+,Copais Palus,54.68,80,0,AL,"Named for marsh north of Mt. Helicon in Boeotia, Greece.",1295
+,Copernicus,-48.84,191.17,301.83,AA,Nicolaus; Polish astronomer (1473-1543).,1297
+,Coprates,-14.83,295,0,AL,Old name for Persian River Ab-I-Diz.,1300
+,Coprates Catena,-15,297.91,302.06,CA,Classical albedo feature name.,1301
+,Coprates Chasma,-13.37,299.26,958.31,CM,Classical albedo feature name.,1302
+,Coprates Labes,-11.82,292.21,61.97,LA,"From albedo feature at 14S, 65W.",1303
+,Coracis Fossae,-35.82,279.14,748.96,FO,"From albedo feature at 46S, 87W.",1305
+,Corby,42.88,137.56,6.62,AA,Town in England.,1307
+,Corinto,16.95,141.71,13.69,AA,Town in El Salvador.,14438
+,Coronae Montes,-34.31,86.11,247.4,MO,Albedo feature name.,1315
+,Coronae Scopulus,-33.26,64.94,245.24,SC,"From albedo feature at 26S, 276W.",1316
+,Corozal,-38.79,159.42,8.33,AA,Town in Belize.,14871
+,Cost,14.98,104.02,11.07,AA,"Town in Texas, USA.",1319
+,Cray,44.1,343.88,6.98,AA,Town in England.,1326
+,Creel,-6.05,321.15,9.19,AA,Town in Mexico.,1327
+,Crewe,-24.84,340.47,3.68,AA,Town in England.,1332
+,Crivitz,-14.55,174.79,6.19,AA,Town in Germany.,1335
+,Crommelin,5.08,349.86,110.08,AA,Andrew C.; British astronomer (1865-1939).,1338
+,Cross,-30.2,202.31,66.57,AA,Charles Arthur; British astronomer and cartographer (1920-1980).,14562
+,Crotone,82.21,290.69,6.28,AA,Town in Italy.,14153
+,Cruls,-42.91,163.03,87.89,AA,Luiz; Brazilian astronomer (1848-1908).,1341
+,Cruz,38.46,358.03,5.33,AA,Town in Venezuela.,1342
+,Cue,-35.84,93.23,10.54,AA,Town in Western Australia.,1346
+,Culter,-8.84,306.07,4.87,AA,"Village near Aberdeen, Scotland, also called Peterculter.",6959
+,Curie,28.78,355.25,111.11,AA,Pierre; French physicist-chemist (1859-1906).,1351
+,Cusus Valles,14.05,50.37,250.24,VA,Classical name for modern Hron River in Czechoslovakia.,1355
+,Cyane Catena,36.25,241.7,204.06,CA,Classical albedo feature Cyane Fons.,1357
+,Cyane Fossae,31.25,238.83,913.17,FO,Classical albedo feature name.,1358
+,Cyane Sulci,25.4,231.34,335.94,SU,Classical albedo feature name.,1359
+,Cyclopia,-4.94,130,0,AL,Land where Cyclops dwelt.,1362
+,Cydnus Rupes,52.53,112.21,1550.81,RU,"From albedo feature at 70N, 248W.",1363
+,Cydonia,39.67,360,0,AL,Poetic term for Crete.,1364
+,Cydonia Colles,39.07,347.78,362.78,CO,"Named for classical albedo feature at 50N, 355W.",1365
+,Cydonia Labyrinthus,41.29,347.94,344.05,LB,"Named for classical albedo feature at 50N, 355W.",1366
+,Cydonia Mensae,34.56,347.67,764.96,MN,"From albedo feature at 50N, 355W.",1367
+,Cypress,-47.28,312.65,14.67,AA,"Town in Illinois, USA.",1370
+,Daan,-40.48,91.58,12.22,AA,Town in China.,1378
+,Daedalia Planum,-18.35,234.05,1922.02,PM,Classical albedo feature name.,1380
+,Daet,-7.29,318.2,10.58,AA,Town in the Philippines.,1383
+,Daga Vallis,-12.07,317.58,49.86,VA,River in Burma.,14154
+,Daly,-66.29,336.88,79.72,AA,Reginald A.; Canadian-born American geologist (1871-1957).,1394
+,Dana,-72.49,327.21,88.49,AA,James D.; American geologist (1813-1895).,1398
+,Danielson,7.97,352.95,64.3,AA,"G. Edward Danielson, Jr.; American Engineer (1939-2005).",14544
+,Dank,21.96,107,8.29,AA,Town in Oman.,1403
+,Dao Vallis,-37.61,88.89,794,VA,"Word for ""star"" in Thai.",1409
+,Darvel,17.78,308.99,22.36,AA,Town in Scotland.,1416
+,Darwin,-56.97,340.85,176.38,AA,Charles R.; British naturalist (1809-1882) and George H.; British astronomer (1845-1912).,1418
+,Davies,45.96,0.09,48.06,AA,"Merton Edward; American engineer, planetary geodesist (1917-2001).",1426
+,Da Vinci,1.47,320.74,96.3,AA,Leonardo; Italian artist-scientist (1452-1519).,1377
+,Dawes,-9.11,38.06,185.32,AA,William R.; British astronomer (1799-1868).,1431
+,Deba,-23.95,342.7,8.8,AA,Town in Nigeria.,1451
+,Dein,38.21,357.49,25.52,AA,Town in New Guinea.,1460
+,Dejnev,-25.14,195.36,152.09,AA,"Semen Ivanovich; Russian geographer, explorer, and navigator (1605-1673).",1463
+,Delta,-45.96,320.83,7.89,AA,"Town in Louisiana, USA.",1478
+,Deltoton Sinus,-3.95,55,0,AL,"""Bay of the triangle""; makes triangle with Iapygia and Oenotria.",1479
+,Denning,-17.43,33.52,159.72,AA,William F.; British astronomer (1848-1931).,1490
+,Depressio Hellespontica,-59.71,20,0,AL,Depression southwest of Hellespontus.,1493
+,Dersu,22.64,308.11,5.88,AA,Town in Russia.,1495
+,Dese,-45.41,329.39,13.14,AA,Town in Ethiopa.,1499
+,Deseado,-80.62,70.29,27,AA,Town in Argentina.,1500
+,Dessau,-42.76,306.87,9.95,AA,Town in Germany.,1504
+,Deucalionis Regio,-14.83,20,0,AL,"""Deucalion's region;"" Deucalion was King of Thessaly who saved himself from flood.",1506
+,Deuteronilus,34.68,360,0,AL,"Designation of 2nd part of old feature ""Nilus.""",1507
+,Deuteronilus Colles,41.95,21.7,59.01,CO,Classical albedo feature name.,1508
+,Deuteronilus Mensae,45.11,23.92,919.17,MN,"From albedo feature at 35N, 355W.",1509
+,de Vaucouleurs,-13.31,171,302.27,AA,Gerard Henri; American astronomer (1918-1995).,1447
+,Deva Vallis,-7.67,203.13,53.65,VA,Classical name for Dee River in Scotland; new position and coordinates.,1511
+,Dia-Cau,-0.36,317.34,29.47,AA,Town in the Socialist Republic of Vietnam.,1521
+,Diacria,49.67,180,0,AL,"Highland area in northern Attica, Greece.",1522
+,Dilly,13.27,157.22,2.13,AA,Town in Mali.,6948
+,Dingo,-23.71,342.51,15.56,AA,Town in Australia.,1539
+,Dinorwic,-30.03,258.54,51.33,AA,"Town in Ontario, Canada.",1540
+,Dioscuria,49.67,40,0,AL,"""Home of Dioscuri,"" Polydeuces and Pollux; symbolic name for Sparta.",1544
+,Dison,-25.03,343.5,20.67,AA,Town in Belgium.,1549
+,Dittaino Valles,-1.43,293.14,157.42,VA,Modern river in Italy.,1550
+,Dixie,17.78,304.09,28.44,AA,"Town in Georgia, USA.",1552
+,Doanus Vallis,-63.02,334.41,139.91,VA,Classical river shown in Ptolemy's map; may be modern Mekong River of Burma.,1558
+,Doba,10.92,119.62,25.89,AA,Town in the Republic of Chad.,14570
+,Dogana,-10.01,306.33,41.2,AA,Town in the Republic of San Marino.,14856
+,Dokka,77.17,214.24,51.1,AA,Town in Norway.,1564
+,Dokuchaev,-60.62,232.92,74.74,AA,Vasily Vasil'evich; Russian soil scientist; founded modern genetical soil science (1840-1903).,1565
+,Domoni,51.38,234.39,13.82,AA,Town in the Union of the Comoros.,14950
+,Doon,23.53,109.51,3.79,AA,"Town in Ontario, Canada.",1578
+,Dorsa Argentea,-77.63,326.61,339.26,DO,Classical albedo feature name.,1588
+,Dorsa Brevia,-71.05,63.18,650.99,DO,Classical albedo feature name.,1590
+,Douglass,-51.34,289.46,92.95,AA,Andrew E.; American astronomer (1867-1962).,1631
+,Dowa,-31.66,110.24,40.84,AA,Town in Malawi.,14741
+,Downe,-15.98,175.78,28.13,AA,Town in England.,1634
+,Drava Valles,-48.86,165.99,159.03,VA,Modern river in Yugoslavia.,1636
+,Drilon Vallis,7.17,307.66,118.53,VA,"Classical name for present Drin River, Albania.",1639
+,Dromore,19.88,310.42,14.75,AA,Town in Northern Ireland.,1641
+,Dubis Vallis,-5.16,211.87,45.42,VA,"Classical name for modern Doubs River, France.",1653
+,Dubki,-34.97,304.8,9.19,AA,Town in Russia.,1654
+,Dukhan,7.76,320.86,34.04,AA,Town in Qatar.,15067
+,Dulovo,3.62,84.56,17.38,AA,Town in Bulgaria.,14188
+,Du Martheray,5.45,93.58,96.12,AA,Maurice; Swiss astronomer (1892-1955).,1650
+,Dunhuang,-80.84,311.47,11.73,AA,Town in China.,1664
+,Durius Valles,-17.3,171.98,240,VA,"Classical name for modern Douro River, Portugal.",1673
+,Dush,22.49,305.98,2.39,AA,Town in Egypt.,1675
+,Du Toit,-71.62,310.4,81.82,AA,Alexander L.; South African geologist (1878-1948).,1651
+,Dzeng,-80.51,289.53,10.88,AA,Town in Cameroon.,1687
+,Dzigai Vallis,-58.1,323.41,327.31,VA,"Word for ""valley"" in Navajo.",1690
+,Eads,-28.48,330.09,2.74,AA,"Town in Colorado, USA.",1702
+,Eagle,43.81,351.83,12.5,AA,"Town in Idaho, USA.",1703
+,Eberswalde,-23.98,326.7,62.19,AA,Town in Germany.,1706
+,Echt,-21.97,331.81,2.15,AA,Town in Scotland.,1710
+,Echus Chaos,10.79,285.28,480.51,CH,"From albedo feature Echus Lacus at 1N, 90W.",1711
+,Echus Chasma,2.47,280.04,391.1,CM,Classical albedo feature name.,1712
+,Echus Fossae,2.61,283.25,421.03,FO,Classical albedo feature name.,1713
+,Echus Montes,7.81,282.05,397.06,MO,Albedo feature name.,1714
+,Edam,-26.28,339.96,19.49,AA,Town in the Netherlands.,1716
+,Eddie,12.32,142.2,86.38,AA,Lindsay A.; South African astronomer (1845-1913).,1718
+,Eden Patera,33.77,348.94,80,PE,Classical albedo feature name.,15037
+,Edom,0,15,0,AL,"Biblical country of Edomites, south of Judea.",1725
+,Eger,-48.29,308.13,12.25,AA,Town in Hungary.,1729
+,Ehden,8.23,119.01,57.4,AA,Town in Lebanon.,14571
+,Eil,41.73,350.26,5.56,AA,Town in Somalia.,1739
+,Eilat,-56.53,50.2,29.7,AA,Town in Israel.,14266
+,Ejriksson,-19.2,186.17,46.63,AA,Leif; Norse explorer (c. 1000).,1750
+,Elath,45.87,346.4,13.23,AA,Town in Israel.,1756
+,Elaver Vallis,-9.38,310.48,178.92,VA,"Classical name for modern Allier River, France.",1758
+,Electris,-44.66,170,0,AL,Electra's island near River Eridanus; famous for amber formed from tears shed by Phaethon's sisters.,1760
+,Elim,-80.17,96.8,43.63,AA,Town in South Africa.,1764
+,Ellsley,36.29,276.7,10.94,AA,Town in England.,1771
+,Elorza,-8.76,304.79,45.16,AA,Town in Venezuela.,14189
+,Ely,-23.62,332.7,10.43,AA,"Town in Nevada, USA.",1778
+,Elysium,24.74,150,0,AL,Home of the blessed on western edge of world.,1779
+,Elysium Catena,17.69,149.73,48.5,CA,Albedo feature name.,1780
+,Elysium Chasma,22.39,141.51,130,CM,Albedo feature name.,1781
+,Elysium Fossae,24.08,146.14,1044,FO,Classical albedo feature name.,1782
+x,Elysium Mons,25.02,147.21,401,MO,Classical albedo feature name.,1783
+x,Elysium Planitia,2.98,154.74,3000.79,PL,Classical albedo feature name.,1784
+,Elysium Rupes,25.24,148.04,140.5,RU,Albedo feature name.,1785
+,E. Mareotis Tholus,35.92,274.87,4.6,TH,Classical albedo name.,1700
+,Endeavour,-2.28,354.8,21.78,AA,Town in Canada.,14501
+,Enipeus Vallis,36.8,267.2,527.07,VA,Classical river.,1803
+,Eos Chaos,-16.82,313.48,497.85,CH,Greek name of Aurora; albedo feature.,1809
+,Eos Chasma,-12.15,320.83,1305.69,CM,Classical albedo feature name.,1810
+,Eos Mensa,-11.01,317.84,346.67,MN,Classical albedo feature name.,1811
+,Erebus Montes,35.66,185.02,811.67,MO,"From albedo feature at 26N, 182W.",1821
+,Eridania,-44.66,140,0,AL,"Region on the Po River, Italy.",1826
+x,Eridania Planitia,-38.15,122.21,1062.13,PL,Classical albedo feature name.,14779
+,Eridania Scopulus,-52.61,141.79,1017.66,SC,Classical albedo feature name.,1827
+,Erythraea Fossa,-27.27,329.06,155.19,FO,Classical albedo feature name.,1839
+,Erythraeum Chaos,-21.84,347.62,147.63,CH,Classical albedo feature name.,14325
+,Escalante,0.19,115.39,75.26,AA,F.; Mexican astronomer (c. 1930).,1841
+,Escorial,76.89,304.96,22.24,AA,Town in Spain.,1844
+,Esk,45.21,352.98,3.67,AA,Town in Australia.,1846
+,Espino,-19.69,110.34,12.05,AA,Town in Venezuela.,1850
+,Eudoxus,-44.52,212.78,98.51,AA,Greek astronomer (c. 408-355 B.C.).,1864
+,Eumenides Dorsum,4.79,203.6,569.26,DO,Classical albedo feature name.,1868
+,Eunostos,21.77,240,0,AL,"""Lucky journey or lucky return""; i.e., infernal regions beyond Elysium.",1869
+,Euphrates,19.78,25,0,AL,Biblical fourth River of Paradise.,1872
+,Euphrates Patera,38.43,10.26,20.27,PE,Classical albedo feature name.,15038
+,Euripus Mons,-44.82,105.18,88.91,MO,Albedo feature name.,1873
+,Evpatoriya,46.95,134.36,1.04,AA,Soviet tracking site (Soviet spelling used).,1889
+,Evros Vallis,-12.65,13.83,358.01,VA,River in Greece.,1890
+,Faith,42.92,348.17,5.3,AA,"Town in North Dakota, USA.",1902
+,Falun,-23.96,335.33,10.01,AA,Town in Sweden.,1906
+,Fancy,-35.45,113.6,49.44,AA,Town in Saint Vincent and the Grenadines.,15030
+,Faqu,-24.54,106.34,12.25,AA,Town in Jordan.,1909
+,Fastov,-25.04,339.63,11.12,AA,Town in Ukraine.,1915
+,Felis Dorsa,-21.87,294.1,244,DO,Classical albedo feature name.,1933
+,Fenagh,34.29,144.37,6.22,AA,Town in Ireland.,1935
+,Fesenkov,21.66,273.47,87.38,AA,Vasilii G.; Russian astrophysicist (1889-1972).,1948
+,Firsoff,2.73,350.63,90,AA,Valdemar Axel; English astronomer (1910-1981).,14782
+,Fitzroy,-35.69,112.06,38.17,AA,Town in the Falkland Islands.,14742
+,Flammarion,25.22,48.28,173.7,AA,Camille; French astronomer (1842-1925).,1973
+,Flat,-25.42,340.45,3.04,AA,"Town in Alabama, USA.",1976
+,Flaugergues,-16.8,19.22,236.06,AA,Honore; French astronomer (1755-1835).,1978
+,Floq,14.94,107.16,2.55,AA,Town in Albania.,1981
+,Flora,-44.67,308.55,18.31,AA,"Town in Mississippi, USA.",1982
+,Focas,33.56,12.75,72.02,AA,Jean H.; Greco-French astronomer (1909-1969).,1989
+,Fontana,-62.91,287.88,80.06,AA,Francesco; Italian astronomer (1585-1646).,1991
+,Foros,-33.4,332.13,24.54,AA,Town in Ukraine.,1995
+,Fortuna Fossae,4.64,267.31,324.28,FO,Classical albedo feature name.,1996
+,Fournier,-4.3,72.64,114.28,AA,Georges; French astronomer (1881-1954).,2004
+,Freedom,43.36,351.02,12.74,AA,"Town in Oklahoma, USA.",2019
+,Frento Vallis,-50.03,345.16,251.09,VA,Classical name for river in Italy.,2021
+,Funchal,22.98,310.56,1.62,AA,Port of Madeira Islands.,2040
+,Gaan,38.66,356.6,3.01,AA,Town in Somalia.,2047
+,Gagra,-20.64,337.9,13.41,AA,Town in the Republic of Georgia.,2055
+,Gah,-44.69,327.36,2.78,AA,Town in Indonesia.,2056
+,Galap,-37.66,192.93,5.99,AA,Town in the Republic of Palau.,14545
+,Galaxias Chaos,33.83,146.52,234.48,CH,Albedo feature name.,2065
+,Galaxias Colles,36.8,147.48,610.34,CO,Albedo feature name.,2066
+,Galaxias Fluctus,30.96,143.03,607.03,FL,Albedo feature name.,2067
+,Galaxias Fossae,36.63,142,552,FO,Albedo feature name.,2068
+,Galaxius Mons,34.76,142.31,22.23,MO,Classical albedo name.,2069
+,Galdakao,-13.34,176.63,33.44,AA,Euskadi (Basque) town in Spain.,2070
+,Gale,-5.37,137.81,154.08,AA,Walter F.; Australian astronomer (1865-1945).,2071
+,Gali,-43.75,322.81,25.86,AA,Town in the Republic of Georgia.,2073
+,Galilaei,5.72,333.09,137.17,AA,Galileo; Italian astronomer and physicist (1564-1642).,2075
+,Galle,-50.63,329,223.53,AA,Johann G.; German astronomer (1812-1910).,2080
+,Galu,-22.08,338.33,13.57,AA,Town in Zaire.,2082
+,Gamboa,40.77,315.64,30.82,AA,Town in Panama.,6952
+,Gander,-31.26,94.22,36.08,AA,"Town in Newfoundland, Canada.",2089
+,Gandu,-45.38,312.72,9.49,AA,Town in Brazil.,2090
+,Gandzani,34.24,269.17,51.91,AA,Town in the Republic of Georgia.,2092
+,Ganges Catena,-2.7,291.22,81.27,CA,Classical albedo feature name.,2094
+,Ganges Cavus,-10.09,308.55,43.11,CB,Classical albedo feature name.,2095
+,Ganges Chaos,-9.76,313.96,113.73,CH,Classical albedo feature name.,14169
+,Ganges Chasma,-7.96,312.11,574.08,CM,Classical albedo feature name.,2096
+,Ganges Mensa,-7.23,311.25,135.9,MN,Classical albedo feature name.,2097
+,Gardo,-26.67,335.23,15.53,AA,Town in Somalia.,2105
+,Gari,-35.88,288.77,9.43,AA,Town in Russia.,2107
+,Garm,48.25,350.94,4.8,AA,Town in Tadzhikistan.,2109
+,Gasa,-35.72,129.4,7.03,AA,Town in Bhutan.,14593
+,Gastre,24.61,112.53,7.1,AA,Town in Argentina.,2113
+,Gehon,14.83,360,0,AL,Biblical second River of Paradise; bordering Eden.,2132
+,Gemina Lingula,81.87,2.59,772.89,LN,Classical albedo feature name.,14287
+,Gemini Scopuli,80.39,26.1,1000.36,SC,Classical albedo feature name.,6965
+,Geryon Montes,-7.72,278.38,377.83,MO,Classical albedo feature.,2151
+,Gigas Fossae,3.55,230.44,190,FO,Albedo feature name.,2157
+,Gigas Sulci,10.02,232.27,418.56,SU,Classical albedo feature name.,2158
+,Gilbert,-68,86.08,121.34,AA,Grove K.; American geologist (1843-1918).,2160
+,Gill,15.76,5.55,83.17,AA,David; British astronomer (1843-1914).,2164
+,Glazov,-20.62,333.41,22.02,AA,Town in Russia.,2187
+,Gledhill,-53.17,87.1,78.47,AA,Joseph; British astronomer (1836-1906).,2188
+,Glendore,18.34,308.33,8.23,AA,Town in Ireland.,2189
+,Glide,-8.13,316.82,9.85,AA,"Town in Oregon, USA.",2190
+,Globe,-23.68,332.65,50.74,AA,"Town in Arizona, USA.",2191
+,Goba,-23.22,338.99,10.9,AA,Town in Ethiopia.,2197
+,Goff,23.26,104.86,7.95,AA,Town in Somalia.,2205
+,Gol,47.15,349.36,9.53,AA,Town in Norway.,2207
+,Gold,20.03,328.76,8.91,AA,"Town in Pennsylvania, USA.",2208
+,Golden,-22.01,326.51,19.59,AA,"Town in Illinois, USA.",2209
+,Goldstone,47.77,134.58,1.03,AA,American tracking site.,2211
+,Gonnus Mons,41.21,269.12,49.38,MO,Classical town.,2219
+,Gordii Dorsum,4.11,215.86,481.56,DO,Classical albedo feature name.,2222
+,Gordii Fossae,14.83,232.4,369,FO,From classical albedo feature name.,2223
+,Gorgonum Chaos,-37.26,189.1,150.71,CH,"From albedo feature at 24S, 154W.",2224
+,Gori,-22.95,331.17,6.43,AA,town in the Republic of Georgia.,2225
+,Graff,-21.18,153.81,154.49,AA,Kasimir; German astronomer (1878-1950).,2234
+,Granicus Valles,30.58,129.97,777.78,VA,Ancient name for river in Turkey.,2237
+,Gratteri,-17.71,199.94,7.56,AA,"Town on the island of Sicily, Italy.",6949
+,Green,-52.3,351.46,182.07,AA,Nathan E.; British astronomer (1823-1899).,2244
+,Greg,-38.59,112.89,68.12,AA,Percy; English writer (1836-1889).,14743
+,Grindavik,25.4,321.01,11.71,AA,Town in Iceland.,14190
+,Grjotá Valles,15.38,166.38,343.77,VA,River in Iceland.,2257
+,Grójec,-21.47,329.16,37.31,AA,Town in Poland.,2264
+,Groves,-4.06,315.45,10.27,AA,"Town in Texas, USA.",2260
+,Guaymas,25.66,314.97,20.12,AA,Town in Mexico.,2266
+,Guir,-21.54,339.5,18.2,AA,Town in Mali.,2274
+,Gulch,15.85,109.02,8.32,AA,Town in Ethiopia.,2278
+,Gunnison,-43.67,102.92,39.57,AA,"Town in Colorado, USA.",2284
+,Gusev,-14.53,175.52,158.12,AA,Matvei M.; Russian astronomer (1826-1866).,2289
+,Gwash,38.96,356.84,4.75,AA,Town in Pakistan.,2294
+,Hadley,-19.26,156.97,115.46,AA,George; British meteorologist (1685-1768).,2309
+,Hadriaca Patera,-30.2,92.79,66.04,PE,"Classical albedo feature name. Note: Size changed Sept. 19, 2007 to correspond only to the central depression.",2310
+,Hadriacus Mons,-31.29,91.86,450,MO,Classical albedo feature name. Note: Name introduced to represent the entire edifice. See the entry for Hadriaca Patera.,14309
+,Haldane,-52.75,129.26,76.75,AA,John B.; British physiologist-geneticist (1892-1964).,2320
+,Hale,-35.69,323.64,137.31,AA,George E.; American astronomer (1868-1938).,2322
+,Halex Fossae,27.35,233.96,147.25,FO,"From albedo feature at 40N, 110W.",2323
+,Halley,-48.34,300.73,83.72,AA,Edmund; British astronomer (1656-1742).,2331
+,Ham,-44.67,327.5,1.59,AA,Town in France.,2336
+,Hamaguir,48.68,132.51,0.82,AA,Algerian launch site.,2337
+,Hamelin,20.25,327.25,9.74,AA,Old German town referred to in the Pied Piper fairy tale.,2338
+,Handlová,37.69,271.41,4.39,AA,Town in Czechoslovakia.,2345
+,Harad,-27.46,331.99,8.06,AA,Town in Saudi Arabia.,2360
+,Hargraves,20.74,75.74,60.28,AA,Robert B.; American geoscientist (1928-2003).,14191
+,Harmakhis Vallis,-40.98,90.06,526.66,VA,"Ancient Egyptian word for ""Mars.""",2367
+,Harris,-21.9,66.81,81.56,AA,Daniel Lester III; American astronomer (1919-1962).,14747
+,Hartwig,-38.66,344.14,99.33,AA,Ernst; German astronomer (1851-1923).,2377
+,Hashir,3.19,85.01,16.15,AA,Town in Turkey.,14192
+,Havel Vallis,0.77,302.54,240.19,VA,River in Germany.,14918
+,Heaviside,-70.5,264.78,83.28,AA,Oliver; British physicist (1850-1925).,2401
+,Hebes Chasma,-1.07,283.94,316.74,CM,Classical albedo feature name.,2402
+,Hebes Mensa,-1.02,283.22,112.46,MN,Classical albedo feature; name of goddess of youth.,2403
+,Hebrus Valles,19.88,126.74,325,VA,Ancient river in Greece.,2404
+x,Hecates Tholus,32.12,150.24,181.57,TH,Classcial albedo feature name.,2407
+,Hegemone Dorsum,-54.72,315.1,143.63,DO,One of the Graces.,2411
+,Heimdal,68.33,235.44,10.49,AA,Town in Norway.,14448
+,Heinlein,-64.48,116.31,85.34,AA,Robert A.; American author (1907-1988).,2415
+,Hellas,-39.67,70,0,AL,Greece.,2429
+,Hellas Chaos,-47.12,64.41,590.62,CH,Named for albedo feature Hellas.,2430
+,Hellas Montes,-37.63,97.61,159.65,MO,Albedo feature Hellas.,2431
+x,Hellas Planitia,-42.43,70.5,2299.16,PL,Classical albedo feature name.,2432
+,Hellespontus,-49.67,35,0,AL,The Dardanelles.,2434
+,Hellespontus Montes,-44.37,42.76,711.46,MO,Classical albedo feature name.,2435
+,Helmholtz,-45.4,338.73,111.26,AA,Hermann von; German physicist (1821-1894).,2439
+,Henbury,-63.49,212.27,25.36,AA,Town in Australia.,14282
+,Henry,10.79,23.45,167.57,AA,Paul; French astronomer (1848-1905). Prosper; French astronomer (1849-1903).,2452
+,Henry Moore,-59.72,53.9,65.47,AA,Henry J.; American astrogeologist (1928-1998).,14267
+,Hephaestus Fossae,20.84,122.85,633.32,FO,Classical albedo feature name.,2457
+,Hephaestus Rupes,21.77,117,1775,RU,"Named for classical albedo feature at 20N, 240W.",2459
+,Herculaneum,19.31,301.35,34.71,AA,Town in Italy.,2466
+,Her Desher Vallis,-25.08,312.07,117.29,VA,Egyptian name for Mars.,2463
+,Hermus Vallis,-5.32,212.19,53.32,VA,Classical name for river in ancient Lydia (modern Turkey).,2473
+,Herschel,-14.48,129.89,297.92,AA,John F.; British astronomer (1792-1871); William H.; British astronomer (1738-1822).,2479
+,Hesperia,-19.78,120,0,AL,"""The Occiden""; name for Italy (Greek); or Spain (Roman) or West area of Ethiopians where sun sank.",2486
+,Hesperia Dorsa,-22.8,113.16,818.25,DO,Albedo feature name.,2487
+,Hesperia Planum,-21.42,109.89,1601.73,PM,Classical albedo feature name.,2488
+,Hibes Montes,3.79,171.34,140,MO,"From albedo feature at 17N, 186W.",2496
+,Hiddekel,14.83,15,0,AL,"Tigris River, Babylonia; Biblical third River of Paradise.",2497
+,Himera Valles,-21.54,337.34,175,VA,Ancient name for Italian river.,2507
+,Hipparchus,-44.45,208.8,94.81,AA,Greek astronomer (c. 160-125 B.C.).,2517
+,Hit,47.06,138.35,7.09,AA,Town in Iraq.,2621
+,Holden,-26.04,325.98,152.66,AA,Edward S.; American astronomer (1846-1914).,2540
+,Holmes,-74.86,66.55,114.06,AA,Arthur; British geologist (1890-1965).,2544
+,Honda,-22.4,343.6,9.26,AA,Town in Colombia.,2547
+,Hooke,-44.92,315.6,137.65,AA,Robert; British physicist-astronomer (1635-1703).,2549
+,Hope,44.84,349.7,7.26,AA,"Town in British Columbia, Canada.",2550
+,Horarum Mons,-51.05,323.44,20.5,MO,Albedo name.,2553
+,Horowitz,-32.06,140.75,64.9,AA,Norman H.; American biologist and geneticist (1915-2005).,14620
+,Houston,48.23,135.95,1.98,AA,American mission control site.,2561
+,Hrad Vallis,38.17,135.91,974.4,VA,"Word for ""Mars"" in Armenian.",2565
+,Hsuanch'eng,46.72,132.69,1.99,AA,Chinese launch site.,2568
+,Huancayo,-3.64,320.23,24.34,AA,Town in Peru.,2570
+,Huggins,-49.04,155.84,82.64,AA,William; British astronomer (1824-1910).,2575
+,Huo Hsing Vallis,30.19,66.61,332.3,VA,"Word for ""Mars"" in Chinese.",2585
+,Hussey,-53.32,233.41,99.71,AA,William J.; American astronomer (1862-1926).,2591
+,Hutton,-71.63,104.6,91.74,AA,James; British geologist (1726-1797).,2593
+,Huxley,-62.67,100.77,106.52,AA,Thomas H.; British biologist (1825-1895).,2595
+x,Huygens,-13.88,55.58,467.25,AA,Christiaan; Dutch physicist-astronomer (1629-1695).,2596
+,Hyblaeus Catena,21.6,140.62,10.49,CA,Albedo feature name.,2598
+,Hyblaeus Chasma,21.98,141.26,56.61,CM,Albedo feature name.,2599
+,Hyblaeus Dorsa,13.16,130.32,887.53,DO,Named for albedo feature.,2600
+,Hyblaeus Fossae,21.44,137.06,375,FO,Albedo feature name.,2601
+,Hydaspis Chaos,3.09,333.07,336.04,CH,Classical albedo feature name.,2603
+,Hydrae Chasma,-6.75,297.99,55.18,CM,Classical albedo feature name.,2604
+,Hydraotes Chaos,1.12,324.71,419.04,CH,Classical albedo feature name.,2605
+,Hypanis Valles,9.46,313.58,220,VA,Classical name for river in Scythia; present Kuban River in Russia.,2609
+,Hyperboreae Undae,79.96,310.51,463.65,UN,Classical albedo feature name.,2611
+,Hyperborea Lingula,80.32,306.46,124.8,LN,Classical albedo feature name.,14155
+,Hyperborei Cavi,79.91,310.3,92.81,CB,Classical albedo feature name.,2612
+,Hyperboreus Labyrinthus,80.28,300.25,111.97,LB,Classical albedo feature name.,2614
+,Hyperboreus (Lacus),74.83,300,0,AL,Far northern lake.,2613
+,Hypsas Vallis,33.63,57.99,36.47,VA,Classical name for river in Sicily.,2616
+,Iamuna Chaos,-0.28,319.39,21.72,CH,Classical albedo feature name.,2625
+,Iamuna Dorsa,20.97,309.6,38.18,DO,From classical albedo feature Iamunae Sinus.,2626
+,Iani Chaos,-2.19,342.96,450.51,CH,Classical albedo feature name.,2629
+,Iapygia (Iapigia),-19.78,65,0,AL,"Classically, Iapygia was all of Apulia, or just the Salentine Peninsula.",2630
+,Iazu,-2.71,354.82,6.83,AA,Town in Romania.,14193
+,Iberus Vallis,21.25,152.07,87.26,VA,Classical name for river present Ebro River in NE Spain.,2632
+,Ibragimov,-25.43,300.43,86.77,AA,Nadir Baba Ogly; Soviet astronomer (1932-1977).,2637
+,Icaria,-39.67,230,0,AL,Land where Icarus lived (Crete).,2639
+,Icaria Fossae,-48.09,234.84,2115.45,FO,"From albedo feature at 44S, 130W.",2640
+,Icaria Planum,-43.27,253.96,566.59,PM,Classical albedo feature name.,2641
+,Idaeus Fossae,37.33,308.8,202.01,FO,Classical albedo feature name.,2647
+,Igal,-20.09,110.9,8.83,AA,Town in Hungary. Name changed from Igol (incorrect spelling).,2654
+,II Thyle I,-69.78,180,0,AL,Named for Thule; may be middle Norway; used to indicate far northern lands.,2657
+,Ikej,20.96,112.5,4.51,AA,Town in Russia.,2658
+,Imgr,19.12,111.18,3.42,AA,Town in Russia.,2677
+,Indus Vallis,18.95,38.88,342,VA,Ancient and modern name for river in Pakistan.,2688
+,Innsbruck,-6.39,320.04,59,AA,Town in Austria.,2698
+,Ins,24.49,108.9,2.78,AA,Town in Switzerland.,2700
+,Inta,-24.36,334.9,16.12,AA,Town in Russia.,2701
+,Inuvik,78.59,331.68,20.52,AA,"Town in Northwest Territories, Canada.",2703
+,Irbit,-24.34,335.09,12.73,AA,Town in Russia.,2713
+,Irharen,34.49,140.82,6.48,AA,Town in Algeria.,2715
+,Isara Valles,-5.31,213.58,5.36,VA,Classical name for modern Oise River in France.,2726
+,Isidis Dorsa,12.92,88.21,1074.7,DO,"Named for classical albedo feature at 25N, 270W.",2734
+x,Isidis Planitia,13.94,88.38,1224.58,PL,Classical albedo feature name.,2735
+,Isil,-27.02,87.93,77.12,AA,Town in Spain.,2737
+,Ismeniae Fossae,41.31,38.35,286.91,FO,"From albedo feature at 40N, 333W.",2741
+,Ismenia Patera,38.55,1.8,82,PE,Classical albedo feature name.,15039
+,Ismenius Cavus,33.9,17.08,90.61,CB,Classical albedo feature name.,14592
+,Ismenius Lacus,39.67,30,0,AL,"""Ismenian Lake""; Ismenia is poetic term for Thebes.",2742
+,Issedon Paterae,38.13,269.75,5.31,PE,Classical albedo name.,2745
+,Issedon Tholus,36.05,265.17,54.53,TH,Classical albedo name.,2746
+,Ister Chaos,12.95,303.44,109.1,CH,"From classical albedo feature at 10N, 56W.",2748
+,Ituxi Vallis,25.45,153.32,123.07,VA,River in Brazil.,2754
+,Ius Chasma,-7.29,275.61,839.91,CM,Classical albedo feature name.,2757
+,Ius Labes,-7.47,281.54,61.18,LA,Classical albedo feature name.,2758
+,Izendy,-28.88,258.56,22.26,AA,Town in Russia.,2775
+,Jal,-26.25,331.24,4.81,AA,"Town in New Mexico, USA.",2787
+,Jama,21.39,306.82,2.9,AA,Town in Tunisia.,2790
+,Jampur,38.71,278.45,27.9,AA,Town in Pakistan.,2792
+,Jamuna,9.88,320,0,AL,"Present Jumna River, India.",2793
+,Janssen,2.69,37.61,153.63,AA,Pierre Jules César; French astronomer (1824-1907).,2801
+,Jarry-Desloges,-9.37,83.85,93.36,AA,Rene; French astronomer (1868-1951).,2807
+,Jeans,-69.64,154.18,73.6,AA,"James H.; British physicist, astronomer (1877-1946).",2815
+,Jen,39.88,349.43,8.88,AA,Town in Nigeria.,2817
+,Jezero,18.41,77.69,47.52,AA,Town in Bosnia-Herzegovina.,14300
+,Jezza,-48.42,322.08,9.22,AA,Town in Russia.,2826
+,Jijiga,25.11,306.05,16.16,AA,Town in Ethiopia.,2828
+,Jodrell,47.47,132.3,3.02,AA,United Kingdom tracking site.,2833
+,Johannesburg,47.92,133.19,1.22,AA,Republic of South Africa tracking site.,2835
+,Johnstown,-9.8,308.93,3.36,AA,"Town in Pennsylvania, USA.",2837
+,Jojutla,81.59,190.2,19.32,AA,Town in Mexico.,14156
+,Joly,-74.5,317.31,76.99,AA,John; Irish geologist (1857-1933).,2841
+,Jones,-18.88,340.17,90.11,AA,Harold S.; British astronomer (1890-1960).,2843
+,Jörn,-27.19,76.43,20.47,AA,Town in Sweden.,14194
+,Jovis Fossae,19.77,244.17,348.63,FO,"From albedo feature at 16N, 111W.",2849
+,Jovis Tholus,18.2,242.59,58.07,TH,Classical albedo feature name.,2850
+,Jumla,-21.29,86.44,49.23,AA,Town in Nepal.,2863
+,Juventae Chasma,-3.37,298.61,304.99,CM,Classical albedo feature name.,2874
+,Juventae Dorsa,0.39,288.98,481.41,DO,"From albedo feature at 4S, 63W.",2875
+,Juventae Fons,-4.94,297,0,AL,"The ""Fountain of Youth;"" a fountain in India.",2876
+,Kachug,18.15,107.59,4.86,AA,Town in Russia.,2880
+,Kagoshima,47.32,135.73,1.32,AA,Japanese launch site.,2884
+,Kagul,-23.73,340.97,9.13,AA,Town in Moldova.,2885
+,Kaid,-4.46,315.3,7.67,AA,Town in Iraq.,3179
+,Kaiser,-46.19,19.11,201.67,AA,Frederick; Dutch astronomer (1808-1872).,2890
+,Kaj,-27.05,330.61,1.83,AA,Town in Russia.,2892
+,Kakori,-41.49,330.15,28.09,AA,Town in India.,2893
+,Kaliningrad,48.47,134.96,1.47,AA,Soviet mission control site.,2898
+,Kalocsa,6.92,353.05,34.15,AA,Town in Hungary.,14329
+,Kamativi,-20.5,99.99,58.81,AA,Town in Zimbabwe.,2905
+,Kamloops,-53.45,327.4,63.96,AA,Town in Canada.,2908
+,Kamnik,-37.21,198.21,10.37,AA,Town in Slovenia.,14621
+,Kampot,-41.78,314.41,13.23,AA,Town in Democratic Kampuchea (Cambodia).,2909
+,Kanab,-27.2,341,14.55,AA,"Town in Utah, USA.",2911
+,Kandi,-32.75,122.1,8.24,AA,Town in Benin.,14622
+,Kansk,-20.52,342.73,33.35,AA,Town in Russia.,2918
+,Kantang,-24.44,342.42,52.44,AA,Town in Thailand.,2920
+,Karpinsk,-45.57,327.85,28.84,AA,Town in Russia.,2933
+,Karshi,-23.28,340.68,21.52,AA,town in Uzbekistan.,2937
+,Kartabo,-40.85,307.54,19.41,AA,Town in Guyana.,2938
+,Karzok,18.4,228.26,15.29,AA,Village in Kashmir.,14144
+,Kasabi,-27.77,89.06,41.09,AA,Town in Zambia.,2941
+,Kasei Valles,25.14,297.12,1580,VA,"Word for ""Mars"" in Japanese.",2942
+,Kashira,-27.09,341.69,65.8,AA,Town in Russia.,2943
+,Kasimov,-24.63,337.06,87.18,AA,Town in Russia.,2944
+,Kasra,21.98,103.63,3.46,AA,Town in Tunisia.,2947
+,Katoomba,-79.01,127.81,51.24,AA,Town in Australia.,2958
+,Kaup,22.63,326.84,3.21,AA,Town in New Guinea.,2964
+,Kaw,16.4,104.28,10.72,AA,Town in French Guiana.,2967
+,Kayne,-15.5,173.56,33.82,AA,Town in Botswana.,2972
+,Keeler,-60.69,208.76,90.19,AA,James E.; American astronomer (1857-1900).,2977
+,Kem',-44.94,327.03,3.62,AA,Town in Russia.,2986
+,Kepler,-46.69,140.98,228.24,AA,Johannes; German astronomer (1571-1630).,2991
+,Keren,20.98,337.5,28.63,AA,Town in Eritrea.,14951
+,Keul',45.99,122.23,5.81,AA,Town in Russia.,2995
+,Khanpur,20.73,102,2.68,AA,Town in Pakistan.,3004
+,Kholm,-7.21,318,11.08,AA,Town in Russia.,3011
+,Khurli,-20.94,112.96,8.78,AA,Town in Pakistan.,3017
+,Kibuye,-29.13,181.82,7.14,AA,Town in Rwanda.,14630
+,Kifri,-45.64,305.69,13.89,AA,Town in Iraq.,3027
+,Kimry,-20.14,343.68,20.64,AA,Town in Russia.,3031
+,Kin,20.2,326.62,8.1,AA,Town in Japan.,3034
+,Kinda,-25.69,254.85,14.04,AA,Town in Zaire.,3036
+,Kingston,22.11,312.96,1.52,AA,Jamaican port.,3039
+,Kinkora,-24.95,112.88,51.09,AA,"Town in Prince Edward Island, Canada.",3042
+,Kipini,25.86,328.44,67.26,AA,Town in Kenya.,3044
+,Kirs,-26.31,340.56,3.46,AA,Town in Russia.,3051
+,Kirsanov,-22.2,334.88,15.08,AA,Town in Russia.,3052
+,Kisambo,34.07,271.08,15.22,AA,Town in Zaire.,3053
+,Kita,-22.78,342.82,10.72,AA,Town in Mali.,3056
+,Knobel,-6.57,133.31,123.31,AA,Edward B.; British astronomer (1841-1930).,3066
+,Koga,-28.96,256.24,19.17,AA,Town in Tanzania.,3070
+,Kok,15.65,331.93,6.13,AA,Town in Malaysia (Sarawak).,3075
+,Kolonga,8.32,305.06,41.09,AA,Town in the Kingdom of Tonga.,15068
+,Kong,-5.36,321.43,11.66,AA,Town in Ivory Coast.,3084
+,Kontum,-32.04,292.93,22.26,AA,Town in Vietnam.,14195
+,Korolev,72.77,164.58,81.37,AA,Sergey Pavlovich; Russian engineer (1906-1966).,3091
+,Korph,19.34,105.45,7.33,AA,Town in Russia.,3092
+,Kourou,46.73,132.78,1.84,AA,French Guianan launch site.,3102
+,Koval'sky,-29.56,218.46,296.67,AA,M. A.; Russian astronomer (1821-1884).,3106
+,Koy,21.47,309.59,7.12,AA,Town in Russia.,3107
+,Krasnoye,35.85,143.84,6.55,AA,Town in Russia.,3116
+,Kribi,-43,316.49,13.18,AA,Town in the United Republic of Cameroon.,3119
+,Krishtofovich,-48.09,97.34,111.09,AA,Afrikan Nikolaevich; Soviet paleobotanist (1885-1953).,3122
+,Kuba,-25.31,340.36,26.59,AA,Town in Azerbaijan.,3134
+,Kufra,40.36,120.3,37.48,AA,Town in Libya.,3136
+,Kuiper,-56.99,202.87,81.78,AA,Gerard P.; American astronomer (1905-1973).,3139
+,Kular,16.39,108.14,8.48,AA,Town in Russia.,3141
+,Kumak,-35.47,291.93,13.5,AA,Town in Russia.,3148
+,Kumara,43.03,128.56,11.87,AA,Town in New Zealand.,3151
+,Kunes,-25.24,107.94,15.13,AA,Town in Norway.,3158
+,Kunowsky,56.82,350.36,66.29,AA,George K.; German astronomer (1786-1846).,3162
+,Kushva,-43.96,324.49,37.55,AA,Town in Russia.,3171
+,Labeatis Catenae,19.49,266.83,220.6,CA,Classical albedo feature name.,3190
+,Labeatis Fossae,24.58,275.47,1496.36,FO,"Previously named feature at 30N, 75W; expanded coordinates.",3191
+,Labeatis Mensa,25.5,285.53,124.67,MN,Classical albedo feature name.,3192
+,Labeatis Mons,37.48,284.14,42.78,MO,Named for albedo feature Labeatis Lacus.,3193
+,Labou Vallis,-8.63,205.58,257.79,VA,"Origin unknown. Note: Origin previously stated ""French word for Mars,"" but this was found to be incorrect.",3194
+,Labria,-34.94,311.93,52.64,AA,Town in Brazil.,3195
+,Lachute,-4.27,320.24,15.15,AA,Town in Canada.,3200
+,Ladon Valles,-22.43,331.39,244.59,VA,Ancient name for Greek river.,3224
+,Laestrygon (Laestrigon),0,160,0,AL,Man-eating giants who lived in the west.,3226
+,Laf,48.01,354.1,2.86,AA,Town in the United Republic of Cameroon.,3227
+,Lagarto,49.86,351.71,19.79,AA,Town in Brazil.,3230
+,Lamas,-26.99,339.36,22.99,AA,Town in Peru.,3250
+,Lambert,-19.97,25.39,92.53,AA,Johann H.; German physicist (1728-1777).,3254
+,Lamont,-58.17,246.46,76.62,AA,Johann von; German astronomer (1805-1879).,3257
+,Lampland,-35.54,280.48,76.78,AA,Carl O.; American astronomer (1873-1951).,3260
+,Land,48.26,351.28,5.2,AA,"Town in Alabama, USA.",3263
+,La Paz,21.05,310.97,1.39,AA,Mexican port.,3188
+,Lapri,20.32,107.49,3.01,AA,Town in Russia.,3277
+,Lar,-25.83,330.9,6.85,AA,Town in Iran.,3278
+,Lassell,-20.61,297.54,85.6,AA,William; British astronomer (1799-1880).,3287
+,Lasswitz,-9.31,138.31,108.04,AA,Kurd; German author (1848-1910).,3288
+,Lau,-74.3,252.52,106.92,AA,Hans E.; Danish astronomer (1879-1918).,3296
+,Laylá,-61.11,107.12,19.36,AA,Town in Saudi Arabia.,14283
+,Lebu,-20.29,340.53,19.34,AA,Town in Chile.,3324
+,Lederberg,13.01,314.08,87.25,AA,Joshua; American molecular biologist (1925-2008).,15016
+,Leighton,3.08,57.75,65.94,AA,Robert B.; American physicist (1919-1997).,14602
+,Leleque,36.46,138.17,8.43,AA,Town in Argentina.,3339
+,Lemgo,-42.5,325.21,15.73,AA,Town in Germany.,3341
+,Lemuria,69.78,160,0,AL,Designation of purported drowned continent south of India; also relates to lemur monkeys found on Madagascar and Sunda Islands.,3344
+,Lenya,-26.72,253.2,14.96,AA,Town in Burma.,3349
+,Lethe Vallis,3.16,154.97,236.65,VA,"River in Katmai National Monument, Alaska, USA.",14163
+,Leuk,23.91,304.99,3.44,AA,Town in Switzerland.,3365
+,Le Verrier,-37.71,17.1,137.55,AA,Urbain J.; French astronomer (1811-1877).,3314
+,Lexington,21.81,311.37,5.17,AA,American colonial town (Massachusetts).,3371
+,Liais,-75.3,106.93,122.78,AA,Emmanuel; French astronomer (1826-1900).,3382
+,Liberta,35.23,304.55,25.1,AA,Town in Antigua and Barbuda.,15069
+,Libertad,23.06,330.59,31.19,AA,Town in Venezuela.,3387
+,Libya,0,90,0,AL,Area from W. Egypt to greater Syrtis.,3389
+,Libya Montes,1.44,88.23,1043.63,MO,Classical albedo feature name.,3391
+,Licus Vallis,-3.05,126.35,240,VA,"Ancient name for modern Lech River, France.",3395
+,Li Fan,-46.88,206.94,105.58,AA,Chinese astronomer (c. A.D. 85).,3379
+,Linpu,18.14,113.21,18.16,AA,Town in China (Chekiang).,3414
+,Lins,15.76,330.2,6.17,AA,Town in Brazil.,3415
+,Lipany,-0.22,79.67,50.1,AA,Town in Slovakia.,14857
+,Lipik,-38.41,111.61,48.95,AA,Town in Croatia.,14546
+,Liris Valles,-10.5,58.25,596.24,VA,"Ancient name for modern Liri River, Italy.",3420
+,Lisboa,21.24,312.41,1.17,AA,Portuguese port.,3422
+,Lismore,27.04,318.35,9.34,AA,Town in Ireland.,14196
+,Littleton,15.7,107.14,7.35,AA,"Town in Maine, USA.",3426
+,Liu Hsin,-53.2,188.45,134.51,AA,Chinese astronomer (d. A.D. 22).,3428
+,Livny,-27.16,330.88,9.29,AA,Town in Russia.,3430
+,Llanesco,-28.18,258.89,29.4,AA,Town in Spain.,3432
+,Lobo Vallis,26.82,298.83,80,VA,Modern river in Ivory Coast.,3440
+,Locana,-3.39,321.91,6.64,AA,Town in Italy.,3441
+,Lockyer,27.84,160.51,71.35,AA,Joseph N.; British astronomer (1836-1920).,3444
+,Locras Valles,8.84,48.26,351.32,VA,Ancient name for river on Corsica.,3445
+,Lod,20.98,328.46,7.6,AA,Town in Israel.,3446
+,Lodwar,-55.09,316.68,15.01,AA,Town in Kenya.,3448
+,Lohse,-43.24,343.31,151.01,AA,Oswald; German astronomer (1845-1915).,3454
+,Loire Valles,-17.69,342.97,790,VA,Modern river in France.,3455
+,Loja,41.22,136.21,9.9,AA,Town in Ecuador.,3457
+,Lomela,-81.65,303.81,11.16,AA,Town in Zaire.,3461
+,Lomonosov,65.04,350.76,130.53,AA,"Mikhail Vasilievich; Russian poet, scientist, and grammarian (1711-1765).",3463
+,Lonar,72.99,38.29,11.07,AA,Town in India.,14284
+,Longa,-20.67,334.06,10.97,AA,Town in Angola.,3464
+,Loon,-18.84,113.45,7.71,AA,"Town in Ontario, Canada.",3469
+,Lorica,-19.83,331.67,58.49,AA,Town in Colombia.,3474
+,Los,-35.08,283.77,8.05,AA,Town in Sweden.,3476
+,Lota,46.32,348.2,14.68,AA,Town in Chile.,3479
+,Loto,-21.88,337.56,22.14,AA,Town in Zaire.,3480
+,Louros Valles,-8.41,278.23,516.14,VA,Modern river in Greece.,3484
+,Louth,70.19,103.24,36.29,AA,Town in Ireland.,14271
+,Lowbury,42.41,267.08,17.18,AA,Town in New Zealand.,3492
+x,Lowell,-51.96,278.5,202.22,AA,Percival; American astronomer (1855-1916).,3494
+,Luck,17.26,323.09,7.75,AA,"Town in Wisconsin, USA.",3504
+,Lucus Planum,-4.99,182.83,899.87,PM,Albedo feature name.,3506
+,Luga,-44.25,312.58,44.56,AA,Town in Russia.,3509
+,Luki,-29.53,322.63,20.8,AA,Town in Ukraine.,3512
+,Lunae Mensa,23.91,297.5,114.75,MN,Albedo feature name.,3517
+,Lunae Palus,14.83,295,0,AL,"Roman Moon goddess Luna; ""Luna's Swamp,"" or African Lunae Mountains where Nile was thought to originate.",3518
+,Lunae Planum,10.79,294.49,1817.66,PM,Classical albedo feature name.,3519
+,Luqa,-18.23,131.82,17.14,AA,Town in Malta.,14652
+,Lutsk,38.7,356.91,4.85,AA,Town in Ukraine.,3524
+,Luzin,27.06,31.28,101.04,AA,N. N.; Russian mathematician (1883-1950).,3525
+,Lycus Sulci,28.14,215.53,1350.61,SU,Classical albedo feature name.,3529
+,Lydda,24.42,328.05,33.83,AA,Town in Israel.,3530
+,Lyell,-69.91,344.53,121.83,AA,Charles; British geologist (1797-1875).,3533
+x,Lyot,50.47,29.34,221.53,AA,Bernard; French astronomer (1897-1952).,3538
+,Ma'adim Vallis,-21.98,177.5,913.11,VA,"Word for ""Mars"" in Hebrew.",3772
+,Mädler,-10.65,2.77,124.16,AA,Johann H. von; German astronomer (1794-1874).,4092
+,Madrid,48.45,135.44,3.8,AA,Spanish tracking site.,3567
+,Mad Vallis,-56.27,76.47,537.37,VA,"Modern river, Vermont, USA.",3561
+,Mafra,-44.02,306.85,13.35,AA,Town in Brazil.,3573
+,Magadi,-34.52,313.93,50.79,AA,Town in Kenya.,3575
+,Magelhaens,-32.36,185.42,103.8,AA,Fernao de; Portuguese navigator (1480-1521).,3579
+,Maggini,27.78,9.5,139.06,AA,Mentore; Italian astronomer (1890-1941).,3580
+,Mago,15.92,105.36,2.74,AA,Town in Russia.,3583
+,Maidstone,-41.56,305.78,9.39,AA,Town in England.,3594
+,Main,-76.54,49.01,110.99,AA,Robert; British astronomer (1808-1878).,3596
+,Maja Valles,10.23,301.62,1515,VA,"Nepali word for ""Mars"".",3598
+,Majuro,-33.26,84.33,43.43,AA,Capital of the Republic of the Marshall Islands.,14891
+,Makhambet,28.43,319.53,15.85,AA,Town in Kazakhstan.,14197
+,Malea Patera,-63.54,51.59,241.61,PE,Classical albedo feature name.,3604
+,Malea Planum,-65.82,62.94,872.47,PM,"From albedo feature at 60S, 290W.",3605
+,Mamers Valles,40.65,17.94,1020,VA,"Word for ""Mars"" in Oscan.",3618
+,Manah,-4.66,326.39,9.9,AA,Town in Oman.,3621
+,Mandora,12.22,306.37,55.94,AA,Town in Australia.,3626
+,Mangala Fossa,-17.27,214.12,695,FO,Named for nearby valles.,3627
+,Mangala Valles,-11.32,208.61,900,VA,"Word for ""Mars"" in Sanskrit.",3628
+,Manti,-3.58,322.43,15.64,AA,"Town in Utah, USA.",3639
+,Manzi,-22.15,332.53,7.52,AA,Town in Burma.,3648
+,Maraldi,-61.92,328.04,118.24,AA,Giacomo F.; French astronomer (1665-1729).,3651
+,Marbach,17.65,111.03,24.74,AA,Town in Switzerland.,3654
+,Marca,-9.98,201.85,78.35,AA,Village in Peru.,3655
+x,Mare Acidalium,44.66,330,0,AL,Name for Acidalian (Venusian) fountain in Boeotia where the Graces bathed.,3663
+x,Mare Australe,-59.71,350,0,AL,"""South Sea""",3666
+x,Mare Boreum,59.71,180,0,AL,"""North Sea""",3667
+x,Mare Chronium,-57.7,150,0,AL,"""Cronian Sea"", northern part of World Sea where eternal dead calm, dangerous to ships, prevailed.",3668
+x,Mare Cimmerium,-19.78,140,0,AL,"Cimmerians were ancient Thracian seafarers; ""far western sea"" (Homer).",3669
+x,Mare Erythraeum,-24.74,320,0,AL,Indian Ocean.,3672
+x,Mare Hadriacum,-39.67,90,0,AL,Adriatic Sea.,3675
+,Mareotis Fossae,44.34,283.88,1907.94,FO,"From albedo feature at 32N, 96W.",3695
+x,Mare Serpentis,-29.71,40,0,AL,Named for Constellation Serpens (the snake).,3687
+x,Mare Sirenum,-29.71,205,0,AL,"""Sea of the Sirens.""",3688
+x,Mare Tyrrhenum,-19.78,105,0,AL,"Tyrrhenian Sea, between Italy and Sicily.",3692
+,Margaritifer Chaos,-9.3,338.3,383.67,CH,Classical albedo feature name.,3699
+,Margaritifer Sinus,-9.88,335,0,AL,"""Pearl Bay,"" after Pearl Coast, South India.",3700
+,Margaritifer Terra,-1.85,335.08,2733.22,TA,Classical albedo feature name.,3701
+,Mari,-52.01,314.12,37.05,AA,Ruined city in Syria.,3703
+,Maricourt,53.34,288.83,9.9,AA,Town in Canada.,14285
+,Marikh Vallis,-19.16,4.32,1147.22,VA,Malaysian word for Mars.,14301
+,Mariner,-34.68,195.76,156.58,AA,Named for Mariner IV spacecraft.,3711
+,Marte Vallis,14.08,182.9,231.43,VA,"Spanish word for ""Mars"".",3723
+,Marth,12.94,356.55,96.69,AA,Albert; German astronomer (1828-1897).,3725
+,Martin,-21.34,290.75,61.11,AA,"James S., Jr.; American engineer (1920-2002).",14198
+,Martz,-34.91,144.18,92.74,AA,Edwin P.; American physicist (1916-1967).,3729
+,Masursky,12.07,327.7,115.34,AA,Harold; American astrogeologist (1922-1990).,3746
+,Matara,-49.61,34.59,48.84,AA,Town in Sri Lanka.,14626
+,Matrona Vallis,-7.66,176.19,61.28,VA,"Classical name for present Marne River, France.",3752
+,Maumee Valles,19.51,307.15,390,VA,"North American river (Indiana, Ohio).",3755
+,Maunder,-49.6,1.75,90.84,AA,Edward W.; British astronomer (1851-1928).,3757
+,Mawrth Vallis,22.43,343.03,634.63,VA,"Welsh word for ""Mars"".",3763
+,Mazamba,-27.53,290.33,52.29,AA,Town in Mozambique.,14199
+,McLaughlin,21.9,337.63,90.92,AA,Dean B.; American astronomer (1901-1965).,3782
+,McMurdo,-84.38,0.59,26.9,AA,American station in Antarctica.,3784
+,Medrissa,18.64,303.43,19.52,AA,Town in Algeria.,3794
+,Medusae Fossae,-2.17,195.8,278.52,FO,Classical albedo feature name.,3795
+,Medusae Sulci,-5.04,200.3,191.52,SU,Albedo feature name.,3796
+,Mega,-1.43,323.1,16.95,AA,Town in Ethiopia.,3799
+,Meget,18.86,107.31,4.59,AA,Town in Russia.,3801
+,Melas Chasma,-10.52,287.46,563.52,CM,Classical albedo feature name.,3812
+,Melas Dorsa,-18.92,287.9,486.81,DO,Classical albedo feature name.,3813
+,Melas Fossae,-26.28,288.48,568.18,FO,Classical albedo feature name.,3814
+,Melas Labes,-8.53,288.3,107.24,LA,"From albedo feature at 10S, 74W.",3815
+,Mellish,-72.63,336.26,104.95,AA,John E.; American amateur astronomer (1886-1970).,3821
+,Mellit,7.12,358.27,22.53,AA,Town in Sudan.,14330
+,Memnonia,-19.78,210,0,AL,"Land of Memnon, King of Ethiopia.",3826
+,Memnonia Fossae,-23.63,206.18,1585.28,FO,Classical albedo feature name.,3827
+,Memnonia Sulci,-7.16,184.17,452.66,SU,Albedo feature name.,3828
+,Mena,-32.11,341.24,29.91,AA,Town in Russia.,3831
+,Mendel,-58.78,161.25,77.32,AA,Gregor J.; Austrian biologist (1822-1884).,3836
+,Mendota,35.83,138.33,8.86,AA,"town in Illinois, USA.",3839
+,Meridiani Planum,-0.04,356.86,1058.53,PM,Classical albedo feature name.,3854
+,Meroe,34.68,75,0,AL,Ethiopian island on Nile; now Atbar.,3858
+,Meroe Patera,6.98,68.77,52.6,PE,Classical albedo feature name.,3859
+,Micoud,50.56,16.34,51.85,AA,Town in Saint Lucia.,14890
+,Mie,48.16,139.65,100.91,AA,Gustav; German physicist (1868-1957).,3886
+,Mila,-27.16,339.25,10.87,AA,Town in Algeria.,3891
+,Milankovic,54.46,213.42,113.51,AA,"Milutin; Yugoslav geophysicist, astrophysicist (1879-1958).",3893
+,Milford,-52.41,318.51,24.97,AA,"Town in Utah, USA.",3896
+,Millman,-53.95,210.36,73.84,AA,Peter; Canadian astronomer (1906-1990).,3901
+,Millochau,-21.19,85.1,112.89,AA,Gaston; French astronomer (b. 1866).,3902
+,Milna,-23.46,347.76,27.48,AA,Town in the Republic of Croatia.,14766
+,Minio Vallis,-4.38,208.33,90,VA,Classical name for river in Italy.,3912
+,Mirtos,22.12,308.24,6.38,AA,Town in Greece (Crete).,3924
+,Mistretta,-24.68,250.87,16.56,AA,Town in Sicily.,3930
+,Mitchel,-67.53,76.01,135.9,AA,Ormsby M.; American astronomer (1809-1862).,3931
+,Miyamoto,-2.87,353.05,145.21,AA,Shotaro; Japanese astronomer (1912-1992).,14326
+,Mliba,-39.61,87.98,11.85,AA,Town in Swaziland.,3937
+,Moab,19.78,10,0,AL,Biblical town bordering Edom.,3939
+,Moanda,-35.93,320.05,38.88,AA,Town in Gabon.,15015
+,Moeris Lacus,7.91,90,0,AL,"""Moeris Lake;"" Moeris was Egyptian lake in Libyan Desert.",3943
+,Mohawk,42.89,354.65,17.49,AA,"Town in New York, USA.",3945
+,Mojave,7.48,327.01,57.97,AA,"Town in California, USA.",3951
+,Molesworth,-27.5,149.27,168.87,AA,Percy B.; British astronomer (1867-1908).,3953
+,Montevallo,15.25,305.73,50.42,AA,"Town in Alabama, USA.",4021
+,Morava Valles,-13.57,335.8,364.1,VA,River in the Czech Republic.,14449
+,Morella,-9.58,308.61,76.97,AA,Town in Spain.,4033
+,Moreux,41.79,44.54,131.55,AA,Theophile; French astronomer and meteorologist (1867-1954).,4035
+,Moroz,-23.77,339.43,116.3,AA,Vasily Ivanovich; Russian planetary scientist (1931-2004).,14302
+,Morpheos Rupes,-36,125.58,404.15,RU,Classical albedo feature name.,4041
+,Mosa Vallis,-15.09,22.2,191.6,VA,Modern river in Western Europe.,4046
+,Moss,19.23,109.49,9.09,AA,Town in Norway.,4050
+,Müller,-25.74,127.89,120.52,AA,"Hermann J.; American geneticist (1890-1967), and Carl H.; German astronomer (1851-1925).",4096
+,Munda Vallis,-5.37,213.83,9.13,VA,"Classical name for river in ancient Lusitania, (modern Mondega River in Portugal).",4068
+,Murgoo,-23.64,337.55,22.64,AA,Town in Australia.,4073
+,Mut,22.36,324.24,6.97,AA,Town in Turkey.,4080
+,Mutch,0.6,304.79,198.81,AA,"Dr. Thomas A.; American geologist, Viking Lander Imaging Team leader (1931-1980).",4082
+,Naar,22.91,317.87,11.34,AA,Town in Egypt.,4098
+,Naic,24.45,107.44,8.68,AA,Town in the Philippines.,4113
+,Nain,41.47,126.84,6.89,AA,"Town in Newfoundland, Canada.",4115
+,Naju,44.99,122.86,8.03,AA,Town in the Republic of Korea.,4116
+,Naktong Vallis,4.89,33.39,669.63,VA,Modern name for river in the Republic of Korea.,4119
+,Nakusp,24.73,324.55,7.26,AA,Town in British Columbia.,14200
+,Nan,-26.69,340.06,2.29,AA,Town in Thailand.,4133
+,Nanedi Valles,5.05,311.38,550,VA,"Word for ""planet"" in Sesotho, national language of Lesotho, Africa.",4136
+,Nansen,-49.92,219.58,74.63,AA,Fridtjof; Norwegian explorer (1861-1930).,4143
+,Nardo,-27.51,327.16,25.1,AA,Town in Italy.,4153
+,Naro Vallis,-4,60.71,442.72,VA,"Ancient name for modern Neretva River, Yugoslavia.",4155
+,Naruko,-36.24,198.3,4.17,AA,Former town in Japan.,14331
+,Naryn,14.89,123.3,3.94,AA,Town in Kyrgyzstan.,14439
+,Naukan,21.25,329.42,7.47,AA,Town in Russia.,4164
+,Navan,-25.89,336.5,24.86,AA,Town in Ireland.,4169
+,Nazca,-31.63,93.67,15.01,AA,Town in Peru.,4173
+,Nectar,-27.72,288,0,AL,Named for the drink of the gods.,4183
+,Nectaris Fossae,-23.09,302.84,623.07,FO,Classical albedo feature name.,4184
+,Negele,-35.8,96,36.93,AA,Town in Ethiopia.,4192
+,Neith Regio,37.67,88,0,AL,Lower world in Egyptian mythology.,4198
+,Neive,23.18,107.07,2.79,AA,Town in Italy.,4199
+,Nema,20.7,307.87,14.54,AA,Town in Russia.,4202
+,Nepa,-24.97,340.33,16.16,AA,Town in Russia.,4205
+,Nepenthes,19.78,100,0,AL,Egyptian drug of forgetfulness.,4206
+,Nepenthes Mensae,9.19,119.42,2176.23,MN,Classical albedo feature name.,4207
+,Nepenthes Planum,14.01,113.79,1650.14,PM,Classical albedo feature name.,14572
+,Nereidum Fretum,-44.66,305,0,AL,"""Straits of the Nereids"", who were sea nymphs.",4213
+,Nereidum Montes,-37.57,316.79,1142.58,MO,Classical albedo feature name.,4214
+,Nestus Valles,-7.03,201.52,38.25,VA,Classical name for river in Macedonia (Greece).,4222
+,Never,23.5,105.77,2.75,AA,Town in Russia.,4228
+,New Bern,21.53,310.85,1.73,AA,American colonial town (North Carolina).,4229
+,Newcomb,-24.27,1.04,254.13,AA,Simon; American astronomer (1835-1909).,4233
+,New Haven,22.08,310.74,1.51,AA,American colonial town (Connecticut).,4230
+,New Plymouth,-15.78,175.87,31.54,AA,"Town in Idaho, USA.",4231
+,Newport,22.24,311.04,1.97,AA,American colonial town (Rhode Island).,4234
+x,Newton,-40.5,201.97,299.94,AA,Isaac; British physicist (1643-1727).,4236
+,Nhill,-28.68,256.67,23.7,AA,"Town in Victoria, Australia.",4242
+,Nia Fossae,-14.73,288.23,379.56,FO,"Classical name for river Gambia, West Africa.",4243
+,Nia Vallis,-53.53,325.19,140,VA,Lowell canal name; also classical river name.,4244
+,Nicer Vallis,-6.96,201.81,22.6,VA,"Classical name for present Neckar River, Germany.",4246
+,Nicholson,0.21,195.57,102.45,AA,Seth Barnes; American astronomer (1891-1963).,4249
+,Nier,42.79,106.11,46.3,AA,Alfred O.C.; American physicist (1911-1994).,4258
+,Niesten,-28,57.75,114.81,AA,Louis; Belgian astronomer (1844-1920).,4259
+,Nif,19.91,303.76,8.48,AA,Town in the Caroline Islands (Yap).,4260
+,Niger Vallis,-34.96,92.57,360,VA,River in Africa.,4261
+,Niliacus Lacus,29.71,330,0,AL,"""Lake of the Nile.""",4273
+,Nili Fossae,22.02,76.69,727.91,FO,Classical albedo feature name.,4271
+,Nili Patera,8.97,67.17,67.51,PE,Classical albedo feature name.,4272
+,Nilokeras,29.71,305,0,AL,"""Horn of the Nile;"" part of ""Nulus"" Canal.",4274
+,Nilokeras Fossa,24.59,302.17,267,FO,Classical albedo feature name.,4275
+,Nilokeras Mensae,30.48,308.05,450.88,MN,Albedo feature name.,4276
+,Nilokeras Scopulus,31.72,304.15,901.48,SC,"From albedo feature at 30N, 55W.",4277
+,Nilosyrtis,41.66,70,0,AL,Syrtis of the Nile; part of Nilus (Nile) Canal.,4278
+,Nilosyrtis Mensae,34.77,68.47,676.03,MN,Classical albedo feature name.,4279
+,Nilus Chaos,25.39,283.05,283,CH,"Named for albedo feature at 20N, 65W.",4281
+,Nilus Dorsa,20.68,280.94,292.9,DO,"Named for albedo feature at 20N, 65W.",4282
+,Nilus Mensae,22.2,287.77,206.84,MN,"Named for albedo feature at 20N, 65W.",4283
+,Nipigon,33.76,278.16,8.89,AA,Town in Canada.,4305
+,Niquero,-38.79,194.03,10.7,AA,Town in the Republic of Cuba.,14403
+,Nirgal Vallis,-28.16,318.32,610,VA,"Word for ""Mars"" in Babylonian.",4307
+,Nitro,-21.26,336,29.34,AA,"Town in West Virginia, USA.",4313
+,Nix Olympica,19.78,230,0,AL,"""Snows of Olympus;"" Olympus was mountain home of gods in Greece.",4314
+,Njesko,-35.25,85.11,27.77,AA,Town in Czechoslovakia.,4316
+,N. Mareotis Tholus,36.38,273.79,3.58,TH,Classical albedo name.,4097
+,Noachis,-44.66,30,0,AL,"Biblical; ""Noah's (Region).""",4318
+,Noachis Terra,-50.41,354.84,5519.45,TA,Classical albedo feature name.,4319
+,Noctis Fossae,-2.69,261.15,712.73,FO,"Classical albedo feature at 10S, 96W.",4323
+,Noctis Labyrinthus,-6.36,258.81,1190.31,LB,Classical albedo feature name.,4324
+,Noma,-25.43,335.69,40.49,AA,Town in Namibia.,4327
+,Noord,-19.27,348.73,7.8,AA,Town in Aruba.,14794
+,Nordenskiöld,-52.37,201.24,85.6,AA,"Nils Adolf Erik; Swedish geologist and geographer, arctic researcher (1832-1901).",4332
+,Northport,18.52,305.52,18.44,AA,"Town in Alabama, USA.",4343
+,Novara,-24.9,349.31,86.98,AA,Town in Italy.,4347
+,Nune,17.55,321.24,8.47,AA,Town in Mozambique.,4357
+,Nutak,17.41,329.74,11.26,AA,"Town in Newfoundland, Canada.",4365
+,Ocampo,32.66,138.3,7.16,AA,Town in Mexico.,4392
+,Oceanidum Fossa,-61.58,330.49,167.16,FO,Classical albedo feature name.,4393
+,Oceanidum Mons,-54.93,318.77,33.39,MO,Name change from Charitum Tholus.,4394
+,Ochakov,-42.11,328.14,31.05,AA,Town in Ukraine.,4396
+,Ochus Valles,7.07,314.96,127,VA,Classical name for present Hari-Rud River in Turkmenistan.,4397
+,Octantis Cavi,-52.57,314.03,71.21,CB,Albedo name.,4398
+,Octantis Mons,-55.26,317.15,19.09,MO,Albedo name.,4399
+,Oenotria Plana,-8.14,76.64,61.25,PM,Classical albedo feature name.,14858
+,Oenotria Scopuli,-6.62,77.11,1425,SC,Classical albedo feature name. Note: Name changed from Oenotria Scopulus 6/13/2011.,14860
+,Oglala,-3.11,321.89,17.59,AA,"Town in South Dakota, USA.",4413
+,Ogygis Regio,-44.66,295,0,AL,"""Region of Ogygos;"" Ogygos was ancient King of Thebes or Athens, Greece.",4415
+,Ogygis Rupes,-33.03,305.47,184.23,RU,Classical albedo feature name.,4416
+,Ohara,4.92,82.48,9.37,AA,Town in Japan.,14201
+,Okavango Valles,38.1,8.97,285.12,VA,River in Botswana.,15071
+,Okhotsk,22.97,312.67,1.67,AA,Russian port.,4426
+,Okotoks,-21.21,84.41,21.78,AA,"Town in Alberta, Canada.",4428
+,Olenek,19.87,305.78,3.06,AA,Town in Russia.,4436
+,Olom,22.96,302.34,5.89,AA,Town in Russia.,4444
+,Oltis Valles,-23.5,338.35,169.3,VA,"Ancient name for modern Lot river, France.",4446
+,Olympia,79.88,160,0,AL,Ancient and modern Greek city.,4450
+,Olympia Cavi,85.06,182.23,342.78,CB,Classical albedo feature name.,14157
+,Olympia Mensae,78,119.98,335.42,MN,Classical albedo feature name.,14158
+,Olympia Planum,82.18,188.81,804.39,PM,Classical albedo feature name.,14281
+,Olympia Rupes,86.04,174.16,1197.04,RU,Classical albedo feature name.,14299
+,Olympia Undae,81.16,178.48,1507.96,UN,Classical albedo feature name.,4451
+,Olympica Fossae,24.85,246.08,420,FO,"From albedo feature at 17N, 134W.",4452
+x,Olympus Mons,18.65,226.2,610.13,MO,Classical albedo feature name.,4453
+,Olympus Rupes,18.4,226.44,1914.77,RU,Classical albedo feature name.,4454
+,Ome,20.6,104.02,2.85,AA,Town in Japan.,4458
+,Omura,-25.36,334.79,8.47,AA,Town in Japan.,6939
+,Onon,16.13,102.48,3.42,AA,Town in Mongolia.,4469
+,Oodnadatta,-52.43,325.83,25.44,AA,Town in Australia.,4470
+,Ophir,-9.88,295,0,AL,Biblical land to which King Solomon sent naval expedition; probably India.,4473
+,Ophir Catenae,-9.46,300.6,509,CA,Classical albedo feature name.,4474
+,Ophir Cavus,-9.89,304.96,36.72,CB,Classical albedo feature name.,4475
+,Ophir Chasma,-4,287.65,314.71,CM,Classical albedo feature name.,4476
+,Ophir Labes,-11.01,291.72,92.53,LA,"From albedo feature at 10S, 65W.",4477
+,Ophir Planum,-8.45,302.18,642.24,PM,Classical albedo feature name.,4478
+,Oraibi,17.22,327.66,32.37,AA,"Town in Arizona, USA.",4483
+,Orcus Patera,14.13,178.35,387.64,PE,Classical albedo feature name.,4484
+,Ore,16.78,326.07,7.15,AA,Town in Nigeria.,4486
+,Orinda,45.37,126.98,9.03,AA,"Town in California, USA.",4491
+,Orson Welles,-0.19,314.1,115.99,AA,George Orson; American radio and motion picture actor and director (1915-1985).,4499
+,Ortygia,59.71,360,0,AL,Floating island (present Delos) where Leto bore Apollo and Artemis.,4501
+,Ortygia Colles,53.9,350.7,255.62,CO,"Named for classical albedo feature at 65N, 350W.",4502
+,Ostrov,-26.55,331.89,72.98,AA,Town in Russia.,4513
+,Osuga Valles,-15.31,321.41,164,VA,River in Russia.,4515
+,Oti Fossae,-9.63,242.91,373.59,FO,Classical albedo feature.,4523
+,Ottumwa,24.58,304.25,51.62,AA,"Town in Iowa, USA.",4526
+,Oudemans,-9.84,268.23,124.16,AA,Jean A.; Dutch astronomer (1827-1906).,4528
+,Oxia Chaos,0.22,320.13,24.12,CH,Classical albedo feature name.,4533
+,Oxia Colles,21.24,333.73,595.24,CO,"From albedo feature at 25N, 24W.",4534
+,Oxia Palus,7.91,342,0,AL,Lake (swamp into which Oxus River flows; i.e. Sea of Aral).,4535
+,Oxus,19.78,348,0,AL,Present Amoo-Darya River.,4536
+,Oxus Cavus,37.41,359.48,37.87,CB,Classical albedo feature name.,15040
+,Oxus Patera,38.97,359.66,33.42,PE,Classical albedo feature name.,15041
+,Oyama,23.57,339.89,100.78,AA,Vance I.; American biochemist (1922-1998).,14654
+,Pabo,-26.9,336.92,9.18,AA,Town in Uganda.,4542
+,Padus Vallis,-4.52,210.02,57.42,VA,Classical name for modern Po River in Italy.,4547
+,Paks,-7.66,317.96,6.9,AA,Town in Hungary.,4551
+,Pál,-31.31,108.7,71.21,AA,George; American-Hungarian film producer (1908-1980).,14744
+,Palana,21.04,102.02,4.53,AA,"Town in Kamchatka, Russia.",4552
+,Palikir,-41.57,202.14,15.57,AA,Capital of the Federated States of Micronesia.,14872
+,Pallacopas Vallis,-54.73,339.52,134.77,VA,Lowell canal name; also classical river name.,4559
+,Palos,-2.69,110.9,54.82,AA,Town in Spain.,4564
+,Panchaia,59.71,160,0,AL,"Situated near Heliopolis, Egypt; or island in Red Sea rich in frankincense, gold, silver, thus Utopia.",4572
+,Panchaia Rupes,64.37,129.83,1113.4,RU,"Named for classical albedo feature at 62N, 220W.",4573
+,Pandorae Fretum,-24.74,44,0,AL,Woman who let loose evils of world when she opened a box.,4574
+,Pangboche,17.28,226.6,10.16,AA,Village in Nepal.,14145
+,Paraná Valles,-23.19,350.2,329.13,VA,"Ancient and modern name for South American river (Brazil, Argentina).",4585
+,Paros,21.99,261.87,34.61,AA,Famous in antiquity for its marble quarries.,4592
+,Parva Planum,-73.67,264.93,1027.32,PM,Classical albedo feature name.,4597
+,Pasithea Dorsum,-55.14,318.42,282.2,DO,One of the Graces.,4602
+,Pasteur,19.31,24.62,116.15,AA,Louis; French chemist (1822-1895).,4605
+,Patapsco Vallis,23.7,152.51,172.87,VA,"Modern river in Maryland, USA.",4608
+,Pau,-55.4,59.3,42.2,AA,Town in France.,14268
+,Pavonis Chasma,2.73,248.98,45.94,CM,Albedo name.,4618
+,Pavonis Fossae,4.15,248.71,156.08,FO,Albedo name.,4619
+x,Pavonis Mons,1.48,247.04,366.53,MO,Classical albedo feature name.,4620
+,Pavonis Sulci,4.01,242.63,425.8,SU,Albedo name.,4621
+,Peace Vallis,-4.21,137.23,35.24,VA,"River in British Columbia and Alberta, Canada.",15036
+,Pebas,-2.6,359.04,5.43,AA,Town in Peru.,14202
+,Peixe,20.33,312.4,9.35,AA,Town in Brazil.,4635
+,Peneus Patera,-57.82,52.65,128.5,PE,"From albedo feature at 48S, 290W.",4646
+,Penticton,-38.37,96.76,8.19,AA,"Town in British Columbia, Canada.",14332
+,Peraea Cavus,-29.61,95.43,56.24,CB,Albedo feature name.,4650
+,Peraea Mons,-31.08,86.11,14.94,MO,Albedo feature name.,4651
+,Perepelkin,52.44,295.17,77.46,AA,Evgenii J.; Russian astronomer (1906-1938).,4656
+,Peridier,25.51,83.91,94.21,AA,Julien; French astronomer (1882-1967).,4659
+,Perrotin,-2.82,282.06,82.82,AA,"Henri A.; French astronomer, studied dark lineations on Mars (1845-1904).",4663
+,Persbo,8.57,156.88,19.49,AA,Town in Sweden.,14167
+,Peta,-21.26,350.9,75.75,AA,Town in Greece.,4667
+,Pettit,12.25,186.13,92.49,AA,Edison; American astronomer (1890-1962).,4677
+,Phaenna Dorsum,-53.79,316.71,164.16,DO,One of the Graces.,4681
+,Phaethontis,-49.67,205,0,AL,"""Of Phaethon;"" who recklessly drove Chariot of Sun.",4683
+,Phedra,13.84,123.88,20.31,AA,Town in Suriname.,14335
+,Philadelphia,21.76,312.02,1.65,AA,American colonial town (Pennsylvania).,4687
+,Phillips,-66.34,315.11,185.45,AA,John; British geologist (1800-1874). Theodore E.; British astronomer (1868-1942).,4690
+,Phison,19.78,40,0,AL,Biblical first river of Paradise.,4696
+,Phison Rupes,26.7,50.35,203.07,RU,Classical albedo feature name.,4697
+,Phlegethon Catena,38.83,256.72,399.69,CA,"From albedo feature at 38N, 125W.",4698
+,Phlegra,31,172.2,134,AL,"""Burning plain;"" in Chalcidian Peninsula of Greece where Zeus hurled thunderbolts at Titans to support Hercules.",4699
+,Phlegra Dorsa,25.08,170.37,2818.61,DO,"Named for classical albedo feature at 35N, 195W.",4700
+,Phlegra Montes,40.4,163.71,1350.65,MO,Classical albedo feature name.,4701
+,Phoenicis Lacus,-11.86,250,0,AL,"""Lake of the Phoenix;"" Arabia or India.",4706
+,Phon,15.53,102.79,10.02,AA,Town in Thailand.,4709
+,Phrixi Regio,-39.67,290,0,AL,"""Phrixus' Region;"" Phrixus and sister Helle escaped sacrifice in Boeotia on back of ram with golden fleece.",4711
+,Pica,19.82,306.77,2.4,AA,Town in Chile.,4719
+,Pickering,-33.48,227.39,115.2,AA,"Edward Charles; American astronomer (1846-1919), William Henry; American astronomer (1858-1938), Sir William Hayward; New Zealand-American engineer (1910-2004).",4723
+,Pina,18.37,111.74,5.05,AA,Town in Panama.,4731
+,Pindus Mons,39.47,271.48,16.3,MO,Mountains near Vale of Tempe.,4732
+,Pinglo,-2.92,323.24,15.9,AA,Town in China (Ningsia).,4734
+,Pityusa Patera,-66.88,36.86,196.51,PE,Classical albedo feature name.,4742
+,Pityusa Rupes,-63.96,28.32,430.14,RU,"From albedo feature at 58S, 319W.",4743
+,Piyi,-22.88,106.63,11.63,AA,Town in Cyprus.,4745
+,Planum Angustum,-79.8,276.8,206.41,PM,Classical albedo feature name.,4752
+,Planum Australe,-83.35,157.7,1429.87,PM,Classical albedo feature.,4753
+,Planum Boreum,87.32,54.96,354.63,PM,Classical albedo feature name.,4754
+,Planum Chronium,-59.14,139.5,576.38,PM,"From albedo feature at 58S, 90W.",4755
+,Platte,16.03,113.18,3.42,AA,"Town in South Dakota, USA.",4758
+,Playfair,-77.91,234.22,62.21,AA,John; British geologist and mathematician (1748-1819).,4760
+,Plum,-26.07,340.93,2.76,AA,"Town in Wisconsin, USA.",4764
+,Podor,-44.11,316.86,25.08,AA,Town in Senegal.,4773
+,Pollack,-7.79,25.26,96.35,AA,James B.; American physicist (1938-1994).,4782
+,Polotsk,-19.89,333.66,30.12,AA,Town in Belarus.,4784
+,Pompeii,18.98,300.9,31.13,AA,Ruined town in Italy.,4792
+,Poona,23.76,307.68,19.87,AA,Town in India.,4799
+,Port-Au-Prince,21.1,311.82,1.52,AA,"Port of Hispaniola Island, Haiti.",4802
+,Porter,-50.36,246.24,103.99,AA,Russell W.; American astronomer (1871-1949).,4804
+,Porth,21.19,104.21,9.52,AA,Town in Wales.,4805
+,Portsmouth,22.55,310.93,1.5,AA,American colonial town (New Hampshire).,4806
+,Porvoo,-43.3,319.19,9.85,AA,Town in Finland.,4807
+,Poti,-36.31,86.56,30.55,AA,Town in Armenia.,4811
+,Poynting,8.42,247.25,69.7,AA,J.H.; English astrophysicist (1852-1914).,4816
+,Priestley,-54.12,130.7,42.26,AA,Joseph; British chemist (1733-1804).,4823
+,Princeton,21.69,310.89,2.16,AA,American colonial town (New Jersey).,4824
+,Proctor,-47.63,29.72,172.56,AA,Richard A.; British astronomer (1837-1888).,4829
+,Promethei Chasma,-82.66,141.39,295.28,CM,Classical albedo feature name.,4830
+,Promethei Lingula,-82.8,119.89,571.63,LN,Classical albedo feature name.,4831
+,Promethei Mons,-70.57,87.44,65.17,MO,Classical albedo feature name.,14181
+,Promethei Planum,-79.18,88.36,831.28,PM,Classical albedo feature name.,4832
+,Promethei Rupes,-75.54,90.24,1379.21,RU,Classical albedo feature name.,4833
+,Promethei Sinus,-64.74,80,0,AL,Prometheus' Bay; Greek mythological character.,4834
+,Promethei Terra,-64.37,97,3244.3,TA,Classical albedo feature name.,4835
+,Propontis,44.66,175,0,AL,"The Sea of Marmora, Asia Minor.",4847
+,Protei Regio,-22.76,310,0,AL,"""Proteus' Region;"" Proteus was a sea god with a gift of prophecy.",4850
+,Protonilus,41.66,45,0,AL,"Designation of first (Eastern) part of ""Nilus"" or Nile Canal.",4851
+,Protonilus Mensae,43.87,48.86,1033.97,MN,"From albedo feature at 42N, 315W.",4852
+,Protva Valles,-29.11,299.42,259.71,VA,River in Russia.,4853
+,Ptolemaeus,-45.88,202.4,165.18,AA,Claudius; Greco-Egyptian astronomer (c. A.D. 90-160).,4861
+,Pulawy,-36.41,283.38,51.84,AA,Town in Poland.,4867
+,Púnsk,20.62,318.87,11.24,AA,Town in Poland.,4888
+,Pursat,-37.36,130.76,17.55,AA,Town in Cambodia.,14623
+,Puyo,83.93,137.26,9.94,AA,Town in Ecuador.,14159
+,Pylos,16.79,329.92,18.94,AA,Town in Greece.,4882
+,Pyramus Fossae,50.39,66.31,298.18,FO,"From albedo feature at 65N, 300W.",4883
+,Pyrrhae Chaos,-10.46,331.6,162.35,CH,Albedo feature name.,4884
+,Pyrrhae Regio,-14.83,322,0,AL,"""Pyrrha's Region;"" named for Pyrrha, wife of Deucalion.",4885
+,Qiba,17.13,103.09,4.08,AA,Town in Saudi Arabia.,4895
+,Quenisset,34.27,40.67,136.66,AA,Ferdinand J.; French astronomer (1872-1951).,4896
+,Quick,18.19,310.75,13.31,AA,"Town in British Columbia, Canada.",4900
+,Quines,-41.86,89.25,10.75,AA,Town in Argentina.,4903
+,Quorn,-5.56,326.38,6.33,AA,Town in Australia.,4905
+,Rabe,-43.61,34.91,106.95,AA,Wilhelm F.; German astronomer (1893-1958).,4909
+,Radau,16.95,355.29,109.96,AA,Rodolphe; French astronomer (1835-1911).,4916
+,Raga,-48.1,242.42,3.43,AA,Town in South Sudan.,14873
+,Rahe,25.05,262.52,34.44,AA,Jurgen; American astronomer and NASA program director (1940-1997).,4926
+,Rahway Valles,8.46,173.58,346.19,VA,"River in New Jersey, USA.",4927
+,Rakke,-4.57,316.64,18.47,AA,Town in Estonia.,4933
+,Rana,-25.59,338.2,12.33,AA,Town in Norway.,4942
+,Raub,42.38,135.11,6.95,AA,Town in Malaysia.,4955
+,Rauch,21.56,301.87,32.9,AA,Town in Argentina.,4956
+,Ravius Valles,46.12,249.83,388.18,VA,Classical name for river in N.W. Ireland.,4963
+,Ravi Vallis,-0.42,319.52,148.78,VA,Ancient Pakistani River.,4961
+,Rayadurg,-18.45,102.43,21.38,AA,Town in India.,4964
+,Rayleigh,-75.57,118.94,125.66,AA,"Strutt, John W., third Baron Rayleigh; British physicist (1842-1919).",4967
+,Redi,-60.33,92.8,60.31,AA,Francesco; Italian physicist (1626-1697).,4975
+,Renaudot,42.04,62.68,63.74,AA,Gabrielle; French astronomer (1877-1962).,4992
+,Rengo,-43.45,316.37,13.7,AA,Town in Chile.,4994
+,Resen,-27.94,108.87,7.4,AA,Town in Macedonia.,14795
+,Reull Vallis,-42.14,104.95,1051.94,VA,"Word for ""planet"" in Gaelic.",5006
+,Reuyl,-9.63,166.93,84.27,AA,Dirk; American physicist (1906-1972).,5007
+,Revda,-24.28,331.5,26.6,AA,Town in Russia.,5008
+,Reykholt,40.48,273.86,52.17,AA,Town in Iceland.,5009
+,Reynolds,-74.99,202.41,90.69,AA,Osborne; British physicist (1842-1912).,5010
+,Rhabon Valles,21.21,268.73,245,VA,Classical river in Dacia (Romania).,5011
+,Ribe,16.49,330.84,11.14,AA,Town in Denmark.,5021
+,Richardson,-72.47,180.14,89,AA,"Lewis F.; British meteorologist, chemist (1881-1953).",5028
+,Rimac,44.97,136.06,7.29,AA,Town in Peru.,5090
+,Rincon,-8,316.99,13.36,AA,Town in Netherlands. Antilles (Bonaire Is).,5150
+,Ritchey,-28.42,309.01,77.23,AA,George W.; American astronomer (1864-1945).,5156
+,Robert Sharp,-4.17,133.42,152.08,AA,Robert Phillip; American geologist (1911-2004).,15002
+,Roddenberry,-49.37,355.57,139.15,AA,"Gene; American engineer, television producer (1921-1991).",5168
+,Romny,-25.4,341.83,5.39,AA,Town in Russia.,5178
+,Rong,22.46,314.65,8.92,AA,Town in China (Tibet).,5182
+,Rongxar,26.33,304.56,21.63,AA,"Small village in Tibet, near Mt. Everest.",5184
+,Roseau,-41.69,150.57,6.49,AA,Town in Dominica.,14624
+,Ross,-57.39,252.16,82.51,AA,Frank E.; American astronomer (1874-1966).,5193
+,Rossby,-47.52,167.92,80.42,AA,Carl G.; Swedish-American meteorologist (1898-1957).,5194
+,Rubicon Valles,44.41,242.48,308.21,VA,Ancient river in Italy.,5212
+,Ruby,-25.24,342.93,26.43,AA,"Town in South Carolina, USA.",5214
+,Rudaux,38.03,50.96,107.18,AA,Lucien; French astronomer (1874-1947).,5215
+,Runanga,-26.64,75.96,41.36,AA,Town in New Zealand.,14203
+,Runa Vallis,-28.34,323.29,36,VA,Name proposed by Soviets.,5221
+,Rupes Tenuis,81.6,274.53,669.03,RU,Classical albedo feature name.,5231
+,Russell,-54.5,12.43,135.08,AA,Henry N.; American astronomer (1877-1957).,5236
+,Rutherford,19.03,349.41,107.08,AA,Ernest; British physicist (1871-1937).,5240
+,Ruza,-34,307.28,22.25,AA,Town in Russia.,5244
+,Rynok,44.13,121.76,8.49,AA,Town in Russia.,5247
+,Rypin,-1.28,319.11,18.18,AA,Town in Poland.,5248
+,Sabis Vallis,-5.01,207.49,212.91,VA,Classical name for present Sambre River in France and Belgium.,5261
+,Sabo,25.17,311.06,4.39,AA,Town in Russia.,5262
+,Sabrina Vallis,10.99,310.96,280,VA,"Classical name for present Severn River, England.",5263
+,Sacra Dorsa,11.21,293.91,1416,DO,"From albedo feature at 20N, 67W.",5266
+,Sacra Fossae,20.36,290,950,FO,Classical albedo feature name.,5267
+,Sacra Mensa,24.64,291.78,577,MN,Albedo feature name.,5268
+,Sacra Sulci,22.16,285.3,1009.05,SU,"From albedo feature at 20N, 67W.",5269
+,Sagan,10.72,329.4,90.26,AA,Carl E.; American astronomer (1934-1996).,5276
+,Saheki,-21.74,73.14,82.44,AA,Tsuneo; Japanese amateur astronomer (1916-1996).,14136
+,Salaga,-47.19,308.89,28.03,AA,Town in Ghana.,5281
+,Samara Valles,-24.17,341.27,661.84,VA,"Ancient name for modern Somme River, France.",5290
+,Sandila,-25.56,329.65,13.32,AA,Town in India.,5303
+,Sangar,-27.53,335.66,30.33,AA,Town in Russia.,5306
+,San Juan,22.87,311.96,1.23,AA,Puerto Rican port.,5299
+,Santaca,-41.06,87.37,15.85,AA,Town in Mozambique.,5313
+,Santa Cruz,21.25,312.74,1.35,AA,Port of Canary Islands.,5310
+,Santa Fe,19.28,312.05,20.3,AA,"Town in New Mexico, USA.",5311
+,Saravan,-16.93,305.98,46.89,AA,Town in Laos.,14542
+,Sarh,-64.85,345.42,50.27,AA,Town in the Republic of Chad.,14547
+,Sarn,-77.34,305.28,11.37,AA,Town in Wales.,5326
+,Sarno,-44.37,305.85,20.29,AA,Town in Italy.,5327
+,Satka,-42.68,323.06,18.8,AA,Town in Russia.,5338
+,Sauk,-44.67,327.44,3.08,AA,"Town in Wisconsin, USA.",5339
+,Savannah,22.02,312.22,1.34,AA,American colonial town (Georgia).,5344
+,Savich,-27.49,96.12,179.06,AA,Aleksey N. Savich; Russian astronomer (1811-1883).,5345
+,Say,-28.07,330.33,13.59,AA,Town in Niger.,5347
+,Scamander Vallis,15.89,28.53,269,VA,Ancient name of river at Troy (modern Turkey).,5353
+,Scandia,60.21,212.1,0,AL,Southern Scandinavia.,5354
+,Scandia Cavi,77.55,209.65,663.8,CB,"Named for classical albedo feature at 65N, 150W.",5355
+,Scandia Colles,65.47,220.87,1521.68,CO,From albedo feature name.,5356
+,Scandia Tholi,73.91,201.28,398.27,TH,"Named for classical albedo feature at 65N, 150W.",5357
+,Schaeberle,-24.37,50.23,158.67,AA,John M.; American astronomer (1853-1924).,5362
+x,Schiaparelli,-2.71,16.77,458.52,AA,Giovanni V.; Italian astronomer (1835-1910).,5366
+,Schmidt,-72.07,282.1,201.35,AA,Johann F.; German astronomer (1825-1884); Otto Y.; Russian geophysicist (1891-1956).,5375
+,Schöner,19.93,50.7,198.96,AA,Johannes; German geographer (1477-1547).,5390
+,Schroeter,-1.9,55.99,291.59,AA,Johann H.; German astronomer (1745-1816).,5380
+,Scylla Scopulus,-25.22,18.34,476.91,SC,"From albedo feature at 19S, 320W.",5397
+,Sebec,-39.5,99.41,63.54,AA,"Town in Maine , USA.",5399
+,Secchi,-57.84,102.15,223.41,AA,Angelo; Italian astronomer (1818-1878).,5402
+,Sefadu,28.74,325.03,10.84,AA,Town in Sierra Leone.,14204
+,Semeykin,41.51,8.75,73.51,AA,Boris Evgen'evich; Soviet astronomer (1900-1937).,5423
+,Seminole,-24.18,340.89,20.64,AA,"Town in Florida, USA.",5424
+,Senus Vallis,-5.23,213.04,22.18,VA,Classical river in Ireland.,5430
+,Sepik Vallis,-1.01,294.27,59,VA,River in New Guinea.,5434
+,Sevel,79.21,323.78,7.39,AA,Town in Denmark.,5444
+,Sevi,18.89,103.03,3.2,AA,Town in Russia.,5445
+,Sfax,-7.67,316.58,6.7,AA,Town in Tunisia.,5449
+,Shalbatana Vallis,7.33,317.91,1029,VA,"Word for ""Mars"" in Akkadian.",5460
+,Shambe,-20.58,329.31,35.58,AA,Town in Sudan.,5463
+,Shardi,10.05,344.68,16.71,AA,Town in Pakistan.,14205
+,Sharonov,27,301.47,99.92,AA,Vsevolod V.; Russian astronomer (1901-1964).,5470
+,Shatskiy,-32.36,345.11,69.46,AA,N. S.; Russian geologist.,5477
+,Shawnee,22.49,328.49,16.71,AA,"Town in Ohio, USA.",5478
+,Sian,19.96,312,4.06,AA,Town in Russia.,5511
+,Sibu,-23.02,340.28,17.63,AA,Town in Malaysia.,5513
+,Sibut,9.68,310.65,22.18,AA,Town in Central African Republic.,15070
+,Sigli,-20.31,329.19,30.3,AA,Town in Indonesia.,5526
+,Silinka Vallis,9.13,331.95,150.93,VA,River in Russia.,5534
+,Siloe Patera,35.3,6.55,39.08,PE,Classical albedo feature name.,15042
+,Simud Valles,19.09,321.99,987.99,VA,"Word for ""Mars"" in Sumerian. Note: Descriptor term changed to the plural (valles), and coordinates redefined 3/31/2008.",5544
+,Sinai,-19.78,290,0,AL,Biblical; named for area next to Mare Erythraeum (Indian Ocean).,5546
+,Sinai Dorsa,-12.77,281.08,456.54,DO,Classical albedo feature name.,5547
+,Sinai Fossae,-14.08,281.33,589.15,FO,Classical albedo feature name.,14924
+,Sinai Planum,-13.72,272.24,901.44,PM,Classical albedo feature name.,5548
+,Sinda,15.75,111.28,6.67,AA,Town in Russia.,5553
+,Singa,-22.43,342.67,13.14,AA,Town in Sudan.,5555
+,Sinop,-23.28,110.62,14.72,AA,Town in Turkey.,5557
+,Sinton,40.75,31.73,62.8,AA,William M.; American astronomer (1925-2004).,14290
+,Sinus Meridiani,-4.94,360,0,AL,"""Middle Bay,"" from Flammarion map.",5568
+,Sinus Sabaeus,-7.91,20,0,AL,Today's Red Sea; Saba was part of southern Arabian Peninsula.,5570
+,Sirenum Fossae,-35.57,197.26,2731.21,FO,Classical albedo feature name.,5575
+,Sisyphi Cavi,-72.2,353.7,423.63,CB,Classical albedo feature name.,5579
+,Sisyphi Montes,-69.65,13.08,200,MO,"From albedo feature at 67S, 348W.",5580
+,Sisyphi Planum,-69.64,6.41,1032.87,PM,Classical albedo feature name.,5581
+,Sisyphi Tholus,-75.68,341.47,27.52,TH,Classical albedo feature name.,14178
+,Sithonius Lacus,44.66,115,0,AL,Region inhabited by Sithonii; synonym of Thrace.,5585
+,Sitka,-4.28,320.77,16.89,AA,"Town in Alaska, USA.",5586
+,Siton Undae,75.55,297.28,222.97,UN,Classical albedo feature name.,14280
+,Sklodowska,33.52,357.05,109.72,AA,Marie; Polish-born French chemist (Mme P. Curie) (1867-1934).,5593
+,Slipher,-47.34,275.54,127.14,AA,Vesto M.; American astronomer (1875-1969); Earl C.; American astronomer (1883-1964).,5600
+,Smith,-65.76,257.27,74.33,AA,William; British geologist-engineer (1769-1839).,5603
+,Soffen,-23.73,140.86,58.31,AA,Gerald A.; American astrobiologist (1926-2000).,14206
+,Sögel,21.43,304.85,28.45,AA,Town in Germany.,5805
+,Sokol,-42.37,319.32,22.18,AA,Town in Russia.,5620
+,Solano,-26.74,108.95,9,AA,Town in Philippines.,5622
+,Solis Dorsa,-22.88,280.26,779.5,DO,Classical albedo feature name.,5623
+,Solis Lacus,-27.72,270,0,AL,"""Lake of the Sun""; the so-called ""Eye of Mars,"" connecting East with West.",5624
+,Solis Planum,-26.4,270.33,1811.23,PM,Classical albedo feature name.,5625
+,Somerset,-9.73,308.74,3.33,AA,"Town in Pennsylvania, USA.",5643
+,Soochow,16.73,331.18,30.06,AA,Town in China (Kiangsu).,5647
+,Souris,19.47,113.31,2.93,AA,"Town in Manitoba, Canada.",5654
+,South,-76.94,21.91,101.84,AA,James; British astronomer (1785-1867).,5656
+,Spallanzani,-58.01,86.38,71.69,AA,Lazzaro; Italian biologist (1729-1799).,5663
+,Spry,-3.7,321.57,7.67,AA,"Town in Utah, USA.",5672
+,Spur,22.02,307.74,8.09,AA,"Town in Texas, USA.",5674
+,Sripur,-30.74,259.29,22.99,AA,Town in Bangladesh.,5677
+,Stege,3.75,300.5,76.44,AA,Town in Denmark.,5689
+,Steinheim,54.57,190.65,11.28,AA,"Town in Bayern, Germany.",14286
+,Steno,-67.75,244.63,103.54,AA,Nicolaus; Danish geologist (1638-1686).,5697
+,Stobs,-4.96,321.7,12.06,AA,Town in Scotland.,5710
+,Stokes,55.63,171.29,62.74,AA,George G.; British physicist (1819-1903).,5712
+,Ston,46.87,122.55,6.49,AA,Town in Yugoslavia.,5714
+,Stoney,-69.61,221.49,161.37,AA,George J.; Irish physicist (1826-1911).,5717
+,Stura Vallis,22.71,142.47,75,VA,"Classical river east of Rome, Italy.",5731
+,Stygis Catena,23.25,150.57,65.38,CA,"From albedo feature at 30N, 200W.",5732
+,Stygis Fossae,26.92,149.83,385,FO,Albedo feature name.,5733
+,Styx,29.71,160,0,AL,"Great river around nether region, which souls must cross on journey from Earth.",5734
+,Styx Dorsum,30.81,151.86,90.67,DO,Albedo feature name.,5735
+,Suata,-18.91,106.67,23.9,AA,Town in Venezuela.,5739
+,Subur Vallis,11.63,306.85,26.2,VA,Classical river in Mauritania.,5741
+,Sucre,23.69,305.41,13.56,AA,Town in Colombia.,5742
+,Suess,-66.88,181.51,71.9,AA,"Eduard; Austrian geologist, engineer (1831-1914).",5747
+,Suf,16.34,321.78,9.41,AA,Town in Jordan.,5803
+,Sulak,18.17,281.39,25,AA,Town in Russia.,5751
+,Sulci Gordii,19.02,234.27,400,SU,Classical albedo feature name.,5752
+,Sumgin,-36.53,311.33,78.6,AA,M. I.; Russian cryopedologist.,5760
+,Sungari Vallis,-40.33,88.5,344.82,VA,"River in China, also known as Songhua Jiang.",14543
+,Surinda Valles,-28.8,324.89,80.07,VA,Name proposed by Soviets; found on Mars-5 Map.,5768
+,Surius Vallis,-61.2,311.28,30.76,VA,Lowell canal name.,5769
+,Surt,16.85,329.36,9.85,AA,Town in Libya.,5771
+,Suzhi,-27.41,86.1,24.63,AA,Town in China.,5780
+,Swanage,26.45,326.33,18.68,AA,Town in England.,5785
+,Syria,-19.78,260,0,AL,Province in Near East including Phoenicia; or one of the Cyclades (Homer).,5793
+,Syria Mons,-13.88,255.73,73.47,MO,Classical albedo feature name.,14573
+,Syria Planum,-12.09,256.1,735.74,PM,Classical albedo feature name.,5794
+x,Syrtis Major,9.88,70,0,AL,"Libyan Gulf, now Gulf of Sirte.",5795
+,Syrtis Major Planum,9.2,67.1,1214.86,PM,Albedo feature name; changed from Planitia to Planum.,5796
+,Sytinskaya,42.42,306.94,89.16,AA,Nadezhda Nikolaevna; Soviet astronomer (1906-1974).,5797
+,Tábor,-35.5,301.67,19.11,AA,"Town in Czechoslovakia. Note: Spelling changed from Tabor to Tábor March 9, 2009.",5811
+,Tabou,-45.1,324.96,7.68,AA,Town in Ivory Coast.,5812
+,Tader Valles,-48.78,207.7,200,VA,"Ancient name for present Segura River, Spain.",5818
+,Taejin,-35.2,85.66,28.06,AA,Town in the Republic of Korea.,5819
+,Tagus Valles,-6.68,114.54,144.58,VA,"Ancient and modern river in Spain, Portugal.",5821
+,Tak,-26.02,331.35,5.21,AA,Town in Thailand.,5829
+,Tala,-20.34,112.79,8.51,AA,Town in Tunisia.,5834
+,Talsi,-41.53,310.63,9.59,AA,Town in Latvia.,5840
+,Tame,-22.73,252.01,13.8,AA,Town in Colombia.,5843
+,Tanaica Montes,39.55,269.17,178.55,MO,Classical albedo name.,5849
+,Tanais,49.67,290,0,AL,"Present River Don, Russia.",5850
+,Tanais Fossae,38.74,273.51,172.95,FO,Classical albedo name.,5851
+,Tantalus Fluctus,35.93,264.32,794.34,FL,Albedo feature name.,5859
+,Tantalus Fossae,49.83,263.91,2361.86,FO,"From albedo feature at 35N, 110W.",5860
+,Tara,-44.01,307.16,32.94,AA,Town in Ireland.,5864
+,Tarakan,-41.21,329.56,39.31,AA,Town in Indonesia (Borneo).,5865
+,Tarata,-3.78,318.78,12.27,AA,Town in Bolivia.,5868
+,Tarma,16.54,109.85,9,AA,Town in Peru.,5871
+,Tarsus,23.12,319.74,18.55,AA,Town in Turkey.,5872
+,Tartarus Colles,21.24,175.19,1672.69,CO,"From albedo feature at 2N, 183W.",5874
+,Tartarus Montes,15.46,167.54,1086.46,MO,Classical albedo feature name.,5875
+,Tartarus Rupes,-6.5,175.71,97.46,RU,"Named for albedo feature at 2N, 183W.",5876
+,Tartarus Scopulus,-4.23,177.25,251.31,SC,"Named for albedo feature at 12S, 182W.",5877
+,Taus Vallis,-4.85,211.68,10.4,VA,Classical river in Caledonia (Scotland).,5882
+,Tavua,15.62,117.61,31.56,AA,Town in Fiji.,14336
+,Taxco,20.67,319.87,17.36,AA,Town in Mexico.,5888
+,Taytay,7.39,340.4,18.17,AA,Town in the Philippines.,14207
+,Taza,-43.57,314.7,24.28,AA,Town in Morocco.,5890
+,Tecolote,-24.55,253.16,47.93,AA,"Town in New Mexico, USA.",5894
+,Teisserenc de Bort,0.43,45.07,114.89,AA,Leon P.; French meteorologist (1855-1913).,5901
+,Tejn,15.39,106.42,3.77,AA,Town in Denmark.,5902
+,Telz,21.16,111.12,3.19,AA,Town in Germany.,5910
+,Tem',41.91,350.55,5.88,AA,Town in Russia.,5918
+,Tempe,39.67,290,0,AL,Greek valley south of Mt. Olympus noted for its beauty.,5912
+,Tempe Colles,33.75,277.44,34.49,CO,Classical albedo name.,5913
+,Tempe Fossae,40.42,288.6,2116.24,FO,"From albedo feature at 40N, 70W.",5914
+,Tempe Mensa,27.94,288.41,55.39,MN,"From albedo feature at 40N, 70W.",5915
+,Tempe Terra,38.69,289.39,1954.94,TA,"From albedo feature at 40N, 70W.",5916
+,Tenuis Cavus,84.76,1.39,51.53,CB,Classical albedo feature name.,6963
+,Tenuis Mensa,81.13,267.04,120.92,MN,Classical albedo feature name.,14160
+,Tepko,15.21,103.51,3.98,AA,Town in Australia.,5922
+,Terby,-27.96,74.14,171.5,AA,Francois J.; Belgian astronomer (1846-1911).,5924
+,Termes Vallis,-11.11,202.99,55.6,VA,"Classical river in ancient Lusitania, present Tormes River, Spain.",5928
+,Terra Cimmeria,-32.68,147.75,5855.87,TA,Classical albedo feature name.,5930
+,Terra Sabaea,2.72,51.3,4688.44,TA,Classical albedo feature name.,5931
+,Terra Sirenum,-39.49,205.85,3635.18,TA,Classical albedo feature name.,5932
+,Teviot Vallis,-43.37,102.26,143.89,VA,River in Scotland.,5942
+,Tharsis,0,260,0,AL,Connecting link between East and West; ancient Spanish town Tartessus.,5947
+x,Tharsis Montes,1.57,247.42,2058.91,MO,Classical albedo feature name.,5948
+,Tharsis Tholus,13.25,269.31,149.3,TH,Classical albedo feature name.,5949
+,Thaumasia,-34.68,275,0,AL,"Named for Thaumas, god of clouds; Arabia.",5952
+,Thaumasia Fossae,-47.75,268.95,996.18,FO,Classical albedo feature name.,5953
+,Thaumasia Planum,-21.66,294.78,799.6,PM,"Albedo feature at 30S, 75W.",5954
+,Thermia,19.67,109.17,2.76,AA,Town in Greece.,5968
+,Thila,18.11,155.52,5.37,AA,Town in Yemen.,14440
+,Thira,-14.47,175.98,21.84,AA,Town on Santorini Island in the Aegean Sea.,5973
+,Thom,-41.11,92.35,22.06,AA,Town in Thailand.,5974
+,Thoth,29.71,105,0,AL,Egyptian messenger god.,5982
+,Thule,-23.37,334.28,13.07,AA,Town in Greenland.,5985
+,Thyles Montes,-69.88,126.54,380,MO,Classical albedo feature name.,14179
+,Thyles Rupes,-69.32,132.28,548.75,RU,Name and feature changes 1984 from Ultimi Cavi and Thyles Chasma.,5987
+,Thymiamata,9.88,350,0,AL,"""Land of sweet-scented perfumes""; South Yemen or India.",5988
+,Tibrikot,12.56,305.13,59.08,AA,Town in Nepal.,5992
+,Tignish,-30.74,87.04,20.98,AA,"Town in Prince Edward Island, Canada.",5998
+,Tigre Valles,-12.02,322.91,102.82,VA,River in Peru.,14792
+x,Tikhonravov,13.28,35.93,343.7,AA,M. K.; Russian rocket scientist (1900-1974).,6001
+,Tikhov,-50.68,105.8,110.07,AA,Gavril A.; Russian astronomer (1875-1960).,6003
+,Tile,17.73,331.38,8.47,AA,Town in Somalia.,6005
+,Timaru,-25.27,337.66,18.4,AA,Town in New Zealand.,6009
+,Timbuktu,-5.56,322.48,65.68,AA,Town in Mali.,6010
+,Timoshenko,41.76,296,86.11,AA,Ivan Fedorovich; Soviet astronomer (1918-1941).,6013
+,Tinia Valles,-4.61,211.12,17.83,VA,Classical river in Italy.,6017
+,Tinjar Valles,37.54,124.27,400.58,VA,"Modern river in Sarawak, Malaysia.",6019
+,Tinto Vallis,-3.97,111.5,191.97,VA,River in Spain.,6021
+,Tisia Valles,-10.75,46.72,384.05,VA,"Ancient name for modern Tisza River, Ukraine.",6028
+,Tithoniae Catenae,-5.5,278.18,562,CA,Classical albedo feature name.,6030
+,Tithoniae Fossae,-4.32,276.96,838,FO,Classical albedo name.,6031
+,Tithonium Chasma,-4.6,275.71,802.78,CM,Classical albedo feature name.,6032
+,Tithonius Lacus,-4.94,275,0,AL,"""Tithonian Lake""; Tithonus received from his wife Eos eternal life but not eternal youth.",6033
+,Tiu Valles,16.23,325.14,1720,VA,"Word for ""Mars"" in old English (West Germanic).",6038
+,Tivat,-45.93,9.53,3.62,AA,Town in Montenegro.,14874
+,Tivoli,-14.33,100.91,32.8,AA,Town in Grenada.,14768
+,Tiwi,-27.56,335.24,21.15,AA,Town in Oman.,6039
+,Toconao,-20.85,285.31,17.16,AA,Town in Chile.,6976
+,Tokko,22.55,109.52,2.7,AA,Town in Russia.,6045
+,Tokma,21.31,108.57,3.28,AA,Town in Russia.,6047
+,Tolon,18.23,104.98,2.64,AA,Town in Russia.,6051
+,Tomari,19.98,113.78,5.29,AA,Town in Russia.,6054
+,Tombaugh,3.56,161.92,59.84,AA,Clyde William; American astronomer (1906-1997).,14166
+,Tombe,-42.4,315.45,5.99,AA,Town in Sudan.,6055
+,Tomini,16.26,125.88,7.77,AA,Town in Indonesia.,6950
+,Tooting,23.21,207.76,27.86,AA,Town in England.,6059
+,Torbay,17.87,114.08,6.33,AA,Town in Australia.,6060
+,Toro,17.04,71.82,41.4,AA,Town in Spain.,14521
+,Torsö,-44.29,308.82,15.3,AA,Town in Sweden.,6066
+,Torup,-27.89,97.81,42.72,AA,Town in Sweden.,6068
+,Tractus Albus,29.71,280,0,AL,"""White Tract"" in Latin.",6073
+,Tractus Catena,27,257.21,910.57,CA,Classical albedo feature name.,6074
+,Tractus Fossae,25.89,258.72,403.06,FO,Classical albedo feature name.,6075
+,Trebia Valles,32.08,150.12,179.8,VA,"Classical name for modern Trebbia River, Italy.",6078
+,Trinacria,-24.74,92,0,AL,Classical name for Sicily.,6083
+,Trinidad,-23.38,109.05,27.91,AA,Town in Peru.,6085
+,Triolet,-37.09,191.98,12.14,AA,Town in the Republic of Mauritius.,14404
+,Trivium Charontis,19.78,162,0,AL,"""Crossroad of Charon""; meeting place of several netherworld Canals.",6088
+,Troika,16.83,105.14,13.43,AA,Town in Russia.,6089
+,Trouvelot,16.09,347.02,148.77,AA,Étienne Léopold; French astronomer (1827-1895).,6094
+,Troy,23.17,307.38,9.59,AA,"Town in Idaho, USA.",6095
+,Trud,17.68,328.41,2.44,AA,Town in Russia.,6096
+,Trumpler,-61.43,209.29,75.35,AA,Robert J.; American astronomer (1886-1956).,6098
+,Tsau,49.49,121.06,6.61,AA,Town in Botswana.,6101
+,Tsukuba,48.58,134,1.86,AA,Japanese mission control site.,6111
+,Tuapi,16.98,104.34,4.48,AA,Town in Nicaragua.,6121
+,Tugaske,-31.78,258.89,30.89,AA,Town in Saskatchewan.,6124
+,Tumul,14.71,104.61,8.68,AA,Town in Russia.,6128
+,Tungla,-40.77,89.64,16.61,AA,Town in Nicaragua.,6133
+,Tura,-26.63,338.02,14.81,AA,Town in Russia.,6136
+,Turbi,-40.62,308.55,30.59,AA,Town in Kenya.,6138
+,Turma,17.31,108.11,6.68,AA,Town in Russia.,6143
+,Tuscaloosa,-0.02,28.73,59.66,AA,"Town in Alabama, USA.",6149
+,Tuskegee,-2.8,323.91,62.88,AA,"Town in Alabama, USA.",6152
+,Tycho Brahe,-49.41,146.12,105.27,AA,Danish astronomer (1546-1601). Note: Double crater.,6164
+,Tyndall,39.73,169.97,83.05,AA,John; British physicist (1820-1893).,6168
+,Tyras Vallis,8.33,309.85,99.13,VA,"Classical name for present Dniester River, Ukraine.",6169
+,Tyrrhena Dorsa,-24.2,115.72,779.4,DO,Albedo feature name.,6171
+,Tyrrhena Fossae,-22.23,105.8,305.55,FO,Classical albedo name.,6172
+,Tyrrhena Patera,-21.39,106.63,12.64,PE,"Classical albedo feature name. Note: Size changed Sept. 19, 2007 to correspond only to the central depression.",6174
+,Tyrrhena Terra,-11.9,88.84,2470.14,TA,Classical albedo feature name.,6175
+,Tyrrhenus Labyrinthus,-16.18,101.12,102.68,LB,Classical albedo feature name.,7024
+,Tyrrhenus Mons,-21.63,105.88,269.77,MO,Classical albedo feature name. Note: Name changed from Tyrhenna Mons.,14310
+,Uchronia,69.78,100,0,AL,"""Land of Agelessness.""",6182
+,Udzha,81.92,77.35,42.87,AA,Village in northern Russia.,6961
+,Ultima Lingula,-76.32,142.56,551.28,LN,Classical albedo feature name.,6203
+,Ultimi Scopuli,-77.88,179.04,560.47,SC,Classical albedo feature name.,6204
+,Ultimum Chasma,-81.1,151.37,322.09,CM,Classical albedo feature name.,6205
+,Ulu,22.49,107.32,3.43,AA,Town in Russia.,6206
+,Ulya,-17.9,111.68,8.02,AA,Town in Russia.,6209
+,Ulysses Colles,6.14,236.91,84.81,CO,Classical albedo feature name.,15017
+,Ulysses Fossae,9.95,236.93,849.94,FO,From albedo feature name.,6210
+,Ulysses Patera,2.95,238.58,57.86,PE,"Classical albedo feature name. Note: Size changed Sept. 19, 2007 to correspond only to the central depression.",6211
+,Ulysses Tholus,2.96,238.5,102.47,TH,Classical albedo feature name. Note: Name introduced to represent the entire edifice. See the entry for Ulysses Patera.,14311
+,Ulyxis Rupes,-68.78,160.02,383.09,RU,Classical albedo feature name.,6212
+,Umatac,42.52,137.26,17.16,AA,"Town in Guam, USA.",6216
+,Umbra,49.67,70,0,AL,"Means ""Shadow"" in Latin.",6218
+,Uranius Dorsum,23.79,284.96,542.08,DO,Named for albedo feature.,6235
+,Uranius Fossae,25.29,269.87,394.11,FO,Classical albedo feature name.,6236
+,Uranius Mons,26.9,267.85,265.17,MO,Classical albedo feature name. Note: Name introduced to represent the entire edifice. See the entry for Uranius Patera.,14312
+,Uranius Patera,26.32,267.2,114,PE,"Classical albedo feature name. Note: Size changed Sept. 19, 2007 to correspond only to the central depression.",6237
+,Uranius Tholus,26.25,262.43,61.39,TH,Classical albedo feature name.,6238
+,Urk,23.11,111.42,2.89,AA,Town in Netherlands.,6243
+,Utan,24.24,113.81,4.73,AA,Town in Russia.,6255
+,Utopia,49.67,110,0,AL,"Greek, meaning ""nowhere""; ideal state.",6259
+x,Utopia Planitia,46.74,117.52,3560.45,PL,Classical albedo feature name.,6260
+,Utopia Rupes,43.53,86.03,2492.68,RU,"Named for calssical albedo feature at 55N, 260W.",6261
+,Uzboi Vallis,-29.46,323.02,353.53,VA,Dry riverbed in Russia.,6266
+,Uzer,-1.22,358.25,9.24,AA,Town in France.,14208
+,Vaals,-3.96,327.03,10.85,AA,Town in the Netherlands.,6268
+,Vaduz,38.24,15.79,2,AA,Capital of the Principality of Liechtenstein.,14767
+,Valga,-44.32,323.36,15.7,AA,Town in Estonia.,6283
+x,Valles Marineris,-14.01,301.41,3761.28,VA,General name of the system of canyons honoring the scientific team of the Mariner 9 program.,6288
+,Valverde,20.1,304.24,34.92,AA,Town in the Dominican Republic.,6302
+,Varus Valles,-8.57,204.01,90.12,VA,"Classical name for present Var River, France.",6324
+,Vastitas Borealis,87.73,32.53,2002.91,VS,Classical albedo feature name.,6333
+,Vätö,-43.61,306.31,17.24,AA,Town in Sweden.,6464
+,Vaux,17.96,327.21,5.99,AA,Town in France.,6335
+,Vedra Valles,19.12,304.52,118,VA,Ancient European river (Great Britain).,6340
+,Verde Vallis,-0.5,29.88,133,VA,"River in Arizona, USA.",6353
+,Verlaine,-9.22,64.12,38.84,AA,Town in France.,6356
+,Vernal,5.9,355.55,55.51,AA,"Town in Utah, USA.",14269
+,Very,-49.17,182.97,114.81,AA,Frank W.; American astronomer (1852-1927).,6364
+,Viana,19.18,104.81,29.03,AA,Town in Brazil.,6375
+,Vichada Valles,-19.87,88.13,438.31,VA,River in Colombia.,6378
+,Victoria,-2.05,354.5,0.88,AA,Town in the Republic of Seychelles.,14522
+,Vik,-36.09,296.06,22.32,AA,Town in Iceland.,6386
+,Vils,39.04,348.32,6.68,AA,Town in Austria.,6389
+,Vinogradov,-19.83,322.26,209.66,AA,Aleksander P.; Soviet geochemist (1895-1975).,6394
+,Vinogradsky,-56.13,143.85,66.26,AA,Sergei N.; Russian microbiologist (1856-1953).,6395
+,Virrat,-30.73,257.12,50.67,AA,Town in Sweden.,6405
+,Vishniac,-76.52,84.12,80.47,AA,Wolf V.; American microbiologist (1922-1974).,6410
+,Vistula Valles,13.41,308.03,193,VA,Classical name for modern Wistla River in Poland.,6411
+,Vivero,48.97,118.83,27.13,AA,Town in Spain.,6417
+,Voeykov,-32.11,283.86,75.45,AA,A. I.; Russian climatologist and geographer (1842-1916).,6424
+,Vogel,-36.77,346.72,120.69,AA,Hermann Carl; German astronomer (1841-1907).,6426
+,Volgograd,48.1,135.03,1.59,AA,Soviet launch site.,6427
+,Vol'sk,23,308.76,8.46,AA,Town in Russia.,6435
+,Von Kármán,-64.27,301.3,90.29,AA,Theodore; Hugarian-American aeronautical engineer (1881-1963).,6441
+,Voo,-26.94,340.01,2.13,AA,Town in Kenya.,6448
+,Voza,23.34,306.47,2.71,AA,Town in Solomon Islands.,6454
+,Vulcani Pelagus,-34.68,345,0,AL,"Named for Vulcan, Roman god of fire.",6456
+,Wabash,21.36,326.36,40.71,AA,"Town in Indiana, USA.",6468
+,Wahoo,23.23,326.32,63.07,AA,"Town in Nebraska, USA.",6471
+,Waikato Vallis,-33.33,113.78,228.03,VA,River in New Zealand.,14745
+,Wajir,-27.02,105.54,11.85,AA,Town in Kenya.,6472
+,Wallace,-52.48,110.9,170.78,AA,Alfred R.; British biologist (1823-1913).,6478
+,Walla Walla Vallis,-9.88,305.54,22.99,VA,"River in Washington, USA.",6476
+,Wallops,46.59,132.72,1.84,AA,American launch site.,6480
+,Wallula,-9.92,305.6,12.13,AA,"Town in Washington, USA.",6481
+,Warra,20.75,322.37,10.12,AA,Town in Australia.,6490
+,Warrego Valles,-41.84,267.85,205.08,VA,Modern Australian River.,6491
+,Waspam,20.45,303.37,41.6,AA,Town in Nicaragua.,6493
+,Wassamu,25.57,306.79,16.3,AA,Town in Japan.,6494
+,Wau,-44.86,317.39,6.79,AA,Town in New Guinea.,6499
+,Weert,19.71,308.31,9.49,AA,Town in the Netherlands. (Spelling corrected from Weer.),6506
+,Wegener,-64.3,355.93,68.51,AA,Alfred L.; German geophysicist (1880-1930).,6508
+,Weinbaum,-65.53,114.57,82.01,AA,Stanley G.; American novelist (1902-1935).,6512
+,Wells,-59.94,122.4,98.28,AA,Herbert G.; British novelist (1866-1946).,6516
+,Wer,45.67,353.81,3.21,AA,Town in India.,6521
+,Wicklow,-2.01,319.47,21.5,AA,Town in Ireland.,6539
+,Wien,-10.57,139.75,115.14,AA,Wilhelm; German physicist (1864-1928).,6543
+,Williams,-18.39,195.86,123.2,AA,Arthur S.; British astronomer (1861-1938).,6552
+,Wilmington,21.6,312.53,1.35,AA,American colonial town (Delaware).,6554
+,Wiltz,15.54,159.21,1.26,AA,Town in Luxembourg.,14441
+,Windfall,-2.09,316.67,17.55,AA,"Town in Alberta, Canada.",6557
+,Wink,-6.51,318.66,10.16,AA,"Town in Texas, USA.",6559
+,Winslow,-3.74,59.16,1.08,AA,Town in Arizona.,7010
+,Wirtz,-48.24,334.14,120.26,AA,Carl Wilhelm; German astronomer (1876-1939).,6564
+,Wislicenus,-18.17,11.39,140.15,AA,Walter; German astronomer (1859-1905).,6565
+,W. Mareotis Tholus,35.56,272.04,13.19,TH,Classical albedo name.,6467
+,Woking,5.12,82.99,9.53,AA,Town in England.,14209
+,Woolgar,34.66,274.55,15.31,AA,Town in Australia.,6575
+,Woomera,48.07,132.62,2.26,AA,Australian launch site.,6576
+,Worcester,26.61,309.63,24.05,AA,"Town in New York, USA.",6577
+,Wright,-58.51,208.99,113.78,AA,William H.; American astronomer (1871-1959).,6582
+,Wukari,-31.81,257.2,38.21,AA,Town in Nigeria.,6586
+,Wynn-Williams,-55.1,60.21,66.31,AA,David D.; English astrobiologist (1946-2002).,14270
+,Xainza,0.78,356.06,23.96,AA,Town in China.,14210
+,Xanthe,9.88,310,0,AL,"""Golden-Yellow Land.""",6596
+,Xanthe Chaos,11.87,317.78,34.37,CH,Classical albedo feature name.,14161
+,Xanthe Dorsa,35.9,325.96,0,DO,Classical albedo feature name.,6597
+,Xanthe Montes,18.13,305.08,499.32,MO,Classical albedo feature name.,6598
+,Xanthe Scopulus,19.38,307.49,59.48,SC,Classical albedo feature name.,6599
+,Xanthe Terra,1.6,311.95,1867.65,TA,Classical albedo feature name.,6600
+,Xui,15.09,112.63,3.15,AA,Town in Brazil.,6619
+,Yakima,43.03,356.85,12.53,AA,"Town in Washington, USA.",6625
+,Yala,17.37,321.42,19.65,AA,Town in Thailand.,6628
+,Yalata,21.81,106.17,4.74,AA,Town in Australia.,6629
+,Yalgoo,4.93,84.23,17.38,AA,Town in Australia.,14211
+,Yaonis Regio,-39.67,40,0,AL,Named for Chinese Emperor Yao; flood occurred during his reign.,6639
+,Yar,22.27,320.85,6.18,AA,Town in Russia.,6640
+,Yaren,-43.88,222.55,9.19,AA,Town in Nauru.,14625
+,Yat,18.13,330.97,7.46,AA,Town in Niger.,6644
+,Yebra,20.79,105.69,4.85,AA,Town in Spain.,6649
+,Yegros,-22.3,336.34,13.98,AA,Town in Paraguay.,6650
+,Yellowknife,-4.58,137.44,0.12,AA,"Town in the Northwest Territories, Canada.",15032
+,Yorktown,22.88,311.35,8.01,AA,American colonial town (Virginia).,6671
+,Yoro,22.8,331.96,9.61,AA,Town in Honduras.,6672
+,Yungay,-43.87,315.25,19.69,AA,Town in Peru.,6681
+,Yuty,22.16,325.91,19.06,AA,Town in Paraguay.,6685
+,Zarand,-3.41,358.5,2.78,AA,Town in Iran.,14212
+,Zaranj,12.09,113.05,27.41,AA,Town in Afghanistan.,14337
+,Zarqa Valles,0.32,80.59,21.37,VA,River in Jordan.,14859
+,Zea Dorsa,-48.87,80.54,249.02,DO,Classical albedo feature name.,6708
+,Zephyria,0,165,0,AL,Land of the west wind.,6719
+,Zephyria Mensae,-11.62,171.98,333.61,MN,Albedo feature name.,6720
+,Zephyria Planum,-1.08,153.73,575.11,PM,Classical albedo feature name.,14164
+,Zephyria Tholus,-19.75,172.92,35.95,TH,Albedo feature name.,6721
+,Zephyrus Fossae,23.93,144.19,306.19,FO,Albedo feature name.,6722
+,Zhigou,-29.1,257.41,21.86,AA,Town in China.,6730
+,Zilair,-31.81,327.06,46.91,AA,Town in Russia.,6737
+,Zir,18.54,323.46,6.16,AA,Town in Turkey.,6743
+,Zongo,-33.76,318.31,46.83,AA,Town in Zaire.,6750
+,Zulanka,-2.27,317.84,43.12,AA,Town in Russia.,6946
+,Zumba,-28.67,226.93,2.93,AA,Town in Ecuador.,6951
+,Zuni,19.22,330.42,24.28,AA,"Town in New Mexico, USA.",6764
+,Zunil,7.7,166.19,10.26,AA,Mayan village in Guatemala.,6765
+,Zutphen,-13.85,174.32,38.29,AA,Town in The Netherlands.,6768
+
+,[Amet],23.45,302.6,0,AA,Town in India.,6776
+,[Ammonii Rupes],-6.52,175.8,100,RU,"Named for albedo feature at 6S, 183W.",6777
+,[Angusta Patera],-80.59,280.5,15.4,PE,Classical albedo name. Name dropped Sept. 2006 because feature was incorrectly named.,275
+,[Anseris Cavus],-29.71,95.5,35,CB,Named for albedo feature Anseris Fons. Same feature as Peraea Cavus.,6781
+,[Apodis Catena],-26.93,103.2,0,CA,Classical albedo name.,6782
+,[Arena Rupes],13.35,70.5,375,RU,Name changed in 1982 to Arnus Vallis.,6783
+,[Australis Patera],-80.09,308.3,12.7,PE,Classical albedo name. Name dropped Sept. 2006 because feature was incorrectly named.,490
+,[Australis Tholus],-58.7,37,40,TH,Classical albedo feature name; dropped in 1978.,6787
+,[Bathys Planum],-42.66,254,626,PM,Classical albedo feature; name changed to Icaria Planum.,6789
+,[Cavi Frigores],-78.97,300.2,228,CB,"From classical albedo feature Polus Frigoris, at 84S, 30W. Name dropped Sept. 2006, and area covered by this feature included with Cavi Angusti.",1089
+,[Cavi Novi],-67.26,30,535,CB,Classical albedo feature name; (dropped 1984).,6799
+,[Cerberus Rupes],8.3,164.6,1254,RU,"From albedo feature at 10n, 212W. Changed to Cerberus Fossae.",6801
+,[Charitum Tholus],-54.68,319,0,TH,"Changed to Oceanidum Mons, 1984.",6803
+,[Deva Valles],-7.81,203.1,0,VA,Classical river in Scotland.,6816
+,[Diacria Patera],34.58,227.4,65.5,PE,"From albedo feature at 48N, 170W. Note: Name dropped 12/7/2007 because imagery has shown that the feature is not a patera.",1523
+,[Drinus Valles],-22.96,342.5,0,VA,Ancient European river (Yugoslavia); dropped 1984.,6819
+,[Erythraeum Planum],-34.18,295,1750,PM,Name changed to Bosporos Planum.,6824
+,[Frigoris Scopulus],79.38,176,0,SC,Classical albedo feature; name dropped 1984.,6830
+,[Galaxias Mensae],36.18,147.3,327,MN,Albedo feature name. (Named dropped. Feature is part of Galaxias Colles.),6832
+,[Gatico],-20.87,338.87,18.29,AA,"Town in Chile. Note: Name dropped November 10, 2011 because higher resolution images have shown there is no crater at this location.",2114
+,[Hilo],-44.46,324.5,20,AA,"Town in Hawaii, USA. Name dropped because crater cannot be located on imagery.",6842
+,[Hyperboreus Scopulus],82.41,200,0,SC,Classical albedo feature name; dropped 1984.,6846
+,[Hypernotius Scopulus],-77.86,88,0,SC,Classical albedo feature name; dropped 1984.,6847
+,[Iaxartes Tholus],71.8,345,53,TH,Classical albedo feature name; name dropped 1979.,6848
+,[Isidis Regio],19.78,85,0,AL,Isis' Region; Isis was Egyptian goddess of heaven and fertility.,6849
+,[Jeki],23.65,307.7,0,AA,Town in Ethiopia.,6851
+,[Kison Tholus],72.81,2,50,TH,Classical albedo feature name; name dropped in 1979.,6857
+,[Labeatis Fossae],20.68,265,616,FO,"Previously named feature at 30N, 75W; expanded coordinates. Name dropped because in the database twice.",6859
+,[Misk],-0.89,324.5,10,AA,Town in Turkey. Name dropped because crater cannot be located on imagery.,6870
+,[Musmar],24.54,304.3,0,AA,Small town in Sudan.,6876
+,[Nepenthes Patera],11.86,89,25,PE,Classical albedo feature name; dropped 1979.,6877
+,[Oenotria Scopulus],-7.77,77.36,1615,SC,Classical albedo feature name. Note: Name changed to Oenotria Scopuli 6/13/2011.,4409
+,[Olympia Planitia],81.4,180,1100,PL,"Classical albedo feature name. Name dropped because the region is high relative to the surrounding area, and planitia is therefore not a correct descriptor term.",6881
+,[Ortygia Tholus],69.78,352,100,TH,Classical albedo feature name; dropped in 1979.,6882
+,[Peneus Mons],-30.9,86.1,0,MO,Albedo feature name. Same feature as Peraea Mons.,6884
+,[Pityusa Dorsa],-64.24,29.5,397,DO,From albedo feature; name changed to Pityusa Rupes.,6886
+,[Syrtis Major Planitia],9.39,69.5,1262,PL,Classical albedo feature name; changed from Planitia to Planum 1982.,6910
+,[Terra Meridiani],-7.12,4,1622,TA,"Classical albedo feature name. Name dropped when new boundaries for regional features were defined in July, 2001.",6912
+,[Thyles Chasma],-70.79,127.5,235,CM,Classical albedo feature; name changed to Thyles Rupes.,6914
+,[Tithoniae Catena],-5.44,278,380,CA,Classical albedo feature name. Name dropped because in the database twice.,6915
+,[Tithoniae Fossae],-6.33,277.5,492,FO,Classical albedo feature name. Name dropped because in the database twice.,6916
+,[Tono],-44.86,307.8,10,AA,Town in Japan. Name dropped because crater cannot be located on imagery.,6921
+,[Tyrrhena Mons],-24.15,101.1,107,MO,"Classical albedo name. Note: Name dropped May 18, 2012 because of duplication with the name Tyrrhenus Mons; feature now part of Ausonia Montes.",6173
+,[Ultimi Cavi],-74.32,155.5,320,CB,See Thyles Rupes; name dropped 1984.,6922
+,[Wum],15.92,113.8,0,AA,Town in Cameroon. Name dropped because crater cannot be located on imagery.,6930

@@ -1,0 +1,258 @@
+* ------------------------------------------ 
+* ATLAS OF FULL DISK LUNAR IMAGES:  URL LIST
+* ------------------------------------------ 
+
+* This is a list of URL's for downloading calibrated full disk images of the Earth's Moon
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* with or without the associated calibration data.
+
+* It is part of a larger set at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* where the Calibration data for these and additional full disk images can be found.
+
+
+* Please note that the persons who have made their images available for personal viewing 
+* and downloading at the URL's listed below retain all rights to their work.
+
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 March 1 (revised 2009 5 June)
+
+
+* ------------------------------------------------------------------ 
+* Calibrated Full Disk images by various amateurs:
+* ------------------------------------------------------------------ 
+
+* Pete Lawrence
+http://www.digitalsky.org.uk/lunar/2007-03-20_18-58-07_IR742-crescent-mosaic.jpg
+
+* Mick Hyde
+http://mickhyde.googlepages.com/moon-180507.jpg
+
+* Stefan Lammel
+http://k43.pbase.com/o6/88/715088/1/77453362.u3sb9AxL.0704191934crescent.jpg, 77453362_u3sb9AxL_0704191934crescent.jpg
+
+* Mario Weigand
+http://www.skytrip.de/mond/mond2008-12-30a.jpg
+
+* Mario Weigand
+http://www.skytrip.de/mond/mond2009-01-29a.jpg
+
+* AstronoMinsk imagers
+http://objectstyle.org/astronominsk/Moon/Moon2007/070520_moon.JPG
+
+* Astroclub Radebeul
+* http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o74373e691f4462530b72dee35ab1d39e&kat=0&ukat=Mond
+http://bilder.astroclub-radebeul.de/images/objects/o74373e691f4462530b72dee35ab1d39e/1280.jpg
+
+* Astroclub of Kiev
+http://www.astroclub.kiev.ua/gallery/data/media/3/moon_20080509_max_100.jpg
+
+* Pavel Presnyakov
+* http://www.astroclub.kiev.ua/gallery/details.php?image_id=1025
+http://www.astroclub.kiev.ua/gallery/data/media/3/001_008_final.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080609_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080609_1545UT.jpg
+
+* Mario Weigand
+* http://www.skytrip.de/monvid203c.htm
+http://www.skytrip.de/mond/mond2008-02-13-2a.jpg
+
+* Tom Talbott
+*http://home.avvanta.com/~thomast/astro/highres.html
+http://home.avvanta.com/~thomast/astro/moon20030706_high.jpg
+
+* Thomas Böhme
+* http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o80340ea1421afd6e331c9dc11f9fef18&kat=0&ukat=Mond
+http://bilder.astroclub-radebeul.de/images/objects/o80340ea1421afd6e331c9dc11f9fef18/uebersicht_mittel.jpg
+
+* Dmitry Makolkin
+http://www.makolkin.ru/Images/090104/Moon_TAL-250K_IR-Pro-742_DMK31_090104_dvmak.jpg
+
+* Bart Declercq
+* http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/slides/MoonMosaic_20080215.html
+http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/MoonMosaic_20080215.jpg
+
+* Maximilian Teodorescu
+* http://lpod.org/coppermine/displayimage.php?pos=-3826
+http://lpod.org/coppermine/albums/userpics/The%20MOON%20%20a%20colorful%20world.jpg
+
+* Mario Weigand
+* http://www.skytrip.de/monvid172b.htm
+http://www.skytrip.de/mond/mond2007-12-19a.jpg
+
+* Mario Weigand
+http://www.skytrip.de/mond/mond2009-01-06a.jpg
+
+* Aleksei Prudnikov
+http://www.astroclub.kiev.ua/gallery/data/media/3/Fin_Moon_Panorama._5.02.09_90.jpg
+
+* National Astronomical Observatory (Japan)
+http://www.nao.ac.jp/Gallery/SolSys/Moon/m010602l.jpg
+
+* Dmitry Makolkin
+http://www.makolkin.ru/Images/090108/Moon_TAL-250K_IR-PRO-742_DMK31_090108_dvmak.jpg
+
+* Aleksei Prudnikov
+* http://www.astroclub.kiev.ua/gallery/details.php?image_id=1329
+http://www.astroclub.kiev.ua/gallery/data/media/3/6_1_Untitled_Panorama_85_f_2.jpg
+
+* Mario Weigand
+http://www.skytrip.de/mond/mond2006-01-13a-fc.jpg
+
+* Stefan Lammel
+http://k53.pbase.com/o6/88/715088/1/74340634.CmtQ9shN.070201fullmoon_big.jpg, 74340634_CmtQ9shN_070201fullmoon_big.jpg
+
+* AstronoMinsk imagers
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090110.jpg
+
+* National Astronomical Observatory (Japan)
+http://www.nao.ac.jp/Gallery/SolSys/Moon/m010705l.jpg
+
+* Daniel Chang
+* http://lpod.org/coppermine/displayimage.php?pos=-3237
+http://lpod.org/coppermine/albums/userpics/_MG_9946nTSS.jpg
+
+* Bart DeClercq
+http://bartcentral.dommel.be/Astronomy/Moon/2008-09-14/FullMoon_20080914_21h30UT.jpg
+
+* Mario Weigand
+http://www.skytrip.de/mond/mond2005-10-17c-fc.jpg
+
+* Pete Lawrence
+http://www.digitalsky.org.uk/lunar/2007-04-02_23-01-52_full-moon.jpg
+
+* Maciek Michalunio
+* http://lpod.org/coppermine/displayimage.php?pos=-3668
+http://lpod.org/coppermine/albums/userpics/Pe%26%23322%3Bnia38%25.jpg
+
+* Mario Weigand
+* http://www.skytrip.de/monvid50b.htm
+http://www.skytrip.de/mond/mond2005-03-25a.jpg
+
+* Dmitry Makolkin
+http://www.makolkin.ru/Images/081113/PAN_Moon_081113_TAL-250K_IR-Pro-742_VAC-135_dvmak_var2.jpg
+
+* Zac Pujic
+* http://www.iceinspace.com.au/forum/archive/index.php/t-11759.html
+http://astroimg.org/colourlunar/ColourMay13PujicHigh.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060810_moon.jpg
+
+* AstronoMinsk imagers
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090113_2215UT.jpg
+
+* AstronoMinsk imagers
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080819_2252UT.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031014/mond_20031014_0257-0335utc_106tb.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031015/mond_20031015_0320-0347utc_90tb.jpg
+
+* Thomas Böhme
+http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o4d4fea72b5d59a85a062c27f079de11e&kat=0&ukat=Mond
+http://bilder.astroclub-radebeul.de/images/objects/o4d4fea72b5d59a85a062c27f079de11e/1200-x-1600.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060814_moon.jpg
+
+* Astroclub of Kiev
+* http://www.astroclub.kiev.ua/gallery/details.php?image_id=1243 
+http://www.astroclub.kiev.ua/gallery/data/media/3/Moon_23.07.08_80.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031016/mond_20031016_0329-0353utc_79tb.jpg
+
+* Mario Weigand
+http://www.skytrip.de/mond/mond2008-10-20a.jpg
+
+* Astroclub of Kiev
+* http://www.astroclub.kiev.ua/gallery/details.php?image_id=1244
+http://www.astroclub.kiev.ua/gallery/data/media/3/2_100_Moon_24.07.08_3.48-4.02msk.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060717_moon.jpg
+
+* Pavel Presnyakov
+http://www.astroclub.kiev.ua/gallery/data/media/3/001_012_final.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031017/mond_20031017_0337-0416utc_67tb.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060816_moon.jpg
+
+* Dave Erickson
+* http://www.hbastro.com/Moon%20Nov%2017%202000.html
+http://www.hbastro.com/HBAstro%20Images/LunarPlanetary/Moon-11-17-2000-1600.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080725_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080725_0050UT.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20030918/mond_20030918_03utc_s.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060718_moon.jpg
+
+* Pavel Presnyakov
+http://www.astroclub.kiev.ua/gallery/data/media/3/001_009.jpg
+
+* Vern Raben
+* http://www.raben.com/weblog/category/astronomy/lunar/
+http://www.raben.com/lunar/moon-2007-09-04-0555mdt.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031018/mond_20031018_0254-0330utc_59tb.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060817_moon.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080627_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080627.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031019/mond_20031019_0404-0435utc_55tb_s.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2006/060720_moon.jpg
+
+* Michael Theusner
+* http://www.muk.uni-hannover.de/~theusner/mond/
+http://www.muk.uni-hannover.de/~theusner/mond/20031020/mond_20031020_0313-0339utc_57tb.jpg
+
+* European Southern Observatory
+* http://www.eso.org/public/outreach/press-rel/pr-1999/pr-02-99.html
+http://www.eso.org/public/outreach/press-rel/pr-1999/phot-02c-99-hires.jpg
+
+* AstronoMinsk imagers
+* http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080530_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080530.jpg
+
+* AstronoMinsk imagers
+http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080925_0300UT.jpg

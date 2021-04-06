@@ -1,0 +1,126 @@
+* ------------------------------------------------------------- 
+* ATLAS OF FULL DISK LUNAR IMAGES:  LTVT Photo Calibration Data
+* ------------------------------------------------------------- 
+
+* For the calibration data file to work without editing, 
+* place the files in a folder called:
+*   C:\LTVT\Images\
+* If files are placed in another folder the folder designation 
+* will need to be edited accordingly.
+
+* Alternatively, this file can be used in conjunction with the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* in which case a new file of calibration lines will be generated automatically
+* substituting the destination directory to which the files were saved.
+
+* The URL's for these images can be found at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 May 30 (revised 2009 May 31 and 2009 June 03)
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* Full disk images by various amateurs:
+
+* Christian Arsidi
+* Time of this photo guessed from appearance of shadows
+U0, 2009/4/30, 21:00:00, 2.3, 48.8, 100, 3744, 5616, 1.976, -0.087, 105.230, 1.511, 2227, 448, 33.998, -61.464, 2597, 5300, 18.174, 71.384, 1, C:\LTVT\Images\lalunedu30avril200937imb.jpg
+
+* AstronoMinsk Imagers
+U0, 2009/4/6, 18:10:00, 27.5, 54, 300, 4200, 4600, 3.990, 4.351, 39.491, 1.466, 1597, 278, 4.345, -69.343, 2989, 4229, -2.414, 72.505, 1, C:\LTVT\Images\Moon_20090406_IR.jpg
+
+U0, 2009/4/29, 18:05:00, 27.5, 54, 300, 2848, 4664, 0.794, -1.900, 118.930, 1.511, 1824, 262, 48.651, -64.360, 1533, 4311, 45.547, 61.755, 1, C:\LTVT\Images\Moon_20090429.jpg
+
+U0, 2009/4/28, 18:00:00, 27.5, 54, 300, 2848, 4664, -0.579, -3.356, 131.194, 1.511, 1824, 191, 68.673, -67.058, 1237, 4231, 53.620, 59.676, 1, C:\LTVT\Images\Moon_20090428.jpg
+
+U0, 2009/4/27, 16:25:00, 27.5, 54, 300, 2753, 4464, -2.039, -4.699, 144.227, 1.513, 684, 3710, 64.300, 45.877, 1977, 163, 68.673, -67.058, 1, C:\LTVT\Images\Moon_20090427.jpg
+
+U0, 2009/5/2, 17:08:00, 27.5, 54, 300, 5707, 7645, 4.055, 2.810, 82.784, 1.515, 2352, 219, 53.658, -83.062, 4921, 7001, 8.265, 65.694, 1, C:\LTVT\Images\Moon_20090502.jpg
+
+U0, 2009/4/23, 04:10:00, 27.5, 54, 300, 2744, 3673, -5.874, -4.937, -160.600, 1.526, 890, 3382, -72.478, 49.874, 2142, 488, -94.705, -66.574, 1, C:\LTVT\Images\Moon_20090423.jpg
+
+* Bareket Observatory
+* Time of these photos received via e-mail
+U0, 2009/4/28, 16:47:00, 35.03169, 31.88822, 265.5, 3508, 2480, -0.807, -3.790, 131.814, 1.511, 399, 1207, 55.060, -59.077, 3223, 1166, 53.620, 59.676, 1, C:\LTVT\Images\moon280409.jpg
+
+U0, 2009/5/1, 17:38:00, 35.03169, 31.88822, 265.5, 2643, 1775, 2.860, 1.016, 94.733, 1.513, 2320, 333, 18.174, 71.384, 408, 963, 13.952, -54.512, 1, C:\LTVT\Images\moon01052009.jpg
+
+* Tom Bash
+U0, 2009/5/26, 03:38:00, -118.5, 34.9, 1000, 2728, 2051, -1.177, -3.221, 156.671, 1.291, 1931, 1477, 69.713, 29.698, 391, 1076, 76.388, -53.970, 1, C:\LTVT\Images\Moon_May26.jpg
+
+* Henrik Bondo
+U0, 2006/3/11, 23:08:00, 11.7858, 55.2858, 40, 1916, 1916, 2.278, -4.333, 34.859, -0.395, 931, 211, -2.027, 55.180, 794, 1613, -10.084, -52.479, 1, C:\LTVT\Images\Col55141_-039a_11mar06_2308UT.jpg
+
+U0, 2006/11/2, 22:16:00, 11.7858, 55.2858, 40, 1916, 1916, -1.954, -0.479, 34.853, -1.120, 974, 240, -2.027, 55.180, 821, 1650, -10.084, -52.479, 1, C:\LTVT\Images\Col55147_-112a_2nov06_2216UT.jpg
+
+U0, 2007/3/26, 18:45:00, 11.7858, 55.2858, 40, 1043, 1512, 7.268, -5.285, 84.668, 0.545, 334, 155, 10.503, 51.570, 314, 1299, 13.952, -54.512, 1, C:\LTVT\Images\1_FullDisc_Moon_26mar07_1845UT_1512px.jpg
+
+* Daniel Borcard
+U0, 2003/5/11, 02:25:00, -73.595667, 45.850528, 100, 2000, 2532, -7.143, -6.068, 62.524, -0.300, 743, 254, -2.027, 55.180, 668, 2230, -12.121, -62.331, 1, C:\LTVT\Images\Daniel Borcard\Lune_mos2.jpg
+
+* Pete Lawrence
+U0, 2009/3/30, 19:15:00, -0.8, 50.7, 20, 3646, 5237, -3.099, -5.489, 124.239, 1.351, 2437, 571, 39.919, 58.581, 1263, 4955, 48.651, -64.360, 1, C:\LTVT\Images\2009-03-30_19-15-32_Red-mosaic-final.jpg
+
+U0, 2009/3/31, 20:15:00, -0.8, 50.7, 20, 3969, 5832, -2.028, -4.500, 111.527, 1.365, 1780, 554, 35.220, 67.546, 2083, 5261, 48.651, -64.360, 1, C:\LTVT\Images\2009-03-31_20-12-54_Red_mosaic-final_flat_fullsize.jpg
+
+U0, 2009/4/2, 20:30:00, -0.8, 50.7, 20, 3402, 5238, 0.188, -1.777, 87.012, 1.396, 965, 274, 8.265, 65.694, 1233, 4566, 23.278, -51.338, 1, C:\LTVT\Images\2009-04-02_mosaic_Pete-Lawrence.jpg
+
+* Jean-Yves Letellier
+* Times of the following photos guessed from the appearance of the shadows
+U0, 2009/5/2, 20:30:00, 2.0000, 48.7667, 161, 1496, 4628, 3.883, 3.051, 81.073, 1.516, 736, 179, 4.345, -69.343, 825, 4390, 18.174, 71.384, 1, C:\LTVT\Images\mosa%202mai.jpg
+
+U0, 2009/5/2, 20:30:00, 2.0000, 48.7667, 161, 1768, 5488, 3.883, 3.051, 81.073, 1.516, 865, 205, 4.345, -69.343, 972, 5202, 18.174, 71.384, 1, C:\LTVT\Images\2mai%20ombres.jpg
+
+U0, 2009/5/2, 20:30:00, 2.0000, 48.7667, 161, 1148, 4172, 3.883, 3.051, 81.073, 1.516, 920, 3601, 66.140, 43.412, 911, 565, 62.217, -49.240, 1, C:\LTVT\Images\2mai%20limbe.jpg
+
+U0, 2009/2/28, 18:00:00, 2.0000, 48.7667, 161, 2556, 2615, -5.970, -6.149, 130.294, 0.789, 2262, 751, 56.608, 46.179, 707, 2473, 55.060, -59.077, 1, C:\LTVT\Images\28%20fevrier.jpg
+
+U0, 2009/2/28, 18:00:00, 2.0000, 48.7667, 161, 2133, 3517, -5.970, -6.149, 130.294, 0.789, 1491, 732, 52.885, 58.994, 673, 3216, 45.545, -11.801, 1, C:\LTVT\Images\28%20fevrier%2075%25.jpg
+
+U0, 2009/3/31, 19:00:00, 2.0000, 48.7667, 161, 2802, 4880, -1.979, -4.631, 112.163, 1.365, 1975, 376, 33.998, -61.464, 1385, 4288, 33.989, 58.500, 1, C:\LTVT\Images\31%20mars%202.jpg
+
+U0, 2009/2/3, 18:00:00, 2.0000, 48.7667, 161, 1608, 5184, -5.313, -6.139, 74.443, 0.127, 863, 326, 4.345, -69.343, 960, 4924, 3.211, 63.599, 1, C:\LTVT\Images\815%203%20fevrier.jpg
+
+U0, 2008/4/11, 19:00:00, 2.0000, 48.7667, 161, 2160, 3549, 4.982, -4.353, 107.673, 1.276, 1060, 333, 33.989, 58.500, 469, 3269, 33.998, -61.464, 1, C:\LTVT\Images\lune%2011%20avril.jpg
+
+* Vicente J. Molina 
+*Time of following image guessed from shadows; geometric accuracy is very low
+U0, 2008/11/5, 19:00:00, -0.5500, 38.1833, 0, 2662, 3545, -5.960, 1.214, 88.489, -1.550, 1572, 657, 18.770, 45.432, 715, 2727, 5.554, -35.380, 1, C:\LTVT\Images\cuartocrecienteweb.jpg
+
+* Alex Sanz
+* Two images in same frame
+U0, 2007/7/12, 03:33:00, -3.367, 41.417, 1000, 2357, 2433, 3.823, -5.843, -146.068, 1.146, 294, 739, -67.501, -44.435, 1091, 261, -69.408, 32.113, 1, C:\LTVT\Images\LUN-12-7-07-03-33TU-11.jpg
+
+U0, 2007/7/13, 04:13:00, -3.367, 41.417, 1000, 2357, 2433, 4.918, -5.384, -158.658, 1.129, 1927, 1347, -73.119, 36.953, 937, 1910, -78.255, -60.646, 1, C:\LTVT\Images\LUN-12-7-07-03-33TU-11.jpg
+
+* Nick Smith
+U0, 2009/3/29, 18:30:00, -1.25, 51.75, 68, 2550, 5271, -4.121, -6.037, 136.830, 1.339, 1143, 651, 56.608, 46.179, 1418, 4308, 56.022, -51.508, 1, C:\LTVT\Images\110763337_qk7ec8P9_2903093_1dayoldMoon.jpg
+
+U0, 2009/3/1, 18:30:00, -1.25, 51.75, 68, 2886, 4380, -5.442, -6.322, 117.848, 0.813, 1169, 256, 35.220, 67.546, 1475, 3887, 48.651, -64.360, 1, C:\LTVT\Images\109748126_tXYk98Cn_010309902.jpg
+
+* George Tarsoudis
+U0, 2008/8/23, 22:41:22, 25.8744, 40.8475, 10, 1200, 824, -0.905, -5.961, -90.784, -0.361, 557, 162, -30.207, 54.442, 583, 578, -17.996, -44.167, 1, C:\LTVT\Images\George Tarsoudis\080824_moon_tar.jpg
+
+* Jan Timmermans
+U0, 2003/9/22, 01:25:00, 5, 52, 0, 1257, 2053, -5.556, -5.845, -133.627, 1.258, 541, 237, -60.275, 50.664, 668, 1890, -59.301, -65.598, 1, C:\LTVT\Images\moon_20030921_25d8h_pf_birb_toucam_0000.jpg
+
+U0, 2005/1/24, 21:40:00, 5, 52, 0, 2947, 2934, -0.454, -6.195, 5.022, -1.583, 981, 304, -2.027, 55.180, 2001, 2653, 4.345, -69.343, 1, C:\LTVT\Images\moon_2xb_14d7h_birb_sc3abwraw_2005-01-24.jpg
+
+U0, 2005/1/15, 17:23:00, 5, 52, 0, 907, 1656, 7.358, 2.954, 116.506, -1.525, 383, 154, 52.885, 58.994, 418, 1386, 46.459, -50.353, 1, C:\LTVT\Images\moon_5d19h_pf_birb_sc3acolour_2005-01-15.jpg
+
+U0, 2002/2/18, 16:45:00, 5, 52, 0, 1000, 1000, -6.095, 5.263, 104.334, -1.405, 610, 112, 32.462, 61.613, 636, 839, 23.608, -42.463, 1, C:\LTVT\Images\moon_20020218_6_days.jpg
+
+* zamb0ni
+U0, 2009/4/2, 01:22:00, -83.6, 42.3, 200, 3157, 1927, -0.663, -3.122, 96.730, 1.384, 272, 1334, 25.354, 59.231, 2850, 1302, 33.998, -61.464, 1, C:\LTVT\Images\3408992858_d2503d374a_o.jpg
+

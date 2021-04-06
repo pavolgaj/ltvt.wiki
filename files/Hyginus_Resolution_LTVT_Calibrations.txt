@@ -1,0 +1,46 @@
+* LTVT Photo Calibration Data
+
+* Extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by Jim Mosher (jimmosher@yahoo.com)
+
+* For the calibration data file to work without editing place the files in the folder C:\LTVT\
+* If files are placed in another folder please edit the lines accordingly.
+
+*  Please edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* Rik Hill:
+U0, 2007/2/25, 09:52:00, 249.2680, 32.4167, 2520, 640, 480, 5.338, -6.256, 82.359, -0.274, 562, 17, 0.359, 1.168, 97, 338, 8.307, 7.672, 1, C:\LTVT\Tries_nofilt_07Feb25_0252d.jpg
+
+* Consolidated Lunar Atlas:
+U0, 1966/5/28, 04:11:12, 249.2680, 32.4167, 2520, 2360, 1852, 0.461, -5.775, 79.762, 0.293, 325, 59, -8.714, 18.698, 1663, 1652, 6.784, 1.603, 1, C:\LTVT\D14.jpg
+
+* Bart Declercq
+U0, 2008/2/15, 17:50:00, 3.79, 50.87, 25, 1898, 1248, 1.733, -5.974, 70.376, -0.046, 1700, 105, 2.434, 3.258, 1206, 978, 6.966, 13.233, 1, C:\LTVT\Rimae_20080215_18h00UT.jpg
+
+* Stefan Lammel:
+U0, 2007/3/26, 22:17:00, -0.4, 51.5, 100, 1859, 884, 6.882, -5.088, 82.874, 0.550, 1751, 242, 12.617, 9.466, 243, 706, -4.869, 3.750, 1, C:\LTVT\83960073_meAWIY66_070326231327hygtriesx1_5.jpg
+
+* Bob Pilz:
+U0, 2007/1/27, 01:35:00, -82.55, 35.6, 850, 947, 1268, 3.398, -5.857, 79.349, -1.017, 508, 113, 4.317, 11.398, 87, 1007, 2.434, 3.258, 1, C:\LTVT\100556021_8KByjcPp_MoonHyginus2xForSmallCraters.jpg
+
+* Ed Roach (note: the time is a guess, it is not specified in the filename)
+U0, 2007/10/31, 10:00:00, -71.2, 42.1, 0, 1280, 960, 7.745, -4.386, -63.970, -1.392, 12, 560, 2.434, 3.258, 1098, 362, 12.617, 9.466, 1, C:\LTVT\Ariadaeus__Hyginus___Triesnecker_10-31-07_300frames_41ap.jpg
+
+* Francois Emond:
+U0, 2007/8/5, 04:32:00, 6, 44.5, 1000, 1275, 1082, 0.559, -5.126, -79.807, 0.650, 164, 548, 2.434, 3.258, 1176, 669, 8.306, 7.684, 1, C:\LTVT\Tries-LPOD.jpg
+
+* Wes Higgins (note: the time is a guess, it is not specified on the website):
+U0, 2007/8/3, 11:00:00, -96.9, 35.25, 800, 1436, 1035, -1.518, -3.078, -58.682, 0.706, 610, 15, 4.317, 11.398, 839, 777, 8.306, 7.684, 1, C:\LTVT\Rima-Hyginus-08-03-07.jpg
+
+* Lunar Orbiter
+U1, 1967/5/17, 17:12:41, 11.76, 13.9, 2705.29, 16300, 4375, 9.66, 12.98, 77.863, 0.493, 1062, 2032, 7.373, -2.108, 15561, 653, 6.991, 28.606, 1, C:\LTVT\4097_h1_h2_h3.JPG

@@ -1,0 +1,1834 @@
+* -------------------------------------------------------------------
+* ATLAS OF FULL DISK LUNAR IMAGES:  COMBINED URL + LTVT CAL DATA LIST
+* -------------------------------------------------------------------
+
+* Prepared by Jim Mosher (jimmosher@yahoo.com), 15 August 2009
+
+* This machine-readable text file contains links to internet-posted
+* full disk images of the Earth's Moon and calibration data for 
+* displaying them with LTVT.
+
+* It is a compilation of the sets mentioned at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+
+************************** IMPORTANT NOTICE *****************************
+****  Using images at the URL's listed below  for any purpose other  ****
+****  than personal viewing requires permission of the image author  ****
+*************************************************************************
+
+* The images can be automatically downloaded, and a new calibration data file created using  
+* this file in conjunction with the LTVT Image Grabber (version 1.7 or later):
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* It can also be used directly as an LTVT calibration file if the images exist in the directory indicated;
+* or, alternatively, as a URL list for downloading the images only (without the calibration data).
+
+
+*-------------------------------------------------------------------------------------------------------------------------
+*  To keep the list machine-readable, please edit this file only with a plain text processor.
+*  The first item in each line of the following list is a code telling LTVT the expected contents of the subsequent items.
+*  In the "U0" format (user photo), items up to the file name are separated by commas.
+*  File names and URLs may contain any characters other than comma.
+*  Commas in file names and URLs must be replaced by the equivalent ASCII sequence: %2C 
+*  Numeric entries in the calibration data *must* use periods (.) to represent the decimal point.
+*  Dates in the calibration data *must* be in YYYY/MM/DD format.
+*  Lines beginning with "*URL:" (without quotes) contain URL's for calibrated images of the same file name.
+*  A comma in a URL line indicates the file should be saved to disk under the substitute name following the comma.
+*  URL lines do not have to be adjacent to or in the same sequence as the cal data.
+*  Comments can be inserted by starting the line with an asterisk (*).
+*  When treated as a cal file, blank lines and all lines begining with an asterisk, including URL lines, are ignored.
+*-------------------------------------------------------------------------------------------------------------------------
+
+
+*Calibration data fields:
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight, SubObsLon, SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+
+* ------------------------------------------------------------------
+* Calibrated Full Disk images by various amateurs:
+* ------------------------------------------------------------------
+
+
+* Set 0
+
+*Name: Henrik Bondo
+*Page: http://ltvt.wikispaces.com/Henrik's+Calibrated+Evening+Atlas
+
+*URL: http://ltvt.wikispaces.com/file/view/cla_mte74_ap2ba_18apr07_1918ut_3418px_qu9.jpg
+U0, 2007/4/18, 19:18:00, 11.7858, 55.2858, 40, 2022, 3418, 2.062, -5.262, 164.050, 1.057, 1078, 497, 79.000, 35.700, 1308, 2566, 84.500, -49.800, 1, C:\LTVT\Images\cla_mte74_ap2ba_18apr07_1918ut_3418px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_MTe68_20mar07_1737UT_AP4PM_3275px_qu9.jpg
+U0, 2007/3/20, 17:37:00, 11.7858, 55.2858, 40, 1807, 3275, 0.571, -3.524, 158.438, 0.362, 1221, 699, 80.262, 34.622, 1153, 2570, 71.300, -45.220, 1, C:\LTVT\Images\cla_MTe68_20mar07_1737UT_AP4PM_3275px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/3_mte68_18may07_1958ut_ap2pm_3028px_usm_qu5.jpg
+U0, 2007/5/18, 19:58:00, 11.7858, 55.2858, 40, 1776, 3028, 4.936, -5.642, 157.507, 1.469, 992, 2445, 80.076, -48.935, 1069, 705, 73.600, 31.300, 1, C:\LTVT\Images\3_mte68_18may07_1958ut_ap2pm_3028px_usm_qu5.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_MTe58_30apr06_1807UT_AP%2B4500%2B13mm_3659px_qu9.jpg
+U0, 2006/4/30, 18:07:00, 11.7858, 55.2858, 40, 2337, 3659, 5.374, -5.960, 147.796, 0.952, 1663, 731, 72.113, 31.918, 2010, 2380, 80.361, -26.077, 1, C:\LTVT\Images\cla_MTe58_30apr06_1807UT_AP%2B4500%2B13mm_3659px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/v2_mte55_19maj07_2037ut_dob2pm_3500px_qu6.jpg
+U0, 2007/5/19, 20:37:00, 11.7858, 55.2858, 40, 2079, 3500, 6.089, -5.048, 144.936, 1.481, 1105, 460, 64.300, 45.877, 1213, 2835, 65.265, -47.235, 1, C:\LTVT\Images\v2_mte55_19maj07_2037ut_dob2pm_3500px_qu6.jpg
+*URL: http://ltvt.wikispaces.com/file/view/mte43_20maj_2041ut_dob2pm_4303px_qu6.jpg
+U0, 2007/5/20, 20:41:00, 11.7858, 55.2858, 40, 2936, 4302, 6.711, -4.171, 132.667, 1.493, 1288, 551, 51.887, 45.056, 1768, 3554, 49.363, -55.533, 1, C:\LTVT\Images\mte43_20maj_2041ut_dob2pm_4303px_qu6.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mte42_22jan07_1801ut_ap2xba_3200px_qu9.jpg
+U0, 2007/1/22, 18:01:00, 11.7858, 55.2858, 40, 3199, 3200, -1.213, 0.318, 131.852, -1.109, 2539, 630, 60.736, 36.359, 2361, 2675, 46.588, -49.631, 1, C:\LTVT\Images\cla_mte42_22jan07_1801ut_ap2xba_3200px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mte29_23jan07_1919ut_pm4_3242px_qu9.jpg
+U0, 2007/1/23, 19:19:00, 11.7858, 55.2858, 40, 3242, 3242, -0.038, -1.482, 119.015, -1.086, 2208, 517, 49.716, 46.675, 2050, 2716, 38.375, -53.285, 1, C:\LTVT\Images\cla_mte29_23jan07_1919ut_pm4_3242px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/mte12951_23apr07_1918ut_ap2ba_galf4_3237px_qu9.jpg
+U0, 2007/4/23, 19:18:00, 11.7858, 55.2858, 40, 2100, 3237, 7.406, -4.316, 102.951, 1.175, 599, 539, 16.300, 44.300, 603, 2611, 18.300, -48.200, 1, C:\LTVT\Images\mte12951_23apr07_1918ut_ap2ba_galf4_3237px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mte06_25jan07_1602ut_ap4pm_3113px_qu9.jpg
+U0, 2007/1/25, 16:02:00, 11.7858, 55.2858, 40, 2165, 3113, 2.487, -4.039, 96.343, -1.046, 1204, 477, 39.653, 44.683, 1155, 2639, 38.414, -53.308, 1, C:\LTVT\Images\cla_mte06_25jan07_1602ut_ap4pm_3113px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/mte06_dob2pm_23maj_2012ut_4099px_qu6.jpg
+U0, 2007/5/23, 20:12:00, 11.7858, 55.2858, 40, 2513, 4099, 5.911, -0.443, 96.238, 1.531, 931, 424, 33.989, 58.500, 1191, 3332, 38.960, -42.753, 1, C:\LTVT\Images\mte06_dob2pm_23maj_2012ut_4099px_qu6.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw19_27jan07_1912ut_ap4pm_3133px_qu9.jpg
+U0, 2007/1/27, 19:12:00, 11.7858, 55.2858, 40, 2448, 3133, 4.025, -5.981, 70.430, -1.002, 1116, 325, 18.283, 56.847, 1353, 2642, 38.389, -53.292, 1, C:\LTVT\Images\cla_mtw19_27jan07_1912ut_ap4pm_3133px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mte19_24mar07_1807ut_ap4pm_3040px_qu9.jpg
+U0, 2007/3/24, 18:07:00, 11.7858, 55.2858, 40, 2076, 3040, 6.631, -6.318, 109.365, 0.484, 1020, 413, 39.292, 46.367, 1463, 2214, 58.845, -33.479, 1, C:\LTVT\Images\cla_mte19_24mar07_1807ut_ap4pm_3040px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw05_26mar07_1851ut_ap4pm_2967px_qu9.jpg
+U0, 2007/3/26, 18:51:00, 11.7858, 55.2858, 40, 2222, 2967, 7.254, -5.279, 84.617, 0.545, 788, 281, 18.215, 56.877, 1101, 2526, 38.357, -53.298, 1, C:\LTVT\Images\cla_mtw05_26mar07_1851ut_ap4pm_2967px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw31_28mar07_2219ut_ap4pm_3200px_qu9.jpg
+U0, 2007/3/28, 22:19:00, 11.7858, 55.2858, 40, 3200, 3200, 5.917, -2.820, 58.505, 0.610, 1714, 320, 18.279, 56.838, 1464, 2986, -5.041, -70.453, 1, C:\LTVT\Images\cla_mtw31_28mar07_2219ut_ap4pm_3200px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw42_29mar07_1935ut_ap4pm_3200px_qu9.jpg
+U0, 2007/3/29, 19:35:00, 11.7858, 55.2858, 40, 3200, 3200, 5.517, -1.767, 47.721, 0.636, 1744, 308, 18.261, 56.811, 1474, 2995, -5.041, -70.453, 1, C:\LTVT\Images\cla_mtw42_29mar07_1935ut_ap4pm_3200px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw55_30mar07_2058ut_ap4pm_2890px_qu9.jpg
+U0, 2007/3/30, 20:58:00, 11.7858, 55.2858, 40, 2890, 2890, 4.257, -0.221, 34.854, 0.667, 1599, 340, 18.261, 56.811, 1334, 2681, -5.041, -70.453, 1, C:\LTVT\Images\cla_mtw55_30mar07_2058ut_ap4pm_2890px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw66_2jan07_0024ut_ap2ba_3237px_qu9.jpg
+U0, 2007/1/2, 00:24:00, 11.7858, 55.2858, 40, 3237, 3237, 3.972, -6.089, 23.993, -1.435, 1811, 294, 18.261, 56.811, 1541, 2931, -5.041, -70.453, 1, C:\LTVT\Images\cla_mtw66_2jan07_0024ut_ap2ba_3237px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw76_2jan07_2109ut_ap4pm_3093px_qu9.jpg
+U0, 2007/1/2, 21:09:00, 11.7858, 55.2858, 40, 3093, 3093, 5.053, -5.908, 13.509, -1.429, 1624, 303, 18.261, 56.811, 1574, 2822, -5.041, -70.453, 1, C:\LTVT\Images\cla_mtw76_2jan07_2109ut_ap4pm_3093px_qu9.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_2jan07_2109ut_ap130mm_pm4_2200px.jpg
+U0, 2007/1/2, 21:09:00, 11.7858, 55.2858, 40, 2200, 2200, 5.053, -5.908, 13.509, -1.429, 391, 761, -41.730, 19.772, 1817, 1549, 59.059, -33.533, 1, C:\LTVT\Images\cla_2jan07_2109ut_ap130mm_pm4_2200px.jpg
+*URL: http://ltvt.wikispaces.com/file/view/cla_mtw88_23apr05_2009ut_ap4500_3354px_qu7.jpg
+U0, 2005/4/23, 20:09:00, 11.7858, 55.2858, 40, 3354, 3355, -4.767, 1.105, 1.876, 0.272, 2011, 488, 18.288, 56.842, 1431, 2742, -17.894, -44.069, 1, C:\LTVT\Images\cla_mtw88_23apr05_2009ut_ap4500_3354px_qu7.jpg
+*URL: http://ltvt.wikispaces.com/file/view/_Moon_8feb09_2138-2212UT_AP5%27%27_DMK-terminator%2BNikon-fulldisc.jpg
+U0, 2009/2/8, 21:55:00, 11.7858, 55.2858, 40, 4000, 4000, 2.407, 0.759, 11.760, 0.316, 1738, 512, -9.009, 56.983, 2029, 3559, 4.345, -69.343, 1, C:\LTVT\Images\_Moon_8feb09_2138-2212UT_AP5%27%27_DMK-terminator%2BNikon-fulldisc.jpg
+
+
+* Set 1
+
+*Name: Pete Lawrence
+*Page: http://www.digitalsky.org.uk/2007-gallery.html
+*URL: http://www.digitalsky.org.uk/lunar/2007-03-20_18-58-07_IR742-crescent-mosaic.jpg
+U0, 2007/3/20, 19:00:00, -0.8, 50.7, 20, 1002, 2063, 0.622, -3.669, 157.734, 0.364, 702, 443, 73.600, 31.300, 696, 1655, 79.600, -49.000, 1, C:\LTVT\Images\2007-03-20_18-58-07_IR742-crescent-mosaic.jpg
+
+*Name: Mick Hyde
+*Page: http://mickhyde.googlepages.com
+*URL: http://mickhyde.googlepages.com/moon-180507.jpg
+U0, 2007/5/18, 20:10:00, 0, 51.5, 100, 876, 2531, 4.884, -5.715, 157.405, 1.469, 553, 2006, 80.076, -48.935, 544, 583, 70.400, 8.700, 1, C:\LTVT\Images\moon-180507.jpg
+
+*Name: Stefan Lammel
+*Page: http://www.pbase.com/slammel/image/77453362
+*URL: http://k43.pbase.com/o6/88/715088/1/77453362.u3sb9AxL.0704191934crescent.jpg
+U0, 2007/4/19, 19:34:00, -0.4, 51.5, 100, 2000, 2694, 3.919, -5.977, 151.686, 1.080, 1230, 534, 67.800, 40.500, 840, 2372, 69.900, -61.700, 1, C:\LTVT\Images\77453362.u3sb9AxL.0704191934crescent.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid240.htm
+*URL: http://www.skytrip.de/mond/mond2008-12-30a.jpg
+U0, 2008/12/30, 16:16:00, 8.7, 50.1, 100, 2534, 4082, -5.140, 0.246, 140.953, -0.841, 1634, 518, 55.603, 56.446, 1225, 3579, 56.022, -51.508, 1, C:\LTVT\Images\mond2008-12-30a.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid252.htm
+*URL: http://www.skytrip.de/mond/mond2009-01-29a.jpg
+U0, 2009/1/29, 16:23:00, 8.7, 50.1, 100, 3438, 5836, -6.598, -3.686, 136.120, -0.024, 1818, 628, 55.603, 56.446, 1978, 4871, 56.022, -51.508, 1, C:\LTVT\Images\mond2009-01-29a.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2007_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070520_moon.JPG
+U0, 2007/5/20, 20:30:00, 27.5, 54, 300, 1134, 1700, 6.699, -4.136, 132.760, 1.493, 645, 191, 55.060, -59.077, 613, 1459, 47.156, 43.336, 1, C:\LTVT\Images\070520_moon.JPG
+
+*Name: Astroclub Radebeul
+*Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o74373e691f4462530b72dee35ab1d39e&kat=0&ukat=Mond
+*URL: http://bilder.astroclub-radebeul.de/images/objects/o74373e691f4462530b72dee35ab1d39e/1280.jpg
+U0, 2008/2/10, 18:10:00, 13.65, 51.10, 108, 1280, 962, -4.181, -3.802, 131.063, -0.213, 140, 384, 55.060, -59.077, 945, 780, 48.543, 45.491, 1, C:\LTVT\Images\1280.jpg
+
+*Name: Pavel Presnyakov
+*Page: http://www.astroclub.kiev.ua/gallery/details.php?image_id=1221&mode=search
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/moon_20080509_max_100.jpg
+U0, 2008/5/9, 19:05:00, 31, 51, 1000, 3020, 4505, 5.526, -2.953, 125.975, 1.511, 1255, 474, 53.620, 59.676, 1651, 3720, 46.375, -54.888, 1, C:\LTVT\Images\moon_20080509_max_100.jpg
+
+*Name: Pavel Presnyakov
+*Page:  http://www.astroclub.kiev.ua/gallery/details.php?image_id=1025
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/001_008_final.jpg
+U0, 2007/5/21, 17:17:00, 31, 51, 1000, 3000, 4300, 6.943, -3.394, 122.168, 1.504, 1123, 426, 53.620, 59.676, 1825, 3482, 46.375, -54.888, 1, C:\LTVT\Images\001_008_final.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080609_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080609_1545UT.jpg
+U0, 2008/6/9, 15:45:00, 27.5, 54, 300, 3319, 4424, 7.674, 2.603, 108.985, 1.361, 1039, 714, 36.686, -51.266, 2627, 4072, 35.220, 67.546, 1, C:\LTVT\Images\Moon_20080609_1545UT.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid203c.htm
+*URL: http://www.skytrip.de/mond/mond2008-02-13-2a.jpg
+U0, 2008/2/13, 17:53:00, 8.7, 50.1, 100, 6398, 8893, -0.821, -6.312, 94.673, -0.115, 3889, 740, 19.610, 62.097, 1683, 8125, 33.998, -61.464, 1, C:\LTVT\Images\mond2008-02-13-2a.jpg
+
+*Name: Tom Talbott
+*Page: http://home.avvanta.com/~thomast/astro/highres.html
+*URL: http://home.avvanta.com/~thomast/astro/moon20030706_high.jpg
+U0, 2003/7/7, 05:22:00, -122.2, 47.8, 100, 1800, 3208, -3.856, -3.593, 84.554, 1.112, 322, 163, 7.527, 65.034, 348, 3014, 13.366, -68.090, 1, C:\LTVT\Images\moon20030706_high.jpg
+
+*Name: Thomas B�hme
+*Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o80340ea1421afd6e331c9dc11f9fef18&kat=0&ukat=Mond
+*URL: http://bilder.astroclub-radebeul.de/images/objects/o80340ea1421afd6e331c9dc11f9fef18/uebersicht_mittel.jpg
+U0, 2007/3/26, 19:00:00, -70.73375, -29.25883, 2345, 1066, 1600, 7.992, -6.353, 84.541, 0.546, 202, 113, 7.527, 65.034, 402, 1450, 13.366, -68.090, 1, C:\LTVT\Images\uebersicht_mittel.jpg
+
+*Name: Dmitry Makolkin
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/2851813
+*URL: http://www.makolkin.ru/Images/090104/Moon_TAL-250K_IR-Pro-742_DMK31_090104_dvmak.jpg
+U0, 2009/1/4, 15:25:00, 37.6156, 55.7522, 124, 3465, 4416, -7.864, -5.572, 80.534, -0.714, 2059, 318, 8.265, 65.694, 663, 3980, 13.366, -68.090, 1, C:\LTVT\Images\Moon_TAL-250K_IR-Pro-742_DMK31_090104_dvmak.jpg
+
+*Name: Bart Declercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/slides/MoonMosaic_20080215.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-15/MoonMosaic_20080215.jpg
+U0, 2008/2/15, 19:25:00, 3.79, 50.87, 25, 2169, 2795, 1.604, -5.982, 69.574, -0.044, 1501, 102, 8.362, -75.837, 1232, 2680, 8.265, 65.694, 1, C:\LTVT\Images\MoonMosaic_20080215.jpg
+
+*Name: Maximilian Teodorescu
+*Page: http://lpod.org/coppermine/displayimage.php?pos=-3826
+*URL: http://lpod.org/coppermine/albums/userpics/The%20MOON%20%20a%20colorful%20world.jpg
+U0, 2009/1/5, 17:24:00, 25.9978, 44.3228, 60, 1356, 1900, -7.318, -6.286, 67.380, -0.682, 460, 178, -2.027, 55.180, 428, 1753, 4.345, -69.343, 1, C:\LTVT\Images\The%20MOON%20%20a%20colorful%20world.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid172b.htm
+*URL: http://www.skytrip.de/mond/mond2007-12-19a.jpg
+U0, 2007/12/19, 17:33:00, 8.7, 50.1, 100, 1791, 2297, -4.019, -4.886, 55.804, -1.372, 988, 343, 19.610, 62.097, 614, 1946, 4.345, -69.343, 1, C:\LTVT\Images\mond2007-12-19a.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid242.htm
+*URL: http://www.skytrip.de/mond/mond2009-01-06a.jpg
+U0, 2009/1/6, 20:24:00, 8.7, 50.1, 100, 2339, 2617, -6.349, -6.318, 53.719, -0.647, 589, 925, -2.027, 55.180, 1721, 1799, 4.345, -69.343, 1, C:\LTVT\Images\mond2009-01-06a.jpg
+
+*Name: Aleksei Prudnikov
+*Page: http://www.astroclub.kiev.ua/gallery/details.php?image_id=1336
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/Fin_Moon_Panorama._5.02.09_90.jpg
+U0, 2009/2/5, 17:00:00, 37.6156, 55.7522, 124, 2836, 3345, -2.853, -4.405, 50.652, 0.195, 1228, 348, -2.027, 55.180, 1113, 3004, 4.345, -69.343, 1, C:\LTVT\Images\Fin_Moon_Panorama._5.02.09_90.jpg
+
+*Name: NAO (Japan)
+*Page: http://www.nao.ac.jp/Gallery/SolSys/Moon/
+*URL: http://www.nao.ac.jp/Gallery/SolSys/Moon/m010602l.jpg
+U0, 2001/6/2, 13:00:00, 139.7, 35.7, 20, 2650, 2000, 4.713, -5.563, 47.711, -0.652, 742, 221, 2.602, -68.453, 1391, 1699, -2.027, 55.180, 1, C:\LTVT\Images\m010602l.jpg
+
+*Name: Dmitry Makolkin
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/2873181
+*URL: http://www.makolkin.ru/Images/090108/Moon_TAL-250K_IR-PRO-742_DMK31_090108_dvmak.jpg
+U0, 2009/1/8, 19:23:00, 37.6156, 55.7522, 124, 4773, 5000, -3.032, -4.999, 29.967, -0.582, 3073, 840, 20.079, 45.822, 2094, 4594, 4.345, -69.343, 1, C:\LTVT\Images\Moon_TAL-250K_IR-PRO-742_DMK31_090108_dvmak.jpg
+
+*Name: Aleksei Prudnikov
+*Page: http://www.astroclub.kiev.ua/gallery/details.php?image_id=1329
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/6_1_Untitled_Panorama_85_f_2.jpg
+U0, 2009/1/8, 21:55:00, 37.6156, 55.7522, 124, 2976, 3307, -3.172, -4.868, 28.687, -0.578, 1544, 414, -2.027, 55.180, 1325, 2781, 4.345, -69.343, 1, C:\LTVT\Images\6_1_Untitled_Panorama_85_f_2.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid109.htm
+*URL: http://www.skytrip.de/mond/mond2006-01-13a-fc.jpg
+U0, 2006/1/13, 22:17:00, 8.7, 50.1, 100, 2829, 2851, 3.702, -6.124, 8.834, -1.528, 429, 1102, -41.723, 19.766, 2428, 1907, 59.081, -33.534, 1, C:\LTVT\Images\mond2006-01-13a-fc.jpg
+
+*Name: Stefan Lammel
+*Page: http://www.pbase.com/slammel/image/74353500
+*URL: http://k53.pbase.com/o6/88/715088/1/74340634.CmtQ9shN.070201fullmoon_big.jpg
+U0, 2007/2/1, 21:15:00, -0.4, 51.5, 100, 4000, 4000, 5.173, -3.753, 8.706, -0.891, 664, 1351, -41.733, 19.768, 3320, 2914, 59.066, -33.530, 1, C:\LTVT\Images\74340634.CmtQ9shN.070201fullmoon_big.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090110_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090110.jpg
+U0, 2009/1/10, 18:30:00, 27.5, 54, 300, 4070, 4196, 1.479, -2.223, 6.163, -0.512, 2057, 230, 4.345, -69.343, 2059, 3739, -2.027, 55.180, 1, C:\LTVT\Images\Moon_20090110.jpg
+
+*Name: NAO (Japan)
+*Page: http://www.nao.ac.jp/Gallery/SolSys/Moon/
+*URL: http://www.nao.ac.jp/Gallery/SolSys/Moon/m010705l.jpg
+U0, 2001/7/5, 12:03:00, 139.7, 35.7, 20, 2800, 2000, 3.947, 1.497, 4.982, 0.237, 1121, 1667, -15.227, 51.552, 1213, 292, -10.440, -54.847, 1, C:\LTVT\Images\m010705l.jpg
+
+*Name: Daniel Chang
+*Page: http://lpod.org/coppermine/displayimage.php?pos=-3237
+*URL: http://lpod.org/coppermine/albums/userpics/_MG_9946nTSS.jpg
+U0, 2008/1/22, 19:18:00, 114, 22.4, 100, 1014, 1024, 4.299, -2.397, 1.681, -0.677, 212, 828, -50.963, 52.798, 536, 134, 55.347, -17.620, 1, C:\LTVT\Images\_MG_9946nTSS.jpg
+
+*Name: Bart DeClercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2008-09-14/slides/FullMoon_20080914_21h30UT.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2008-09-14/FullMoon_20080914_21h30UT.jpg
+U0, 2008/9/14, 21:30:00, 4.014, 50.885, 25, 5363, 5244, -5.120, -2.351, 1.106, -0.878, 2462, 431, -43.757, 56.250, 3021, 4577, 42.309, -46.183, 1, C:\LTVT\Images\FullMoon_20080914_21h30UT.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid103.htm
+*URL: http://www.skytrip.de/mond/mond2005-10-17c-fc.jpg
+U0, 2005/10/17, 21:40:00, 8.7, 50.1, 100, 4692, 4684, 4.925, -1.263, -0.244, -0.343, 2235, 386, -30.908, 53.521, 3208, 3840, 49.394, -31.771, 1, C:\LTVT\Images\mond2005-10-17c-fc.jpg
+
+*Name: Pete Lawrence
+*Page: http://www.digitalsky.org.uk/2007-gallery.html
+*URL: http://www.digitalsky.org.uk/lunar/2007-04-02_23-01-52_full-moon.jpg
+U0, 2007/4/2, 23:01:52, -0.8, 50.7, 20, 2044, 2044, 0.304, 4.027, -2.682, 0.750, 891, 442, 25.354, 59.231, 1148, 1476, -6.186, -39.408, 1, C:\LTVT\Images\2007-04-02_23-01-52_full-moon.jpg
+
+*Name: Maciek Michalunio
+*Page: http://lpod.org/coppermine/displayimage.php?pos=-3668
+*URL: http://lpod.org/coppermine/albums/userpics/Pe%26%23322%3Bnia38%25.jpg
+U0, 2008/10/14, 19:03:00, 19.6861, 54.3603, 33, 1954, 1988, -3.901, -5.133, -3.443, -1.402, 1155, 163, -18.613, 60.350, 481, 1675, -43.666, -64.584, 1, C:\LTVT\Images\Pe%26%23322%3Bnia38%25.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid50b.htm
+*URL: http://www.skytrip.de/mond/mond2005-03-25a.jpg
+U0, 2005/3/25, 22:09:00, 8.7, 50.1, 100, 1065, 1063, -4.388, -1.440, -5.484, -0.531, 466, 205, -24.750, 50.691, 492, 868, -10.440, -54.847, 1, C:\LTVT\Images\mond2005-03-25a.jpg
+
+*Name: Dmitry Makolkin
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/2838565
+*URL: http://www.makolkin.ru/Images/081113/PAN_Moon_081113_TAL-250K_IR-Pro-742_VAC-135_dvmak_var2.jpg
+U0, 2008/11/13, 19:00:00, 37.6156, 55.7522, 124, 4354, 4338, -0.987, -5.618, -8.709, -1.515, 2456, 374, -9.009, 56.983, 1987, 4056, 27.302, -73.529, 1, C:\LTVT\Images\PAN_Moon_081113_TAL-250K_IR-Pro-742_VAC-135_dvmak_var2.jpg
+
+*Name: Zac Pujic
+*Page: http://www.iceinspace.com.au/forum/archive/index.php/t-11759.html
+*URL: http://astroimg.org/colourlunar/ColourMay13PujicHigh.jpg
+U0, 2006/5/13, 14:00:00, 153.117, -27.483, 30, 2903, 3084, -5.272, 5.265, -8.726, 1.193, 1802, 507, 38.781, 45.778, 1570, 2711, -17.992, -44.161, 1, C:\LTVT\Images\ColourMay13PujicHigh.jpg
+
+*Name: AstronoMinsk imagers
+*** delete the following picture formerly in this set -- it doesn't calibrate 
+*** correctly for the stated date and time :
+* Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+* URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060810_moon.jpg
+*U0, 2006/8/10, 21:30:00, 27.5, 54, 300, 1000, 1027, 0.185, 3.013, -20.006, 0.968, 506, 113, -10.084, -52.479, 512, 927, -0.391, 67.054, 1, C:\LTVT\Images\060810_moon.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090113_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090113_2215UT.jpg
+U0, 2009/1/13, 23:15:00, 27.5, 54, 300, 4348, 4651, 6.589, 3.314, -32.613, -0.401, 1391, 270, 4.345, -69.343, 2744, 4346, -2.414, 72.505, 1, C:\LTVT\Images\Moon_20090113_2215UT.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080819_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080819_2252UT.jpg
+U0, 2008/8/19, 22:52:00, 27.5, 54, 300, 4348, 4651, -4.701, -4.150, -42.076, -0.233, 2455, 333, 4.345, -69.343, 944, 3701, 18.770, 45.432, 1, C:\LTVT\Images\Moon_20080819_2252UT.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031014/mond_20031014_0257-0335utc_106tb.jpg
+U0, 2003/10/14, 03:16:00, 9.7, 52.3, 100, 4446, 4937, -1.380, -0.900, -42.809, 0.811, 2521, 512, -11.281, 54.628, 1987, 4283, -10.084, -52.479, 1, C:\LTVT\Images\mond_20031014_0257-0335utc_106tb.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031015/mond_20031015_0320-0347utc_90tb.jpg
+U0, 2003/10/15, 03:34:00, 9.7, 52.3, 100, 4400, 5000, -2.720, -2.269, -55.128, 0.786, 2582, 494, -11.281, 54.628, 2148, 4298, -15.399, -53.223, 1, C:\LTVT\Images\mond_20031015_0320-0347utc_90tb.jpg
+
+*Name: Thomas B�hme
+*Page: http://bilder.astroclub-radebeul.de/kategorien.php?action=showdetailedview&ObjektID=o4d4fea72b5d59a85a062c27f079de11e&kat=0&ukat=Mond
+*URL: http://bilder.astroclub-radebeul.de/images/objects/o4d4fea72b5d59a85a062c27f079de11e/1200-x-1600.jpg
+U0, 2005/9/22, 22:00:00, 13.65, 51.10, 108, 1200, 1599, 7.386, -4.466, -55.519, 0.339, 541, 236, -2.027, 55.180, 653, 1362, -18.101, -58.099, 1, C:\LTVT\Images\1200-x-1600.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060814_moon.jpg
+U0, 2006/8/14, 00:20:00, 27.5, 54, 300, 1063, 1400, 4.957, -2.459, -58.018, 0.876, 343, 1232, 10.503, 51.570, 470, 92, -29.985, -72.328, 1, C:\LTVT\Images\060814_moon.jpg
+
+*Name: Astroclub of Kiev
+*Page: http://www.astroclub.kiev.ua/gallery/details.php?image_id=1243
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/Moon_23.07.08_80.jpg
+U0, 2008/7/22, 23:52:00, 31, 51, 1000, 1681, 1800, -5.914, -3.243, -60.447, 0.513, 1079, 278, -2.027, 55.180, 731, 1491, -28.233, -60.440, 1, C:\LTVT\Images\Moon_23.07.08_80.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031016/mond_20031016_0329-0353utc_79tb.jpg
+U0, 2003/10/16, 03:41:00, 9.7, 52.3, 100, 3701, 4969, -3.954, -3.516, -67.359, 0.761, 2353, 462, -11.281, 54.628, 2184, 4301, -15.399, -53.223, 1, C:\LTVT\Images\mond_20031016_0329-0353utc_79tb.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/monvid241.htm
+*URL: http://www.skytrip.de/mond/mond2008-10-20a.jpg
+U0, 2008/10/20, 03:30:00, 8.7, 50.1, 100, 5522, 8291, 3.915, -3.455, -68.511, -1.457, 3318, 1001, -9.009, 56.983, 4244, 7498, 4.345, -69.343, 1, C:\LTVT\Images\mond2008-10-20a.jpg
+
+*Name: Astroclub of Kiev
+*Page: http://www.astroclub.kiev.ua/gallery/details.php?image_id=1244
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/2_100_Moon_24.07.08_3.48-4.02msk.jpg
+U0, 2008/7/23, 23:55:00, 31, 51, 1000, 2602, 3156, -5.627, -4.411, -72.680, 0.480, 1787, 531, -2.027, 55.180, 1258, 2573, -28.233, -60.440, 1, C:\LTVT\Images\2_100_Moon_24.07.08_3.48-4.02msk.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060717_moon.jpg
+U0, 2006/7/17, 00:28:00, 27.5, 54, 300, 1072, 1600, 3.775, -1.038, -75.932, 1.361, 383, 90, -30.247, -72.215, 355, 1403, -2.027, 55.180, 1, C:\LTVT\Images\060717_moon.jpg
+
+*Name: Pavel Presnyakov
+*Page: http://www.astroclub.kiev.ua/gallery/search.php?search_user=S.Fire
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/001_012_final.jpg
+U0, 2007/8/4, 22:37:00, 31, 51, 1000, 3784, 4804, 0.723, -4.509, -76.796, 0.658, 3034, 709, -2.414, 72.505, 1231, 3767, -28.233, -60.440, 1, C:\LTVT\Images\001_012_final.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031017/mond_20031017_0337-0416utc_67tb.jpg
+U0, 2003/10/17, 03:56:00, 9.7, 52.3, 100, 3701, 4969, -5.066, -4.605, -79.663, 0.736, 2263, 423, -11.281, 54.628, 2453, 4281, -15.399, -53.223, 1, C:\LTVT\Images\mond_20031017_0337-0416utc_67tb.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060816_moon.jpg
+U0, 2006/8/16, 01:40:00, 27.5, 54, 300, 917, 1600, 6.740, -5.066, -83.108, 0.824, 185, 1468, -2.027, 55.180, 242, 90, -29.985, -72.328, 1, C:\LTVT\Images\060816_moon.jpg
+
+*Name: Dave Erickson
+*Page: http://www.hbastro.com/Moon%20Nov%2017%202000.html
+*URL: http://www.hbastro.com/HBAstro%20Images/LunarPlanetary/Moon-11-17-2000-1600.jpg
+U0, 2000/11/18, 13:01:00, -117.90, 33.64, 22.59, 1280, 1600, 3.757, -3.914, -85.007, 1.172, 615, 307, -28.233, -60.440, 582, 1172, -2.027, 55.180, 1, C:\LTVT\Images\Moon-11-17-2000-1600.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080725_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080725_0050UT.jpg
+U0, 2008/7/25, 00:50:00, 27.5, 54, 300, 3315, 4646, -5.119, -5.348, -85.360, 0.446, 1926, 386, -30.247, -72.215, 381, 4052, -2.027, 55.180, 1, C:\LTVT\Images\Moon_20080725_0050UT.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20030918/mond_20030918_03utc_s.jpg
+U0, 2003/9/18, 03:00:00, 9.7, 52.3, 100, 3494, 5193, -2.948, -2.376, -85.599, 1.325, 2395, 569, -11.281, 54.628, 2373, 4427, -15.399, -53.223, 1, C:\LTVT\Images\mond_20030918_03utc_s.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060718_moon.jpg
+U0, 2006/7/18, 00:30:00, 27.5, 54, 300, 997, 1600, 4.682, -2.552, -88.166, 1.347, 296, 93, -30.247, -72.215, 367, 1378, -16.194, 49.778, 1, C:\LTVT\Images\060718_moon.jpg
+
+*Name: Pavel Presnyakov
+*Page: http://www.astroclub.kiev.ua/gallery/details.php?image_id=1193&mode=search
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/001_009.jpg
+U0, 2007/8/5, 23:21:00, 31, 51, 1000, 3375, 4529, 1.886, -5.442, -89.384, 0.625, 2616, 421, -15.787, 69.657, 1346, 3674, -28.233, -60.440, 1, C:\LTVT\Images\001_009.jpg
+
+*Name: Vern Raben
+*Page: http://www.raben.com/weblog/category/astronomy/lunar/
+*URL: http://www.raben.com/lunar/moon-2007-09-04-0555mdt.jpg
+U0, 2007/9/4, 11:55:00, -105, 39.8, 2000, 800, 1296, 5.210, -6.461, -89.970, -0.160, 429, 184, -34.300, 48.700, 513, 1081, -12.400, -58.800, 1, C:\LTVT\Images\moon-2007-09-04-0555mdt.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031018/mond_20031018_0254-0330utc_59tb.jpg
+U0, 2003/10/18, 03:12:00, 9.7, 52.3, 100, 3701, 4969, -5.778, -5.447, -91.472, 0.712, 1879, 445, -17.824, 57.273, 2645, 4440, -18.101, -58.099, 1, C:\LTVT\Images\mond_20031018_0254-0330utc_59tb.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060817_moon.jpg
+U0, 2006/8/17, 01:10:00, 27.5, 54, 300, 930, 1600, 7.229, -5.741, -95.070, 0.802, 342, 1377, -15.377, 46.509, 251, 86, -29.985, -72.328, 1, C:\LTVT\Images\060817_moon.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080627_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080627.jpg
+U0, 2008/6/27, 01:15:00, 27.5, 54, 300, 3315, 4646, -6.515, -4.487, -103.347, 1.080, 1847, 616, -36.176, -60.919, 813, 4300, -29.771, 59.345, 1, C:\LTVT\Images\Moon_20080627.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031019/mond_20031019_0404-0435utc_55tb_s.jpg
+U0, 2003/10/19, 04:20:00, 9.7, 52.3, 100, 3407, 5027, -6.499, -6.083, -104.234, 0.686, 1786, 424, -17.824, 57.273, 2376, 4585, -42.090, -59.613, 1, C:\LTVT\Images\mond_20031019_0404-0435utc_55tb_s.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060720_moon.jpg
+U0, 2006/7/20, 02:20:00, 27.5, 54, 300, 990, 1659, 5.779, -5.017, -113.557, 1.323, 425, 1469, -30.207, 54.442, 712, 561, -46.073, -22.500, 1, C:\LTVT\Images\060720_moon.jpg
+
+*Name: Michael Theusner
+*Page: http://www.muk.uni-hannover.de/~theusner/mond/
+*URL: http://www.muk.uni-hannover.de/~theusner/mond/20031020/mond_20031020_0313-0339utc_57tb.jpg
+U0, 2003/10/20, 03:26:00, 9.7, 52.3, 100, 3701, 4969, -6.550, -6.367, -115.970, 0.662, 1117, 591, -43.757, 56.250, 2695, 4467, -42.090, -59.613, 1, C:\LTVT\Images\mond_20031020_0313-0339utc_57tb.jpg
+
+*Name: European Southern Obs.
+*Page: http://www.eso.org/public/outreach/press-rel/pr-1999/pr-02-99.html
+*URL: http://www.eso.org/public/outreach/press-rel/pr-1999/phot-02c-99-hires.jpg
+U0, 1999/1/12, 10:00:00, -70.73375, -29.25883, 2345, 3000, 4667, -0.017, -7.195, -120.907, 0.818, 949, 479, -43.757, 56.250, 1972, 4077, -42.090, -59.613, 1, C:\LTVT\Images\phot-02c-99-hires.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080530_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080530.jpg
+U0, 2008/5/30, 04:00:00, 27.5, 54, 300, 1766, 2958, -7.273, -3.667, -122.595, 1.454, 737, 289, -59.301, -65.598, 632, 2631, -43.757, 56.250, 1, C:\LTVT\Images\Moon_20080530.jpg
+
+*Name: AstronoMinsk imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080925_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080925_0300UT.jpg
+U0, 2008/9/25, 03:00:00, 27.5, 54, 300, 3421, 4504, 4.791, -0.306, -123.547, -1.123, 943, 204, -43.666, -64.584, 2508, 3861, -40.089, 62.405, 1, C:\LTVT\Images\Moon_20080925_0300UT.jpg
+
+
+* Set 2
+
+*Name: Bart Declercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2007-10-20/slides/MoonMosaic_20071020_18h30UT.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2007-10-20/MoonMosaic_20071020_18h30UT.jpg
+U0, 2007/10/20, 18:30:00, 3.79, 50.87, 25, 1931, 2485, -7.624, 3.362, 65.406, -1.195, 1561, 245, -12.121, -62.331, 922, 2130, -2.027, 55.180, 1, C:\LTVT\Images\MoonMosaic_20071020_18h30UT.jpg
+
+*Name: Bart Declercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2007-09-24/slides/Moon_20070924.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2007-09-24/Moon_20070924.jpg
+U0, 2007/9/24, 19:14:00, 3.79, 50.87, 25, 1555, 1600, -5.392, 1.309, 22.047, -0.634, 958, 204, -2.027, 55.180, 462, 1374, -15.399, -53.223, 1, C:\LTVT\Images\Moon_20070924.jpg
+
+*Name: Bart Declercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-19/slides/Moon_20080219_big.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-19/Moon_20080219_big.jpg
+U0, 2008/2/19, 00:30:00, 3.79, 50.87, 25, 3332, 3332, 3.958, -2.229, 30.562, 0.071, 1230, 336, -2.027, 55.180, 1530, 2990, -15.399, -53.223, 1, C:\LTVT\Images\Moon_20080219_big.jpg
+
+*Name: Bart Declercq
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24199
+*URL: http://www.astronomie.be/bart.declercq/Moon_Mosaic_20090105_21hUT.jpg
+U0, 2009/1/5, 21:00:00, 3.79, 50.87, 25, 5733, 8275, -7.523, -6.308, 65.558, -0.678, 2000, 585, -2.027, 55.180, 984, 7105, -15.399, -53.223, 1, C:\LTVT\Images\Moon_Mosaic_20090105_21hUT.jpg
+
+*Name: Bart Declercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-10/slides/MoonMosaic_20080210_17h30UT.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-10/MoonMosaic_20080210_17h30UT.jpg
+U0, 2008/2/10, 17:30:00, 3.79, 50.87, 25, 3510, 4640, -4.079, -3.733, 131.401, -0.214, 2262, 205, 55.060, -59.077, 793, 4061, 52.885, 58.994, 1, C:\LTVT\Images\MoonMosaic_20080210_17h30UT.jpg
+
+*Name: Bart Declercq
+*Page: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-16/slides/MoonMosaic_20080216_23h30UT.html
+*URL: http://bartcentral.dommel.be/Astronomy/Moon/2008-02-16/MoonMosaic_20080216_23h30UT.jpg
+U0, 2008/2/16, 23:30:00, 3.79, 50.87, 25, 2397, 2782, 2.285, -4.925, 55.355, -0.002, 1488, 2560, -2.027, 55.180, 1527, 238, -12.121, -62.331, 1, C:\LTVT\Images\MoonMosaic_20080216_23h30UT.jpg
+
+*Name: Bart Declercq
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24447
+*URL: http://www.astronomie.be/bart.declercq/Moon_20090306_19h00UT.jpg
+U0, 2009/3/6, 19:00:00, 3.79, 50.87, 25, 4242, 5058, -0.210, -1.801, 56.729, 0.951, 2139, 138, 7.210, -77.028, 2849, 4526, -2.027, 55.180, 1, C:\LTVT\Images\Moon_20090306_19h00UT.jpg
+
+*Name: Maximilian Teodorescu
+*Page: http://lpod.org/coppermine/displayimage.php?pos=-3802
+*URL: http://lpod.org/coppermine/albums/userpics/Almost%20a%20quarter%20of%20a%20Moon_.jpg
+U0, 2009/1/3, 17:50:00, 25.9978, 44.3228, 60, 1362, 1980, -8.242, -5.098, 91.467, -0.739, 512, 164, 18.115, 57.038, 573, 1761, 27.506, -59.870, 1, C:\LTVT\Images\Almost%20a%20quarter%20of%20a%20Moon_.jpg
+
+*Name: Fabio Acquarone
+*Page: http://www.fabioh2o.it/Images/Moon/moon_index.html
+*URL: http://www.fabioh2o.it/Images/Moon/Mosaics/images/MosaicMoon21Ago08UT0010.jpg
+U0, 2008/8/21, 00:10:00, 7.99139, 43.88528, 20, 1624, 1551, -3.901, -5.266, -54.928, -0.267, 811, 285, -2.027, 55.180, 878, 1242, -12.121, -62.331, 1, C:\LTVT\Images\MosaicMoon21Ago08UT0010.jpg
+
+*Name: Rafaello Lena
+*Page: http://digilander.libero.it/gibbidomine/luna.htm
+*URL: http://digilander.libero.it/gibbidomine/mosaicoluna.jpg
+U0, 2007/10/21, 19:29:00, 12.56076, 41.94195, 25, 1368, 1600, -7.474, 1.636, 52.740, -1.212, 710, 1407, -2.027, 55.180, 648, 314, -12.121, -62.331, -1, C:\LTVT\Images\mosaicoluna.jpg
+
+*Name: Tom Bash
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24448
+*URL: http://home.roadrunner.com/~tbash/images/MoonGRGBMar8.jpg
+U0, 2009/3/8, 03:29:00, -118.3, 33.8, 25, 1141, 1187, 1.609, 0.202, 40.279, 0.993, 494, 1055, -12.121, -62.331, 482, 169, -2.027, 55.180, 1, C:\LTVT\Images\MoonGRGBMar8.jpg
+
+
+* Set 3
+
+*Name: Torsten Edelmann
+*Page: http://www.wonderplanets.de/mond_e.html
+
+*The following mosaics by Torsten Edelmann have unknown times -- UT was guessed to +/-2 hrs based on similar photos
+
+*URL: http://www.wonderplanets.de/Mond/2006/Mosaik_120906_full.jpg
+U0, 2006/9/12, 04:30:00, 10.8667, 48.0500, 617, 4300, 4500, 6.315, -5.232, -54.238, 0.134, 2113, 474, 3.211, 63.599, 1947, 3935, -33.390, -65.754, 1, C:\LTVT\Images\Mosaik_120906_full.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2006/Mosaik_110906_full.jpg
+U0, 2006/9/11, 04:00:00, 10.8667, 48.0500, 617, 4500, 4500, 5.021, -4.016, -41.801, 0.168, 2089, 508, 3.211, 63.599, 2109, 4013, -33.390, -65.754, 1, C:\LTVT\Images\Mosaik_110906_full.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2006/Mosaik_030206_full.jpg
+U0, 2006/2/3, 18:00:00, 10.8667, 48.0500, 617, 3100, 4300, 5.973, -1.819, 115.530, -1.203, 1439, 698, 33.989, 58.500, 1432, 3602, 33.998, -61.464, 1, C:\LTVT\Images\Mosaik_030206_full.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2006/Mosaik_020206_full.jpg
+U0, 2006/2/2, 17:00:00, 10.8667, 48.0500, 617, 3000, 4300, 5.030, -0.072, 128.214, -1.217, 1577, 660, 53.620, 59.676, 1698, 3561, 55.060, -59.077, 1, C:\LTVT\Images\Mosaik_020206_full.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2006/Mosaik_010206_full.jpg
+U0, 2006/2/1, 18:00:00, 10.8667, 48.0500, 617, 2200, 3300, 3.553, 1.519, 139.890, -1.230, 1132, 618, 55.603, 56.446, 1377, 2596, 62.217, -49.240, 1, C:\LTVT\Images\Mosaik_010206_full.jpg
+
+*The hour for the following image is a guess -- it appears to have been taken after sunrise -- possibly several hours later:
+*URL: http://www.wonderplanets.de/Mond/2005/Mosaik_310805_Full.jpg
+U0, 2005/8/31, 06:00:00, 10.8667, 48.0500, 617, 2200, 3300, 2.939, -6.200, -138.938, 0.946, 819, 760, -52.926, 27.505, 783, 2585, -67.956, -49.870, 1, C:\LTVT\Images\Mosaik_310805_Full.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2004/Mosaik_060904_Full.jpg
+U0, 2004/9/6, 04:00:00, 10.8667, 48.0500, 617, 3000, 4300, 3.233, -3.509, -81.485, 1.186, 2179, 351, 3.211, 63.599, 1799, 3901, -33.390, -65.754, 1, C:\LTVT\Images\Mosaik_060904_Full.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2004/Mosaik_220404_Half.jpg
+U0, 2004/4/22, 18:30:00, 10.8667, 48.0500, 617, 939, 1996, -0.510, -2.697, 144.484, -0.234, 668, 447, 66.500, 35.817, 502, 1723, 65.265, -47.235, 1, C:\LTVT\Images\Mosaik_220404_Half.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2004/Mosaik_220404_Half.jpg
+U0, 2004/4/22, 18:30:00, 10.8667, 48.0500, 617, 939, 1996, -0.510, -2.697, 144.484, -0.234, 668, 447, 66.500, 35.817, 502, 1723, 65.265, -47.235, 1, C:\LTVT\Images\Mosaik_220404_Half.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2003/Mosaik_120103_Big.jpg
+U0, 2003/1/12, 22:00:00, 10.8667, 48.0500, 617, 2800, 3500, -2.716, 2.692, 62.035, -1.103, 1040, 547, -2.027, 55.180, 982, 3082, -12.121, -62.331, 1, C:\LTVT\Images\Mosaik_120103_Big.jpg
+
+*URL: http://www.wonderplanets.de/Mond/2003/Mosaik_130403_Big.jpg
+U0, 2003/4/13, 19:30:00, 10.8667, 48.0500, 617, 2685, 2985, -5.816, -6.128, 35.578, -0.969, 1309, 355, -2.027, 55.180, 939, 2594, -33.390, -65.754, 1, C:\LTVT\Images\Mosaik_130403_Big.jpg
+
+
+* No calibration is available for the following mosaic since, based on
+* the librations, it does not appear to have been taken on the stated
+* date (2002 Nov 27), and a plausible alternative could not be determined
+* The observed librations appear to be approximately -5 (lon)/ +3 (lat)
+* with a colongitude of 177 deg:
+
+* http://www.wonderplanets.de/Mond/2002/Mosaik_271102_Big.jpg
+
+
+* Set 4
+
+*Name: Oliver Pettenpaul
+*Page: http://www.astro-imaging.de/astro/moonmosaic_2004.05.21.html
+*URL: http://www.astro-imaging.de/astro/images/mosa_levels_37.5perc_2004.05.21.jpg
+U0, 2004/5/21, 20:23:00, 8.75639, 51.88694, 100, 999, 656, -2.238, -4.450, 149.488, 0.555, 284, 573, 68.112, 33.137, 784, 382, 65.769, -31.515, -1, C:\LTVT\Images\mosa_levels_37.5perc_2004.05.21.jpg
+
+*Name: Oliver Pettenpaul
+*Page: http://www.astro-imaging.de/astro/moonmosaic_2004.04.27.html
+*URL: http://www.astro-imaging.de/astro/images/mosa_2004.27.04_75percent.jpg
+U0, 2004/4/27, 20:26:00, 8.75639, 51.88694, 100, 2513, 2325, -6.281, -6.280, 82.422, -0.132, 494, 710, -2.027, 55.180, 2058, 1706, 13.366, -68.090, 1, C:\LTVT\Images\mosa_2004.27.04_75percent.jpg
+
+*Name: Wolfgang Sorgenfrey
+*Page: http://www.sorgenfreyfotografien.de/Mond/03%20Mond%20mit%20dem%20Falt-Refraktor/slides/Zunehmender%20Mond%20mit%20EOS%2020D.html
+*URL: http://www.sorgenfreyfotografien.de/Mond/03%20Mond%20mit%20dem%20Falt-Refraktor/Zunehmender%20Mond%20mit%20EOS%2020D.jpg
+U0, 2007/4/23, 18:59:00, 7.9333, 48.4833, 159, 1589, 2447, 7.422, -4.447, 103.112, 1.174, 976, 231, 33.998, -61.464, 995, 2081, 25.354, 59.231, 1, C:\LTVT\Images\Zunehmender%20Mond%20mit%20EOS%2020D.jpg
+
+*Name: Christian Ahlers
+*Page: http://home.arcor.de/c.ahlers/Mondseite.html
+*URL: http://home.arcor.de/c.ahlers/EigeneBilder/2004/2503_Mond.JPG
+U0, 2004/3/25, 19:56:00, 8.2, 53.4, 100, 1632, 1500, 0.261, -1.728, 125.153, -0.952, 1440, 350, 52.885, 58.994, 412, 1313, 55.060, -59.077, 1, C:\LTVT\Images\2503_Mond.JPG
+
+*Name: Mick Hyde
+*Page: http://mickhyde.googlepages.com
+*URL: http://mickhyde.googlepages.com/blue-sky-120408L.jpg
+U0, 2008/4/12, 16:45:00, -1.7833, 51.5167, 153, 1437, 2331, 6.209, -3.224, 96.616, 1.297, 313, 179, 25.354, 59.231, 623, 2075, 33.998, -61.464, 1, C:\LTVT\Images\blue-sky-120408L.jpg
+
+*Name: Pete Lawrence
+*Page: http://www.moonwatching.co.uk/
+*URL: http://www.digitalsky.org.uk/moonwatching/moonphases/album/2008-04-08_19-38-43_Red_Flat.jpg
+U0, 2008/4/8, 19:38:00, -0.8, 50.7, 20, 3402, 5510, 0.355, -6.121, 143.987, 1.213, 2787, 916, 67.705, 45.474, 1744, 4612, 62.217, -49.240, 1, C:\LTVT\Images\2008-04-08_19-38-43_Red_Flat.jpg
+*URL: http://www.digitalsky.org.uk/moonwatching/moonphases/album/2005-05-10-002.jpg
+U0, 2005/5/10, 20:27:00, -0.8, 50.7, 20, 683, 1024, 2.598, -5.081, 154.168, 0.767, 513, 276, 68.112, 33.137, 515, 747, 71.300, -45.220, 1, C:\LTVT\Images\2005-05-10-002.jpg
+*URL: http://www.digitalsky.org.uk/moonwatching/moonphases/album/2006-08-12_00-15-57-flat.jpg
+U0, 2006/8/12, 00:15:00, -0.8, 50.7, 20, 1186, 1306, 2.157, 1.007, -33.589, 0.934, 724, 178, -2.027, 55.180, 417, 1160, -12.121, -62.331, 1, C:\LTVT\Images\2006-08-12_00-15-57-flat.jpg
+
+*Name: Francois Emond
+*Page: http://www.astronomie-passion.fr/index.php?option=com_datsogallery&Itemid=55&func=detail&catid=75&id=184
+*URL: http://www.astronomie-passion.fr/components/com_datsogallery/img_originals/lune_100508_19h50tu_foyer-c8_pl1m.jpg
+U0, 2008/5/10, 19:50:00, 6.2833, 44.5500, 948, 2146, 3664, 6.485, -1.605, 113.370, 1.520, 668, 346, 33.989, 58.500, 753, 3362, 48.651, -64.360, 1, C:\LTVT\Images\lune_100508_19h50tu_foyer-c8_pl1m.jpg
+
+*Name: Ole Nielsen
+*Page: http://www.ngc7000.org/ccd/sol-moon.html
+*URL: http://www.ngc7000.org/ccd/moon-20041120-800.jpg
+U0, 2004/11/20, 19:55:00, 4.3333, 52.0167, -1, 800, 1127, 5.959, 5.302, 76.183, -0.731, 190, 158, -2.027, 55.180, 204, 1061, -0.813, -64.279, 1, C:\LTVT\Images\moon-20041120-800.jpg
+*URL: http://www.ngc7000.org/ccd/moon-20040929.jpg
+U0, 2004/9/29, 22:40:00, 4.3333, 52.0167, -1, 2084, 2117, 5.434, 1.664, -11.681, 0.654, 1241, 273, -2.027, 55.180, 661, 1787, -10.084, -52.479, 1, C:\LTVT\Images\moon-20040929.jpg
+*URL: http://www.ngc7000.org/ccd/moon-20040905.jpg
+U0, 2004/9/5, 00:40:00, 4.3333, 52.0167, -1, 1269, 1785, 4.814, -1.833, -67.591, 1.201, 961, 177, -2.027, 55.180, 617, 1525, -15.399, -53.223, 1, C:\LTVT\Images\moon-20040905.jpg
+
+*Name: Ole Nielsen
+*Page: http://www.ngc7000.org/cam/moon.html
+*URL: http://www.ngc7000.org/cam/moon-20050410.jpg
+U0, 2005/4/10, 19:05:00, 4.3333, 52.0167, -1, 1278, 2100, 4.264, -2.104, 160.967, -0.027, 851, 378, 73.676, 36.119, 897, 1709, 85.676, -47.671, 1, C:\LTVT\Images\moon-20050410.jpg
+*URL: http://www.ngc7000.org/cam/moon-2003feb05.jpg
+U0, 2003/2/5, 17:40:00, 4.3333, 52.0167, -1, 1206, 1959, 1.529, 6.246, 132.421, -1.478, 663, 295, 55.603, 56.446, 717, 1635, 53.131, -37.715, 1, C:\LTVT\Images\moon-2003feb05.jpg
+*URL: http://www.ngc7000.org/cam/moon-2001jan31.jpg
+U0, 2001/1/31, 17:44:00, 4.3333, 52.0167, -1, 900, 1509, -7.812, 7.098, 92.428, -0.685, 331, 196, 25.354, 59.231, 278, 1374, 13.952, -54.512, 1, C:\LTVT\Images\moon-2001jan31.jpg
+*URL: http://www.ngc7000.org/cam/term-2001jan31.jpg
+U0, 2001/1/31, 17:44:00, 4.3333, 52.0167, -1, 1255, 2350, -7.812, 7.098, 92.428, -0.685, 980, 371, 25.354, 59.231, 262, 2182, 13.952, -54.512, 1, C:\LTVT\Images\term-2001jan31.jpg
+*URL: http://www.ngc7000.org/cam/term-2001may02-mono.jpg
+U0, 2001/5/2, 22:30:00, 4.3333, 52.0167, -1, 858, 2035, 0.853, -5.177, 61.442, -1.276, 554, 164, -2.027, 55.180, 415, 1840, -12.121, -62.331, 1, C:\LTVT\Images\term-2001may02-mono.jpg
+*URL: http://www.ngc7000.org/cam/moon-2002mar24.jpg
+U0, 2002/3/24, 20:20:00, 4.3333, 52.0167, -1, 1359, 1680, -6.304, -4.336, 48.560, -1.497, 581, 146, -2.027, 55.180, 449, 1524, -12.121, -62.331, 1, C:\LTVT\Images\moon-2002mar24.jpg
+*URL: http://www.ngc7000.org/cam/moon-2003feb13.jpg
+U0, 2003/2/13, 22:03:00, 4.3333, 52.0167, -1, 1875, 2052, -6.446, -3.799, 32.906, -1.523, 855, 202, -2.027, 55.180, 801, 1855, -12.121, -62.331, 1, C:\LTVT\Images\moon-2003feb13.jpg
+*URL: http://www.ngc7000.org/cam/moon-2002dec18.jpg
+U0, 2002/12/18, 22:40:00, 4.3333, 52.0167, -1, 2028, 2020, -4.115, -0.534, 5.758, -0.487, 1086, 238, -2.027, 55.180, 893, 1840, -12.121, -62.331, 1, C:\LTVT\Images\moon-2002dec18.jpg
+*URL: http://www.ngc7000.org/cam/moon-2002nov22-mono.jpg
+U0, 2002/11/22, 23:45:00, 4.3333, 52.0167, -1, 2000, 2082, -5.133, -2.420, -38.461, 0.246, 1022, 244, -2.027, 55.180, 1082, 1865, -12.121, -62.331, 1, C:\LTVT\Images\moon-2002nov22-mono.jpg
+
+*Name: Dmitry Makolkin
+* Links to the following images were announced on the Cloudy Nights Solar System Imaging & Processing
+* message board: http://www.cloudynights.com/ubbthreads/postlist.php/Cat/0/Board/Imaging
+
+* The times for most of these are guesses based on the appearance of the terminator.
+* They are probably correct to +/-2 hours or better.
+
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php?Cat=&Board=Imaging&Number=1845131
+*URL: http://www.makolkin.ru/Images/070905/moon_070905_50.jpg
+U0, 2007/9/5, 00:35:00, 37.6156, 55.7522, 124, 1553, 2412, 5.787, -5.924, -96.414, -0.177, 1073, 226, -22.955, 61.963, 838, 2002, -36.176, -60.919, 1, C:\LTVT\Images\moon_070905_50.jpg
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php?Cat=&Board=Imaging&Number=2754207
+*URL: http://www.makolkin.ru/Images/081108/Moon_Tal-250K_742_VAC-135_081108_dvmak.jpg
+U0, 2008/11/8, 18:00:00, 37.6156, 55.7522, 124, 3359, 3971, -7.675, -2.832, 52.504, -1.541, 2057, 517, -2.027, 55.180, 702, 3458, -12.121, -62.331, 1, C:\LTVT\Images\Moon_Tal-250K_742_VAC-135_081108_dvmak.jpg
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php?Cat=&Board=Imaging&Number=2672019
+*URL: http://www.makolkin.ru/Images/080922/Moon_TAL-250K_KC15_VAC-135_080922_66.jpg
+U0, 2008/9/22, 00:00:00, 37.6156, 55.7522, 124, 1592, 2681, 2.146, -4.612, -85.406, -1.052, 1353, 211, -2.027, 55.180, 1156, 2410, -12.121, -62.331, 1, C:\LTVT\Images\Moon_TAL-250K_KC15_VAC-135_080922_66.jpg
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php?Cat=&Board=Imaging&Number=2243752
+*URL: http://www.makolkin.ru/Images/080216/Moon_080216_66.jpg
+U0, 2008/2/16, 23:00:00, 37.6156, 55.7522, 124, 2201, 2498, 2.193, -4.778, 55.608, -0.003, 900, 270, -2.027, 55.180, 747, 2200, -12.121, -62.331, 1, C:\LTVT\Images\Moon_080216_66.jpg
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/2980979
+*URL: http://www.makolkin.ru/Images/090303/Moon_TAL-250K_R_DMK31_090303_dvmak_001.jpg
+U0, 2009/3/3, 17:00:00, 37.6156, 55.7522, 124, 3020, 4871, -3.951, -5.552, 94.243, 0.862, 869, 398, 19.610, 62.097, 981, 4154, 21.537, -57.862, 1, C:\LTVT\Images\Moon_TAL-250K_R_DMK31_090303_dvmak_001.jpg
+
+
+* Set 5
+
+*Name: Pete Lawrence
+*Page: http://www.moonwatching.co.uk/
+*URL: http://www.digitalsky.org.uk/moonwatching/moonphases/album/2005-05-10-002.jpg
+U0, 2005/5/10, 20:27:00, -0.8, 50.7, 20, 683, 1024, 2.598, -5.081, 154.168, 0.767, 513, 276, 68.112, 33.137, 515, 747, 71.300, -45.220, 1, C:\LTVT\Images\2005-05-10-002.jpg
+*URL: http://www.digitalsky.org.uk/moonwatching/moonphases/album/2006-08-12_00-15-57-flat.jpg
+U0, 2006/8/12, 00:15:00, -0.8, 50.7, 20, 1186, 1306, 2.157, 1.007, -33.589, 0.934, 724, 178, -2.027, 55.180, 417, 1160, -12.121, -62.331, 1, C:\LTVT\Images\2006-08-12_00-15-57-flat.jpg
+
+*Name: Antonello Medugno
+*Page: http://www.astroimaging.it/index.php?option=com_content&view=section&id=8&Itemid=76&lang=en
+*URL: http://www.astroimaging.it/images/stories/images/moon/celestron/fullmoon_20061006_medugno.jpg
+U0, 2006/10/6, 21:10:00, 14.20, 41.10, 8, 642, 791, 0.859, -1.067, 4.422, -0.506, 228, 571, -2.027, 55.180, 452, 112, -10.084, -52.479, 1, C:\LTVT\Images\fullmoon_20061006_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/borg101/fullmoon_20080419_medugno_1.jpg
+U0, 2008/4/19, 20:24:00, 14.20, 41.10, 8, 812, 891, 3.548, 6.173, 9.498, 1.452, 471, 686, -2.027, 55.180, 413, 62, -10.084, -52.479, 1, C:\LTVT\Images\fullmoon_20080419_medugno_1.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/reflex/moon350d_20061029_medugno.jpg
+U0, 2006/10/29, 20:27:00, 14.20, 41.10, 8, 1417, 1120, -6.594, 5.652, 84.416, -1.019, 874, 263, 10.503, 51.570, 507, 868, 13.952, -54.512, 1, C:\LTVT\Images\moon350d_20061029_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/miniborg/moon_microborg_medugno.jpg
+U0, 2007/3/25, 16:25:00, 14.20, 41.10, 8, 1257, 920, 7.431, -6.256, 98.038, 0.512, 694, 155, 33.062, 46.875, 606, 680, 13.816, -51.665, 1, C:\LTVT\Images\moon_microborg_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/miniborg/moonb_20070323_medugno.jpg
+U0, 2007/3/23, 20:57:00, 14.20, 41.10, 8, 764, 976, 5.383, -6.330, 120.120, 0.457, 502, 215, 39.688, 37.129, 492, 729, 46.375, -54.888, 1, C:\LTVT\Images\moonb_20070323_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/borg101/moonborg_20070525_medugno.jpg
+U0, 2007/5/25, 19:32:00, 14.20, 41.10, 8, 865, 1136, 3.783, 2.149, 72.154, 1.554, 161, 170, -2.027, 55.180, 326, 938, -6.186, -39.408, 1, C:\LTVT\Images\moonborg_20070525_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/borg101/moonborg_20070525pmx_medugn.jpg
+U0, 2007/5/25, 20:11:00, 14.20, 41.10, 8, 620, 1150, 3.648, 2.226, 71.823, 1.554, 393, 107, -2.027, 55.180, 331, 892, -8.714, 18.698, 1, C:\LTVT\Images\moonborg_20070525pmx_medugn.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/celestron/mooncel_20061201_medugno.jpg
+U0, 2006/12/1, 19:05:00, 14.20, 41.10, 8, 711, 921, 0.291, -3.185, 43.567, -1.497, 454, 726, -2.027, 55.180, 402, 87, -10.440, -54.847, 1, C:\LTVT\Images\mooncel_20061201_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/celestron/mooncel_20061227_medugno.jpg
+U0, 2006/12/27, 16:53:18, 14.20, 41.10, 8, 768, 1131, -0.477, -1.421, 88.487, -1.467, 159, 938, 25.354, 59.231, 409, 245, 5.554, -35.380, -1, C:\LTVT\Images\mooncel_20061227_medugno.jpg
+*URL: http://www.astroimaging.it/images/stories/images/moon/celestron/colorized_20070105_medugno.jpg
+U0, 2007/1/5, 22:00:00, 14.20, 41.10, 8, 945, 1104, 5.356, -3.536, -23.301, -1.399, 432, 116, -10.084, -52.479, 509, 882, 10.503, 51.570, 1, C:\LTVT\Images\colorized_20070105_medugno.jpg
+
+*Name: Christian Viladrich
+*Page: http://viladric.club.fr/astro/moon/phase/lunarphase.html
+*URL: http://viladric.club.fr/astro/moon/phase/lune_STL_210706.jpg
+U0, 2006/7/21, 03:30:00, 5.761, 45.913153, 900, 2412, 3408, 6.194, -5.743, -126.390, 1.313, 1207, 422, -59.301, -65.598, 1137, 3009, -45.250, 55.582, 1, C:\LTVT\Images\lune_STL_210706.jpg
+
+*Name: Dominique Dierek
+*Page: http://www.astronomie.be/dodi/astro/2008/ilog.html
+*URL: http://www.astronomie.be/dodi/astro/2008/moon20080210.jpg
+U0, 2008/2/10, 17:30:00, 3.7, 51.05, 30, 2422, 3472, -4.077, -3.730, 131.401, -0.214, 1833, 2711, 54.172, -56.343, 788, 240, 55.603, 56.446, 1, C:\LTVT\Images\moon20080210.jpg
+*URL: http://www.astronomie.be/dodi/astro/2007/mm20071006s.jpg
+U0, 2007/10/6, 03:00:00, 3.7, 51.05, 30, 2222, 3050, 7.664, -1.923, -115.836, -0.968, 1252, 408, -43.757, 56.250, 1044, 2556, -42.090, -59.613, 1, C:\LTVT\Images\mm20071006s.jpg
+*URL: http://www.astronomie.be/dodi/astro/2006/moon20061129.jpg
+U0, 2006/11/29, 19:00:00, 3.7, 51.05, 30, 2552, 3052, -2.360, 0.128, 67.897, -1.473, 678, 412, -2.027, 55.180, 746, 2631, -12.121, -62.331, 1, C:\LTVT\Images\moon20061129.jpg
+
+*Name: Mario Weigand
+*Page: http://www.skytrip.de/mond.htm
+
+*Page: http://www.skytrip.de/monvid40b.htm
+*URL: http://www.skytrip.de/mond/mond2004-04-01a.jpg
+U0, 2004/3/31, 22:29:00, 8.8000, 50.0830, 100, 1548, 1769, -6.111, -6.191, 50.729, -0.847, 715, 185, -2.027, 55.180, 524, 1469, -15.399, -53.223, 1, C:\LTVT\Images\mond2004-04-01a.jpg
+*Page: http://www.skytrip.de/monvid46b.htm
+*URL: http://www.skytrip.de/mond/mond2004-09-04d.jpg
+U0, 2004/9/3, 23:58:00, 8.8000, 50.0830, 100, 1795, 2326, 5.704, -0.378, -55.041, 1.215, 1034, 290, -2.027, 55.180, 1124, 2129, -0.813, -64.279, 1, C:\LTVT\Images\mond2004-09-04d.jpg
+*Page: http://www.skytrip.de/monvid47b.htm
+*URL: http://www.skytrip.de/mond/mond2004-09-09a.jpg
+U0, 2004/9/9, 03:31:00, 8.8000, 50.0830, 100, 1527, 2161, -0.131, -5.933, -117.873, 1.147, 302, 367, -50.963, 52.798, 1125, 1876, -42.090, -59.613, 1, C:\LTVT\Images\mond2004-09-09a.jpg
+*Page: http://www.skytrip.de/monvid49c.htm
+*URL: http://www.skytrip.de/mond/mond2005-03-15a.jpg
+U0, 2005/3/15, 17:50:00, 8.8000, 50.0830, 100, 3470, 5293, 4.964, -3.898, 118.410, -0.744, 2013, 457, 53.620, 59.676, 1224, 4722, 40.606, -56.064, 1, C:\LTVT\Images\mond2005-03-15a.jpg
+*Page: http://www.skytrip.de/monvid236b.htm
+*URL: http://www.skytrip.de/mond/mond2005-06-08a.jpg
+U0, 2005/6/8, 20:34:00, 8.8000, 50.0830, 100, 857, 1057, 1.310, -5.769, 159.880, 1.337, 620, 255, 72.042, 31.620, 647, 701, 73.665, -27.132, 1, C:\LTVT\Images\mond2005-06-08a.jpg
+*Page: http://www.skytrip.de/monvid237b.htm
+*URL: http://www.skytrip.de/mond/mond2005-06-09a.jpg
+U0, 2005/6/9, 20:49:00, 8.8000, 50.0830, 100, 972, 1373, 0.194, -5.878, 147.506, 1.348, 695, 270, 65.845, 41.012, 725, 966, 65.769, -31.515, 1, C:\LTVT\Images\mond2005-06-09a.jpg
+*Page: http://www.skytrip.de/monvid90c.htm
+*URL: http://www.skytrip.de/mond/mond2005-09-01a.jpg
+U0, 2005/9/1, 04:08:00, 8.8000, 50.0830, 100, 1957, 3608, 1.968, -5.643, -150.221, 0.932, 906, 432, -68.280, 46.155, 738, 2869, -67.501, -44.435, 1, C:\LTVT\Images\mond2005-09-01a.jpg
+*Page: http://www.skytrip.de/monvid105c.htm
+*URL: http://www.skytrip.de/mond/mond2005-11-09a.jpg
+U0, 2005/11/9, 18:18:00, 8.8000, 50.0830, 100, 2493, 3773, 0.091, 5.720, 81.220, -0.875, 760, 434, 8.265, 65.694, 600, 3496, 2.602, -68.453, 1, C:\LTVT\Images\mond2005-11-09a.jpg
+*Page: http://www.skytrip.de/monvid107c.htm
+*URL: http://www.skytrip.de/mond/mond2005-12-10a.jpg
+U0, 2005/12/10, 21:15:00, 8.44583, 50.22167, 826, 1961, 2444, 3.986, -0.621, 62.618, -1.436, 654, 353, -2.027, 55.180, 636, 2065, -9.150, -51.931, 1, C:\LTVT\Images\mond2005-12-10a.jpg
+*Page: http://www.skytrip.de/monvid110b.htm
+*URL: http://www.skytrip.de/mond/mond2006-01-23a.jpg
+U0, 2006/1/23, 06:02:00, 8.8000, 50.0830, 100, 1135, 1977, -7.277, 4.469, -104.364, -1.401, 690, 284, -43.757, 56.250, 702, 1799, -59.301, -65.598, 1, C:\LTVT\Images\mond2006-01-23a.jpg
+*Page: http://www.skytrip.de/monvid117c.htm
+*URL: http://www.skytrip.de/mond/mond2006-05-07a.jpg
+U0, 2006/5/7, 15:10:00, 8.8000, 50.0830, 100, 1760, 1850, 1.002, -1.913, 63.798, 1.088, 569, 355, -2.027, 55.180, 760, 1535, -10.084, -52.479, 1, C:\LTVT\Images\mond2006-05-07a.jpg
+*Page: http://www.skytrip.de/monvid140.htm
+*URL: http://www.skytrip.de/mond/mond2007-01-25a.jpg
+U0, 2007/1/25, 18:11:00, 8.8000, 50.0830, 100, 718, 1083, 2.312, -4.312, 95.254, -1.044, 250, 159, 24.536, 57.819, 239, 879, 25.586, -59.099, 1, C:\LTVT\Images\mond2007-01-25a.jpg
+*Page: http://www.skytrip.de/monvid145b.htm
+*URL: http://www.skytrip.de/mond/mond2007-03-25a.jpg
+U0, 2007/3/25, 19:48:00, 8.8000, 50.0830, 100, 1439, 1989, 6.990, -5.984, 96.319, 0.516, 795, 263, 24.536, 57.819, 347, 1690, 27.506, -59.870, 1, C:\LTVT\Images\mond2007-03-25a.jpg
+*Page: http://www.skytrip.de/monvid147b.htm
+*URL: http://www.skytrip.de/mond/mond2007-03-26a.jpg
+U0, 2007/3/26, 16:47:00, 8.8000, 50.0830, 100, 1198, 1587, 7.596, -5.445, 85.666, 0.543, 488, 260, 24.536, 57.819, 625, 1292, 25.586, -59.099, 1, C:\LTVT\Images\mond2007-03-26a.jpg
+*Page: http://www.skytrip.de/monvid250c.htm
+*URL: http://www.skytrip.de/mond/mond2009-01-10a.jpg
+U0, 2009/1/10, 23:55:00, 8.8000, 50.0830, 100, 6467, 6560, 1.361, -1.936, 3.427, -0.504, 3091, 603, 5.675, 56.429, 3547, 6026, 3.622, -62.493, 1, C:\LTVT\Images\mond2009-01-10a.jpg
+*Page: http://www.skytrip.de/monvid251c.htm
+*URL: http://www.skytrip.de/mond/mond2009-01-10-fc-a.jpg
+U0, 2009/1/10, 23:55:00, 8.8000, 50.0830, 100, 6467, 6560, 1.361, -1.936, 3.427, -0.504, 3091, 603, 5.675, 56.429, 3547, 6026, 3.622, -62.493, 1, C:\LTVT\Images\mond2009-01-10-fc-a.jpg
+*Page: http://www.skytrip.de/monvid104c.htm
+*URL: http://www.skytrip.de/mond/mond-airliner1a.jpg
+U0, 2005/10/17, 22:55:00, 8.8000, 50.0830, 100, 1424, 1203, 4.793, -1.427, -0.877, -0.345, 453, 245, -15.227, 51.552, 675, 972, -17.590, -39.735, 1, C:\LTVT\Images\mond-airliner1a.jpg
+*Page: http://www.skytrip.de/monvid111c.htm
+*URL: http://www.skytrip.de/mond/mond-mars2006-01-08a.jpg
+U0, 2006/1/8, 21:09:00, 8.8000, 50.0830, 100, 1935, 4191, 5.584, -3.485, 70.080, -1.521, 707, 402, -2.027, 55.180, 558, 1758, -10.084, -52.479, 1, C:\LTVT\Images\mond-mars2006-01-08a.jpg
+*Page: http://www.skytrip.de/monvid112c.htm
+*URL: http://www.skytrip.de/mond/mond-mars2006-01-08fc-a.jpg
+U0, 2006/1/8, 21:09:00, 8.8000, 50.0830, 100, 1935, 4191, 5.584, -3.485, 70.080, -1.521, 707, 402, -2.027, 55.180, 558, 1758, -10.084, -52.479, 1, C:\LTVT\Images\mond-mars2006-01-08fc-a.jpg
+
+*Name: Oliver Pettenpaul
+*Page: http://www.astro-imaging.de/astro/moon_gallery.html
+* and:  http://www.astro-imaging.de/astro/moonphases.html
+*URL: http://www.astro-imaging.de/astro/images/mosaic_06.06.2003_full.jpg
+U0, 2003/6/6, 22:45:00, 8.75639, 51.72028, 100, 2122, 2076, -6.973, -5.889, 94.569, 0.420, 1439, 302, 24.536, 57.819, 1087, 1788, 25.586, -59.099, 1, C:\LTVT\Images\mosaic_06.06.2003_full.jpg
+*URL: http://www.astro-imaging.de/astro/images/mosaic_10.07.2003_grey_1024.jpg
+U0, 2003/7/10, 22:45:00, 8.75639, 51.72028, 100, 1019, 1024, 0.343, 2.310, 39.090, 1.201, 415, 142, -2.027, 55.180, 478, 885, -10.440, -54.847, 1, C:\LTVT\Images\mosaic_10.07.2003_grey_1024.jpg
+*URL: http://www.astro-imaging.de/astro/images/moonmosaic_11.06_bw_1024.jpg
+U0, 2003/6/11, 22:45:00, 8.75639, 51.72028, 100, 1033, 1024, -1.532, -0.654, 33.534, 0.574, 435, 144, -2.027, 55.180, 505, 876, -10.440, -54.847, 1, C:\LTVT\Images\moonmosaic_11.06_bw_1024.jpg
+
+
+* Set 6
+
+*Name: Christian Arsidi
+*Page: http://www.astrosurf.com/ubb/Forum3/HTML/021919.html
+*URL: http://img257.imageshack.us/img257/2391/lalunedu30avril200937imb.jpg
+* Time of this photo guessed from appearance of shadows
+U0, 2009/4/30, 21:00:00, 2.3, 48.8, 100, 3744, 5616, 1.976, -0.087, 105.230, 1.511, 2227, 448, 33.998, -61.464, 2597, 5300, 18.174, 71.384, 1, C:\LTVT\Images\lalunedu30avril200937imb.jpg
+
+*Name: AstronoMinsk Imagers
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Color_20090406/Moon_20090406_IR_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Color_20090406/Moon_20090406_IR.jpg
+U0, 2009/4/6, 18:10:00, 27.5, 54, 300, 4200, 4600, 3.990, 4.351, 39.491, 1.466, 1597, 278, 4.345, -69.343, 2989, 4229, -2.414, 72.505, 1, C:\LTVT\Images\Moon_20090406_IR.jpg
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090429_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090429.jpg
+U0, 2009/4/29, 18:05:00, 27.5, 54, 300, 2848, 4664, 0.794, -1.900, 118.930, 1.511, 1824, 262, 48.651, -64.360, 1533, 4311, 45.547, 61.755, 1, C:\LTVT\Images\Moon_20090429.jpg
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090428_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090428.jpg
+U0, 2009/4/28, 18:00:00, 27.5, 54, 300, 2848, 4664, -0.579, -3.356, 131.194, 1.511, 1824, 191, 68.673, -67.058, 1237, 4231, 53.620, 59.676, 1, C:\LTVT\Images\Moon_20090428.jpg
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090427_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090427.jpg
+U0, 2009/4/27, 16:25:00, 27.5, 54, 300, 2753, 4464, -2.039, -4.699, 144.227, 1.513, 684, 3710, 64.300, 45.877, 1977, 163, 68.673, -67.058, 1, C:\LTVT\Images\Moon_20090427.jpg
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090502_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090502.jpg
+U0, 2009/5/2, 17:08:00, 27.5, 54, 300, 5707, 7645, 4.055, 2.810, 82.784, 1.515, 2352, 219, 53.658, -83.062, 4921, 7001, 8.265, 65.694, 1, C:\LTVT\Images\Moon_20090502.jpg
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090423_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090423.jpg
+U0, 2009/4/23, 04:10:00, 27.5, 54, 300, 2744, 3673, -5.874, -4.937, -160.600, 1.526, 890, 3382, -72.478, 49.874, 2142, 488, -94.705, -66.574, 1, C:\LTVT\Images\Moon_20090423.jpg
+
+*Name: Bareket Observatory
+* Time of these photos received via e-mail
+
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3082089/page/0/view/collapsed/sb/5/o/all/fpart/1
+*URL: http://www.bareket-astro.com/public/moon280409.jpg
+U0, 2009/4/28, 16:47:00, 35.03169, 31.88822, 265.5, 3508, 2480, -0.807, -3.790, 131.814, 1.511, 399, 1207, 55.060, -59.077, 3223, 1166, 53.620, 59.676, 1, C:\LTVT\Images\moon280409.jpg
+
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3082089/page/0/view/collapsed/sb/5/o/all/fpart/1
+*URL: http://www.bareket-astro.com/public/moon01052009.jpg
+U0, 2009/5/1, 17:38:00, 35.03169, 31.88822, 265.5, 2643, 1775, 2.860, 1.016, 94.733, 1.513, 2320, 333, 18.174, 71.384, 408, 963, 13.952, -54.512, 1, C:\LTVT\Images\moon01052009.jpg
+
+*Name: Tom Bash
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24783
+*URL: http://home.roadrunner.com/~tbash/images/Moon_May26.jpg
+U0, 2009/5/26, 03:38:00, -118.5, 34.9, 1000, 2728, 2051, -1.177, -3.221, 156.671, 1.291, 1931, 1477, 69.713, 29.698, 391, 1076, 76.388, -53.970, 1, C:\LTVT\Images\Moon_May26.jpg
+
+*Name: Henrik Bondo
+*Page: http://ltvt.wikispaces.com/Henrik's+Calibrated+Evening+Atlas
+*URL: http://ltvt.wikispaces.com/file/view/Col55141_-039a_11mar06_2308UT.jpg
+U0, 2006/3/11, 23:08:00, 11.7858, 55.2858, 40, 1916, 1916, 2.278, -4.333, 34.859, -0.395, 931, 211, -2.027, 55.180, 794, 1613, -10.084, -52.479, 1, C:\LTVT\Images\Col55141_-039a_11mar06_2308UT.jpg
+*URL: http://ltvt.wikispaces.com/file/view/Col55147_-112a_2nov06_2216UT.jpg
+U0, 2006/11/2, 22:16:00, 11.7858, 55.2858, 40, 1916, 1916, -1.954, -0.479, 34.853, -1.120, 974, 240, -2.027, 55.180, 821, 1650, -10.084, -52.479, 1, C:\LTVT\Images\Col55147_-112a_2nov06_2216UT.jpg
+*URL: http://ltvt.wikispaces.com/file/view/1_FullDisc_Moon_26mar07_1845UT_1512px.jpg
+U0, 2007/3/26, 18:45:00, 11.7858, 55.2858, 40, 1043, 1512, 7.268, -5.285, 84.668, 0.545, 334, 155, 10.503, 51.570, 314, 1299, 13.952, -54.512, 1, C:\LTVT\Images\1_FullDisc_Moon_26mar07_1845UT_1512px.jpg
+
+*Name: Daniel Borcard
+*Page: http://biol09.biol.umontreal.ca/borcardd/astro/Lune_moslarge.html
+*URL: http://biol09.biol.umontreal.ca/borcardd/astro/imagesastro/Lune_mos2.jpg
+U0, 2003/5/11, 02:25:00, -73.595667, 45.850528, 100, 2000, 2532, -7.143, -6.068, 62.524, -0.300, 743, 254, -2.027, 55.180, 668, 2230, -12.121, -62.331, 1, C:\LTVT\Images\Daniel Borcard\Lune_mos2.jpg
+
+*Name: Pete Lawrence
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3015414/page/0/view/collapsed/sb/5/o/all/fpart/1
+*URL: http://www.digitalsky.org.uk/lunar/2009-03-30_19-15-32_Red-mosaic-final.jpg
+U0, 2009/3/30, 19:15:00, -0.8, 50.7, 20, 3646, 5237, -3.099, -5.489, 124.239, 1.351, 2437, 571, 39.919, 58.581, 1263, 4955, 48.651, -64.360, 1, C:\LTVT\Images\2009-03-30_19-15-32_Red-mosaic-final.jpg
+
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3017439/page/0/view/collapsed/sb/5/o/all/fpart/1
+*URL: http://www.digitalsky.org.uk/lunar/2009-03-31_20-12-54_Red_mosaic-final_flat_fullsize.jpg
+U0, 2009/3/31, 20:15:00, -0.8, 50.7, 20, 3969, 5832, -2.028, -4.500, 111.527, 1.365, 1780, 554, 35.220, 67.546, 2083, 5261, 48.651, -64.360, 1, C:\LTVT\Images\2009-03-31_20-12-54_Red_mosaic-final_flat_fullsize.jpg
+
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3042812/page/0/view/collapsed/sb/5/o/all/fpart/1
+*URL: http://www.digitalsky.org.uk/lunar/2009-04-02_mosaic_Pete-Lawrence.jpg
+U0, 2009/4/2, 20:30:00, -0.8, 50.7, 20, 3402, 5238, 0.188, -1.777, 87.012, 1.396, 965, 274, 8.265, 65.694, 1233, 4566, 23.278, -51.338, 1, C:\LTVT\Images\2009-04-02_mosaic_Pete-Lawrence.jpg
+
+*Name: Jean-Yves Letellier
+* Times of the following photos guessed from the appearance of the shadows
+
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3108240/page/1/view/collapsed/sb/5/o/all/fpart/1
+* and: http://www.astrosurf.com/ubb/Forum3/HTML/021884.html
+
+*URL: http://jeanyves.letellier.perso.sfr.fr/mosa%202mai.jpg
+U0, 2009/5/2, 20:30:00, 2.0000, 48.7667, 161, 1496, 4628, 3.883, 3.051, 81.073, 1.516, 736, 179, 4.345, -69.343, 825, 4390, 18.174, 71.384, 1, C:\LTVT\Images\mosa%202mai.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/2mai%20ombres.jpg
+U0, 2009/5/2, 20:30:00, 2.0000, 48.7667, 161, 1768, 5488, 3.883, 3.051, 81.073, 1.516, 865, 205, 4.345, -69.343, 972, 5202, 18.174, 71.384, 1, C:\LTVT\Images\2mai%20ombres.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/2mai%20limbe.jpg
+U0, 2009/5/2, 20:30:00, 2.0000, 48.7667, 161, 1148, 4172, 3.883, 3.051, 81.073, 1.516, 920, 3601, 66.140, 43.412, 911, 565, 62.217, -49.240, 1, C:\LTVT\Images\2mai%20limbe.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/28%20fevrier.jpg
+U0, 2009/2/28, 18:00:00, 2.0000, 48.7667, 161, 2556, 2615, -5.970, -6.149, 130.294, 0.789, 2262, 751, 56.608, 46.179, 707, 2473, 55.060, -59.077, 1, C:\LTVT\Images\28%20fevrier.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/28%20fevrier%2075%25.jpg
+U0, 2009/2/28, 18:00:00, 2.0000, 48.7667, 161, 2133, 3517, -5.970, -6.149, 130.294, 0.789, 1491, 732, 52.885, 58.994, 673, 3216, 45.545, -11.801, 1, C:\LTVT\Images\28%20fevrier%2075%25.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/31%20mars%202.jpg
+U0, 2009/3/31, 19:00:00, 2.0000, 48.7667, 161, 2802, 4880, -1.979, -4.631, 112.163, 1.365, 1975, 376, 33.998, -61.464, 1385, 4288, 33.989, 58.500, 1, C:\LTVT\Images\31%20mars%202.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/815%203%20fevrier.jpg
+U0, 2009/2/3, 18:00:00, 2.0000, 48.7667, 161, 1608, 5184, -5.313, -6.139, 74.443, 0.127, 863, 326, 4.345, -69.343, 960, 4924, 3.211, 63.599, 1, C:\LTVT\Images\815%203%20fevrier.jpg
+*URL: http://jeanyves.letellier.perso.sfr.fr/lune%2011%20avril.jpg
+U0, 2008/4/11, 19:00:00, 2.0000, 48.7667, 161, 2160, 3549, 4.982, -4.353, 107.673, 1.276, 1060, 333, 33.989, 58.500, 469, 3269, 33.998, -61.464, 1, C:\LTVT\Images\lune%2011%20avril.jpg
+
+*Name: Vicente J. Molina
+*Time of following image is guessed from shadows; geometric accuracy is very low
+
+*Page: http://fotografialunar.blogspot.com/2008/12/cuarto-creciente.html
+* and: http://the-moon.us/wiki/December_23,_2008
+*URL: http://img8.imageshack.us/img8/7782/cuartocrecienteweb.jpg
+U0, 2008/11/5, 19:00:00, -0.5500, 38.1833, 0, 2662, 3545, -5.960, 1.214, 88.489, -1.550, 1572, 657, 18.770, 45.432, 715, 2727, 5.554, -35.380, 1, C:\LTVT\Images\cuartocrecienteweb.jpg
+
+*Name: Alex Sanz
+* Two images in same frame
+*Page: http://www.astrosurf.com/asanz/LFR.htm
+*URL: http://www.astrosurf.com/asanz/LUN-12-7-07-03-33TU-11.jpg
+U0, 2007/7/12, 03:33:00, -3.367, 41.417, 1000, 2357, 2433, 3.823, -5.843, -146.068, 1.146, 294, 739, -67.501, -44.435, 1091, 261, -69.408, 32.113, 1, C:\LTVT\Images\LUN-12-7-07-03-33TU-11.jpg
+U0, 2007/7/13, 04:13:00, -3.367, 41.417, 1000, 2357, 2433, 4.918, -5.384, -158.658, 1.129, 1927, 1347, -73.119, 36.953, 937, 1910, -78.255, -60.646, 1, C:\LTVT\Images\LUN-12-7-07-03-33TU-11.jpg
+
+*Name: Nick Smith
+*Page: http://the-moon.us/wiki/March_31,_2009
+*URL: http://i.pbase.com/o4/38/657538/1/110763337.qk7ec8P9.2903093.1dayoldMoon.jpg
+U0, 2009/3/29, 18:30:00, -1.25, 51.75, 68, 2550, 5271, -4.121, -6.037, 136.830, 1.339, 1143, 651, 56.608, 46.179, 1418, 4308, 56.022, -51.508, 1, C:\LTVT\Images\110763337.qk7ec8P9.2903093.1dayoldMoon.jpg
+*URL: http://k41.pbase.com/o6/38/657538/1/109748126.tXYk98Cn.010309902.jpg
+U0, 2009/3/1, 18:30:00, -1.25, 51.75, 68, 2886, 4380, -5.442, -6.322, 117.848, 0.813, 1169, 256, 35.220, 67.546, 1475, 3887, 48.651, -64.360, 1, C:\LTVT\Images\109748126.tXYk98Cn.010309902.jpg
+
+*Name: George Tarsoudis
+*Page: http://www.lunar-captures.com/
+*URL: http://www.lunar-captures.com/moon_phases_files/080824_moon_tar.jpg
+U0, 2008/8/23, 22:41:00, 25.8744, 40.8475, 10, 1200, 824, -0.905, -5.961, -90.784, -0.361, 557, 162, -30.207, 54.442, 583, 578, -17.996, -44.167, 1, C:\LTVT\Images\George Tarsoudis\080824_moon_tar.jpg
+
+*Name: Jan Timmermans
+*Page: http://www.thefirmament.nl/astro/main_screen.html
+*URL: http://www.thefirmament.nl/images/moon/moon_giants/moon_20030921_25d8h_pf_birb_toucam_0000.jpg
+U0, 2003/9/22, 01:25:00, 5, 52, 0, 1257, 2053, -5.556, -5.845, -133.627, 1.258, 541, 237, -60.275, 50.664, 668, 1890, -59.301, -65.598, 1, C:\LTVT\Images\moon_20030921_25d8h_pf_birb_toucam_0000.jpg
+*URL: http://www.thefirmament.nl/images/moon/moon_giants/moon_2xb_14d7h_birb_sc3abwraw_2005-01-24.jpg
+U0, 2005/1/24, 21:40:00, 5, 52, 0, 2947, 2934, -0.454, -6.195, 5.022, -1.583, 981, 304, -2.027, 55.180, 2001, 2653, 4.345, -69.343, 1, C:\LTVT\Images\moon_2xb_14d7h_birb_sc3abwraw_2005-01-24.jpg
+*URL: http://www.thefirmament.nl/images/moon/moon_giants/moon_5d19h_pf_birb_sc3acolour_2005-01-15.jpg
+U0, 2005/1/15, 17:23:00, 5, 52, 0, 907, 1656, 7.358, 2.954, 116.506, -1.525, 383, 154, 52.885, 58.994, 418, 1386, 46.459, -50.353, 1, C:\LTVT\Images\moon_5d19h_pf_birb_sc3acolour_2005-01-15.jpg
+*URL: http://www.thefirmament.nl/images/moon/moon_giants/moon_20020218_6_days.jpg
+U0, 2002/2/18, 16:45:00, 5, 52, 0, 1000, 1000, -6.095, 5.263, 104.334, -1.405, 610, 112, 32.462, 61.613, 636, 839, 23.608, -42.463, 1, C:\LTVT\Images\moon_20020218_6_days.jpg
+
+*Name: zamb0ni
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3022577/page/0/view/collapsed/sb/5/o/all/fpart/1
+*Page: http://www.flickr.com/photos/zamb0ni/3408992858/sizes/o/
+*URL: http://farm4.static.flickr.com/3654/3408992858_d2503d374a_o.jpg
+U0, 2009/4/2, 01:22:00, -83.6, 42.3, 200, 3157, 1927, -0.663, -3.122, 96.730, 1.384, 272, 1334, 25.354, 59.231, 2850, 1302, 33.998, -61.464, 1, C:\LTVT\Images\3408992858_d2503d374a_o.jpg
+
+* Set 7
+
+*Name: Astrohawk
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24796
+*URL: http://www.astrohawk.com/Discoverer/Q1Moon.jpg
+* The following image might possibly have been taken 1 hour earlier
+U0, 2009/5/31, 00:45:00, -82.8607, 29.4082, 20, 1296, 1508, 5.523, 4.443, 96.975, 1.227, 639, 111, 29.099, 65.982, 639, 1385, 26.990, -55.537, 1, C:\LTVT\Images\Q1Moon.jpg
+
+*Name: Astrohawk
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3147325
+*URL: http://www.astrohawk.com/Discoverer/Moon20090604-0135.jpg
+U0, 2009/6/5, 01:35:00, -82.8607, 29.4082, 20, 1533, 1418, 5.735, 7.066, 35.526, 1.166, 623, 142, 7.527, 65.034, 808, 1321, -10.440, -54.847, 1, C:\LTVT\Images\Moon20090604-0135.jpg
+
+*Name: Peter Lloyd
+* from: http://www.madpc.net/~peterl/Moon/Phases.html
+
+*Page: http://www.madpc.net/~peterl/Moon/Day3.html
+*URL: http://www.madpc.net/~peterl/Moon/Moon050511Mosaic.jpg
+U0, 2005/5/11, 20:49:00, -0.5347, 51.9464, 150, 2461, 4104, 1.765, -5.716, 141.745, 0.786, 1668, 372, 66.479, 53.580, 1257, 3509, 62.217, -49.240, 1, C:\LTVT\Images\Moon050511Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day7.html
+*URL: http://www.madpc.net/~peterl/Moon/Moon030509Mosaic.jpg
+U0, 2003/5/9, 20:31:00, -0.5347, 51.9464, 150, 2521, 3361, -7.786, -6.168, 77.724, -0.337, 897, 387, -2.027, 55.180, 1005, 2901, 13.366, -68.090, 1, C:\LTVT\Images\Moon030509Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day13.html
+*URL: http://www.madpc.net/~peterl/Moon/Moon031107Mosaic.jpg
+U0, 2003/11/7, 20:10:00, -0.5347, 51.9464, 150, 3492, 3029, 3.237, 2.897, 16.165, 0.146, 1942, 426, -2.027, 55.180, 1517, 2518, 4.172, -49.623, 1, C:\LTVT\Images\Moon031107Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day16.html
+*URL: http://www.madpc.net/~peterl/Moon/Moon031110Mosaic_G0.7W1=5.jpg
+U0, 2003/11/10, 20:57:00, -0.5347, 51.9464, 150, 3386, 3003, -0.677, -1.428, -20.667, 0.057, 1772, 327, -2.027, 55.180, 1486, 2708, -30.247, -72.215, 1, C:\LTVT\Images\Moon031110Mosaic_G0.7W1=5.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day17.html
+*URL: http://www.madpc.net/~peterl/Moon/Moon040901Mosaic.jpg
+U0, 2004/9/1, 22:24:00, -0.5347, 51.9464, 150, 801, 1472, 6.511, 2.850, -29.874, 1.247, 357, 270, 33.062, 46.875, 151, 1314, 36.686, -51.266, 1, C:\LTVT\Images\Moon040901Mosaic.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/MosaicDay20.html
+*URL: http://www.madpc.net/~peterl/Moon/MosaicDay20.jpg
+U0, 2006/7/16, 00:45:00, -0.5347, 51.9464, 150, 1300, 1300, 2.857, 0.644, -63.865, 1.377, 703, 170, -2.027, 55.180, 730, 1132, -10.440, -54.847, 1, C:\LTVT\Images\MosaicDay20.jpg
+
+*Page: http://www.madpc.net/~peterl/Moon/Day24.html
+*URL: http://www.madpc.net/~peterl/Moon/ByDay/Day24.5_050829IRMosaic.jpg
+U0, 2005/8/29, 03:49:00, -0.5347, 51.9464, 150, 1487, 1600, 5.518, -6.159, -113.369, 0.973, 478, 295, -32.669, 37.178, 516, 1408, -59.301, -65.598, 1, C:\LTVT\Images\Day24.5_050829IRMosaic.jpg
+
+
+* Set 8
+
+*Name: Rev03FFL
+* viewing may require membership in:
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24818
+*URL: http://d.yimg.com/kq/groups/3143274/or/1316233523/name/pano+full+f+bw.jpg
+U0, 2009/5/31, 04:45:00, -112.1, 33.5, 300, 1389, 2518, 5.336, 4.859, 94.938, 1.225, 560, 416, 41.030, 51.322, 427, 2335, 26.990, -55.537, 1, C:\LTVT\Images\pano+full+f+bw.jpg
+
+*Name: John Graham
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3149426
+*URL: http://www.cloudynights.com/ubbthreads/attachments/3149426-Moon%20%286-5-09%29j.jpg
+U0, 2009/6/6, 04:00:00, -84.1917, 39.7589, 238, 750, 750, 4.604, 6.787, 22.105, 1.150, 374, 134, 10.503, 51.570, 337, 665, -10.084, -52.479, 1, C:\LTVT\Images\3149426-Moon%20%286-5-09%29j.jpg
+
+*Name: AstroHawk
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/24806
+*URL: http://www.astrohawk.com/Discoverer/I2530Moon.jpg
+U0, 2009/6/1, 01:00:00, -82.8607, 29.4082, 20, 1197, 1466, 6.082, 5.643, 84.632, 1.215, 520, 86, 18.174, 71.384, 452, 1349, 13.952, -54.512, 1, C:\LTVT\Images\I2530Moon.jpg
+
+*(viewing requires membership in: http://tech.groups.yahoo.com/group/lunar-observing/message/24884 )
+*URL: http://d.yimg.com/kq/groups/3143274/or/1401145127/name/Moon20090612-6EDT.jpg
+U0, 2009/6/12, 10:00:00, -82.8607, 29.4082, 20, 1404, 1413, -3.835, -0.733, -54.112, 1.022, 681, 155, -2.027, 55.180, 728, 1307, -12.121, -62.331, 1, C:\LTVT\Images\Moon20090612-6EDT.jpg
+
+*Name: AstronoMinsk
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090531_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090531.jpg
+U0, 2009/5/31, 15:06:00, 27.5, 54, 300, 3594, 4287, 6.405, 5.327, 89.670, 1.220, 977, 463, 27.506, -59.870, 3122, 3849, 18.174, 71.384, 1, C:\LTVT\Images\Moon_20090531.jpg
+
+* magnified view of part of the preceding:
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090531_2x_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090531_2x.jpg
+U0, 2009/5/31, 16:32:00, 27.5, 54, 300, 6542, 5025, 6.240, 5.470, 88.941, 1.219, 3956, 54, 4.976, -4.847, 5768, 4272, 18.174, 71.384, 1, C:\LTVT\Images\Moon_20090531_2x.jpg
+
+*Name: Pete Lawrence
+*Page: http://www.digitalsky.org.uk/2006-gallery.html
+*URL: http://www.digitalsky.org.uk/lunar/2006-08-12_00-15-57-flat+highlights.jpg
+U0, 2006/8/12, 00:15:00, -0.8, 50.7, 20, 2403, 1980, 2.157, 1.007, -33.589, 0.934, 1379, 518, -2.027, 55.180, 1072, 1500, -12.121, -62.331, 1, C:\LTVT\Images\2006-08-12_00-15-57-flat+highlights.jpg
+
+*Name: Wah
+* (the following may require manual downloading as the directly URL's of the JPEGs are unknown)
+*Page: http://wahwah.dyndns.org:8080/gallery/20060401%20New%20Moon
+*Page: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=4114&g2_serialNumber=17
+*URL: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=4114&g2_serialNumber=17,20060401_NewMoon.jpg
+U0, 2006/4/1, 11:02:00, 114, 22.4, 100, 1280, 753, 5.375, -5.145, 145.126, 0.212, 241, 454, 65.265, -47.235, 1019, 574, 66.500, 35.817, 1, C:\LTVT\Images\20060401_NewMoon.jpg
+
+*Page: http://wahwah.dyndns.org:8080/gallery/main.php?g2_itemId=3759
+*URL: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=4117&g2_serialNumber=13,20060618MosaicBW60percent.jpg
+U0, 2006/6/17, 20:55:00, 114, 22.4, 100, 898, 1280, 0.793, 2.017, -79.693, 1.520, 668, 163, -2.027, 55.180, 634, 1185, -12.121, -62.331, 1, C:\LTVT\Images\20060618MosaicBW60percent.jpg
+
+*Page: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=4103&g2_serialNumber=17
+*URL: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=4103&g2_serialNumber=17,FirstQuarter_2005-12-08p1.jpg
+U0, 2005/12/8, 10:25:00, 114, 22.4, 100, 1008, 1280, 2.894, 3.162, 92.408, -1.387, 650, 193, 33.989, 58.500, 203, 1121, 13.952, -54.512, 1, C:\LTVT\Images\FirstQuarter_2005-12-08p1.jpg
+
+*Page: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=18591&g2_serialNumber=6
+*URL: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=18591&g2_serialNumber=6,FullMoon_2007-10-26_02-02-38.jpg
+U0, 2007/10/25, 18:02:00, 114, 22.4, 100, 1280, 1280, -2.242, -5.083, 4.865, -1.287, 630, 133, -2.027, 55.180, 575, 1073, -10.084, -52.479, 1, C:\LTVT\Images\FullMoon_2007-10-26_02-02-38.jpg
+
+*Page: http://wahwah.dyndns.org:8080/gallery/main.php?g2_itemId=18385
+*URL: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=18388&g2_serialNumber=6,IMG_3576.jpg
+U0, 2007/10/5, 20:40:00, 114, 22.4, 100, 1024, 1536, 7.814, -2.769, -112.615, -0.961, 386, 355, -32.669, 37.178, 405, 1193, -46.847, -48.032, 1, C:\LTVT\Images\IMG_3576.jpg
+
+*Page: http://wahwah.dyndns.org:8080/gallery/main.php?g2_itemId=89
+*URL: http://wahwah.dyndns.org:8080/gallery/main.php?g2_view=core.DownloadItem&g2_itemId=8985&g2_serialNumber=3,Moon_2005-07-03.jpg
+U0, 2005/7/2, 20:05:00, 114, 22.4, 100, 602, 1178, 6.383, -3.883, -133.027, 1.541, 293, 124, -68.280, 46.155, 173, 933, -61.389, -47.410, 1, C:\LTVT\Images\Moon_2005-07-03.jpg
+
+*Name: Peter Slansky
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondansichten/mond_phase_0%2C527_02-04-2009_21-00.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondansichten/bilder/mond_02-04-2009_20-52_21-02.jpg
+U0, 2009/4/2, 19:57:00, 7.95, 43.90, 86, 2533, 3801, 0.104, -1.910, 87.291, 1.396, 1312, 1065, 10.503, 51.570, 1424, 2749, 13.952, -54.512, 1, C:\LTVT\Images\mond_02-04-2009_20-52_21-02.jpg
+
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen.html
+
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C142.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C142_12-08-2004_05-10g.jpg
+U0, 2004/8/12, 03:09:00, 11.5, 48.1, 1000, 2155, 2155, 0.714, -5.240, -135.820, 1.517, 675, 443, -60.275, 50.664, 640, 1632, -61.389, -47.410, 1, C:\LTVT\Images\mond_-0%2C142_12-08-2004_05-10g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C190.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C190_10-09-2004_06-05g.jpg
+U0, 2004/9/10, 04:06:00, 11.5, 48.1, 1000, 2000, 2000, -1.255, -6.310, -130.392, 1.133, 466, 487, -60.275, 50.664, 957, 1722, -59.301, -65.598, 1, C:\LTVT\Images\mond_-0%2C190_10-09-2004_06-05g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C296.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C296_10-08-2004_05-00g.jpg
+U0, 2004/8/10, 02:57:00, 11.5, 48.1, 1000, 2000, 2000, 3.226, -3.412, -111.251, 1.522, 861, 316, -45.250, 55.582, 635, 1513, -46.847, -48.032, 1, C:\LTVT\Images\mond_-0%2C296_10-08-2004_05-00g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C392.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C392_09-08-2004_02-40g.jpg
+U0, 2004/8/9, 00:40:00, 11.5, 48.1, 1000, 2000, 2000, 4.693, -1.948, -97.862, 1.524, 990, 394, -15.377, 46.509, 691, 1606, -28.233, -60.440, 1, C:\LTVT\Images\mond_-0%2C392_09-08-2004_02-40g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C684.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C684_06-08-2004_03-20g.jpg
+U0, 2004/8/6, 00:55:00, 11.5, 48.1, 1000, 2600, 2600, 7.174, 2.256, -61.348, 1.528, 1676, 393, 7.527, 65.034, 843, 2142, -12.121, -62.331, 1, C:\LTVT\Images\mond_-0%2C684_06-08-2004_03-20g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C781.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C781_22-10-2005_01-00g.jpg
+U0, 2005/10/22, 00:00:00, 11.5, 48.1, 1000, 2709, 2709, 5.920, -6.061, -50.050, -0.471, 1317, 435, -2.027, 55.180, 1260, 2273, -12.121, -62.331, 1, C:\LTVT\Images\mond_-0%2C781_22-10-2005_01-00g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C870.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C870_10-10-2006_06-30g.jpg
+U0, 2006/10/10, 05:28:00, 11.5, 48.1, 1000, 1723, 1723, 5.790, -5.753, -36.256, -0.623, 1061, 312, 10.503, 51.570, 821, 1373, 13.952, -54.512, 1, C:\LTVT\Images\mond_-0%2C870_10-10-2006_06-30g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C988.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C988_09-12-2003_23-35g.jpg
+U0, 2003/12/9, 22:38:00, 11.5, 48.1, 1000, 2000, 2000, -2.450, -3.954, -14.357, -0.756, 959, 336, -2.027, 55.180, 1017, 1686, -0.813, -64.279, 1, C:\LTVT\Images\mond_-0%2C988_09-12-2003_23-35g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C026.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C026_01-06-2003_21-40g.jpg
+U0, 2003/6/1, 19:41:00, 11.5, 48.1, 1000, 1200, 1800, -5.078, -2.679, 157.318, 0.299, 924, 1172, 75.456, -26.670, 850, 452, 73.734, 31.411, 1, C:\LTVT\Images\mond_0%2C026_01-06-2003_21-40g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C066.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C066_02-06-2003_21-40g.jpg
+U0, 2003/6/2, 19:41:00, 11.5, 48.1, 1000, 1800, 1800, -5.972, -3.862, 145.073, 0.321, 1163, 276, 64.300, 45.877, 1269, 1409, 65.265, -47.235, 1, C:\LTVT\Images\mond_0%2C066_02-06-2003_21-40g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C096.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C096_04-05-2003_21-00g.jpg
+U0, 2003/5/4, 19:05:00, 11.5, 48.1, 1000, 2000, 2000, -5.314, -1.779, 139.551, -0.465, 1331, 337, 55.603, 56.446, 1340, 1575, 62.217, -49.240, 1, C:\LTVT\Images\mond_0%2C096_04-05-2003_21-00g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C126.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C126_03-06-2003_21-50g.jpg
+U0, 2003/6/3, 19:52:00, 11.5, 48.1, 1000, 2000, 2000, -6.638, -4.844, 132.737, 0.343, 1164, 263, 55.603, 56.446, 1450, 1543, 54.172, -56.343, 1, C:\LTVT\Images\mond_0%2C126_03-06-2003_21-50g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C195.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C195_24-02-2004_18-15g.jpg
+U0, 2004/2/24, 17:17:00, 11.5, 48.1, 1000, 2500, 2500, 3.826, 2.252, 131.839, -1.445, 1975, 619, 55.603, 56.446, 1215, 2220, 54.172, -56.343, 1, C:\LTVT\Images\mond_0%2C195_24-02-2004_18-15g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C278.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C278_25-02-2004_18-30g.jpg
+U0, 2004/2/25, 17:20:00, 11.5, 48.1, 1000, 2502, 2502, 2.960, 0.837, 119.626, -1.441, 1804, 462, 45.547, 61.755, 1408, 2256, 55.060, -59.077, 1, C:\LTVT\Images\mond_0%2C278_25-02-2004_18-30g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C346.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C346_12-02-2008_19-30g.jpg
+U0, 2008/2/12, 17:33:00, 11.5, 48.1, 1000, 1700, 1700, -2.040, -5.853, 107.014, -0.149, 1233, 448, 39.284, 46.473, 802, 1410, 26.990, -55.537, 1, C:\LTVT\Images\mond_0%2C346_12-02-2008_19-30g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C480.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C480_28-03-2004_20-50g.jpg
+U0, 2004/3/28, 19:53:00, 11.5, 48.1, 1000, 3000, 3000, -3.493, -5.130, 88.589, -0.907, 1464, 618, 10.503, 51.570, 1529, 2430, 13.366, -68.090, 1, C:\LTVT\Images\mond_0%2C480_28-03-2004_20-50g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C541.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/Mond_0%2C541_09-05-2003_22-45g.jpg
+U0, 2003/5/9, 20:45:00, 11.5, 48.1, 1000, 2000, 2000, -7.947, -6.134, 77.605, -0.337, 862, 300, 10.503, 51.570, 1288, 1618, 11.343, -62.124, 1, C:\LTVT\Images\Mond_0%2C541_09-05-2003_22-45g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C641.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C641_30-01-2004_19-30g.jpg
+U0, 2004/1/30, 20:18:32, 11.5, 48.1, 1000, 2600, 2600, 1.394, -0.904, 74.399, -1.558, 1483, 496, 8.926, 50.570, 1225, 2142, 13.952, -54.512, 1, C:\LTVT\Images\mond_0%2C641_30-01-2004_19-30g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C713.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C713_17-01-2008_18-20g.jpg
+U0, 2008/1/17, 17:22:00, 11.5, 48.1, 1000, 2600, 2600, -1.355, -6.196, 63.316, -0.829, 1331, 345, -2.027, 55.180, 1021, 2196, -12.121, -62.331, 1, C:\LTVT\Images\mond_0%2C713_17-01-2008_18-20g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C846.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C846_01-04-2004_22-05g.jpg
+U0, 2004/4/1, 20:15:00, 11.5, 48.1, 1000, 2600, 2600, -5.944, -6.125, 39.692, -0.825, 956, 407, -2.027, 55.180, 1523, 2190, -12.121, -62.331, 1, C:\LTVT\Images\mond_0%2C846_01-04-2004_22-05g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C915.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C915_02-04-2004_22-15g.jpg
+U0, 2004/4/2, 20:18:00, 11.5, 48.1, 1000, 2000, 2000, -5.707, -5.533, 27.501, -0.799, 844, 300, 10.503, 51.570, 1226, 1653, -0.813, -64.279, 1, C:\LTVT\Images\mond_0%2C915_02-04-2004_22-15g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C935.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C935_03-02-2004_20-50g.jpg
+U0, 2004/2/3, 19:52:00, 11.5, 48.1, 1000, 2000, 2000, -2.916, -5.309, 26.048, -1.579, 908, 308, -2.027, 55.180, 867, 1658, -28.233, -60.440, 1, C:\LTVT\Images\mond_0%2C935_03-02-2004_20-50g.jpg
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_0%2C990.html
+*URL: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_0%2C990_08-12-2003_00-07g.jpg
+U0, 2003/12/7, 23:20:00, 11.5, 48.1, 1000, 2000, 2000, -0.245, -1.488, 9.555, -0.705, 1029, 349, -2.027, 55.180, 998, 1581, 4.172, -49.623, 1, C:\LTVT\Images\mond_0%2C990_08-12-2003_00-07g.jpg
+
+* no date/time is available for the following photo, hence no calibration data is provided:
+*Page: http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/mondphase_-0%2C586.html
+* http://www.lrz-muenchen.de/~slansky/bereiche/astronomie/mond/mondphasen/bilder/mond_-0%2C586g.jpg
+
+
+*Name: Milton J. Aupperle
+*Page: http://www.outcastsoft.com/AstroImages/AstroIndex.html
+
+*URL: http://www.outcastsoft.com/AstroImages/Luna20050114_MJA.jpg
+U0, 2005/1/15, 01:30:00, -114.0833, 51.0833, 1087, 1040, 2000, 6.965, 3.883, 124.562, -1.519, 280, 159, 53.620, 59.676, 271, 1821, 46.375, -54.888, 1, C:\LTVT\Images\Luna20050114_MJA.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna20070123MJA.jpg
+U0, 2007/1/24, 00:01:00, -114.0833, 51.0833, 1087, 1062, 2073, 0.638, -1.689, 116.631, -1.082, 292, 125, 33.989, 58.500, 514, 1776, 55.060, -59.077, 1, C:\LTVT\Images\Luna20070123MJA.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna20070224MJA.jpg
+U0, 2007/2/24, 03:20:00, -114.0833, 51.0833, 1087, 1156, 2936, 5.092, -6.234, 97.840, -0.311, 603, 176, 33.989, 58.500, 399, 2566, 33.998, -61.464, 1, C:\LTVT\Images\Luna20070224MJA.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna_040430_2300.jpg
+U0, 2004/5/1, 06:00:00, -114.0833, 51.0833, 1087, 1702, 4603, -6.839, -4.399, 40.984, -0.044, 872, 420, -29.771, 59.345, 1206, 4164, -41.208, -48.202, 1, C:\LTVT\Images\Luna_040430_2300.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna_20050419_MJA_B.jpg
+U0, 2005/4/20, 05:15:00, -114.0833, 51.0833, 1087, 1571, 1861, -3.872, -4.070, 45.959, 0.170, 871, 168, -2.027, 55.180, 403, 1630, -12.121, -62.331, 1, C:\LTVT\Images\Luna_20050419_MJA_B.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna_20060104_MJA.jpg
+U0, 2006/1/5, 03:00:00, -114.0833, 51.0833, 1087, 876, 993, 3.679, 2.318, 115.744, -1.507, 557, 124, 43.672, 51.109, 603, 836, 42.309, -46.183, 1, C:\LTVT\Images\Luna_20060104_MJA.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna_20060206_MJA.jpg
+U0, 2006/2/7, 03:00:00, -114.0833, 51.0833, 1087, 998, 989, 6.697, -5.665, 74.478, -1.166, 547, 85, 10.503, 51.570, 557, 838, 11.343, -62.124, 1, C:\LTVT\Images\Luna_20060206_MJA.jpg
+*URL: http://www.outcastsoft.com/AstroImages/Luna_20061009_MJA.jpg
+U0, 2006/10/9, 07:05:00, -114.0833, 51.0833, 1087, 935, 1254, 5.376, -4.670, -24.914, -0.593, 97, 133, 33.062, 46.875, 48, 1097, 59.076, -33.538, 1, C:\LTVT\Images\Luna_20061009_MJA.jpg
+*URL: http://www.outcastsoft.com/AstroImages/moon20080512_MJA.jpg
+U0, 2008/5/13, 04:27:00, -114.0833, 51.0833, 1087, 1059, 1529, 7.032, 2.090, 84.559, 1.545, 198, 203, 10.503, 51.570, 536, 1330, 11.343, -62.124, 1, C:\LTVT\Images\moon20080512_MJA.jpg
+
+*Name: Ed Sampson
+*Page: http://homepage.ntlworld.com/edward.sampson/Gallery.htm
+*URL: http://homepage.ntlworld.com/edward.sampson/Moon22Oct08.jpg
+U0, 2008/10/22, 04:00:00, -0.43111, 50.8175, 20, 1540, 2080, 5.859, -0.411, -93.118, -1.477, 649, 375, -29.771, 59.345, 979, 1594, -10.440, -54.847, 1, C:\LTVT\Images\Moon22Oct08.jpg
+*URL: http://homepage.ntlworld.com/edward.sampson/Moon3may09.jpg
+U0, 2009/5/3, 19:30:00, -0.43111, 50.8175, 20, 3040, 3080, 4.719, 4.355, 69.385, 1.519, 936, 621, -2.027, 55.180, 1462, 2578, -10.084, -52.479, 1, C:\LTVT\Images\Moon3may09.jpg
+
+*Name: Maurice Collins
+*Page: http://uk.groups.yahoo.com/group/baalunarsection-topography/message/140
+*Page: http://uk.groups.yahoo.com/group/baalunarsection-topography/photos/album/304753670/pic/list
+* (viewing the following may require membership in: http://tech.groups.yahoo.com/group/baalunarsection-topography/
+*URL: http://d.yimg.com/kq/groups/23122232/or/1128122081/name/1-day_Moon_240609_ETX-90_MCollins.jpg
+U0, 2009/6/24, 05:32:00, 175.6167, -40.3500, 29, 996, 1605, 0.715, -1.587, 161.346, 0.733, 284, 457, 81.259, -27.391, 307, 1219, 73.993, 31.050, 1, C:\LTVT\Images\1-day_Moon_240609_ETX-90_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1125742282/name/2-day_Moon_250609_C8_LPI_MCollins.jpg
+U0, 2009/6/25, 05:50:00, 175.6167, -40.3500, 29, 1668, 2465, 2.528, 0.246, 148.943, 0.709, 353, 546, 67.759, -48.115, 798, 2213, 66.125, 46.513, 1, C:\LTVT\Images\2-day_Moon_250609_C8_LPI_MCollins.jpg
+* also at: http://moon.scopesandscapes.com/TLO-images/2009-07/2-day_Moon_250609_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/604894032/name/9-day_Moon_020609_0749-0840UT_C8_LPI_MCollins.jpg
+U0, 2009/6/2, 08:15:00, 175.6167, -40.3500, 29, 2003, 2423, 5.933, 5.720, 68.735, 1.201, 1114, 211, -0.813, -64.279, 1301, 2192, 18.174, 71.384, 1, C:\LTVT\Images\9-day_Moon_020609_0749-0840UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/892432283/name/10-day_Moon_030609_C8_LPI_MCollins.jpg
+U0, 2009/6/3, 06:19:00, 175.6167, -40.3500, 29, 2057, 2171, 6.237, 5.979, 57.515, 1.190, 725, 126, -0.813, -64.279, 1513, 1961, 18.174, 71.384, 1, C:\LTVT\Images\10-day_Moon_030609_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/884723286/name/11-day_Moon_040609_mono1_MCollins.jpg
+U0, 2009/6/4, 05:08:00, 175.6167, -40.3500, 29, 2003, 2164, 6.101, 6.000, 45.918, 1.178, 898, 109, -0.813, -64.279, 1268, 2016, 18.174, 71.384, 1, C:\LTVT\Images\11-day_Moon_040609_mono1_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1950627774/name/Full-Moon_070609_1000-1030UT_MCollins.jpg
+U0, 2009/6/7, 10:15:00, 175.6167, -40.3500, 29, 1664, 1662, 3.401, 4.703, 6.739, 1.128, 904, 173, -10.084, -52.479, 896, 1522, -0.391, 67.054, 1, C:\LTVT\Images\Full-Moon_070609_1000-1030UT_MCollins.jpg
+
+*Name: Mike White
+*Page: http://www.flickr.com/photos/astro_mike/3679475157/sizes/o/
+*URL: http://farm3.static.flickr.com/2543/3679475157_24878798f2_o.jpg
+U0, 2009/7/1, 10:28:00, 175.2750, -40.6333, 23, 1333, 1423, 6.251, 6.568, 73.193, 0.572, 536, 133, -10.084, -52.479, 1038, 1172, 7.527, 65.034, 1, C:\LTVT\Images\3679475157_24878798f2_o.jpg
+
+*Name: Alun Halsey
+*Page: http://maidenhead-astro.net/masgallery/displayimage.php?album=11&pos=4
+*URL: http://maidenhead-astro.net/masgallery/albums/userpics/10003/310309.jpg
+* time is a guess:
+U0, 2009/3/31, 21:00:00, -0.7000, 51.5167, 31, 2252, 1602, -2.049, -4.414, 111.146, 1.366, 443, 1200, 36.686, -51.266, 2021, 307, 42.042, 65.504, 1, C:\LTVT\Images\310309.jpg
+
+*Page: http://maidenhead-astro.net/masgallery/displayimage.php?album=11&pos=5
+*URL: http://maidenhead-astro.net/masgallery/albums/userpics/10003/290309.jpg
+* time is a guess, calibration not completely satisfactory:
+U0, 2009/3/29, 20:00:00, -0.7000, 51.5167, 31, 1641, 1061, -4.164, -5.962, 136.067, 1.339, 1342, 497, 60.879, 36.429, 371, 873, 54.172, -56.343, 1, C:\LTVT\Images\290309.jpg
+
+*Name: Pavel Presnyakov
+*Page: http://www.astroclub.kiev.ua/gallery/search.php?search_user=S.Fire
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/002_010.jpg
+U0, 2007/6/10, 01:00:00, 31, 51, 1000, 3208, 4284, -3.170, -2.197, -113.627, 1.499, 2601, 418, -31.490, 66.567, 1063, 3528, -42.090, -59.613, 1, C:\LTVT\Images\002_010.jpg
+*URL: http://www.astroclub.kiev.ua/gallery/data/media/3/IMG_1131_copy.jpg
+U0, 2005/1/17, 18:58:44, 31, 51, 1000, 667, 1024, 6.780, -0.280, 91.370, -1.545, 442, 139, 13.952, -54.512, 428, 850, 20.079, 45.822, 1, C:\LTVT\Images\IMG_1131_copy.jpg
+
+*Name: Vincent Jacques
+*Page: http://vjac.free.fr/skyshows/moon/lastquarter.html
+*URL: http://vjac.free.fr/skyshows/moon/lq/2007oct03_moon_l70.jpg
+U0, 2007/10/3, 05:42:00, 7.5000, 43.9333, 531, 566, 730, 6.938, -5.483, -80.616, -0.894, 307, 113, -15.377, 46.509, 338, 660, -31.540, -68.686, 1, C:\LTVT\Images\2007oct03_moon_l70.jpg
+
+* Set 9
+
+*Name: Jan Simons
+
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/index.html
+
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200504222210ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050422212358.jpg
+U0, 2005/4/22, 19:23:00, 4.7667, 51.0500, 7, 1672, 1700, -4.698, -0.647, 14.436, 0.240, 601, 256, 10.503, 51.570, 1082, 1362, -10.084, -52.479, 1, C:\LTVT\Images\moon20050422212358.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200504211850ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050421205034.jpg
+U0, 2005/4/21, 18:50:00, 4.7667, 51.0500, 7, 1943, 2092, -4.409, -2.201, 26.889, 0.211, 1157, 301, 10.503, 51.570, 834, 1701, -10.084, -52.479, 1, C:\LTVT\Images\moon20050421205034.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200504201849ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050420204912.jpg
+U0, 2005/4/20, 18:49:00, 4.7667, 51.0500, 7, 1925, 2133, -3.906, -3.535, 39.074, 0.184, 867, 263, 10.503, 51.570, 942, 1769, -10.084, -52.479, 1, C:\LTVT\Images\moon20050420204912.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200504111751ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050411195111.jpg
+U0, 2005/4/11, 17:51:00, 4.7667, 51.0500, 7, 1622, 2420, 4.146, -3.467, 149.372, -0.005, 1122, 405, 64.300, 45.877, 1038, 2006, 71.300, -45.220, 1, C:\LTVT\Images\moon20050411195111.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200504101757ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050410195719.jpg
+U0, 2005/4/10, 17:57:00, 4.7667, 51.0500, 7, 2369, 1700, 4.299, -2.089, 161.544, -0.028, 546, 1315, 80.009, -48.972, 1940, 992, 77.039, 31.330, 1, C:\LTVT\Images\moon20050410195719.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200501050703ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050105080322b.jpg
+U0, 2005/1/5, 07:03:00, 4.7667, 51.0500, 7, 1215, 1319, -7.416, 1.421, -116.420, -1.487, 327, 317, -42.686, 47.642, 467, 1127, -62.433, -43.519, 1, C:\LTVT\Images\moon20050105080322b.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200501131722ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050113182242.jpg
+U0, 2005/1/13, 17:22:00, 4.7667, 51.0500, 7, 1582, 2071, 5.579, 5.580, 140.867, -1.508, 993, 299, 66.479, 53.580, 1156, 1695, 71.300, -45.220, 1, C:\LTVT\Images\moon20050113182242.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200501161642ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050116174231.jpg
+U0, 2005/1/16, 16:42:00, 4.7667, 51.0500, 7, 1745, 2466, 7.630, 1.525, 104.685, -1.534, 929, 464, 39.284, 46.473, 982, 1930, 40.488, -38.932, 1, C:\LTVT\Images\moon20050116174231.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200503171856ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050317195639.jpg
+U0, 2005/3/17, 18:56:00, 4.7667, 51.0500, 7, 1877, 2369, 3.196, -5.748, 93.474, -0.713, 914, 349, 33.062, 46.875, 929, 1936, 36.686, -51.266, 1, C:\LTVT\Images\moon20050317195639.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200503181904ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050318200447.jpg
+U0, 2005/3/18, 19:04:00, 4.7667, 51.0500, 7, 1704, 2088, 2.116, -6.245, 81.226, -0.697, 851, 351, 20.079, 45.822, 792, 1756, 13.952, -54.512, 1, C:\LTVT\Images\moon20050318200447.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200503211939ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050321203940.jpg
+U0, 2005/3/21, 19:39:00, 4.7667, 51.0500, 7, 1559, 1721, -1.272, -5.935, 44.418, -0.641, 516, 194, -2.027, 55.180, 757, 1465, -10.440, -54.847, 1, C:\LTVT\Images\moon20050321203940.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200503231954ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050323205404.jpg
+U0, 2005/3/23, 19:54:00, 4.7667, 51.0500, 7, 1842, 1848, -3.036, -4.270, 19.969, -0.593, 593, 289, 10.503, 51.570, 1221, 1485, -10.084, -52.479, 1, C:\LTVT\Images\moon20050323205404.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/2005101421xxut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon2005101421xx.jpg
+U0, 2005/10/14, 21:08:00, 4.7667, 51.0500, 7, 1513, 1589, 1.117, 3.906, 36.487, -0.229, 922, 296, 10.503, 51.570, 495, 1299, -10.084, -52.479, 1, C:\LTVT\Images\moon2005101421xx.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200508290319ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20050829031xb.jpg
+U0, 2005/8/29, 03:19:00, 4.7667, 51.0500, 7, 1524, 2644, 5.559, -6.156, -113.115, 0.974, 852, 2216, -42.686, 47.642, 622, 526, -46.847, -48.032, -1, C:\LTVT\Images\moon20050829031xb.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200509162216ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon200509162215.jpg
+U0, 2005/9/16, 22:16:00, 5.20, 49.80, 290, 1081, 1107, 1.117, 4.816, 17.372, 0.529, 623, 210, -2.027, 55.180, 370, 900, -10.084, -52.479, 1, C:\LTVT\Images\moon200509162215.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200511182216ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon200511182216.jpg
+U0, 2005/11/18, 22:16:00, 4.7667, 51.0500, 7, 2027, 2019, 4.965, -6.116, -30.093, -1.148, 420, 432, -2.027, 55.180, 1454, 1519, -10.084, -52.479, 1, C:\LTVT\Images\moon200511182216.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/200511131950ut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon2005113195x66.jpg
+U0, 2005/11/13, 19:48:00, 4.7667, 51.0500, 7, 1548, 1637, 3.924, -0.561, 31.850, -1.006, 886, 253, -2.027, 55.180, 476, 1280, -10.084, -52.479, 1, C:\LTVT\Images\moon2005113195x66.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/2005121117xxut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon2005121117xx.jpg
+U0, 2005/12/11, 17:48:00, 4.7667, 51.0500, 7, 2300, 2880, 4.906, -1.718, 52.222, -1.454, 945, 556, -2.027, 55.180, 894, 2253, -10.084, -52.479, 1, C:\LTVT\Images\moon2005121117xx.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2005/moonfulldisk/20051208195xut.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20051208195xb.jpg
+U0, 2005/12/8, 19:58:00, 4.7667, 51.0500, 7, 1377, 2160, 2.791, 2.739, 87.569, -1.395, 416, 340, 10.503, 51.570, 544, 1878, 26.990, -55.537, 1, C:\LTVT\Images\moon20051208195xb.jpg
+
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/index.html
+
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060107.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060107192xbis.jpg
+U0, 2006/1/7, 19:25:00, 4.7667, 51.0500, 7, 1566, 2344, 5.620, -1.955, 83.106, -1.516, 530, 392, 10.503, 51.570, 639, 1923, 26.990, -55.537, 1, C:\LTVT\Images\moon20060107192xbis.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060113.html
+*URL: http://www.astronomie.be/jan.simons/images/moon2006011320xxcolor.jpg
+U0, 2006/1/13, 20:57:00, 4.7667, 51.0500, 7, 1727, 1202, 3.967, -6.106, 9.508, -1.528, 671, 209, 10.503, 51.570, 952, 825, 4.172, -49.623, 1, C:\LTVT\Images\moon2006011320xxcolor.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060504.html
+*URL: http://www.astronomie.be/jan.simons/images/moon2006050420xx.jpg
+U0, 2006/5/4, 20:15:00, 4.7667, 51.0500, 7, 1656, 2365, 3.726, -4.841, 97.824, 1.036, 865, 370, 33.062, 46.875, 872, 1745, 36.686, -51.266, 1, C:\LTVT\Images\moon2006050420xx.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060109.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060109191x.jpg
+U0, 2006/1/9, 19:15:00, 4.7667, 51.0500, 7, 1696, 2180, 5.933, -4.454, 58.899, -1.525, 658, 294, -2.027, 55.180, 485, 1752, -10.084, -52.479, 1, C:\LTVT\Images\moon20060109191x.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060601.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060601190x.jpg
+U0, 2006/6/1, 19:05:00, 4.7667, 51.0500, 7, 1552, 2506, 2.784, -3.992, 116.477, 1.466, 716, 459, 52.885, 58.994, 776, 1859, 42.309, -46.183, 1, C:\LTVT\Images\moon20060601190x.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060602.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060602192x.jpg
+U0, 2006/6/2, 19:25:00, 4.7667, 51.0500, 7, 1544, 2461, 1.635, -2.856, 104.079, 1.476, 737, 482, 33.062, 46.875, 728, 1876, 36.686, -51.266, 1, C:\LTVT\Images\moon20060602192x.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060603.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060603200x.jpg
+U0, 2006/6/3, 20:05:00, 4.7667, 51.0500, 7, 1481, 2363, 0.285, -1.536, 91.517, 1.485, 714, 424, 33.062, 46.875, 711, 1887, 36.686, -51.266, 1, C:\LTVT\Images\moon20060603200x.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060605.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060605190x.jpg
+U0, 2006/6/5, 19:05:00, 4.7667, 51.0500, 7, 1621, 2179, -2.048, 1.086, 67.598, 1.500, 573, 307, -2.027, 55.180, 482, 1812, -10.084, -52.479, 1, C:\LTVT\Images\moon20060605190x.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060113.html
+*URL: http://www.astronomie.be/jan.simons/images/moon2006011320xxcolor.jpg
+U0, 2006/1/13, 20:57:00, 4.7667, 51.0500, 7, 1727, 1202, 3.967, -6.106, 9.508, -1.528, 671, 209, 10.503, 51.570, 952, 825, 4.172, -49.623, 1, C:\LTVT\Images\moon2006011320xxcolor.jpg
+*Page: http://www.astronomie.be/jan.simons/myastroshots/2006/moonfulldisk/20060628.html
+*URL: http://www.astronomie.be/jan.simons/images/moon20060811182318.jpg
+U0, 2006/6/28, 19:18:00, 4.7667, 51.0500, 7, 1496, 2368, 2.754, -3.964, 146.472, 1.543, 902, 536, 65.845, 41.012, 848, 1860, 71.300, -45.220, 1, C:\LTVT\Images\moon20060811182318.jpg
+
+* Set 10
+
+*Name: zAmbonii
+*Page: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3229787/
+* links to: http://www.flickr.com/photos/zamb0ni/3742578120/sizes/o/
+*URL: http://farm4.static.flickr.com/3521/3742578120_06fc7f16bf_o.jpg
+U0, 2009/7/19, 09:48:00, -83.5661, 42.252, 200, 1847, 4314, -3.648, -3.922, -146.268, 0.098, 908, 508, -68.280, 46.155, 497, 2999, -66.344, -29.489, 1, C:\LTVT\Images\3742578120_06fc7f16bf_o.jpg
+
+*Name: Maurice Collins
+*Page: http://uk.groups.yahoo.com/group/baalunarsection-topography/photos/album/304753670/pic/list
+*URL: http://d.yimg.com/kq/groups/23122232/or/106139099/name/3-day_Moon+300309+DSCF6288_0630UT_ETX-90_MCollins.jpg
+U0, 2009/3/30, 06:30:00, 175.6167, -40.3500, 29, 654, 1200, -3.332, -7.141, 130.725, 1.345, 407, 124, 48.651, -64.360, 248, 976, 53.825, 36.566, 1, C:\LTVT\Images\3-day_Moon+300309+DSCF6288_0630UT_ETX-90_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/783516832/name/5-day_Moon+010409_0700UT_ETX-90_MCollins.jpg
+U0, 2009/4/1, 07:00:00, 175.6167, -40.3500, 29, 778, 1260, -1.296, -5.349, 106.063, 1.372, 366, 252, 42.309, -46.183, 401, 1106, 43.672, 51.109, 1, C:\LTVT\Images\5-day_Moon+010409_0700UT_ETX-90_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1289121597/name/6-day_Moon+020409_C8_LPI_MCollins.jpg
+U0, 2009/4/2, 07:20:00, 175.6167, -40.3500, 29, 1308, 1869, -0.302, -3.982, 93.699, 1.387, 682, 246, 42.309, -46.183, 692, 1632, 10.503, 51.570, 1, C:\LTVT\Images\6-day_Moon+020409_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1305885399/name/7-day_Moon+030409_0733-0837UT_C8_LPI_MCollins.jpg
+U0, 2009/4/3, 08:05:00, 175.6167, -40.3500, 29, 1651, 2292, 0.586, -2.370, 81.130, 1.405, 799, 453, 16.851, -43.278, 1232, 2030, 10.503, 51.570, 1, C:\LTVT\Images\7-day_Moon+030409_0733-0837UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/2012289643/name/8-day_Moon+040409_C8_LPI_0713-0908UT_MCollins.jpg
+U0, 2009/4/4, 08:10:00, 175.6167, -40.3500, 29, 1753, 2308, 1.525, -0.730, 68.907, 1.422, 1077, 284, 13.816, -51.665, 1002, 2034, 10.503, 51.570, 1, C:\LTVT\Images\8-day_Moon+040409_C8_LPI_0713-0908UT_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1068507421/name/9-day_Moon+050409_0612-0638UT_C8_LPI_MCollins.jpg
+U0, 2009/4/5, 06:25:00, 175.6167, -40.3500, 29, 1340, 1560, 2.670, 0.717, 57.619, 1.439, 1023, 231, -10.084, -52.479, 592, 1330, 10.503, 51.570, 1, C:\LTVT\Images\9-day_Moon+050409_0612-0638UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1024213468/name/10-day_Moon+060409_C8_LPI_MCollins.jpg
+U0, 2009/4/6, 07:02:00, 175.6167, -40.3500, 29, 2209, 2423, 3.398, 2.287, 45.136, 1.458, 1505, 389, -10.084, -52.479, 945, 2041, 10.503, 51.570, 1, C:\LTVT\Images\10-day_Moon+060409_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/825722529/name/12-day_Moon+080409_0718-0812UT_C8_LPI_MCollins2.jpg
+U0, 2009/4/8, 07:45:00, 175.6167, -40.3500, 29, 1631, 1585, 4.594, 4.707, 20.442, 1.493, 1201, 329, -10.084, -52.479, 544, 1280, 10.503, 51.570, 1, C:\LTVT\Images\12-day_Moon+080409_0718-0812UT_C8_LPI_MCollins2.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1978216114/name/Full-Moon_090409_0740-0940UT_C8_LPI__HC_R_MCollins.jpg
+U0, 2009/4/9, 08:40:00, 175.6167, -40.3500, 29, 1732, 1700, 4.893, 5.498, 7.814, 1.508, 964, 163, -10.084, -52.479, 844, 1438, 10.503, 51.570, 1, C:\LTVT\Images\Full-Moon_090409_0740-0940UT_C8_LPI__HC_R_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1311752323/name/14-day_Moon_100409_0926-1007UT_C8_LPI_MCollins.jpg
+U0, 2009/4/10, 09:46:00, 175.6167, -40.3500, 29, 1687, 1724, 4.934, 5.942, -4.907, 1.521, 755, 176, -10.084, -52.479, 988, 1421, 10.503, 51.570, 1, C:\LTVT\Images\14-day_Moon_100409_0926-1007UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/250668148/name/16-day_Moon_120409_1042-1220UT_C8_LPI_MCollins_BW.jpg
+U0, 2009/4/12, 11:31:00, 175.6167, -40.3500, 29, 1664, 1665, 4.187, 5.701, -30.128, 1.539, 827, 162, -10.084, -52.479, 834, 1402, 10.503, 51.570, 1, C:\LTVT\Images\16-day_Moon_120409_1042-1220UT_C8_LPI_MCollins_BW.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1770729271/name/18-day_Moon_140409_1111-1244UT_C8_LPI_MCollins.jpg
+U0, 2009/4/14, 11:58:00, 175.6167, -40.3500, 29, 1495, 1796, 2.460, 4.179, -54.706, 1.546, 795, 282, -10.084, -52.479, 487, 1465, 10.503, 51.570, 1, C:\LTVT\Images\18-day_Moon_140409_1111-1244UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/646849630/name/19-day_Moon_150409_1120-1220UT_C8_LPI_MCollins4.jpg
+U0, 2009/4/15, 11:50:00, 175.6167, -40.3500, 29, 1869, 2131, 1.301, 3.089, -66.822, 1.547, 668, 246, -10.084, -52.479, 845, 1854, 10.503, 51.570, 1, C:\LTVT\Images\19-day_Moon_150409_1120-1220UT_C8_LPI_MCollins4.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1763499113/name/21-day_Moon_170409_1212-1246UT_C8_LPI_MCollins1.jpg
+U0, 2009/4/17, 12:29:00, 175.6167, -40.3500, 29, 1199, 1562, -1.398, 0.547, -91.537, 1.545, 686, 216, -10.084, -52.479, 361, 1411, -30.207, 54.442, 1, C:\LTVT\Images\21-day_Moon_170409_1212-1246UT_C8_LPI_MCollins1.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/1183100984/name/22-day_Moon_180409_AM_C8_LPI_MCollins.jpg
+U0, 2009/4/17, 20:24:00, 175.6167, -40.3500, 29, 1700, 2001, -2.843, 0.139, -95.562, 1.544, 1263, 498, -30.116, -43.222, 403, 1786, -30.207, 54.442, 1, C:\LTVT\Images\22-day_Moon_180409_AM_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/475702421/name/23-day_Moon_190409_AM_180409_1725-1745UT_MCollins.jpg
+U0, 2009/4/18, 17:35:00, 175.6167, -40.3500, 29, 1303, 2174, -3.338, -0.988, -106.333, 1.541, 471, 350, -30.116, -43.222, 444, 1898, -30.207, 54.442, 1, C:\LTVT\Images\23-day_Moon_190409_AM_180409_1725-1745UT_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/983688655/name/26-day_Moon_220409_AM_210409_1852-1919UT_C8_LPI_MCollins.jpg
+U0, 2009/4/21, 19:06:00, 175.6167, -40.3500, 29, 1286, 2190, -5.498, -4.980, -143.753, 1.531, 936, 491, -67.501, -44.435, 823, 1796, -69.408, 32.113, 1, C:\LTVT\Images\26-day_Moon_220409_AM_210409_1852-1919UT_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/23122232/or/1826140772/name/5-day_Moon_300409_0520-0600UT_C8_LPI_MCollins.jpg
+U0, 2009/4/30, 05:40:00, 175.6167, -40.3500, 29, 1378, 2337, 1.558, -2.640, 113.033, 1.511, 812, 323, 36.686, -51.266, 996, 2142, 33.989, 58.500, 1, C:\LTVT\Images\5-day_Moon_300409_0520-0600UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/596351665/name/4-day_Moon_280509_0522-0552UT_MCollins.jpg
+U0, 2009/5/28, 05:37:00, 175.6167, -40.3500, 29, 1677, 2436, 2.485, -1.154, 131.178, 1.261, 429, 436, 54.172, -56.343, 834, 2020, 60.879, 36.429, 1, C:\LTVT\Images\4-day_Moon_280509_0522-0552UT_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/23122232/or/203701999/name/12-day_Moon_050609_mono_C8_LPI_MCollins.jpg
+U0, 2009/6/5, 09:32:00, 175.6167, -40.3500, 29, 1617, 1683, 5.011, 6.076, 31.487, 1.161, 881, 170, -10.084, -52.479, 842, 1414, 10.503, 51.570, 1, C:\LTVT\Images\12-day_Moon_050609_mono_C8_LPI_MCollins.jpg
+
+* Set 11
+
+*Name: Maurice Collins
+*Page: http://groups.yahoo.com/group/nzastronomers/photos/album/791180792/pic/list
+*URL: http://d.yimg.com/kq/groups/3509860/or/1020551534/name/8-day_Moon_030509_0500-0600UT_C8_LPI_MCollins.jpg
+U0, 2009/5/3, 05:30:00, 175.6167, -40.3500, 29, 1791, 2215, 4.290, 2.120, 76.499, 1.517, 728, 179, 11.343, -62.124, 1378, 1881, 10.503, 51.570, 1, C:\LTVT\Images\8-day_Moon_030509_0500-0600UT_C8_LPI_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/3509860/or/784428319/name/9-Day_Moon_040509_0513-0649UT_C8_LPI_MCollins2.jpg
+U0, 2009/5/4, 06:01:00, 175.6167, -40.3500, 29, 1879, 2252, 4.763, 3.497, 64.042, 1.520, 798, 178, 11.343, -62.124, 1311, 1910, 10.503, 51.570, 1, C:\LTVT\Images\9-Day_Moon_040509_0513-0649UT_C8_LPI_MCollins2.jpg
+*URL: http://d.yimg.com/kq/groups/3509860/or/223748330/name/15-day_Moon_100509_mono_MCollins.jpg
+U0, 2009/5/10, 11:26:00, 175.6167, -40.3500, 29, 1088, 1142, 3.478, 5.280, -11.802, 1.513, 539, 118, -10.084, -52.479, 553, 939, 10.503, 51.570, 1, D:\Download\Moon Project\Moon Pics\Maurice Collins\15-day_Moon_100509_mono_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/3509860/or/253570657/name/15-day_Moon_100509_Color_MCollins.jpg
+* Identical(?) copy at: http://d.yimg.com/kq/groups/3509860/or/1269048325/name/15-day_Moon_100509_Color_MCollins.jpg
+U0, 2009/5/10, 11:47:00, 175.6167, -40.3500, 29, 1079, 1127, 3.412, 5.291, -11.980, 1.513, 540, 123, -10.084, -52.479, 550, 954, 10.503, 51.570, 1, C:\LTVT\Images\15-day_Moon_100509_Color_MCollins.jpg
+*URL: http://d.yimg.com/kq/groups/3509860/or/801504278/name/17-day_Moon_120509_mono_MCollins2.jpg
+U0, 2009/5/12, 10:22:00, 175.6167, -40.3500, 29, 1017, 1124, 1.761, 3.314, -35.629, 1.496, 614, 157, -10.084, -52.479, 330, 916, 10.503, 51.570, 1, C:\LTVT\Images\17-day_Moon_120509_mono_MCollins2.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1230255015/item/403943349/1180186591/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/403943349/name/13-day_Moon_060709_C8_LPI_MCollins.jpg
+U0, 2009/7/6, 09:14:00, -117.894079, 33.643879, 22.59, 2122, 2148, 1.571, 3.824, 12.808, 0.455, 825, 1812, 10.503, 51.570, 1355, 279, -10.084, -52.479, 1, C:\LTVT\Images\13-day_Moon_060709_C8_LPI_MCollins.jpg
+
+*Page: http://tech.groups.yahoo.com/group/nzastronomers/message/17642
+*URL: http://d.yimg.com/kq/groups/3509860/or/430179122/name/4-day_Moon_260709_0150-0317UT_MCollins.jpg
+U0, 2009/7/26, 02:34:00, 175.6167, -40.3500, 29, 1875, 2109, 6.785, 5.171, 131.676, -0.090, 271, 948, 51.053, -22.675, 1247, 1922, 55.603, 56.446, 1, C:\LTVT\Images\4-day_Moon_260709_0150-0317UT_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/baalunarsection-topography/photos/album/304753670/pic/1635055160/
+*URL: http://d.yimg.com/kq/groups/23122232/or/1635055160/name/2-day_Moon_240709_0610UT_C8_LPI_MCollins.jpg
+U0, 2009/7/24, 06:12:00, 175.6167, -40.3500, 29, 984, 1184, 3.696, 3.137, 154.312, -0.040, 191, 332, 69.470, -37.552, 443, 1022, 72.092, 39.746, 1, C:\LTVT\Images\2-day_Moon_240709_0610UT_C8_LPI_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/120302260/item/1394918766/1180186591/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/1394918766/name/10-day_Moon_030709_C8_LPI_MCollins.jpg
+U0, 2009/7/3, 08:33:00, 175.6167, -40.3500, 29, 2095, 2288, 5.528, 5.812, 49.752, 0.530, 1087, 261, -10.084, -52.479, 1268, 1893, 10.503, 51.570, 1, C:\LTVT\Images\10-day_Moon_030709_C8_LPI_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/257606630/item/700464890/1180186591/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/700464890/name/16-day_Moon_090709_C8_LPI_MCollins.jpg
+U0, 2009/7/9, 09:27:00, 175.6167, -40.3500, 29, 2110, 2157, -1.510, -1.338, -23.891, 0.374, 1188, 302, -10.084, -52.479, 810, 1869, 10.503, 51.570, 1, C:\LTVT\Images\16-day_Moon_090709_C8_LPI_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1230487125/item/1180186591/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/1180186591/name/6-day_Moon_280709_MCollins.jpg
+U0, 2009/7/28, 07:28:00, 175.6167, -40.3500, 29, 1707, 2156, 7.111, 6.574, 104.712, -0.147, 474, 350, 36.686, -51.266, 1270, 1916, 33.989, 58.500, 1, C:\LTVT\Images\6-day_Moon_280709_MCollins.jpg
+
+*Name: Steve Lang
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/738508075/item/2027545167/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/2027545167/name/Moon_20090701.jpg
+U0, 2009/7/1, 09:15:00, 174.8, -36.9, 20, 2286, 2286, 6.466, 6.596, 73.812, 0.574, 346, 1068, 9.645, -43.786, 1877, 1248, 10.503, 51.570, 1, C:\LTVT\Images\Moon_20090701.jpg
+
+*Name: AstroHawk
+*Page: http://tech.groups.yahoo.com/group/lunar-observing/message/25111
+*URL: http://www.astrohawk.com/other/2009_07_25Half.jpg
+U0, 2009/7/26, 01:00:00, -82.8607, 29.4082, 20, 1099, 2066, 6.237, 6.509, 132.475, -0.088, 506, 251, 55.603, 56.446, 573, 1742, 53.131, -37.715, 1, C:\LTVT\Images\AstroHawk\2009_07_25Half.jpg
+
+*Name: AstronoMinsk
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2006_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060914_moon.jpg
+U0, 2006/9/14, 00:50:00, 27.5, 54, 300, 1011, 1600, 8.063, -6.216, -76.759, 0.078, 343, 270, -10.084, -52.479, 308, 1436, -2.027, 55.180, 1, C:\LTVT\Images\060914_moon.jpg
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060916_moon.jpg
+U0, 2006/9/16, 01:30:00, 27.5, 54, 300, 1097, 1896, 7.886, -6.062, -101.505, 0.024, 648, 325, -46.847, -48.032, 510, 1603, -26.937, 43.741, 1, C:\LTVT\Images\060916_moon.jpg
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2006/060818_moon.jpg
+U0, 2006/8/18, 02:15:00, 27.5, 54, 300, 918, 1600, 7.277, -6.181, -107.844, 0.780, 530, 295, -46.847, -48.032, 402, 1349, -26.937, 43.741, 1, C:\LTVT\Images\060818_moon.jpg
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2007_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070526_moon.JPG
+U0, 2007/5/26, 21:10:00, 27.5, 54, 300, 1550, 1800, 2.216, 3.747, 59.120, 1.564, 972, 270, -10.084, -52.479, 869, 1485, 10.503, 51.570, 1, C:\LTVT\Images\070526_moon.JPG
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070524_moon.JPG
+U0, 2007/5/24, 20:40:00, 27.5, 54, 300, 1164, 1746, 4.774, 1.047, 83.786, 1.543, 800, 176, 11.343, -62.124, 833, 1480, 10.503, 51.570, 1, C:\LTVT\Images\070524_moon.JPG
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070805_moon.jpg
+U0, 2007/8/5, 00:10:00, 27.5, 54, 300, 965, 1437, 0.654, -4.635, -77.585, 0.656, 308, 210, -10.084, -52.479, 275, 1302, -2.027, 55.180, 1, C:\LTVT\Images\070805_moon.jpg
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070621_moon.jpg
+U0, 2007/6/21, 19:00:00, 27.5, 54, 300, 1450, 1833, 4.103, 2.198, 102.513, 1.469, 769, 174, 26.990, -55.537, 795, 1654, 33.989, 58.500, 1, C:\LTVT\Images\070621_moon.jpg
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070419_moon.JPG
+U0, 2007/4/19, 18:00:00, 27.5, 54, 300, 619, 900, 3.826, -5.899, 152.484, 1.079, 229, 152, 79.912, -48.963, 190, 694, 69.713, 29.698, 1, C:\LTVT\Images\070419_moon.JPG
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070328_moon_big.JPG
+U0, 2007/3/28, 19:00:00, 27.5, 54, 300, 2789, 3276, 6.290, -3.121, 60.187, 0.606, 1911, 436, -10.084, -52.479, 1597, 2923, 10.503, 51.570, 1, C:\LTVT\Images\070328_moon_big.JPG
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070327_moon_big.JPG
+U0, 2007/3/27, 19:00:00, 27.5, 54, 300, 2697, 3558, 6.845, -4.292, 72.362, 0.576, 2060, 583, -10.084, -52.479, 1759, 3095, 10.503, 51.570, 1, C:\LTVT\Images\070327_moon_big.JPG
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070223_moon.JPG
+U0, 2007/2/23, 18:10:00, 27.5, 54, 300, 800, 1200, 4.714, -6.000, 102.490, -0.323, 512, 194, 26.990, -55.537, 491, 985, 26.170, 41.767, 1, C:\LTVT\Images\070223_moon.JPG
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2007/070201_moon.JPG
+U0, 2007/2/1, 20:30:00, 27.5, 54, 300, 912, 912, 5.033, -3.751, 9.085, -0.891, 512, 137, -10.084, -52.479, 444, 804, 10.503, 51.570, 1, C:\LTVT\Images\070201_moon.JPG
+
+*Page: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080223_en.htm
+*URL: http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080223.jpg
+U0, 2008/2/23, 23:10:00, 27.5, 54, 300, 1404, 1459, 4.184, 5.137, -29.462, 0.233, 556, 134, -10.084, -52.479, 784, 1222, 10.503, 51.570, 1, C:\LTVT\Images\Moon_20080223.jpg
+
+* Set 12
+
+*Name: Maurice Collins
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1932703794/item/1844115808/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/1844115808/name/8-day_Moon_300709_MCollins.jpg
+U0, 2009/7/30, 07:24:00, 175.6167, -40.3500, 29, 1762, 2206, 6.556, 6.038, 80.305, -0.198, 765, 157, 11.343, -62.124, 1348, 1997, 18.174, 71.384, 1, C:\LTVT\Images\8-day_Moon_300709_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/9141718/item/1853162281/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/1853162281/name/11-day_Moon_040709_0708-0736UT_MCollins.jpg
+U0, 2009/7/4, 07:22:00, 175.6167, -40.3500, 29, 1450, 1588, 4.901, 4.994, 38.152, 0.507, 721, 198, -10.084, -52.479, 843, 1333, 10.503, 51.570, 1, C:\LTVT\Images\11-day_Moon_040709_0708-0736UT_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1108583607/item/450303777/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/450303777/name/22-day_Moon_180509_C8_LPI_MCollins.jpg
+U0, 2009/5/18, 08:08:00, 175.6167, -40.3500, 29, 1336, 2268, -5.930, -4.468, -107.712, 1.415, 464, 358, -37.627, -47.181, 657, 1858, -26.937, 43.741, 1, C:\LTVT\Images\22-day_Moon_180509_C8_LPI_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/899636256/item/380975885/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/380975885/name/9-day_Moon_020609_colour_large_MCollins.jpg
+U0, 2009/6/2, 06:42:00, 175.6167, -40.3500, 29, 3137, 3619, 6.196, 5.563, 69.523, 1.201, 1141, 522, 11.762, -49.987, 2376, 2875, 8.926, 50.570, 1, C:\LTVT\Images\9-day_Moon_020609_colour_large_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1955062965/item/list
+*URL: http://d.yimg.com/kq/groups/3509860/or/1326054846/name/24-day_Moon_170709_montage_small_MCollins.jpg
+U0, 2009/7/16, 20:03:00, 175.6167, -40.3500, 29, 1440, 900, -7.039, -7.540, -114.773, 0.169, 735, 760, -42.686, 47.642, 804, 282, -58.717, -41.006, 1, C:\LTVT\Images\24-day_Moon_170709_montage_small_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/951215654/item/list
+*URL: http://d.yimg.com/kq/groups/3509860/or/1323959342/name/21-day_Moon_160509_C8_LPI_MCollins.jpg
+U0, 2009/5/15, 22:12:00, 175.6167, -40.3500, 29, 1272, 1485, -4.175, -1.441, -78.231, 1.451, 793, 247, -10.084, -52.479, 238, 1232, -2.027, 55.180, 1, C:\LTVT\Images\21-day_Moon_160509_C8_LPI_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1667485752/item/list
+*URL: http://d.yimg.com/kq/groups/3509860/or/633760964/name/2.7-day+Moon_270509_ETX-90_MCollins.jpg
+U0, 2009/5/27, 05:36:00, 175.6167, -40.3500, 29, 774, 1179, 0.923, -2.848, 143.425, 1.275, 317, 155, 68.600, -52.600, 237, 930, 60.879, 36.429, 1, C:\LTVT\Images\2.7-day+Moon_270509_ETX-90_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1975738131/item/list
+*URL: http://d.yimg.com/kq/groups/3509860/or/2021220319/name/3DayMoon_20090725UT.jpg
+U0, 2009/7/25, 05:16:00, 175.6167, -40.3500, 29, 1296, 2082, 5.250, 4.414, 142.541, -0.066, 431, 328, 65.265, -47.235, 748, 1860, 66.479, 53.580, 1, C:\LTVT\Images\3DayMoon_20090725UT.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1568577394/item/list
+*URL: http://d.yimg.com/kq/groups/3509860/or/460066345/name/5-day_Moon_270709_0420UT_MCollins.jpg
+U0, 2009/7/27, 04:24:00, 175.6167, -40.3500, 29, 1796, 2140, 7.298, 6.069, 118.505, -0.118, 302, 399, 46.375, -54.888, 1411, 1935, 42.042, 65.504, 1, C:\LTVT\Images\5-day_Moon_270709_0420UT_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/397465599/item/1126220274/view
+*URL: http://d.yimg.com/kq/groups/3509860/or/1126220274/name/16-day_Moon_070809_0938-1000UT_ETX90_MCollins.jpg
+U0, 2009/8/7, 09:49:00, 175.6167, -40.3500, 29, 1070, 1063, -2.828, -3.721, -18.506, -0.414, 281, 861, 10.503, 51.570, 727, 215, -10.084, -52.479, 1, C:\LTVT\Images\16-day_Moon_070809_0938-1000UT_ETX90_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/647647572/item/391452482/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/391452482/name/17-day_Moon_080809_HW_WO-FLT-110_1027-1039UT_MCollins.jpg
+U0, 2009/8/8, 10:32:00, 175.6167, -40.3500, 29, 1037, 948, -3.895, -4.935, -31.062, -0.442, 507, 164, -10.084, -52.479, 450, 833, 10.503, 51.570, 1, C:\LTVT\Images\17-day_Moon_080809_HW_WO-FLT-110_1027-1039UT_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/1001066897/item/1167661969/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/1167661969/name/Full-Moon_060809_C8_LPI_0728-0857UT_MCollins.jpg
+U0, 2009/8/6, 08:12:00, 175.6167, -40.3500, 29, 1031, 1051, -1.474, -2.325, -5.494, -0.386, 568, 171, -10.084, -52.479, 427, 893, 10.503, 51.570, 1, C:\LTVT\Images\Full-Moon_060809_C8_LPI_0728-0857UT_MCollins.jpg
+
+*Name: Romy Ocon
+*Page: http://www.pbase.com/liquidstone/image/47990932
+*URL: http://k43.pbase.com/v3/41/379541/1/47990932.IMG_4449_50CROP.jpg
+U0, 2005/8/21, 13:48:59, 120.9822, 14.6042, 7, 1000, 1000, 5.572, 2.891, -20.840, 1.109, 280, 238, 10.503, 51.570, 707, 744, -10.084, -52.479, 1, C:\LTVT\Images\47990932.IMG_4449_50CROP.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/76203902
+*URL: http://k43.pbase.com/o6/41/379541/1/76203902.9UpV6F19.IMG_678370percent.jpg
+U0, 2007/3/26, 11:36:53 AM, 120.9822, 14.6042, 7, 800, 800, 7.099, -6.160, 88.290, 0.536, 257, 149, 13.952, -54.512, 590, 646, 20.079, 45.822, 1, C:\LTVT\Images\76203902.9UpV6F19.IMG_678370percent.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/76421652
+*URL: http://k43.pbase.com/o6/41/379541/1/76421652.rX6BcpBW.KZ2L506073BW.jpg
+U0, 2007/3/31, 11:22:02 AM, 120.9822, 14.6042, 7, 1500, 1500, 3.884, -0.046, 27.554, 0.684, 778, 314, -10.084, -52.479, 865, 1290, -2.027, 55.180, 1, C:\LTVT\Images\76421652.rX6BcpBW.KZ2L506073BW.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/76649012
+*URL: http://k43.pbase.com/o6/41/379541/1/76649012.Xa9z5r9J.IMG_726250crop.jpg
+U0, 2007/4/3, 1:23:42 PM, 120.9822, 14.6042, 7, 1200, 1200, -0.244, 4.170, -9.962, 0.764, 227, 493, 10.503, 51.570, 1030, 727, -10.084, -52.479, 1, C:\LTVT\Images\76649012.Xa9z5r9J.IMG_726250crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/94152255
+*URL: http://k43.pbase.com/o6/41/379541/1/94152255.XuEoxDMg.IMG_32161600x120050crop.jpg
+U0, 2008/3/13, 12:04:54 PM, 120.9822, 14.6042, 7, 1600, 1200, 1.689, -6.745, 104.620, 0.671, 442, 476, 24.146, 33.202, 1335, 811, 33.998, -61.464, 1, C:\LTVT\Images\94152255.XuEoxDMg.IMG_32161600x120050crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/94485315
+*URL: http://k43.pbase.com/o6/41/379541/1/94485315.9ynx7EOI.IMG_34571500x120075crop.jpg
+U0, 2008/3/21, 12:22:41 PM, 120.9822, 14.6042, 7, 1500, 1200, 4.814, 3.479, 7.146, 0.929, 409, 583, 10.503, 51.570, 1073, 471, 23.608, -42.463, 1, C:\LTVT\Images\94485315.9ynx7EOI.IMG_34571500x120075crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/98444872
+*URL: http://k43.pbase.com/o2/41/379541/1/98444872.46m547VM.RMO_MOON_FF161600X1200.jpg
+U0, 2008/6/9, 1:36:13 PM, 120.9822, 14.6042, 7, 1600, 1200, 6.741, 2.272, 110.079, 1.361, 504, 934, 42.309, -46.183, 1336, 438, 52.885, 58.994, 1, C:\LTVT\Images\98444872.46m547VM.RMO_MOON_FF161600X1200.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/104729025
+*URL: http://k43.pbase.com/o3/41/379541/1/104729025.oM32H4QW.IMG_255450crop.jpg
+U0, 2008/10/18, 4:59:17 PM, 120.9822, 14.6042, 7, 1800, 1350, 2.532, -5.585, -51.017, -1.443, 381, 478, 20.079, 45.822, 1484, 560, 13.366, -68.090, 1, C:\LTVT\Images\104729025.oM32H4QW.IMG_255450crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/105523985
+*URL: http://k43.pbase.com/o2/41/379541/1/105523985.7da4g0T7.IMG_391850crop.jpg
+U0, 2008/11/4, 10:27:48 AM, 120.9822, 14.6042, 7, 1500, 1200, -4.386, 2.815, 105.001, -1.553, 586, 1042, 42.309, -46.183, 1221, 455, 33.062, 46.875, 1, C:\LTVT\Images\105523985.7da4g0T7.IMG_391850crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/104880834
+*URL: http://k53.pbase.com/o3/41/379541/1/104880834.9WL6Mvyw.IMG_281775crop2400x1800.jpg
+U0, 2008/10/21, 20:27:01, 120.9822, 14.6042, 7, 2400, 1800, 5.595, -1.513, -89.286, -1.474, 535, 1205, -16.194, 49.778, 1897, 547, -10.084, -52.479, 1, C:\LTVT\Images\104880834.9WL6Mvyw.IMG_281775crop2400x1800.jpg
+
+*Name: Mike White
+*Page: http://moon.scopesandscapes.com/tlo_back/tlo200908.pdf
+*URL: http://moon.scopesandscapes.com/TLO-images/2009-08/FullMoon_20090707_Proc-MC.jpg
+* also at: http://www.flickr.com/photos/astro_mike/3704944655/
+* as: http://farm3.static.flickr.com/2443/3704944655_d39e9e08fd_o.jpg
+U0, 2009/7/7, 07:51:00, 175.2750, -40.6333, 23, 1496, 1508, 1.343, 1.484, 1.315, 0.431, 963, 308, -10.084, -52.479, 547, 1251, 10.503, 51.570, 1, C:\LTVT\Images\FullMoon_20090707_Proc-MC.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/223048786/item/925942530/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/925942530/name/23DayMoon_20090617.jpg
+U0, 2009/6/16, 20:48:00, 175.2750, -40.6333, 23, 1348, 1413, -7.640, -6.924, -108.473, 0.916, 259, 248, -59.301, -65.598, 980, 1124, -42.686, 47.642, 1, C:\LTVT\Images\23DayMoon_20090617.jpg
+
+*Page: http://www.flickr.com/photos/astro_mike/3646737008/sizes/o/in/set-72157620042563108/
+*URL: http://farm4.static.flickr.com/3358/3646737008_efaea7093a_o.jpg
+U0, 2009/6/6, 10:16:00, 175.2750, -40.6333, 23, 1539, 1783, 4.227, 5.533, 18.922, 1.145, 724, 484, -17.590, -39.735, 855, 1054, 10.503, 51.570, 1, C:\LTVT\Images\3646737008_efaea7093a_o.jpg
+
+* very accurate registration!
+*Page: http://www.flickr.com/photos/astro_mike/3701231460/sizes/o/in/set-72157620042563108/
+*URL: http://farm3.static.flickr.com/2561/3701231460_77356afb1b_o.jpg
+U0, 2009/7/8, 10:12:00, 175.2750, -40.6333, 23, 1486, 1548, -0.334, 0.049, -12.075, 0.401, 868, 290, -10.084, -52.479, 588, 1282, 10.503, 51.570, 1, C:\LTVT\Images\3701231460_77356afb1b_o.jpg
+
+*Name: Stephen Chadwick
+*Page: http://moon.scopesandscapes.com/tlo_back/tlo200908.pdf
+*URL: http://moon.scopesandscapes.com/TLO-images/2009-08/MoonHalpha.jpg
+U0, 2009/7/8, 12:35:00, 175.6167, -40.3500, 29, 1956, 1902, -0.847, -0.087, -13.286, 0.398, 1161, 255, -10.084, -52.479, 774, 1634, 10.503, 51.570, 1, C:\LTVT\Images\MoonHalpha.jpg
+
+*Name: Andrew 
+*ScreenID: "mithrandir"
+*Page: http://www.iceinspace.com.au/forum/showpost.php?p=474406&postcount=1
+*URL: http://www.iceinspace.com.au/forum/attachment.php?attachmentid=61515&d=1249350266, Moon-20090730.jpg
+U0, 2009/7/30, 10:57:00, 150.9833, -33.7167, 100, 1024, 808, 6.119, 6.101, 78.499, -0.202, 234, 591, 10.503, 51.570, 881, 474, -6.186, -39.408, 1, C:\LTVT\Images\Moon-20090730.jpg
+
+
+* Set 13
+
+*Name: Romy Ocon
+
+*Page: http://www.pbase.com/liquidstone/image/38682548
+*URL: http://i.pbase.com/u14/liquidstone/upload/38682548.IMG_4484.jpg
+U0, 2004/12/18, 10:51:56, 120.9822, 14.6042, 7, 1672, 1308, 7.096, 4.114, 100.216, -1.294, 1459, 436, 52.885, 58.994, 471, 1019, 42.309, -46.183, 1, C:\LTVT\Images\38682548.IMG_4484.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/38839261
+*URL: http://i.pbase.com/o4/41/379541/1/38839261.IMG_701750crop.jpg
+U0, 2005/1/18, 11:01:59, 120.9822, 14.6042, 7, 1200, 900, 6.802, -1.736, 83.239, -1.552, 999, 351, 10.503, 51.570, 232, 362, 13.816, -51.665, 1, C:\LTVT\Images\38839261.IMG_701750crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/42058598
+*URL: http://i.pbase.com/u16/liquidstone/upload/42058598.IMG_1264_Fullsized_FF_processed_resized1800x1200.jpg
+U0, 2005/4/14, 11:26:26, 120.9822, 14.6042, 7, 1800, 1200, 2.032, -6.473, 115.986, 0.051, 1224, 863, 39.688, 37.129, 515, 758, 42.309, -46.183, 1, C:\LTVT\Images\42058598.IMG_1264_Fullsized_FF_processed_resized1800x1200.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/42093141
+*URL: http://i.pbase.com/u16/liquidstone/upload/42093141.IMG_1403_900x600_FF.jpg
+U0, 2005/4/15, 12:00:07, 120.9822, 14.6042, 7, 900, 600, 0.916, -6.827, 103.492, 0.071, 768, 310, 29.254, 18.644, 28, 290, 42.309, -46.183, 1, C:\LTVT\Images\42093141.IMG_1403_900x600_FF.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/46227978
+*URL: http://i.pbase.com/v3/41/379541/1/46227978.IMG_198810230550crop.jpg
+U0, 2005/7/15, 11:27:14, 120.9931, 14.5094, 2, 1150, 1150, -7.820, 2.206, 72.230, 1.541, 704, 178, 10.503, 51.570, 422, 1000, -10.084, -52.479, 1, C:\LTVT\Images\46227978.IMG_198810230550crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/52082158
+*URL: http://i.pbase.com/o2/41/379541/1/52082158.Masinloc_Moon.jpg
+U0, 2005/11/8, 13:03:24, 119.9511, 15.5372, 3, 1040, 780, -1.648, 6.296, 96.050, -0.838, 832, 308, 20.079, 45.822, 250, 545, 23.608, -42.463, 1, C:\LTVT\Images\52082158.Masinloc_Moon.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/54186834
+*URL: http://k53.pbase.com/o4/41/379541/1/54186834.RMOrawKZ2L045001.jpg
+U0, 2005/12/23, 20:52:37, 120.9822, 14.6042, 7, 1300, 950, -4.218, -0.692, -94.987, -1.548, 182, 289, -24.750, 50.691, 1115, 571, -28.233, -60.440, 1, C:\LTVT\Images\54186834.RMOrawKZ2L045001.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/54510394
+*URL: http://k53.pbase.com/o4/41/379541/1/54510394.IMG_942250crop.jpg
+U0, 2006/1/7, 11:30:03, 120.9822, 14.6042, 7, 1168, 1752, 5.609, -2.020, 87.114, -1.515, 467, 334, 20.079, 45.822, 374, 1543, 13.952, -54.512, 1, C:\LTVT\Images\54510394.IMG_942250crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/55909437
+*URL: http://i.pbase.com/o4/41/379541/1/55909437.IMG_632450crop.jpg
+U0, 2006/2/10, 10:38:56, 120.9822, 14.6042, 7, 800, 800, 4.847, -6.594, 34.167, -1.123, 181, 418, 20.079, 45.822, 592, 398, 4.172, -49.623, 1, C:\LTVT\Images\55909437.IMG_632450crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/56105396
+*URL: http://k41.pbase.com/o4/41/379541/1/56105396.IMG_045950crop.jpg
+U0, 2006/2/14, 22:28:00, 120.9822, 14.6042, 7, 900, 900, -2.299, -1.866, -20.364, -1.036, 199, 622, -10.084, -52.479, 721, 347, 10.503, 51.570, 1, C:\LTVT\Images\56105396.IMG_045950crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/56123364
+*URL: http://k53.pbase.com/o4/41/379541/1/56123364.KZ2L128160crop.jpg
+U0, 2006/2/15, 13:39:34, 120.9822, 14.6042, 7, 1080, 720, -1.667, -1.619, -28.050, -1.020, 145, 497, 10.503, 51.570, 913, 504, -10.084, -52.479, 1, C:\LTVT\Images\56123364.KZ2L128160crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/57307187
+*URL: http://i.pbase.com/o4/41/379541/1/57307187.KZ2L212950crop.jpg
+U0, 2006/3/15, 12:36:06, 120.9822, 14.6042, 7, 900, 950, -1.746, -0.540, -8.420, -0.299, 126, 491, 10.503, 51.570, 769, 499, -10.084, -52.479, 1, C:\LTVT\Images\57307187.KZ2L212950crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/58303458
+*URL: http://i.pbase.com/o4/41/379541/1/58303458.IMG_892050crop.jpg
+U0, 2006/4/7, 10:42:51, 120.9822, 14.6042, 7, 800, 800, 4.182, -5.787, 72.089, 0.360, 163, 561, 20.079, 45.822, 680, 308, -10.084, -52.479, 1, C:\LTVT\Images\58303458.IMG_892050crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/58528361
+*URL: http://i.pbase.com/o4/41/379541/1/58528361.IMG_9114composite50crop.jpg
+U0, 2006/4/11, 11:36:33, 120.9822, 14.6042, 7, 1650, 1650, -0.852, -0.914, 22.931, 0.460, 278, 721, 20.079, 45.822, 1403, 916, -10.084, -52.479, 1, C:\LTVT\Images\58528361.IMG_9114composite50crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/58552191
+*URL: http://i.pbase.com/o4/41/379541/1/58552191.KZ2L330575crop.jpg
+U0, 2006/4/12, 11:37:11, 120.9822, 14.6042, 7, 1400, 1400, -1.974, 0.532, 10.757, 0.486, 270, 589, 20.079, 45.822, 1191, 808, -10.084, -52.479, 1, C:\LTVT\Images\58552191.KZ2L330575crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/59687166
+*URL: http://k41.pbase.com/o4/41/379541/1/59687166.IMG_935450crop.jpg
+U0, 2006/4/30, 11:10:34, 120.9822, 14.6042, 7, 900, 600, 4.920, -6.374, 151.333, 0.946, 280, 429, 65.769, -31.515, 680, 442, 69.713, 29.698, 1, C:\LTVT\Images\59687166.IMG_935450crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/60122363
+*URL: http://i.pbase.com/o4/41/379541/1/60122363.KZ2L089350crop3.jpg
+U0, 2006/1/8, 12:32:19, 120.9822, 14.6042, 7, 1168, 1752, 5.754, -3.568, 74.438, -1.519, 653, 430, 10.503, 51.570, 332, 1347, 13.952, -54.512, 1, C:\LTVT\Images\60122363.KZ2L089350crop3.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/61616633
+*URL: http://i.pbase.com/o4/41/379541/1/61616633.hfuLIS3A.KZ2L392450crop.jpg
+U0, 2006/6/10, 13:09:55, 120.9822, 14.6042, 7, 1000, 1000, -4.992, 6.373, 9.618, 1.525, 329, 249, 10.503, 51.570, 726, 814, -10.084, -52.479, 1, C:\LTVT\Images\61616633.hfuLIS3A.KZ2L392450crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/69847748
+*URL: http://i.pbase.com/o5/41/379541/1/69847748.8xt3Y4Zi.Moon1106061650x1650.jpg
+U0, 2006/11/5, 20:46:40, 120.917, 16.867, 2155, 1700, 1700, 2.653, -5.467, -0.820, -1.201, 315, 750, -10.084, -52.479, 1442, 953, 10.503, 51.570, 1, C:\LTVT\Images\69847748.8xt3Y4Zi.Moon1106061650x1650.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/71240386
+*URL: http://k41.pbase.com/o6/41/379541/1/71240386.gJOxkJkM.IMG_29041200x1200.jpg
+U0, 2006/12/5, 12:23:23, 120.9931, 14.5094, 2, 1200, 1200, 5.768, -6.502, -1.574, -1.538, 959, 762, -10.084, -52.479, 187, 562, 10.503, 51.570, 1, C:\LTVT\Images\71240386.gJOxkJkM.IMG_29041200x1200.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/72319477
+*URL: http://i.pbase.com/o6/41/379541/1/72319477.uOViSpdJ.IMG_425050crop.jpg
+U0, 2006/12/27, 13:36:20, 120.917, 16.867, 2155, 1200, 900, -1.238, -1.832, 90.150, -1.468, 194, 394, 13.952, -54.512, 968, 452, 20.079, 45.822, 1, C:\LTVT\Images\72319477.uOViSpdJ.IMG_425050crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/76085728
+*URL: http://i.pbase.com/o6/41/379541/1/76085728.2ZBAIzbR.IMG_614760percent.jpg
+U0, 2007/3/24, 11:43:21, 120.9822, 14.6042, 7, 2074, 1382, 6.094, -6.970, 112.614, 0.476, 472, 475, 48.651, -64.360, 1555, 826, 33.062, 46.875, 1, C:\LTVT\Images\76085728.2ZBAIzbR.IMG_614760percent.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/76279730
+*URL: http://k53.pbase.com/o6/41/379541/1/76279730.sbTEWogn.IMG_696240crop.jpg
+U0, 2007/3/27, 13:40:03, 120.9822, 14.6042, 7, 2160, 1620, 6.523, -5.046, 75.067, 0.569, 425, 634, 13.952, -54.512, 1796, 736, 10.503, 51.570, 1, C:\LTVT\Images\76279730.sbTEWogn.IMG_696240crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/76404406
+*URL: http://k41.pbase.com/o6/41/379541/1/76404406.6CXNQZce.IMG_7038BW50crop.jpg
+U0, 2007/3/30, 11:21:58, 120.9822, 14.6042, 7, 1200, 1200, 4.988, -1.483, 39.720, 0.656, 609, 195, -10.084, -52.479, 662, 1049, 10.503, 51.570, 1, C:\LTVT\Images\76404406.6CXNQZce.IMG_7038BW50crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/77135166
+*URL: http://k41.pbase.com/o6/41/379541/1/77135166.6XfOBLvU.IMG_205580crop1500x1500.jpg
+U0, 2006/11/5, 20:06:32, 120.917, 16.867, 2155, 1500, 1500, 2.678, -5.476, -0.481, -1.200, 324, 669, -10.084, -52.479, 1241, 871, 10.503, 51.570, 1, C:\LTVT\Images\77135166.6XfOBLvU.IMG_205580crop1500x1500.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/77619169
+*URL: http://i.pbase.com/o6/41/379541/1/77619169.3m6XIK5J.IMG_766065crop1800x1200.jpg
+U0, 2007/4/23, 11:54:57, 120.9822, 14.6042, 7, 1800, 1200, 7.101, -5.215, 106.707, 1.167, 206, 802, 24.536, 57.819, 1506, 829, 26.990, -55.537, 1, C:\LTVT\Images\77619169.3m6XIK5J.IMG_766065crop1800x1200.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/85112593
+*URL: http://i.pbase.com/o6/41/379541/1/85112593.gMdklMXW.IMG_07382400x1800.jpg
+U0, 2007/9/3, 20:16:00, 120.9822, 14.6042, 7, 2400, 1600, 4.750, -6.941, -82.010, -0.139, 410, 700, -15.377, 46.509, 2029, 689, -28.334, -62.573, 1, C:\LTVT\Images\85112593.gMdklMXW.IMG_07382400x1800.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/87867854
+*URL: http://k53.pbase.com/o3/41/379541/1/87867854.mDdabdbJ.IMG_3945FF50.jpg
+U0, 2007/10/25, 10:55:14, 120.9822, 14.6042, 7, 1944, 1296, -1.504, -4.268, 8.464, -1.281, 620, 338, 10.503, 51.570, 1350, 942, -10.084, -52.479, 1, C:\LTVT\Images\87867854.mDdabdbJ.IMG_3945FF50.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/92029073
+*URL: http://i.pbase.com/o4/41/379541/1/92029073.J0z9X4uh.IMG_0262_2632000x2000.jpg
+U0, 2008/1/23, 13:39:53, 120.9822, 14.6042, 7, 2000, 2000, 6.025, -1.557, -7.599, -0.655, 431, 1079, 10.503, 51.570, 1592, 1013, -10.084, -52.479, 1, C:\LTVT\Images\92029073.J0z9X4uh.IMG_0262_2632000x2000.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/92340186
+*URL: http://k41.pbase.com/o6/41/379541/1/92340186.p3BxDrR0.IMG_03711125x900.jpg
+U0, 2008/1/30, 21:30:33, 120.9822, 14.6042, 7, 900, 1125, 0.987, 7.198, -96.579, -0.480, 303, 342, -15.377, 46.509, 645, 871, -17.996, -44.167, 1, C:\LTVT\Images\92340186.p3BxDrR0.IMG_03711125x900.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/94116734
+*URL: http://k53.pbase.com/o6/41/379541/1/94116734.coAbH1hn.IMG_31781600x1200.jpg
+U0, 2008/3/12, 11:17:54, 120.9822, 14.6042, 7, 1600, 1200, 0.405, -6.953, 117.208, 0.640, 275, 518, 46.375, -54.888, 1168, 908, 46.527, 41.050, 1, C:\LTVT\Images\94116734.coAbH1hn.IMG_31781600x1200.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/94367301
+*URL: http://i.pbase.com/o6/41/379541/1/94367301.d5oGglnI.IMG_32661400x105050crop.jpg
+U0, 2008/3/18, 11:05:24, 120.9822, 14.6042, 7, 1400, 1050, 5.623, -1.085, 44.266, 0.835, 355, 611, 10.503, 51.570, 1053, 504, -10.084, -52.479, 1, C:\LTVT\Images\94367301.d5oGglnI.IMG_32661400x105050crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/94526903
+*URL: http://i.pbase.com/o6/41/379541/1/94526903.aFr4E885.IMG_3516_35222400x1920.jpg
+U0, 2008/3/22, 14:33:55, 120.9822, 14.6042, 7, 2400, 1920, 3.836, 4.920, -6.117, 0.958, 739, 788, 10.503, 51.570, 1801, 1241, -10.084, -52.479, 1, C:\LTVT\Images\94526903.aFr4E885.IMG_3516_35222400x1920.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/103241848
+*URL: http://i.pbase.com/o2/41/379541/1/103241848.JQiXW30O.IMG_1699800x640.jpg
+U0, 2008/9/16, 14:24:47, 120.9822, 14.6042, 7, 800, 640, -3.691, -4.924, -19.641, -0.921, 275, 175, 10.503, 51.570, 536, 458, -10.084, -52.479, 1, C:\LTVT\Images\103241848.JQiXW30O.IMG_1699800x640.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/104281331
+*URL: http://i.pbase.com/o3/41/379541/1/104281331.sh3dPHpD.IMG_232650crop.jpg
+U0, 2008/10/8, 10:53:57, 120.9822, 14.6042, 7, 1944, 1296, -4.388, 2.746, 73.670, -1.328, 337, 845, 10.503, 51.570, 1682, 1031, -10.084, -52.479, 1, C:\LTVT\Images\104281331.sh3dPHpD.IMG_232650crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/106971679
+*URL: http://i.pbase.com/o2/41/379541/1/106971679.Jjwl9M9a.IMG_01142000x150050crop.jpg
+U0, 2008/12/12, 12:34:22, 120.9822, 14.6042, 7, 2000, 1500, 0.147, -5.263, 1.764, -1.192, 488, 681, 10.503, 51.570, 1423, 871, -10.084, -52.479, 1, C:\LTVT\Images\106971679.Jjwl9M9a.IMG_01142000x150050crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/107811614
+*URL: http://k53.pbase.com/o3/41/379541/1/107811614.Ff2QNlhL.MVI_0851280x7201.jpg
+U0, 2009/1/4, 11:55:35, 120.9822, 14.6042, 7, 1280, 720, -8.147, -6.206, 82.302, -0.718, 334, 290, 13.952, -54.512, 953, 404, 10.503, 51.570, 1, C:\LTVT\Images\107811614.Ff2QNlhL.MVI_0851280x7201.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/108064634
+*URL: http://k53.pbase.com/o3/41/379541/1/108064634.U1omhBrX.IMG_0986dpp150.jpg
+U0, 2009/1/11, 14:26:08, 120.9822, 14.6042, 7, 2808, 1872, 3.061, -1.516, -3.907, -0.483, 913, 1047, 10.503, 51.570, 1857, 895, -10.084, -52.479, 1, C:\LTVT\Images\108064634.U1omhBrX.IMG_0986dpp150.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/108051163
+*URL: http://i.pbase.com/o3/41/379541/1/108051163.M7c2v7wE.IMG_1000dpp50.jpg
+U0, 2009/1/11, 14:44:03, 120.9822, 14.6042, 7, 2808, 1872, 3.018, -1.496, -4.058, -0.482, 741, 1109, 10.503, 51.570, 2062, 816, -10.084, -52.479, 1, C:\LTVT\Images\108051163.M7c2v7wE.IMG_1000dpp50.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/109850196
+*URL: http://k41.pbase.com/o2/41/379541/1/109850196.2NmKpODl.IMG_415750crop.jpg
+U0, 2009/3/4, 12:03:00, 120.9822, 14.6042, 7, 2400, 1600, -3.310, -5.528, 84.580, 0.884, 671, 437, 13.952, -54.512, 1820, 1063, 10.503, 51.570, 1, C:\LTVT\Images\109850196.2NmKpODl.IMG_415750crop.jpg
+
+*Page: http://www.pbase.com/liquidstone/image/111128701
+*URL: http://i.pbase.com/o4/41/379541/1/111128701.S5NzeTBg.IMG_48481800x135050crop.jpg
+U0, 2009/4/8, 12:50:34, 120.9822, 14.6042, 7, 1800, 1350, 4.954, 5.753, 17.861, 1.496, 513, 566, 10.503, 51.570, 1361, 843, -10.084, -52.479, 1, C:\LTVT\Images\111128701.S5NzeTBg.IMG_48481800x135050crop.jpg
+
+
+* Set 14
+
+*Name: Maurice Collins
+*Page: http://groups.yahoo.com/group/nzastronomers/photos/album/791180792/pic/list
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1552095191/name/1-day+Moon+Mosiac+of+crescent+301008_0740UT_MCollins_Full-res_titled.jpg
+U0, 2008/10/30, 07:40:00, 175.6167, -40.3500, 29, 2022, 1516, 1.837, 6.118, 167.407, -1.550, 1283, 1036, 86.500, 37.300, 332, 755, 79.400, -21.800, 1, C:\LTVT\Images\1-day+Moon+Mosiac+of+crescent+301008_0740UT_MCollins_Full-res_titled.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/115404535/name/3-8_day_Moon_050808_C8_LPI_MCollins.jpg
+U0, 2008/8/5, 05:58:00, 175.6167, -40.3500, 29, 696, 1139, 5.457, 4.356, 137.369, 0.136, 270, 220, 58.426, -38.504, 370, 895, 55.841, 40.690, 1, C:\LTVT\Images\3-8_day_Moon_050808_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1433350998/name/4-day_Moon_300109_0824UT_ETX-90_fuji-A800_MCollins.jpg
+U0, 2009/1/30, 08:24:00, 175.6167, -40.3500, 29, 840, 1337, -6.729, -5.807, 127.989, -0.006, 411, 288, 42.309, -46.183, 426, 1135, 49.584, 45.328, 1, C:\LTVT\Images\4-day_Moon_300109_0824UT_ETX-90_fuji-A800_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1867528754/name/4-day+Moon_021108_daylight_0350UT_C8_LPI_MCollins.jpg
+U0, 2008/11/2, 03:42:00, 175.6167, -40.3500, 29, 750, 809, -0.881, 4.687, 132.817, -1.555, 308, 102, 46.495, -48.720, 242, 561, 66.095, 46.659, 1, C:\LTVT\Images\4-day+Moon_021108_daylight_0350UT_C8_LPI_MCollins.jpg
+
+* Poor calibration:
+*URL: http://d.yimg.com/kq/groups/3509860/or/584168366/name/4-day+Moon+040908_0620UT_C8_LPI_MCollins.jpg
+U0, 2008/9/4, 06:20:00, 175.6167, -40.3500, 29, 985, 1436, 3.490, 6.414, 130.766, -0.657, 226, 216, 53.352, -52.941, 717, 1334, 66.206, 67.029, 1, C:\LTVT\Images\4-day+Moon+040908_0620UT_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1602755426/name/5-day+Moon+2007+Mar+24+0637+UT+Col+MCollins.jpg
+U0, 2007/3/24, 06:37:00, 175.6167, -40.3500, 29, 678, 732, 6.373, -7.705, 115.209, 0.469, 356, 120, 42.309, -46.183, 216, 602, 43.630, 51.182, 1, C:\LTVT\Images\5-day+Moon+2007+Mar+24+0637+UT+Col+MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/639676145/name/6.6-day+Moon+060908+1130UT_C8_LPI_MCollins.jpg
+U0, 2008/9/6, 11:10:00, 175.6167, -40.3500, 29, 692, 1097, 1.023, 6.233, 103.865, -0.698, 311, 162, 42.309, -46.183, 391, 922, 43.630, 51.182, 1, C:\LTVT\Images\6.6-day+Moon+060908+1130UT_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1197858780/name/6-day+Full+Mosaic+Moon+161207+0900UT+Autostitched.jpg
+U0, 2007/12/16, 09:00:00, 175.6167, -40.3500, 29, 1060, 1041, -6.808, -1.925, 96.588, -1.422, 721, 129, 26.990, -55.537, 291, 887, 24.536, 57.819, 1, C:\LTVT\Images\6-day+Full+Mosaic+Moon+161207+0900UT+Autostitched.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1000293612/name/7-day_Moon_020209_mosaic_ETX-90_MCollins2.jpg
+U0, 2009/2/2, 07:45:00, 175.6167, -40.3500, 29, 740, 1300, -6.367, -7.683, 91.796, 0.081, 491, 1167, 22.355, 55.824, 495, 185, 24.764, -61.854, 1, C:\LTVT\Images\7-day_Moon_020209_mosaic_ETX-90_MCollins2.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/891261093/name/7-day+First+Quarter+Moon+090808_C8_LPI_MCollins.jpg
+U0, 2008/8/9, 08:30:00, 175.6167, -40.3500, 29, 810, 1259, 2.464, 6.643, 87.165, 0.056, 538, 152, 23.608, -42.463, 533, 1057, 10.503, 51.570, 1, C:\LTVT\Images\7-day+First+Quarter+Moon+090808_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/540960639/name/7-day+Moon+2007+Aug+20+0940UT+DSC_5837.jpg
+U0, 2007/8/20, 09:40:00, 175.6167, -40.3500, 29, 680, 998, -3.083, 6.325, 94.047, 0.310, 408, 153, 23.608, -42.463, 433, 839, 22.350, 55.826, 1, C:\LTVT\Images\7-day+Moon+2007+Aug+20+0940UT+DSC_5837.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/303097891/name/7-day+Moon+051208+_0843-0900U_C8_LPI_Full-res2_MCollins.jpg
+U0, 2008/12/5, 08:52:00, 175.6167, -40.3500, 29, 2296, 2732, -7.677, -3.603, 88.619, -1.339, 1164, 371, 11.343, -62.124, 1040, 2426, 25.354, 59.231, 1, C:\LTVT\Images\7-day+Moon+051208+_0843-0900U_C8_LPI_Full-res2_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1781139340/name/8-day+Moon+2007+Apr+25+0940UT+DSC_5112+Iris+copy.jpg
+U0, 2007/4/25, 09:40:00, 175.6167, -40.3500, 29, 1600, 1200, 6.156, -3.615, 83.444, 1.212, 895, 220, 13.952, -54.512, 694, 951, 22.327, 55.843, 1, C:\LTVT\Images\8-day+Moon+2007+Apr+25+0940UT+DSC_5112+Iris+copy.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1478393099/name/8-day+First+Quarter+Moon+200907+0910UT+MCollins+DSCF0686.jpg
+U0, 2007/9/20, 09:10:00, 175.6167, -40.3500, 29, 1024, 1365, -6.549, 5.751, 75.875, -0.519, 655, 286, -6.186, -39.408, 574, 1096, 10.503, 51.570, 1, C:\LTVT\Images\8-day+First+Quarter+Moon+200907+0910UT+MCollins+DSCF0686.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1333295140/name/8-day+Moon+191007+0810UT+DSCF0937.jpg
+U0, 2007/10/19, 08:10:00, 175.6167, -40.3500, 29, 1024, 1365, -7.407, 3.985, 82.825, -1.175, 690, 293, -6.186, -39.408, 635, 1117, 10.503, 51.570, 1, C:\LTVT\Images\8-day+Moon+191007+0810UT+DSCF0937.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1063050705/name/9-day+Moon+2007+May+26+0512UT+MCollins+reduced+and+brightened+DSC_5456.jpg
+U0, 2007/5/26, 05:12:00, 175.6167, -40.3500, 29, 752, 768, 3.407, 1.356, 67.238, 1.558, 404, 157, -6.186, -39.408, 408, 624, 20.079, 45.822, 1, C:\LTVT\Images\9-day+Moon+2007+May+26+0512UT+MCollins+reduced+and+brightened+DSC_5456.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/58749511/name/9-day+Moon+210907+0919UT.jpg
+U0, 2007/9/21, 09:19:00, 175.6167, -40.3500, 29, 1024, 1327, -6.933, 4.877, 63.608, -0.542, 679, 125, -10.084, -52.479, 553, 1110, 10.503, 51.570, 1, C:\LTVT\Images\9-day+Moon+210907+0919UT.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1361504548/name/10-day_Moon_070109_0804UT_ETX-90_LPI_MCollins.jpg
+U0, 2009/1/7, 07:57:00, 175.6167, -40.3500, 29, 1395, 1611, -5.035, -7.409, 47.878, -0.632, 1030, 283, -10.084, -52.479, 520, 1402, 10.503, 51.570, 1, C:\LTVT\Images\10-day_Moon_070109_0804UT_ETX-90_LPI_MCollins.jpg
+
+*Poor calibration east-west:
+*URL: http://d.yimg.com/kq/groups/3509860/or/1893362429/name/11-day_Moon_060209_C8_LPI_HiRes_MCollins2.jpg
+U0, 2009/2/6, 08:30:00, 175.6167, -40.3500, 29, 2124, 2334, -1.821, -4.977, 42.811, 0.219, 1403, 349, -10.084, -52.479, 1023, 2077, 10.503, 51.570, 1, C:\LTVT\Images\11-day_Moon_060209_C8_LPI_HiRes_MCollins2.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1356279426/name/11-day+Moon+101008_0755-0836UT_C8_LPI_MCollins2.jpg
+U0, 2008/10/10, 08:15:00, 175.6167, -40.3500, 29, 1913, 2248, -5.665, -0.854, 50.663, -1.349, 1162, 275, -10.084, -52.479, 965, 1963, 10.503, 51.570, 1, C:\LTVT\Images\11-day+Moon+101008_0755-0836UT_C8_LPI_MCollins2.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/904846002/name/11-day+Moon+101008_0755-0836UT_C8_LPI_MCollins.jpg
+U0, 2008/10/10, 08:15:00, 175.6167, -40.3500, 29, 1913, 2248, -5.665, -0.854, 50.663, -1.349, 1162, 275, -10.084, -52.479, 965, 1963, 10.503, 51.570, 1, C:\LTVT\Images\11-day+Moon+101008_0755-0836UT_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/2045059503/name/12-day_Moon+090309_C8_LPI_MCollins_BW2_Q12.jpg
+U0, 2009/3/9, 08:32:00, 175.6167, -40.3500, 29, 2400, 2400, 2.699, 1.163, 25.575, 1.031, 1330, 297, -10.084, -52.479, 1160, 2061, 10.503, 51.570, 1, C:\LTVT\Images\12-day_Moon+090309_C8_LPI_MCollins_BW2_Q12.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1757937347/name/12-day+Moon+2007+July+27+1017UT+Registax+DSC_5813.jpg
+U0, 2007/7/27, 10:17:00, 175.6167, -40.3500, 29, 773, 768, -4.812, 5.966, 27.028, 0.928, 432, 77, -10.084, -52.479, 338, 631, 10.503, 51.570, 1, C:\LTVT\Images\12-day+Moon+2007+July+27+1017UT+Registax+DSC_5813.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1945417764/name/12-day+Moon+111008_0911-0945UT_C8_LPI_MCollins2.jpg
+U0, 2008/10/11, 09:28:00, 175.6167, -40.3500, 29, 2055, 2315, -6.037, -2.496, 37.879, -1.361, 1179, 316, -10.084, -52.479, 1000, 2047, 10.503, 51.570, 1, C:\LTVT\Images\12-day+Moon+111008_0911-0945UT_C8_LPI_MCollins2.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1987602798/name/13-day+Moon+260807+0933UT+BW+DSCF0390.jpg
+U0, 2007/8/26, 09:33:00, 175.6167, -40.3500, 29, 775, 768, -5.276, 3.269, 20.913, 0.161, 450, 88, -10.084, -52.479, 302, 639, 10.503, 51.570, 1, C:\LTVT\Images\13-day+Moon+260807+0933UT+BW+DSCF0390.jpg
+
+*Poor calibration:
+*URL: http://d.yimg.com/kq/groups/3509860/or/1774371486/name/15-day_Moon+131208_C8_LPI_MCollins2.jpg
+U0, 2008/12/13, 10:15:00, 175.6167, -40.3500, 29, 980, 967, 1.873, -4.983, -9.187, -1.170, 418, 161, -10.084, -52.479, 564, 841, 10.503, 51.570, 1, C:\LTVT\Images\15-day_Moon+131208_C8_LPI_MCollins2.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/605889000/name/Full-Moon_090409_0740-0940UT_C8_LPI_rabbit4book_MCollins+copy.jpg
+U0, 2009/4/9, 08:40:00, 175.6167, -40.3500, 29, 2400, 2356, 4.893, 5.498, 7.814, 1.508, 1336, 227, -10.084, -52.479, 1170, 1993, 10.503, 51.570, 1, C:\LTVT\Images\Full-Moon_090409_0740-0940UT_C8_LPI_rabbit4book_MCollins+copy.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/89071355/name/15-day+Full+Moon+2007+May+2+0956UT+MCollins+DSC_5203+cropped.jpg
+U0, 2007/5/2, 09:56:00, 175.6167, -40.3500, 29, 601, 620, -1.892, 5.131, -1.982, 1.349, 254, 63, -10.084, -52.479, 319, 518, 10.503, 51.570, 1, C:\LTVT\Images\15-day+Full+Moon+2007+May+2+0956UT+MCollins+DSC_5203+cropped.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/157723557/name/15-day+full+Moon+120109_1013-1038UT_ETX-90_LPI_large-superaturated_MCollins.jpg
+U0, 2009/1/12, 10:26:00, 175.6167, -40.3500, 29, 1138, 1141, 4.402, -0.772, -14.009, -0.453, 807, 185, -36.762, -43.321, 552, 1002, 10.503, 51.570, 1, C:\LTVT\Images\15-day+full+Moon+120109_1013-1038UT_ETX-90_LPI_large-superaturated_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1991264146/name/15-day+Moon+141008_1000UT_C8_LPI_MCollins+full-res.jpg
+U0, 2008/10/14, 10:00:00, 175.6167, -40.3500, 29, 2364, 2352, -3.939, -6.250, 1.139, -1.398, 1071, 366, -10.084, -52.479, 1205, 2125, 10.503, 51.570, 1, C:\LTVT\Images\15-day+Moon+141008_1000UT_C8_LPI_MCollins+full-res.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1152617507/name/16-day+Moon+2007+Jun+2+0828UT+MCollins+DSC_5551.jpg
+U0, 2007/6/2, 08:28:00, 175.6167, -40.3500, 29, 636, 639, -4.065, 5.892, -19.773, 1.576, 371, 118, -21.886, -33.587, 304, 532, 10.503, 51.570, 1, C:\LTVT\Images\16-day+Moon+2007+Jun+2+0828UT+MCollins+DSC_5551.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1270352404/name/17-day+Moon+050407_1017UT_DSC_5064.jpg
+U0, 2007/4/5, 10:17:00, 175.6167, -40.3500, 29, 1200, 1302, -2.973, 5.245, -32.715, 0.805, 940, 410, -21.886, -33.587, 319, 956, 10.503, 51.570, 1, C:\LTVT\Images\17-day+Moon+050407_1017UT_DSC_5064.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1178760591/name/17-day+Moon+140309_C8_LPI_Contrast_MCollins.jpg
+U0, 2009/3/14, 11:28:00, 175.6167, -40.3500, 29, 1144, 1141, 5.618, 6.089, -36.651, 1.165, 636, 112, -10.084, -52.479, 563, 956, 10.503, 51.570, 1, C:\LTVT\Images\17-day+Moon+140309_C8_LPI_Contrast_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1285555227/name/18-day_Moon_140109_1138UT_ETX-90_A800_small_MCollins.jpg
+U0, 2009/1/14, 11:38:00, 175.6167, -40.3500, 29, 1010, 1008, 6.959, 2.641, -38.873, -0.385, 357, 111, -10.084, -52.479, 597, 861, 10.503, 51.570, 1, C:\LTVT\Images\18-day_Moon_140109_1138UT_ETX-90_A800_small_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1436455143/name/18-day_Moon+140109_1118UT_ETX-90_A800_DSCF4940_MCollins-50_.jpg
+U0, 2009/1/14, 11:18:00, 175.6167, -40.3500, 29, 1074, 1188, 6.980, 2.615, -38.705, -0.385, 547, 140, -10.084, -52.479, 456, 998, 10.503, 51.570, 1, C:\LTVT\Images\18-day_Moon+140109_1118UT_ETX-90_A800_DSCF4940_MCollins-50_.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1602087315/name/19-day+Waning+Gibbous+Moon+190908_1230-0120UT_C8_LPI_MCollins+full-res.jpg
+U0, 2008/9/19, 12:55:00, 175.6167, -40.3500, 29, 2152, 2432, -0.329, -7.324, -55.404, -0.994, 995, 418, -10.084, -52.479, 879, 2171, 10.503, 51.570, 1, C:\LTVT\Images\19-day+Waning+Gibbous+Moon+190908_1230-0120UT_C8_LPI_MCollins+full-res.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/578942579/name/20-day+South+up+Moon+2007+Mar+10+1811UT+MCollins.jpg
+U0, 2007/3/10, 18:11:00, 175.6167, -40.3500, 29, 640, 672, -6.230, 6.499, -79.852, 0.099, 286, 76, -10.084, -52.479, 369, 556, -30.207, 54.442, 1, C:\LTVT\Images\20-day+South+up+Moon+2007+Mar+10+1811UT+MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1860811244/name/22-day_Moon_170409_1957-2051UT__C8_LPI_MCollins_titled+copy.jpg
+U0, 2009/4/17, 20:24:00, 175.6167, -40.3500, 29, 1601, 2457, -2.843, 0.139, -95.562, 1.544, 753, 270, -42.090, -59.613, 704, 2122, -30.884, 53.512, 1, C:\LTVT\Images\22-day_Moon_170409_1957-2051UT__C8_LPI_MCollins_titled+copy.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/114338642/name/22-day_Moon_180209_170209_1430UT_C8_LPI_MCollins.jpg
+U0, 2009/2/17, 14:34:00, 175.6167, -40.3500, 29, 1182, 2100, 4.411, 5.547, -93.833, 0.570, 335, 252, -17.996, -44.167, 480, 1805, -30.884, 53.512, 1, C:\LTVT\Images\22-day_Moon_180209_170209_1430UT_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/660370953/name/20080901_0655UT_YoungCrescent_C8_LPI_MCollins.jpg
+U0, 2008/9/1, 06:55:00, 175.6167, -40.3500, 29, 699, 943, 4.380, 4.019, 167.169, -0.594, 346, 780, 80.900, -27.000, 438, 287, 79.000, 35.700, 1, C:\LTVT\Images\20080901_0655UT_YoungCrescent_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1683406488/name/First-Quarter_Moon+040109_pano3_full-res_titled_C8_LPI_MCollins.jpg
+U0, 2009/1/4, 08:24:00, 175.6167, -40.3500, 29, 1720, 2460, -7.786, -6.823, 84.088, -0.722, 883, 308, 11.343, -62.124, 1269, 2236, 10.503, 51.570, 1, C:\LTVT\Images\First-Quarter_Moon+040109_pano3_full-res_titled_C8_LPI_MCollins.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/335532771/name/FQ_Moon_310509_latest_stitch+copy2.jpg
+U0, 2009/5/31, 05:01:00, 175.6167, -40.3500, 29, 1568, 2271, 5.738, 3.460, 94.803, 1.225, 883, 275, 36.686, -51.266, 1165, 1968, 10.503, 51.570, 1, C:\LTVT\Images\FQ_Moon_310509_latest_stitch+copy2.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/1823891963/name/FQ_Moon_310509_100_.jpg
+U0, 2009/5/31, 05:01:00, 175.6167, -40.3500, 29, 1589, 2291, 5.738, 3.460, 94.803, 1.225, 881, 286, 36.686, -51.266, 1169, 2000, 10.503, 51.570, 1, C:\LTVT\Images\FQ_Moon_310509_100_.jpg
+
+*URL: http://d.yimg.com/kq/groups/3509860/or/924184310/name/Moon+in+daylight+070908_0512UT_C8_LPI_MCollins.jpg
+U0, 2008/9/7, 05:08:00, 175.6167, -40.3500, 29, 686, 1082, 0.964, 6.041, 94.723, -0.712, 358, 186, 23.608, -42.463, 565, 948, 24.536, 57.819, 1, C:\LTVT\Images\Moon+in+daylight+070908_0512UT_C8_LPI_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/776805179/item/1922657236/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/1922657236/name/10-day_Moon_010809_0943-0957UT_MCollins.jpg
+U0, 2009/8/1, 09:50:00, 175.6167, -40.3500, 29, 1568, 1668, 4.299, 4.300, 54.651, -0.253, 836, 194, -10.084, -52.479, 840, 1418, 10.503, 51.570, 1, C:\LTVT\Images\10-day_Moon_010809_0943-0957UT_MCollins.jpg
+
+*Page: http://groups.yahoo.com/group/nzastronomers/attachments/folder/841427511/item/373977861/view?picmode=original&mode=tn&order=ordinal&start=1&dir=asc
+*URL: http://d.yimg.com/kq/groups/3509860/or/373977861/name/20-day_Moon_110809_MCollins.jpg
+U0, 2009/8/11, 12:40:00, 175.6167, -40.3500, 29, 1347, 1419, -5.813, -7.150, -68.740, -0.519, 866, 245, -10.084, -52.479, 136, 1088, 10.503, 51.570, 1, C:\LTVT\Images\20-day_Moon_110809_MCollins.jpg
+

@@ -1,0 +1,19 @@
+File name: C:\Documents and Settings\All Users\Documents\Jim\LDEM_64.IMG
+
+Data format: 16-bit signed integers (LSB first)
+Number of header bytes: 0
+
+Number of lines (latitudes) : 11520 in steps of -0.015625°
+Number of samples per line (longitudes) : 23040 in steps of 0.015625°
+
+Longitude range (edge to edge) : 0.000000° left to 360.000000° right
+Latitude range (edge to edge) : 90.000000° top to -90.000000° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 0.000500
+Scaled no data value : -500.000
+
+Minimum height deviation: -9.112 km; found at Line 10264, Sample 12001
+Maximum height deviation: 10.656 km; found at Line 5414, Sample 12883
+
+

@@ -1,0 +1,20 @@
+* LTVT Photo Calibration Data
+
+* Automatically extracted from: C:\Program Files\..\Henrik Terminator\PhotoCalibrationData.txt
+*  by CalibrationData_Lister_Unit -- 6/15/2008 10:05:36 AM  -- Jim Mosher (jimmosher@yahoo.com)
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+*U1, Date, Time, SatEastLonDeg, SatNorthLatDeg, SatElevKilometers,  PixelWidth, PixelHeight, GroundPtLon, GroundPtLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+* LPOD image:
+U0, 2007/4/23, 20:20:00, 10.103, 44.042, 100, 923, 700, 7.180, -4.349, 102.426, 1.176, 757, 47, 37.930, 22.368, 302, 566, 29.254, 18.644, 1, C:\LTVT\Images\LPOD-June15-08.jpg
+
+* Apollo Metric images:
+U1, 1972/12/11, 23:48:16, 30.3, 19.9, 113, 2400, 2377, 30.3, 19.9, 104.265, -0.765, 1905, 1557, 29.787, 21.679, 651, 1373, 29.254, 18.644, 1, D:\Download\Moon Project\Lunar and Planetary Institute\Apollo\Metric\AS17-M-0597.jpg
+U1, 1972/12/12, 17:35:21, 29.8, 20, 111, 2400, 2397, 29.8, 20, 95.249, -0.745, 703, 253, 27.300, 18.642, 1886, 1682, 31.130, 21.253, 1, C:\LTVT\Images\AS17-M-0794.jpg
+
+* Consolidated Lunar Atlas plate:
+U0, 1966/6/24, 03:43:18, 249.2680, 32.4167, 2520, 2448, 1868, 1.198, -5.684, 110.067, 0.936, 619, 72, 27.131, 32.824, 1833, 1633, 39.382, 15.136, 1, C:\LTVT\Images\C4.jpg
+
+
+

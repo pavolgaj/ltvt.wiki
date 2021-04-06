@@ -1,0 +1,151 @@
+*-------------------------------------------------------------
+*** COMBINED LTVT USER PHOTO CALIBRATION DATA AND URL LIST *** 
+*-------------------------------------------------------------
+
+* This machine-readable text file contains links to lunar images posted by: 
+
+*Name:   Tony Gondola 
+
+* on his webpage at:
+
+*Page:   http://www.digital-flight.com/thebigeye/lunar_images.htm
+
+* and LTVT calibration data for those images.
+
+
+************************** IMPORTANT NOTICE *****************************
+****  Using images at the URL's listed below  for any purpose other  ****
+****  than personal viewing requires permission of the image author  ****
+*************************************************************************
+
+
+* LTVT calibrations and list preparation by Jim Mosher (jimmosher@yahoo.com); 24 Aug 2009
+
+* The images can be automatically downloaded, and a new calibration data file created using  
+* this file in conjunction with the LTVT Image Grabber (v1.7 or later):
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* It can also be used directly as an LTVT calibration file if the images already exist in the directory indicated;
+* or, alternatively, as a URL list for downloading the images only (without the calibration data).
+
+
+*-------------------------------------------------------------------------------------------------------------------------
+*  Please edit this file only with a plain text processor.
+*  The first item in each line of the following list is a code telling LTVT the expected contents of the subsequent items.
+*  In the "U0" format (user photo), items up to the file name are separated by commas.
+*  File names and URLs may contain any characters other than comma.
+*  Commas in file names and URLs must be replaced by the equivalent ASCII sequence: %2C 
+*  Numeric entries in the calibration data *must* use periods (.) to represent the decimal point.
+*  Dates in the calibration data *must* be in YYYY/MM/DD format.
+*  Lines beginning with "*URL:" (without quotes) contain URL's for calibrated images of the same file name.
+*  A comma in a URL line indicates the file should be saved to disk under the substitute name following the comma.
+*  URL lines do not have to be adjacent to or in the same sequence as the cal data.
+*  Comments can be inserted by starting the line with an asterisk (*).
+*  When treated as a cal file, blank lines and all lines begining with an asterisk, including URL lines, are ignored.
+*-------------------------------------------------------------------------------------------------------------------------
+
+
+*U0, Date, Time, ObsEastLonDeg, ObsNorthLatDeg, ObsElevationMeters, PixelWidth, PixelHeight,   SubObsLon,   SubObsLat, SubSolLon, SubSolLat, Ref1XPix, Ref1YPix, Ref1Lon, Ref1Lat, Ref2XPix, Ref2YPix, Ref2Lon, Ref2Lat, InversionCode, Filename
+
+*URL: http://www.digital-flight.com/thebigeye/4-4-06%20pan-1.jpg
+U0, 2006/4/5, 04:15:00, -122.6, 47.7, 10, 845, 835, 5.938, -6.409, 99.752, 0.306, 174, 641, 40.606, -56.064, 535, 291, 45.580, -75.381, 1, C:\LTVT\Images\Tony Gondola\4-4-06%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/10-11-06%20pan-1.jpg
+U0, 2006/10/11, 13:06:00, -122.6453, 47.7361, 28, 1138, 826, 7.337, -6.422, -52.291, -0.664, 380, 616, 26.159, -17.079, 781, 200, 31.536, -7.954, 1, C:\LTVT\Images\Tony Gondola\10-11-06%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/10-11-06%20pan-2.jpg
+U0, 2006/10/11, 12:45:00, -122.6453, 47.7361, 28, 1141, 1044, 7.386, -6.421, -52.114, -0.664, 213, 210, 21.116, -23.762, 737, 701, 35.901, -30.495, 1, C:\LTVT\Images\Tony Gondola\10-11-06%20pan-2.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/10-11-06%20pan-3.jpg
+U0, 2006/10/11, 13:04:00, -122.4, 47.7, 20, 1301, 1017, 7.339, -6.423, -52.274, -0.664, 1050, 359, -8.980, -75.913, 226, 612, 27.506, -59.870, 1, C:\LTVT\Images\Tony Gondola\10-11-06%20pan-3.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/10-12-06%20pan-1.jpg
+U0, 2006/10/12, 13:08:00, -122.6453, 47.7361, 28, 1217, 814, 7.841, -6.432, -64.480, -0.692, 490, 186, 10.917, -37.481, 858, 604, 21.636, -46.686, 1, C:\LTVT\Images\Tony Gondola\10-12-06%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/3-29-07%20pan-2.jpg
+U0, 2007/3/30, 03:53:00, -106.73444, 32.34111, 1299, 1832, 1141, 5.088, -1.586, 43.513, 0.646, 316, 184, -41.299, -11.272, 1585, 777, -22.484, -32.778, 1, C:\LTVT\Images\Tony Gondola\3-29-07%20pan-2.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-1.jpg
+U0, 2007/4/26, 02:07:00, -106.73444, 32.34111, 1299, 1056, 849, 6.337, -1.864, 75.085, 1.228, 244, 319, -8.026, 31.017, 685, 598, -2.615, 25.040, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-2.jpg
+U0, 2007/4/26, 02:33:00, -106.73444, 32.34111, 1299, 814, 1164, 6.236, -1.813, 74.865, 1.229, 228, 324, 4.317, 11.398, 293, 979, 2.434, 3.258, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-2.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-3.jpg
+U0, 2007/4/26, 02:48:00, -106.73444, 32.34111, 1299, 1004, 997, 6.179, -1.783, 74.738, 1.229, 835, 302, 6.568, 25.011, 545, 621, 2.283, 22.614, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-3.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-4.jpg
+U0, 2007/4/26, 02:54:00, -106.73444, 32.34111, 1299, 1479, 1500, 6.155, -1.771, 74.687, 1.229, 412, 231, -5.595, 19.176, 841, 1128, -3.579, 6.342, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-4.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-5.jpg
+U0, 2007/4/26, 03:16:00, -106.73444, 32.34111, 1299, 1373, 1052, 6.071, -1.724, 74.501, 1.230, 304, 146, -7.698, -16.215, 1008, 594, -0.908, -24.676, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-5.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-6.jpg
+U0, 2007/4/26, 03:18:00, -106.73444, 32.34111, 1299, 1296, 1567, 6.064, -1.720, 74.484, 1.230, 414, 496, -4.018, -8.850, 505, 1215, -6.103, -18.011, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-6.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-7.jpg
+U0, 2007/4/26, 03:26:00, -106.73444, 32.34111, 1299, 1452, 1191, 6.033, -1.703, 74.416, 1.230, 297, 279, -11.235, -39.565, 778, 900, -10.084, -52.479, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-7.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-8.jpg
+U0, 2007/4/26, 03:32:00, -106.73444, 32.34111, 1299, 1214, 1045, 6.011, -1.690, 74.365, 1.230, 919, 800, 31.064, -59.068, 525, 689, 48.651, -64.360, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-8.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-10.jpg
+U0, 2007/4/26, 03:44:00, -106.73444, 32.34111, 1299, 1217, 958, 5.966, -1.664, 74.264, 1.230, 740, 168, -8.714, 18.698, 508, 787, -13.630, 11.821, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-10.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-11.jpg
+U0, 2007/4/26, 03:50:00, -106.73444, 32.34111, 1299, 1320, 976, 5.944, -1.650, 74.213, 1.230, 365, 236, -9.009, 56.983, 1078, 672, 4.410, 44.014, 1, C:\LTVT\Images\Tony Gondola\4-25-07%20pan-11.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-26-07%20pan-1.jpg
+U0, 2007/4/27, 02:03:00, -106.73444, 32.34111, 1299, 1245, 1225, 5.390, -0.469, 62.927, 1.251, 911, 254, -15.227, 51.552, 363, 916, -26.937, 43.741, 1, C:\LTVT\Images\Tony Gondola\4-26-07%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/4-26-07%20pan-2.jpg
+U0, 2007/4/27, 2:28:00 AM, -106.73444, 32.34111, 1299, 1097, 874, 5.295, -0.420, 62.715, 1.252, 505, 110, -23.401, 14.596, 733, 605, -22.267, 7.587, 1, C:\LTVT\Images\Tony Gondola\4-26-07%20pan-2.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/8-5-07%20pan-2.jpg
+U0, 2007/8/5, 10:51:00, -106.73444, 32.34111, 1299, 1390, 1493, 1.207, -5.452, -83.021, 0.642, 971, 305, -25.407, -66.295, 669, 1034, -15.399, -53.223, 1, C:\LTVT\Images\Tony Gondola\8-5-07%20pan-2.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/9-3-07%20pan-1.jpg
+U0, 2007/9/3, 10:38:00, -106.73444, 32.34111, 1299, 1291, 742, 4.336, -6.562, -77.112, -0.126, 615, 418, 8.613, 24.379, 1010, 472, 8.631, 17.797, 1, C:\LTVT\Images\Tony Gondola\9-3-07%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/9-3-07%20pan-2.jpg
+U0, 2007/9/3, 11:14:00, -106.73444, 32.34111, 1299, 1180, 853, 4.248, -6.610, -77.417, -0.127, 283, 329, 4.976, -4.847, 941, 737, 1.457, -13.179, 1, C:\LTVT\Images\Tony Gondola\9-3-07%20pan-2.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/9-3-07%20pan-3.jpg
+U0, 2007/9/3, 11:08:00, -106.73444, 32.34111, 1299, 1283, 759, 4.263, -6.602, -77.366, -0.127, 405, 213, -6.130, 8.490, 945, 422, -7.437, 1.758, 1, C:\LTVT\Images\Tony Gondola\9-3-07%20pan-3.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%207.jpg
+* time from: http://tech.groups.yahoo.com/group/lunar-observing/message/21226
+U0, 2008/1/20, 03:54:00, -106.73444, 32.34111, 1299, 1468, 583, 2.107, -5.768, 33.717, -0.757, 373, 360, 7.210, -77.028, 1305, 341, -37.620, -74.550, 1, C:\LTVT\Images\Tony Gondola\1-19-08%20pan%207.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%208.jpg
+* time from: http://tech.groups.yahoo.com/group/lunar-observing/message/21226
+U0, 2008/1/20, 04:02:00, -106.73444, 32.34111, 1299, 1189, 1246, 2.087, -5.768, 33.650, -0.757, 145, 556, 67.811, -0.284, 807, 715, 63.755, -7.750, 1, C:\LTVT\Images\Tony Gondola\1-19-08%20pan%208.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%209.jpg
+* time from: http://tech.groups.yahoo.com/group/lunar-observing/message/21357
+U0, 2008/1/20, 04:44:00, -106.73444, 32.34111, 1299, 1076, 754, 1.979, -5.760, 33.296, -0.756, 123, 478, 38.460, 14.354, 1008, 497, 56.789, 14.571, 1, C:\LTVT\Images\Tony Gondola\1-19-08%20pan%209.jpg
+
+* On lunar webpage but no time given:
+
+*URL: http://www.digital-flight.com/thebigeye/1-29-07%20pan-1.jpg
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%205.jpg
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%202.jpg
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%203.jpg
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%201.jpg
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%204.jpg
+*URL: http://www.digital-flight.com/thebigeye/1-19-08%20pan%206.jpg
+
+* On website but not on lunar webpage:
+
+*Page:   http://www.digital-flight.com/thebigeye/lunar_images.htm
+
+*URL: http://www.digital-flight.com/thebigeye/4-25-07%20pan-9.jpg 
+
+*URL: http://www.digital-flight.com/thebigeye/8-5-07%20pan-1.jpg
+U0, 2007/8/5, 10:27:00, -106.73444, 32.34111, 1299, 1346, 1175, 1.258, -5.401, -82.818, 0.642, 439, 340, 2.155, -6.961, 988, 721, 0.898, -18.048, 1, C:\LTVT\Images\Tony Gondola\8-5-07%20pan-1.jpg
+
+*URL: http://www.digital-flight.com/thebigeye/10-29-07%20pan-3.jpg
+
+
+

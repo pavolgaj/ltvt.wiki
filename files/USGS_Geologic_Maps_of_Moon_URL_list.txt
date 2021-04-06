@@ -1,0 +1,55 @@
+* USGS Geologic Maps of the Moon
+
+*  prepared by Jim Mosher, 9 June 2008
+
+* This list can be used with the LTVT frame grabber to download the 150 dpi version 
+*   of each map in the USGS series, renaming it with the LAC Zone used as a prefix.
+
+* Ref: http://www.lpi.usra.edu/resources/mapcatalog/usgs/
+
+* Note: there are 46 charts, approx. 25 MB each, 992 MB total
+
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I465/150dpi.jpg, LAC39_I-465.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I725/150dpi.jpg, LAC13_I-725.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I755/150dpi.jpg, LAC92_I-755.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I666/150dpi.jpg, LAC25_I-666.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I706/150dpi.jpg, LAC126_I-706.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I707/150dpi.jpg, LAC44_I-707.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I714/150dpi.jpg, LAC79_I-714.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I515/150dpi.jpg, LAC58_I-515.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I705/150dpi.jpg, LAC26_I-705.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I720/150dpi.jpg, LAC97_I-720.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I841/150dpi.jpg, LAC27_I-841.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I355/150dpi.jpg, LAC57_I-355.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I740/150dpi.jpg, LAC74_I-740.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I491/150dpi.jpg, LAC56_I-491.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I702/150dpi.jpg, LAC127_I-702.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I604/150dpi.jpg, LAC11_I-604.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I510/150dpi.jpg, LAC60_I-510.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I739/150dpi.jpg, LAC80_I-739.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I385/150dpi.jpg, LAC75_I-385.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I799/150dpi.jpg, LAC43_I-799.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I495/150dpi.jpg, LAC93_I-495.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I489/150dpi.jpg, LAC42_I-489.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I837/150dpi.jpg, LAC62_I-837.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I548/150dpi.jpg, LAC59_I-548.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I695/150dpi.jpg, LAC113_I-695.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I463/150dpi.jpg, LAC41_I-463.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I794/150dpi.jpg, LAC98_I-794.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I485/150dpi.jpg, LAC94_I-485.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I701/150dpi.jpg, LAC12_I-701.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I566/150dpi.jpg, LAC77_I-566.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I822/150dpi.jpg, LAC95_I-822.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I694/150dpi.jpg, LAC114_I-694.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I458/150dpi.jpg, LAC76_I-458.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I805/150dpi.jpg, LAC23_I-805.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I690/150dpi.jpg, LAC96_I-690.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I823/150dpi.jpg, LAC110_I-823.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I691/150dpi.jpg, LAC125_I-691.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I527/150dpi.jpg, LAC38_I-527.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I602/150dpi.jpg, LAC24_I-602.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I722/150dpi.jpg, LAC61_I-722.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I546/150dpi.jpg, LAC78_I-546.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I462/150dpi.jpg, LAC40_I-462.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I713/150dpi.jpg, LAC112_I-713.jpg 
+http://www.lpi.usra.edu/resources/mapcatalog/usgs/I824/150dpi.jpg, LAC111_I-824.jpg 

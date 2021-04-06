@@ -1,0 +1,33 @@
+* Calibration data for amateur images of Curtiss Cross lighting phenomenon
+*  by Jim Mosher (jimmosher@yahoo.com) 
+
+* For the calibration data file to work without editing place the downloaded files 
+* in the folder C:\LTVT\
+* If the files are placed in another folder please edit the calibration accordingly.
+
+*  Edit this file only with a plain text processor.
+*  The first item is a code telling LTVT the expected contents of the subsequent items.
+*  In format "U0/U1" (user photo/satellite photo) items up to the file name are separated by commas.
+*  File names may contain any characters.
+*  Numeric entries *must* use periods (.) to represent the decimal point.
+*  Dates *must* be in YYYY/MM/DD format.
+*  Blank lines and lines begining with an asterisk (*) are ignored
+
+* AstronoMinsk image from http://objectstyle.org/astronominsk/Moon/Moon2008/Moon_20080627.jpg :
+
+U0, 2008/6/27, 01:15:00, 27.5, 54, 300, 3315, 4646, -6.515, -4.487, -103.347, 1.080, 1847, 616, -36.176, -60.919, 813, 4300, -29.771, 59.345, 1, C:\LTVT\Moon_20080627.jpg
+
+
+* Dana Thompson image from http://forums.astronomydaily.com/download.php?id=7962 :
+
+U0, 2008/1/31, 11:51:00, -82.99889, 39.96111, 235, 600, 463, 0.191, 7.595, -103.849, -0.468, 12, 99, -28.330, 15.254, 404, 361, -15.306, -14.580, 1, C:\LTVT\Curtiss Cross\res of curtiss cross january 31, 2008 102.jpg
+
+
+* Robert E. Curtiss image from http://www.astrosurf.com/lunascan/lune.jpg :
+
+U0, 1956/11/26, 11:30:00, -105.95972, 32.89944, 1331, 364, 203, 5.127, 6.506, -104.034, 0.180, 120, 81, -15.850, -7.874, 347, 25, -22.890, 3.281, 1, C:\LTVT\lune.jpg
+
+
+* Michael Theusner image from http://www.muk.uni-hannover.de/%7Etheusner/mond/20031019/mond_20031019_0404-0435utc_55tb_s.jpg :
+
+U0, 2003/10/19, 04:20:00, 9.7, 52.3, 100, 3407, 5027, -6.499, -6.083, -104.234, 0.686, 1786, 424, -17.824, 57.273, 2376, 4585, -42.090, -59.613, 1, C:\LTVT\mond_20031019_0404-0435utc_55tb_s.jpg

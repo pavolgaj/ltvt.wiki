@@ -1,0 +1,1751 @@
+USGS1  <-- please do not disturb this line.  The file must begin with these five characters.
+*          They inform the program reading it of the file format.
+
+*---------------------------------------------------------------------------------------
+* The following list consists of all IAU approved names for features on Mars
+* in the database maintained by the United States Geological Survey (USGS) at:
+*
+*  http://planetarynames.wr.usgs.gov/
+*
+* The present list is based on a tab-delimited download of the IAU database made on 14 Feb 2010
+
+* Latitudes and Longitudes are in the planetocentric system (ME in the database)
+
+* The names are sorted alphabetically with no distinction for feature type
+* Discontinued names (in square brackets) have been segregated at the end
+
+* The following substitutions have been made to facilitate display in a non-unicode system.
+* In the original the character indicated by the ? had a diacritical mark (most often a bar over a vowel).
+
+* Rup?s --> Rupes
+* Fluct?s --> Fluctus
+* Frigor?s --> Frigores
+
+* Bato? --> Batos
+* Hara? --> Harad
+* H?t --> Hit
+* Hs?anch'eng --> Hsuanch'eng
+* K?id --> Kaid
+* Manz? --> Manzi
+* Milankovi? --> Milankovic
+* ?mura --> Omura
+* Qib? --> Qiba
+* Sr?pur --> Sripur
+* S?f --> Suf
+* [T?no] --> [Tono]
+
+*---------------------------------------------------------------------------------------
+
+* Lines (such as the present one) beginning with an asterisk (*) are regarded as comments.
+* Blank lines are ignored.
+
+* An 'x' can be inserted before the first comma to flag a line for special treatment
+*  by programs reading the list.
+
+* This file was prepared from the USGS download by Jim Mosher
+*   Contact:  jimmosher@yahoo.com
+
+*---------------------------------------------------------------------------------------
+
+* The data are in comma-separated (CSV) format:  data fields are separated by commas.
+* Do not use commas for any other purpose!
+
+* The latitude - longitude fields must be valid decimal numbers writtten
+*  using a period (.) for the decimal point (where necessary).
+
+* All other fields are treated as strings and can contain any characters other than commas and double quotation marks.
+* Comments can be added beyond the 2-character USGS feature code at the end of the line -- they will be ignored
+
+* The fields that have been retained have the following meanings:
+
+* [flag field -- characters can be added by user to mark special features], Name [IAU], Latitude [deg N], Longitude [deg E], Diameter [km], FT [USGS feature type code]
+,Abalos Colles,76.86,288,245,CO
+,Abalos Mensa,80.69,284.37,130,MN
+,Abalos Scopuli,80.31,284.22,110,SC
+,Abalos Undae,78.27,271.8,455,UN
+,Aban,15.93,111,4.2,AA
+,Abus Vallis,-5.54,212.7,58,VA
+,Achar,45.48,123.1,5.5,AA
+,Acheron Catena,37.29,259,491,CA
+,Acheron Fossae,37.29,224.2,718,FO
+,Acidalia Colles,50.58,336.9,360,CO
+,Acidalia Mensa,46.68,334.6,233,MN
+,Acidalia Planitia,46.68,338,2300,PL
+,Ada,-2.97,356.77,1,AA
+,Adamas Labyrinthus,35.39,105.7,750,LB
+,Adams,30.81,163,94.9,AA
+,Aeolis,-4.94,145,0,AL
+,Aeolis Mensae,-2.87,140.4,820,MN
+,Aeolis Planum,-0.79,145,820,PM
+,Aeria,9.89,50,0,AL
+,Aesacus Dorsum,36.89,153.1,264,DO
+,Aetheria,39.68,130,0,AL
+,Aethiopis,9.89,130,0,AL
+,Aganippe Fossa,-8.21,233.8,532,FO
+,Agassiz,-69.89,271,117.7,AA
+,Airy,-5.14,0,41,AA
+x,Airy-0,-5.04,360,0.5,AA
+,Ajon,16.52,103.1,8.4,AA
+,Aki,-35.49,299.7,8.1,AA
+,Aktaj,20.39,313.4,4.9,AA
+,Alamos,23.24,322.79,6.3,AA
+,Alba Catena,34.99,245.3,144,CA
+,Alba Fossae,53.89,255.2,2080,FO
+,Alba Mons,40.48,250.4,530,MO
+,Alba Patera,39.8,250.18,136,PE
+,Albany,22.97,310.9,2,AA
+,Albi,-41.48,324.9,8.5,AA
+,Albor Fossae,18.01,150.7,131,FO
+,Albor Tholus,18.8,150.4,170,TH
+,Alexey Tolstoy,-47.48,125.2,95,AA
+,Alga,-24.36,333.3,19.2,AA
+,Alitus,-34.89,321.8,50,AA
+,Allegheny Vallis,-9.1,306,200,VA
+,Alpheus Colles,-39.68,59.7,628,CO
+,Al-Qahira Vallis,-18.21,162.5,555,VA
+,Amazonis,0,220,0,AL
+,Amazonis Mensa,-1.98,212.5,500,MN
+,Amazonis Planitia,24.75,196,2800,PL
+,Amazonis Sulci,-2.77,214.6,250,SU
+,Amenthes,4.94,110,0,AL
+,Amenthes Cavi,15.83,115,1340,CB
+,Amenthes Fossae,8.7,101.8,889,FO
+,Amenthes Planum,3.16,105.7,960,PM
+,Amenthes Rupes,1.58,110.5,331,RU
+,Amphitrites Patera,-58.71,60.9,135,PE
+,Amsterdam,22.97,312.9,1.3,AA
+,Angu,19.99,105.6,1.8,AA
+,Angustus Labyrinthus,-81.59,296.75,75,LB
+,Aniak,-31.91,290.4,51,AA
+,Anio Valles,37.78,55.9,36.5,VA
+,Annapolis,23.16,312.2,0.4,AA
+,Anseris Mons,-29.82,86.6,58,MO
+,Antoniadi,21.28,60.8,394,AA
+,Aonia Planum,-57.71,281,650,PM
+,Aonia Terra,-61.73,260,4000,TA
+,Aonium Sinus,-44.68,255,0,AL
+,Apia,-37.29,88.9,10.5,AA
+,Apollinaris Mons,-9.3,174.4,296,MO
+,Apollinaris Patera,-8.5,174.1,85,PE
+,Apollinaris Sulci,-11.37,177.4,178,SU
+,Apollinaris Tholus,-17.71,175.7,35,TH
+,Apsus Vallis,34.79,135,120,VA
+,Apt,39.88,350.4,10,AA
+,Arabia,19.79,30,0,AL
+,Arabia Terra,22.77,5,5100,TA
+,Arago,10.09,29.8,154,AA
+,Aram Chaos,2.57,338.5,277,CH
+,Arandas,42.38,344.9,25.1,AA
+,Arcadia,44.68,260,0,AL
+,Arcadia Dorsa,54.69,220,1900,DO
+,Arcadia Planitia,46.68,192,2200,PL
+,Arda Valles,-20.59,327.7,186,VA
+,Arena Colles,25.25,82.5,580,CO
+,Arena Dorsum,12.66,68.9,360,DO
+,Ares Vallis,10.29,334.2,1700,VA
+,Argas,23.36,309.7,3.7,AA
+,Argentea Planum,-69.79,292,1750,PM
+,Argyre,-44.68,335,0,AL
+,Argyre Cavi,-48.48,319.7,60,CB
+,Argyre Planitia,-49.68,316,800,PL
+,Argyre Rupes,-62.43,291.8,267,RU
+,Ariadnes Colles,-34.5,172.4,182,CO
+,Arica,-23.76,110.1,15.5,AA
+,Arimanes Rupes,-9.59,212.1,181,RU
+,Arkhangelsky,-41.08,335.2,125,AA
+,Arnon,47.68,25,0,AL
+,Arnus Vallis,13.95,70.5,280,VA
+,Aromatum Chaos,-1.09,317,91.5,CH
+,Arrhenius,-39.98,122.6,129,AA
+,Arsia Chasmata,-7.52,240.7,81,CM
+,Arsia Mons,-8.31,238.9,475,MO
+,Arsia Sulci,-6.03,231.1,475,SU
+,Arsinoes Chaos,-7.61,332,230,CH
+,Arta,21.38,305.6,4,AA
+,Artynia Catena,47.58,240.4,263,CA
+,Ascraeus Chasmata,8.7,254.3,110,CM
+,Ascraeus Mensa,11.67,252,31.6,MN
+,Ascraeus Mons,11.77,255.5,460,MO
+,Ascraeus Sulci,11.97,251.2,102,SU
+,Ascuris Planum,40.38,279.2,500,PM
+,Asimov,-46.68,4.95,84,AA
+,Asopus Vallis,-4.35,210.3,33,VA
+,Aspen,-21.38,336.8,20.3,AA
+,Aspledon Undae,72.82,308.7,214,UN
+,Astapus Colles,35.19,87.7,580,CO
+,Athabasca Valles,8.5,155,285,VA
+,Atlantis Chaos,-34.4,182.4,162,CH
+,Atrax Dorsum,38.18,270.9,32.7,DO
+,Auqakuh Vallis,30.12,60.1,312,VA
+,Aureum Chaos,-4.35,333,368,CH
+,Aurorae Chaos,-8.9,324.7,750,CH
+,Aurorae Planum,-10.38,310.8,600,PM
+,Aurorae Sinus,-14.84,310,0,AL
+,Ausonia,-39.68,110,0,AL
+,Ausonia Cavus,-31.91,96.4,50,CB
+,Ausonia Mensa,-30.02,97.7,103,MN
+,Ausonia Montes,-27.43,98.8,158,MO
+,Australe Lingula,-83.73,70.6,430,LN
+,Australe Mensa,-86.96,355,200,MN
+,Australe Montes,-80.19,14.1,387,MO
+,Australe Scopuli,-83.43,245,530,SC
+,Australe Sulci,-84.94,135,400,SU
+,Auxo Dorsum,-55.7,318.2,70,DO
+,Aveiro,21.28,280.9,9.5,AA
+,Avernus Cavi,-3.56,172.5,93.4,CB
+,Avernus Colles,-1.58,171,244,CO
+,Avernus Dorsa,-6.82,170.7,383,DO
+,Avernus Rupes,-9.49,172.9,212,RU
+,Avire,-40.51,200.1,6.54,AA
+,Axius Valles,-55.7,70.1,349,VA
+,Ayacucho,38.18,267.8,2.5,AA
+,Ayr,-38.98,91.5,13,AA
+,Azul,-42.08,317.4,19.7,AA
+,Azusa,-5.54,319.6,41.1,AA
+,Babakin,-36.09,288.4,78,AA
+,Bacht,18.7,102.6,8,AA
+,Bacolor,32.7,118.6,20.8,AA
+,Bada,20.29,309.2,2.1,AA
+,Baetis Chaos,-0.24,299.47,55,CH
+,Baetis Chasma,-4.35,295,93,CM
+,Baetis Mensa,-5.14,287.4,187,MN
+,Bahn,-3.46,316.6,12.3,AA
+,Bahram Vallis,20.49,302.5,302,VA
+,Bak,18.11,103.7,3.2,AA
+,Bakhuysen,-23.06,15.6,161,AA
+,Balboa,-3.86,326,23.3,AA
+,Baldet,22.77,65.4,180,AA
+,Balta,-23.86,333.4,18.2,AA
+,Baltia,59.72,310,0,AL
+,Baltisk,-42.38,305.3,52,AA
+,Balvicar,16.22,306.7,20.5,AA
+,Bamba,-3.36,318.3,23,AA
+,Bamberg,39.68,356.8,58.3,AA
+,Banff,17.51,329.2,5,AA
+,Banh,19.4,304.4,15,AA
+,Baphyras Catena,38.78,275.7,95,CA
+,Bar,-25.25,340.5,1.9,AA
+,Barabashov,47.38,291.2,125.6,AA
+,Barnard,-61.13,61.6,125,AA
+,Baro,-24.75,110.6,16.7,AA
+,Barsukov,7.91,330.9,71.7,AA
+,Basin,17.81,106.9,15.7,AA
+,Batoka,-7.61,323.2,15.5,AA
+,Batos,21.48,330.5,17.2,AA
+,Baykonyr,46.38,132.6,4,AA
+,Bazas,-27.73,93.3,16.7,AA
+,Becquerel,22.07,352,171.2,AA
+,Beer,-14.44,351.8,89.8,AA
+,Beloha,-39.18,56.6,33.5,AA
+,Beltra,18.01,102.3,7.4,AA
+,Belz,21.58,316.7,10.2,AA
+,Bend,-22.37,332.2,3.6,AA
+,Bentham,-55.8,319.4,11.5,AA
+,Bentong,-22.27,340.9,10.2,AA
+,Bernard,-23.36,205.7,131,AA
+,Berseba,-4.45,322.3,37.5,AA
+,Beruri,5.22,81.16,46.6,AA
+,Bhor,41.78,134.4,6,AA
+,Bianchini,-63.94,264.6,76,AA
+,Biblis Patera,2.23,236.07,50,PE
+,Biblis Tholus,2.67,235.4,171.5,TH
+,Bigbee,-24.75,325.2,20.5,AA
+,Bira,25.15,314.4,2.9,AA
+,Bise,20.19,303.1,9.8,AA
+,Bison,-26.34,330.8,16,AA
+,Bjerknes,-43.08,171.4,94,AA
+,Bland,18.31,108.7,7.1,AA
+,Bled,21.58,328.5,7.8,AA
+,Blitta,-25.84,339,13.6,AA
+,Blois,23.56,304,12.5,AA
+,Bluff,23.46,110,6.6,AA
+,Boeddicker,-14.84,162.3,109,AA
+,Bogia,-43.98,83.16,38,AA
+,Bogra,-24.16,331.1,21.3,AA
+,Bok,20.59,328.3,7.1,AA
+,Bole,25.35,305.9,8.3,AA
+,Bombala,-27.63,106,38.1,AA
+,Bond,-32.9,324,110.6,AA
+,Bonestell,41.98,329.5,42.4,AA
+,Boola,81.21,254.3,17,AA
+,Bopolu,-2.92,353.67,19.3,AA
+,Bor,18.21,326.2,4.3,AA
+,Bordeaux,23.16,311,1.8,AA
+,Boreales Scopuli,88.18,255,850,SC
+,Boreosyrtis,54.69,70,0,AL
+,Boreum Cavus,84.44,339.5,50,CB
+,Boru,-24.36,332.1,10.9,AA
+,Bosporos Planum,-34.2,295.1,700,PM
+,Bosporos Rupes,-42.88,302.4,507,RU
+,Bouguer,-18.5,27.2,107,AA
+,Boulia,-22.87,111.2,10.5,AA
+,Bozkir,-44.18,327.8,84,AA
+,Brashear,-53.89,240.8,79,AA
+,Brazos Valles,-6.23,18.9,458,VA
+,Bremerhaven,23.66,311.3,2.5,AA
+,Briault,-10.09,89.6,96.6,AA
+,Bridgetown,21.87,312.8,1.3,AA
+,Bristol,22.07,313,3,AA
+,Broach,23.46,303,12,AA
+,Bronkhorst,-10.58,304.7,17.9,AA
+,Brush,21.68,111.3,6.4,AA
+,Bulhar,50.38,134.4,18.7,AA
+,Bunge,-33.9,311.3,73.7,AA
+,Burroughs,-72.21,117,125.7,AA
+,Burton,-13.95,203.6,123,AA
+,Buta,-23.26,327.5,11,AA
+,Butte,-5.14,321,13,AA
+,Buvinda Vallis,33.1,151.9,119.6,VA
+,Byrd,-65.25,127.8,126.8,AA
+,Byske,-4.94,326,13.5,AA
+,Cádiz,23.16,310.9,1.5,AA
+,Cairns,23.56,312.5,8.6,AA
+,Calahorra,26.44,321.3,35.2,AA
+,Calamar,18.31,305,7.2,AA
+,Calbe,-25.15,331.1,13.3,AA
+,Calydon Fossa,-7.42,271.9,352,FO
+,Camargo,17.71,109.6,4.7,AA
+,Camiling,-0.79,321.9,22.5,AA
+,Camiri,-44.68,317.8,26.4,AA
+,Campbell,-54.39,165.4,129,AA
+,Campos,-21.78,332.1,8.1,AA
+,Can,48.18,345.3,8.4,AA
+,Cañas,-31.21,89.7,42,AA
+,Canaveral,46.78,135.8,3.3,AA
+,Canberra,47.18,132.6,3,AA
+,Candor,2.97,285,0,AL
+,Candor Chaos,-6.92,287.4,97,CH
+,Candor Chasma,-6.53,289.1,813,CM
+,Candor Labes,-4.75,283.8,130,LA
+,Candor Mensa,-6.23,286.4,120,MN
+,Cangwu,41.88,270.3,14,AA
+,Canillo,10.12,116.39,35,AA
+,Canso,21.38,299.3,27.4,AA
+,Cantoura,14.84,308.2,51.4,AA
+,Capen,6.5,14.27,70,AA
+,Capri Chasma,-9.79,316.7,1275,CM
+,Capri Mensa,-13.85,312.6,275,MN
+,Cartago,-23.26,342,37.5,AA
+,Casius,39.68,100,0,AL
+,Cassini,23.56,31.8,412,AA
+,Castril,-14.54,175.2,2.2,AA
+,Cave,21.58,324.3,8.4,AA
+,Cavi Angusti,-78.37,284.5,580,CB
+,Caxias,-29.02,259.2,25.4,AA
+,Cebrenia,49.68,150,0,AL
+,Cecropia,59.72,40,0,AL
+,Cefalù,23.39,321.03,5.3,AA
+,Centauri Montes,-38.58,95.2,270,MO
+,Ceraunius,19.79,267,0,AL
+,Ceraunius Catena,37.09,251.8,50,CA
+,Ceraunius Fossae,29.22,251,1137,FO
+,Ceraunius Tholus,23.96,262.6,130,TH
+,Cerberus,14.84,155,0,AL
+,Cerberus Dorsa,-13.65,105.4,604,DO
+,Cerberus Fossae,11.77,171.2,1630,FO
+,Cerberus Palus,5.64,147.9,480,PA
+,Cerberus Tholi,4.75,163.9,600,TH
+,Cerulli,32.21,22.1,130,AA
+,Ceti Chasma,-5.04,291.6,49,CM
+,Ceti Mensa,-5.74,283.7,44,MN
+,Chafe,15.14,102.3,4.8,AA
+,Chalce,-49.68,360,0,AL
+,Chalce Fossa,-51.68,320.3,40,FO
+,Chalce Montes,-53.69,322.1,95,MO
+,Chalcoporos Rupes,-55.4,20.5,401,RU
+,Chaman,-60.83,50.87,48.1,AA
+,Chamberlin,-65.86,235.5,120.4,AA
+,ChangsÇ’ng,23.46,302.6,35,AA
+,Chapais,-22.37,339.4,37.4,AA
+,Charis Dorsum,-55.9,318.4,230,DO
+,Charitum Montes,-58.01,319.8,850,MO
+,Charleston,22.67,312.1,1.5,AA
+,Charlier,-68.48,191.3,113.1,AA
+,Charlieu,38.18,275.9,19.1,AA
+,Charybdis Scopulus,-24.55,20,552,SC
+,Chasma Australe,-82.21,94.4,380,CM
+,Chasma Boreale,82.92,312.9,560,CM
+,Chatturat,35.39,264.9,8.2,AA
+,Chauk,23.36,304,10,AA
+,Cheb,-24.16,340.5,8.3,AA
+,Chefu,-22.87,112.1,11.5,AA
+,Chekalin,-24.26,333.1,89.3,AA
+,Chersonesus,-49.68,100,0,AL
+,Chia,1.58,300.2,96,AA
+,Chico Valles,-66.77,206.5,450,VA
+,Chimbote,-1.48,320.2,67.2,AA
+,Chincoteague,41.18,124,37,AA
+,Chinju,-4.55,317.8,66.6,AA
+,Chinook,22.47,304.5,20,AA
+,Chive,21.68,303.9,9,AA
+,Choctaw,-41.18,322.7,23.8,AA
+,Chom,38.58,357.4,5.5,AA
+,Chronius Mons,-61.48,178.17,60,MO
+,Chryse,9.89,330,0,AL
+,Chryse Chaos,10.29,323.3,735,CH
+,Chryse Colles,7.89,317.86,60,CO
+,Chryse Planitia,26.74,320,1700,PL
+,Chrysokeras,-49.68,250,0,AL
+,Chupadero,6.08,83.35,8,AA
+,Chur,16.92,330.6,4.3,AA
+,Circle,-22.17,334.4,11.5,AA
+,Clanis Valles,33.2,58.4,58,VA
+,Claritas,-34.7,250,0,AL
+,Claritas Fossae,-31.21,255.9,2050,FO
+,Claritas Rupes,-25.74,254.6,924,RU
+,Clark,-55.3,226.6,98,AA
+,Clasia Vallis,33.8,56.9,125,VA
+,Cleia Dorsum,-55.2,314.3,78,DO
+,Clogh,20.59,312.2,11.1,AA
+,Clota Vallis,-25.55,339.4,112,VA
+,Clova,21.48,307.9,7.7,AA
+,Cluny,-23.86,332.6,14.8,AA
+,Cobalt,-25.74,332.9,11.5,AA
+,Coblentz,-55,269.7,112,AA
+,Cobres,-11.67,206.2,94,AA
+,Coimbra,4.1,354.65,34.7,AA
+,Colles Nili,38.68,62.9,645,CO
+,Coloe Fossae,36.19,57.1,590,FO
+,Colón,22.77,312.8,2,AA
+,Columbia Valles,-9.42,317.08,94,VA
+,Columbus,-29.52,193.9,119,AA
+,Comas Sola,-19.69,201.5,127,AA
+,Conches,-4.25,325.7,21.2,AA
+,Concord,16.52,325.9,20.7,AA
+,Coogoon Valles,17.12,338.1,300,VA
+,Cooma,-23.76,251.6,17.3,AA
+,Copais Palus,54.69,80,0,AL
+,Copernicus,-48.88,190.8,294,AA
+,Coprates,-14.84,295,0,AL
+,Coprates Catena,-14.94,297.8,511,CA
+,Coprates Chasma,-13.25,298.6,966,CM
+,Coprates Labes,-11.77,292.1,39,LA
+,Coracis Fossae,-35.59,279.4,780,FO
+,Corby,42.88,137.5,6.7,AA
+,Corinto,16.75,141.61,13.5,AA
+,Coronae Montes,-34.6,86.4,236,MO
+,Coronae Scopulus,-33.5,64.8,253.5,SC
+,Cost,15.04,104,11.6,AA
+,Cray,44.08,343.8,7.2,AA
+,Creel,-6.03,321.1,9.3,AA
+,Crewe,-24.85,340.4,3.6,AA
+,Crivitz,-14.54,174.7,6.1,AA
+,Crommelin,5.04,349.8,113.9,AA
+,Cross,-29.95,202.21,67.5,AA
+,Crotone,82.21,290.1,6.4,AA
+,Cruls,-42.98,162.9,88,AA
+,Cruz,38.48,357.9,5.4,AA
+,Cue,-35.79,93.1,10.7,AA
+,Culter,-8.74,306.01,4.6,AA
+,Curie,28.82,355.2,114.1,AA
+,Cusus Valles,14.34,50.5,249,VA
+,Cyane Catena,36.29,241.6,203,CA
+,Cyane Fossae,32.21,239.9,938,FO
+,Cyane Sulci,25.45,231.3,340,SU
+,Cyclopia,-4.94,130,0,AL
+,Cydnus Rupes,55.7,116,1600,RU
+,Cydonia,39.68,360,0,AL
+,Cydonia Colles,39.08,347.8,365,CO
+,Cydonia Labyrinthus,41.18,348,356,LB
+,Cydonia Mensae,33.7,347,800,MN
+,Cypress,-47.28,312.6,14.2,AA
+,Da Vinci,1.38,320.6,100.2,AA
+,Daan,-40.48,91.5,12.5,AA
+,Daedalia Planum,-21.78,232,1800,PM
+,Daet,-7.32,318.2,10.5,AA
+,Daga Vallis,-11.99,317.62,70,VA
+,Daly,-66.26,336.9,90.5,AA
+,Dana,-72.51,327.2,91.7,AA
+,Danielson,7.84,352.89,66.7,AA
+,Dank,21.97,106.9,8.7,AA
+,Dao Vallis,-38.38,87.9,816,VA
+,Darvel,17.81,308.9,22,AA
+,Darwin,-57,340.5,178,AA
+,Davies,45.68,360,49.2,AA
+,Dawes,-9.2,38,191,AA
+,de Vaucouleurs,-13.35,170.9,293,AA
+,Deba,-23.96,342.6,10.3,AA
+,Dein,38.18,357.4,26,AA
+,Dejnev,-25.25,195.2,156,AA
+,Delta,-45.98,320.8,8.1,AA
+,Deltoton Sinus,-3.96,55,0,AL
+,Denning,-17.51,33.4,165,AA
+,Depressio Hellespontica,-59.72,20,0,AL
+,Dersu,22.67,308,6.6,AA
+,Dese,-45.48,329.3,13.7,AA
+,Deseado,-80.62,70.2,27,AA
+,Dessau,-42.78,306.8,10.2,AA
+,Deucalionis Regio,-14.84,20,0,AL
+,Deuteronilus,34.7,360,0,AL
+,Deuteronilus Colles,41.98,21.7,62,CO
+,Deuteronilus Mensae,43.58,22.6,937,MN
+,Deva Vallis,-7.61,203,48,VA
+,Dia-Cau,-0.4,317.3,29.7,AA
+,Diacria,49.68,180,0,AL
+,Dilly,13.1,157.1,1.3,AA
+,Dingo,-23.76,342.5,16,AA
+,Dinorwic,-30.12,258.4,55.8,AA
+,Dioscuria,49.68,40,0,AL
+,Dison,-25.05,343.5,21,AA
+,Dittaino Valles,-1.48,293,138,VA
+,Dixie,17.71,304,28.7,AA
+,Doanus Vallis,-63.04,334.4,131,VA
+,Doba,10.79,119.54,26.3,AA
+,Dokka,77.13,214.18,52.5,AA
+,Dokuchaev,-60.72,232.8,78,AA
+,Doon,23.56,109.4,3.7,AA
+,Dorsa Argentea,-77.77,326.8,360,DO
+,Dorsa Brevia,-71.1,62.9,670,DO
+,Douglass,-51.48,289.4,94,AA
+,Downe,-15.93,175.7,28,AA
+,Drava Valles,-48.68,166.3,150,VA
+,Drilon Vallis,7.22,307.6,94,VA
+,Dromore,19.89,310.3,14.8,AA
+,Du Martheray,5.44,93.5,102,AA
+,Du Toit,-71.61,310.4,83,AA
+,Dubis Vallis,-5.24,211.8,37,VA
+,Dubki,-34.99,304.7,9,AA
+,Dulovo,3.62,84.5,18.8,AA
+,Dunhuang,-80.9,311.5,12.1,AA
+,Durius Valles,-17.41,172.1,223,VA
+,Dush,22.47,305.9,2.5,AA
+,Dzeng,-80.6,289.6,10.6,AA
+,Dzigai Vallis,-58.51,323.4,326,VA
+,E. Mareotis Tholus,35.89,274.7,5,TH
+,Eads,-28.53,330,2.3,AA
+,Eagle,43.88,351.8,13,AA
+,Eberswalde,-23.76,326.7,65.3,AA
+,Echt,-21.97,331.8,1.1,AA
+,Echus Chaos,10.78,285.2,473,CH
+,Echus Chasma,2.67,279.8,413,CM
+,Echus Fossae,2.87,283.1,400,FO
+,Echus Montes,8.11,282,395,MO
+,Edam,-26.24,339.9,20.2,AA
+,Eddie,12.26,142.1,89,AA
+,Edom,0,15,0,AL
+,Eger,-48.28,308.1,13,AA
+,Ehden,8.11,118.9,57.7,AA
+,Eil,41.78,350.2,5.7,AA
+,Eilat,-56.21,50.12,31.7,AA
+,Ejriksson,-19.2,186.1,49,AA
+,Elath,45.88,346.3,13.2,AA
+,Elaver Vallis,-9.39,310.5,160,VA
+,Electris,-44.68,170,0,AL
+,Elim,-80.1,96.73,43,AA
+,Ellsley,36.29,276.6,11.1,AA
+,Elorza,-8.64,304.7,47,AA
+,Ely,-23.66,332.6,10.3,AA
+,Elysium,24.75,150,0,AL
+,Elysium Catena,17.61,149.6,47.7,CA
+,Elysium Chasma,22.27,141.5,129,CM
+,Elysium Fossae,24.55,146.3,1175,FO
+x,Elysium Mons,24.75,146.9,410,MO
+,Elysium Planitia,1.98,155,3000,PL
+,Elysium Rupes,25.15,148,130,RU
+,Endeavour,-2.25,354.77,22.5,AA
+,Enipeus Vallis,36.69,266.9,357,VA
+,Eos Chaos,-16.62,313.1,490,CH
+,Eos Chasma,-11.97,320.3,1413,CM
+,Eos Mensa,-10.88,317.8,390,MN
+,Erebus Montes,35.69,185,785,MO
+,Eridania,-44.68,140,0,AL
+,Eridania Scopulus,-53.49,139,939,SC
+,Erythraea Fossa,-27.23,329,152,FO
+,Erythraeum Chaos,-21.64,347.62,149,CH
+,Escalante,0.2,115.3,79.3,AA
+,Escorial,76.86,304.6,22.7,AA
+,Esk,45.28,352.9,3.9,AA
+,Espino,-19.69,110.2,12,AA
+,Eudoxus,-44.58,212.5,98,AA
+,Eumenides Dorsum,4.45,203.5,566,DO
+,Eunostos,21.78,240,0,AL
+,Euphrates,19.79,25,0,AL
+,Euripus Mons,-44.78,105,91,MO
+,Evpatoriya,46.98,134.4,1,AA
+,Evros Vallis,-12.56,13.9,335,VA
+,Faith,42.98,348.1,5.8,AA
+,Falun,-23.96,335.3,10.2,AA
+,Faqu,-24.55,106.2,12.4,AA
+,Fastov,-25.05,339.6,10.3,AA
+,Felis Dorsa,-21.87,294.1,783,DO
+,Fenagh,34.3,144.3,6.3,AA
+,Fesenkov,21.58,273.3,87,AA
+,Flammarion,25.15,48.2,173,AA
+,Flat,-25.45,340.4,2.5,AA
+,Flaugergues,-16.82,19.2,245,AA
+,Floq,14.94,107.1,2.2,AA
+,Flora,-44.68,308.5,19,AA
+,Focas,33.6,12.7,76.5,AA
+,Fontana,-62.94,287.8,80,AA
+,Foros,-33.4,332.1,24.5,AA
+,Fortuna Fossae,4.15,266.9,330,FO
+,Fournier,-4.35,72.6,118,AA
+,Freedom,43.38,350.9,12.9,AA
+,Frento Vallis,-49.98,345.5,277,VA
+,Funchal,22.97,310.5,1.7,AA
+,Gaan,38.68,356.5,2.8,AA
+,Gagra,-20.68,337.8,13.3,AA
+,Gah,-44.68,327.3,2.7,AA
+,Galap,-37.36,192.81,5.9,AA
+,Galaxias Chaos,33.8,146.4,234,CH
+,Galaxias Colles,36.89,145.7,613,CO
+,Galaxias Fluctus,30.91,143.4,600,FL
+,Galaxias Fossae,36.29,141.8,532,FO
+,Galaxius Mons,34.79,142.2,22,MO
+,Galdakao,-13.35,176.5,35,AA
+,Gale,-5.44,137.7,155.3,AA
+,Gali,-43.78,322.8,26.4,AA
+,Galilaei,5.64,333,137.3,AA
+,Galle,-50.88,329.1,230,AA
+,Galu,-22.07,338.3,12.5,AA
+,Gamboa,40.45,315.57,33,AA
+,Gander,-31.21,94.1,38,AA
+,Gandu,-45.38,312.7,8.8,AA
+,Gandzani,34.2,269,54.8,AA
+,Ganges Catena,-2.77,291.3,284,CA
+,Ganges Cavus,-10.09,308.5,42.3,CB
+,Ganges Chaos,-9.64,313.8,120,CH
+,Ganges Chasma,-7.91,311.9,584,CM
+,Ganges Mensa,-7.12,311.2,140,MN
+,Gardo,-26.64,335.2,17.2,AA
+,Gari,-35.89,288.7,9.4,AA
+,Garm,48.28,350.9,5,AA
+,Gasa,-35.37,129.28,6.5,AA
+,Gastre,24.65,112.5,7,AA
+,Gatico,-20.98,339.1,18,AA
+,Gehon,14.84,360,0,AL
+,Gemina Lingula,81.91,5,865,LN
+,Gemini Scopuli,80.9,25,1100,SC
+,Geryon Montes,-7.71,278,359,MO
+,Gigas Fossae,3.16,230.2,191,FO
+,Gigas Sulci,9.89,232.2,398,SU
+,Gilbert,-67.98,86.3,126.4,AA
+,Gill,15.73,5.4,83,AA
+,Glazov,-20.59,333.4,24.7,AA
+,Gledhill,-53.19,87,82.5,AA
+,Glendore,18.31,308.2,8,AA
+,Glide,-8.11,316.8,10.5,AA
+,Globe,-23.66,332.6,51.7,AA
+,Goba,-23.26,338.9,10.8,AA
+,Goff,23.26,104.8,7.9,AA
+,Gol,47.18,349.3,9.6,AA
+,Gold,19.99,328.7,9,AA
+,Golden,-21.97,326.5,20.2,AA
+,Goldstone,47.68,134.5,1,AA
+,Gonnus Mons,41.28,269,57,MO
+,Gordii Dorsum,4.45,215.9,493.5,DO
+,Gordii Fossae,14.84,232.4,339,FO
+,Gorgonum Chaos,-37.19,189.1,149,CH
+,Gori,-22.97,331.1,6.2,AA
+,Graff,-21.18,153.7,158,AA
+,Granicus Valles,29.72,131,750,VA
+,Gratteri,-17.52,199.82,7.3,AA
+,Green,-52.39,351.6,184,AA
+,Grindavik,25.14,320.93,12,AA
+,Grjotá Valles,15.43,165.4,370,VA
+,Grójec,-21.48,329.1,38.5,AA
+,Groves,-4.05,315.4,11.2,AA
+,Guaymas,25.65,314.9,20,AA
+,Guir,-21.58,339.5,18.9,AA
+,Gulch,15.83,108.9,8.2,AA
+,Gunnison,-43.68,102.8,40.8,AA
+,Gusev,-14.54,175.4,166,AA
+,Gwash,38.98,356.8,4.7,AA
+,Hadley,-19.3,156.9,119,AA
+,Hadriaca Patera,-29.91,92.66,67,PE
+,Hadriacus Mons,-32.11,91.8,575,MO
+,Haldane,-52.79,129.1,78.7,AA
+,Hale,-35.79,323.5,149,AA
+,Halex Fossae,27.14,233.6,137,FO
+,Halley,-48.38,300.7,84.5,AA
+,Ham,-44.68,327.4,1.8,AA
+,Hamaguir,48.68,132.4,0.5,AA
+,Hamelin,20.29,327.2,9.6,AA
+,Handlová,37.69,271.3,4.6,AA
+,Harad,-27.43,331.9,8,AA
+,Hargraves,20.55,75.64,68,AA
+,Harmakhis Vallis,-40.48,90.4,475,VA
+,Hartwig,-38.68,344,105,AA
+,Hashir,3.17,84.96,16.5,AA
+,Heaviside,-70.5,264.7,87.4,AA
+,Hebes Chasma,-1.09,283.8,319,CM
+,Hebes Mensa,-1.09,283.2,109,MN
+,Hebrus Valles,19.99,126.6,317,VA
+,Hecates Tholus,32.11,150.2,183,TH
+,Hegemone Dorsum,-54.79,314.8,155,DO
+,Heimdal,68.3,235.27,11.5,AA
+,Heinlein,-64.55,116.2,88,AA
+,Hellas,-39.68,70,0,AL
+,Hellas Chaos,-47.48,64,595,CH
+,Hellas Montes,-37.59,97.7,153,MO
+x,Hellas Planitia,-42.68,70,2200,PL
+,Hellespontus,-49.68,35,0,AL
+,Hellespontus Montes,-44.38,42.8,729.6,MO
+,Helmholtz,-45.48,338.7,111.5,AA
+,Henbury,-63.5,212.13,27,AA
+,Henry,10.78,23.3,171,AA
+,Henry Moore,-59.45,53.76,66.1,AA
+,Hephaestus Fossae,20.88,122.5,604,FO
+,Hephaestus Rupes,21.78,117,1750,RU
+,Her Desher Vallis,-25.15,312,107,VA
+,Herculaneum,19.3,301.3,35.4,AA
+,Hermus Vallis,-5.34,212,46,VA
+,Herschel,-14.74,129.7,304.5,AA
+,Hesperia,-19.79,120,0,AL
+,Hesperia Dorsa,-23.16,113.1,817.2,DO
+,Hesperia Planum,-22.27,110,1700,PM
+,Hibes Montes,3.66,171.3,137,MO
+,Hiddekel,14.84,15,0,AL
+,Himera Valles,-21.38,337.2,160,VA
+,Hipparchus,-44.48,208.6,93,AA
+,Hit,47.08,138.3,7.3,AA
+,Holden,-26.14,326,153.8,AA
+,Holmes,-74.84,66.8,122,AA
+,Honda,-22.37,343.6,9.1,AA
+,Hooke,-44.88,315.6,139,AA
+,Hope,44.88,349.7,7.3,AA
+,Horarum Mons,-51.08,323.4,20,MO
+,Horowitz,-31.75,140.64,65.7,AA
+,Houston,48.18,135.9,1.6,AA
+,Hrad Vallis,38.38,135.3,825,VA
+,Hsuanch'eng,46.68,132.6,2,AA
+,Huancayo,-3.66,320.1,25.1,AA
+,Huggins,-49.08,155.6,90,AA
+,Huo Hsing Vallis,30.22,66.6,318,VA
+,Hussey,-53.49,233.3,99,AA
+,Hutton,-71.61,104.6,99,AA
+,Huxley,-62.74,100.8,107,AA
+,Huygens,-14.15,55.4,470,AA
+,Hyblaeus Catena,21.58,140.5,10.1,CA
+,Hyblaeus Chasma,21.97,141.2,58.5,CM
+,Hyblaeus Dorsa,10.88,129,875,DO
+,Hyblaeus Fossae,21.18,137.3,400,FO
+,Hydaspis Chaos,3.16,332.9,355,CH
+,Hydrae Chasma,-6.82,297.9,59,CM
+,Hydraotes Chaos,0.79,324.6,417.5,CH
+,Hypanis Valles,9.49,313.3,231,VA
+,Hyperborea Lingula,79.89,306.5,80,LN
+,Hyperboreae Undae,81.81,311.4,500,UN
+,Hyperborei Cavi,79.89,309.7,75,CB
+,Hyperboreus (Lacus),74.84,300,0,AL
+,Hyperboreus Labyrinthus,80.09,299.8,115,LB
+,Hypsas Vallis,33.7,57.9,32.8,VA
+,Iamuna Chaos,-0.2,319.3,18,CH
+,Iamuna Dorsa,20.88,309.6,48.9,DO
+,Iani Chaos,-2.77,342.5,434,CH
+,Iapygia (Iapigia),-19.79,65,0,AL
+,Iazu,-2.66,354.8,6.8,AA
+,Iberus Vallis,21.28,152,80.2,VA
+,Ibragimov,-25.45,300.3,86,AA
+,Icaria,-39.68,230,0,AL
+,Icaria Fossae,-46.08,236.2,2280,FO
+,Icaria Planum,-43.18,253.5,650,PM
+,Idaeus Fossae,36.69,308.1,235,FO
+,Igal,-20.09,110.8,8.6,AA
+,II Thyle I,-69.79,180,0,AL
+,Ikej,20.98,112.4,4.7,AA
+,Imgr,19.2,111.1,3,AA
+,Indus Vallis,19.1,38.7,307,VA
+,Innsbruck,-6.43,320,61.1,AA
+,Ins,24.55,108.8,2.8,AA
+,Inta,-24.36,334.8,16.2,AA
+,Inuvik,78.57,331.4,20.5,AA
+,Irbit,-24.36,335,13.3,AA
+,Irharen,34.5,140.8,6.5,AA
+,Isara Valles,-5.34,213.4,8,VA
+,Isidis Dorsa,12.07,88.2,1100,DO
+,Isidis Planitia,12.86,87,1200,PL
+,Isil,-27.04,87.8,82,AA
+,Ismeniae Fossae,41.28,37.7,270,FO
+,Ismenius Cavus,33.54,17,104,CB
+,Ismenius Lacus,39.68,30,0,AL
+,Issedon Paterae,38.28,269.5,58,PE
+,Issedon Tholus,35.99,265,52,TH
+,Ister Chaos,12.86,303.6,103.4,CH
+,Ituxi Vallis,25.15,153,62,VA
+,Ius Chasma,-6.92,274.2,938,CM
+,Ius Labes,-7.52,281.4,53,LA
+,Izendy,-28.92,258.5,23.5,AA
+,Jal,-26.24,331.2,5,AA
+,Jama,21.38,306.7,2.9,AA
+,Jampur,38.68,278.3,29,AA
+,Jamuna,9.89,320,0,AL
+,Janssen,2.67,37.5,158,AA
+,Jarry-Desloges,-9.39,83.7,92,AA
+,Jeans,-69.59,154.1,80.2,AA
+,Jen,39.88,349.4,9,AA
+,Jezero,18.22,77.62,49,AA
+,Jezža,-48.48,322,9.1,AA
+,Jijiga,25.15,306,17.3,AA
+,Jodrell,47.48,132.2,3,AA
+,Johannesburg,47.88,133.2,1,AA
+,Johnstown,-9.69,308.9,3.2,AA
+,Jojutla,81.54,190.35,19,AA
+,Joly,-74.53,317.3,79.9,AA
+,Jones,-18.9,340.1,94,AA
+,Jörn,-26.92,76.33,20.7,AA
+,Jovis Fossae,19.69,243.4,332,FO
+,Jovis Tholus,18.21,242.5,58,TH
+,Jumla,-21.08,86.4,45,AA
+,Juventae Chasma,-3.46,298.6,320,CM
+,Juventae Dorsa,-0.1,288.6,519,DO
+,Juventae Fons,-4.94,297,0,AL
+,Kachug,18.21,107.5,4.7,AA
+,Kagoshima,47.28,135.6,1.5,AA
+,Kagul,-23.76,340.9,8.5,AA
+,Kaid,-4.45,315.2,8.5,AA
+,Kaiser,-46.28,19.1,207,AA
+,Kaj,-27.04,330.6,1.8,AA
+,Kakori,-41.48,330.1,29.7,AA
+,Kaliningrad,48.48,134.9,1.2,AA
+,Kalocsa,6.83,353.01,35.2,AA
+,Kamativi,-20.49,99.9,59,AA
+,Kamloops,-53.49,327.4,65,AA
+,Kamnik,-36.91,198.09,10.2,AA
+,Kampot,-41.78,314.3,13,AA
+,Kanab,-27.23,341,15,AA
+,Kandi,-32.44,122,8.5,AA
+,Kansk,-20.59,342.7,34.3,AA
+,Kantang,-24.45,342.4,54.8,AA
+,Karpinsk,-45.58,327.8,29.8,AA
+,Karshi,-23.26,340.6,22.3,AA
+,Kartabo,-40.88,307.5,20,AA
+,Karzok,18.17,228.1,15.6,AA
+,Kasabi,-27.83,89,43,AA
+,Kasei Valles,24.36,295,1780,VA
+,Kashira,-27.04,341.6,68.5,AA
+,Kasimov,-24.65,337,91.3,AA
+,Kasra,21.97,103.6,3.6,AA
+,Katoomba,-78.99,127.67,53,AA
+,Kaup,22.67,326.8,3.3,AA
+,Kaw,16.42,104.2,11.2,AA
+,Kayne,-15.53,173.4,34.9,AA
+,Keeler,-60.72,208.7,95,AA
+,Kem',-44.98,327,3.3,AA
+,Kepler,-46.78,140.9,233,AA
+,Keul',45.98,122.1,5.9,AA
+,Khanpur,20.78,101.9,2.5,AA
+,Kholm,-7.22,317.9,11.6,AA
+,Khurli,-20.88,112.9,8.9,AA
+,Kibuye,-28.85,181.71,7.4,AA
+,KifrÄ«,-45.68,305.6,15,AA
+,Kimry,-20.19,343.6,21.6,AA
+,Kin,20.19,326.5,8.3,AA
+,Kinda,-25.74,254.8,14,AA
+,Kingston,22.07,312.9,0.7,AA
+,Kinkora,-24.95,112.8,54.3,AA
+,Kipini,25.84,328.4,73.6,AA
+,Kirs,-26.34,340.5,3,AA
+,Kirsanov,-22.17,334.8,15.5,AA
+,Kisambo,34.1,271,15.8,AA
+,Kita,-22.77,342.8,10.2,AA
+,Knobel,-6.63,133.2,128.6,AA
+,Koga,-29.02,256.2,19.3,AA
+,Kok,15.63,331.9,6.3,AA
+,Kong,-5.34,321.3,11.8,AA
+,Kontum,-31.77,292.87,22.1,AA
+,Korolev,72.82,164.5,84.2,AA
+,Korph,19.4,105.4,7.5,AA
+,Kourou,46.78,132.7,2,AA
+,Koval'sky,-29.92,218.5,309,AA
+,Koy,21.48,309.5,7.1,AA
+,Krasnoye,35.79,143.8,6.5,AA
+,Kribi,-42.98,316.4,13.7,AA
+,Krishtofovich,-48.18,97.2,112,AA
+,Kuba,-25.35,340.3,26.8,AA
+,Kufra,40.38,120.3,37.5,AA
+,Kuiper,-57.1,202.7,87,AA
+,Kular,16.42,108.1,8.1,AA
+,Kumak,-35.49,291.8,15,AA
+,Kumara,42.98,128.5,12,AA
+,Kunes,-25.25,107.8,15.1,AA
+,Kunowsky,56.8,350.3,67.4,AA
+,Kushva,-43.98,324.4,38.3,AA
+,La Paz,21.08,310.9,0.6,AA
+,Labeatis Catenae,19.49,266.7,214,CA
+,Labeatis Fossae,25.25,275.9,1560,FO
+,Labeatis Mensa,25.45,285.4,120.8,MN
+,Labeatis Mons,37.49,283.8,22.5,MO
+,Labou Vallis,-8.6,205.5,222,VA
+,Labria,-34.99,311.9,54,AA
+,Lachute,-4.25,320.2,16.1,AA
+,Ladon Valles,-22.37,331.3,278,VA
+,Laestrygon (Laestrigon),0,160,0,AL
+,Laf,47.98,354,3.2,AA
+,Lagarto,49.88,351.6,19.5,AA
+,Lamas,-27.04,339.3,23.2,AA
+,Lambert,-19.99,25.3,92,AA
+,Lamont,-58.31,246.4,76,AA
+,Lampland,-35.59,280.4,79,AA
+,Land,48.28,351.2,5.4,AA
+,Lapri,20.29,107.4,3.1,AA
+,Lar,-25.84,330.9,7,AA
+,Lassell,-20.68,297.5,92,AA
+,Lasswitz,-9.3,138.2,111,AA
+,Lau,-74.23,252.2,104.9,AA
+,Laylá,-61.08,107,20.8,AA
+,Le Verrier,-37.69,17.1,140,AA
+,Lebu,-20.29,340.5,20,AA
+,Leighton,3.03,57.68,69,AA
+,Leleque,36.49,138.1,8.4,AA
+,Lemgo,-42.48,325.2,16.6,AA
+,Lemuria,69.79,160,0,AL
+,Lenya,-26.74,253.1,15.5,AA
+,Lethe Vallis,3.96,153.5,225,VA
+,Leuk,23.86,304.9,3.6,AA
+,Lexington,21.78,311.3,5,AA
+,Li Fan,-46.88,206.8,104.8,AA
+,Liais,-75.24,107.2,132,AA
+,Libertad,23.06,330.5,31,AA
+,Libya,0,90,0,AL
+,Libya Montes,2.77,88.9,1170,MO
+,Licus Vallis,-2.87,126.1,219.1,VA
+,Linpu,18.21,113.1,18.5,AA
+,Lins,15.73,330.1,6.2,AA
+,Lipik,-38.1,111.57,56,AA
+,Liris Valles,-10.58,57.9,613,VA
+,Lisboa,21.28,312.3,0.7,AA
+,Lismore,26.79,318.28,9,AA
+,Littleton,15.73,107.1,7.2,AA
+,Liu Hsin,-53.29,188.4,137,AA
+,Livny,-27.14,330.8,9.2,AA
+,Llanesco,-28.23,258.8,27,AA
+,Lobo Vallis,26.94,298.8,102,VA
+,Locana,-3.46,321.8,6.6,AA
+,Lockyer,27.73,160.5,71,AA
+,Locras Valles,8.6,47.7,314,VA
+,Lod,20.98,328.4,7.5,AA
+,Lodwar,-55.1,316.7,16,AA
+,Lohse,-43.38,343.2,155.5,AA
+,Loire Valles,-18.11,343.3,720,VA
+,Loja,41.18,136.1,10.4,AA
+,Lomela,-81.71,303.9,11.2,AA
+,Lomonosov,64.95,350.8,153,AA
+,Lonar,73.03,38.27,11.3,AA
+,Longa,-20.68,334,10.4,AA
+,Loon,-18.8,113.4,7.6,AA
+,Lorica,-19.79,331.6,67.6,AA
+,Los,-35.09,283.7,7.9,AA
+,Lota,46.38,348.1,15.4,AA
+,Loto,-21.87,337.5,22.4,AA
+,Louros Valles,-8.41,278,517,VA
+,Louth,70.2,103.12,37.75,AA
+,Lowbury,42.38,266.9,17.9,AA
+,Lowell,-51.99,278.6,203,AA
+,Luck,17.22,323,7.7,AA
+,Lucus Planum,-3.96,182,864,PM
+,Luga,-44.28,312.5,45,AA
+,Luki,-29.52,322.6,21.2,AA
+,Lunae Mensa,23.96,297.4,117,MN
+,Lunae Palus,14.84,295,0,AL
+,Lunae Planum,10.38,294,1800,PM
+,Lutsk,38.68,356.8,5,AA
+,Luzin,27.04,31.2,97,AA
+,Lycus Sulci,24.36,218.9,1350,SU
+,Lydda,24.45,328,36.5,AA
+,Lyell,-69.89,344.4,131,AA
+,Lyot,50.48,29.3,236,AA
+,Ma'adim Vallis,-21.58,177.3,825,VA
+,Mad Vallis,-56.2,76.1,524,VA
+,Mädler,-10.68,2.7,125,AA
+,Madrid,48.48,135.4,3.5,AA
+,Mafra,-44.08,306.8,13,AA
+,Magadi,-34.6,313.8,53,AA
+,Magelhaens,-32.41,185.2,105,AA
+,Maggini,27.73,9.4,143,AA
+,Mago,15.93,105.3,2.8,AA
+,Maidstone,-41.58,305.7,10,AA
+,Main,-76.45,49.1,109,AA
+,Maja Valles,12.46,301.7,1516,VA
+,Makhambet,28.15,319.45,16,AA
+,Malea Patera,-63.44,51.9,242,PE
+,Malea Planum,-64.75,65,900,PM
+,Mamers Valles,39.98,17.8,1020,VA
+,Manah,-4.65,326.3,11.2,AA
+,Mandora,12.17,306.3,59.4,AA
+,Mangala Fossa,-17.31,214,688,FO
+,Mangala Valles,-11.47,209,828,VA
+,Manti,-3.56,322.3,16.2,AA
+,Manzi,-22.17,332.5,7.2,AA
+,Maraldi,-61.93,328,124,AA
+,Marbach,17.61,111,25.8,AA
+,Marca,-9.99,201.7,81,AA
+x,Mare Acidalium,44.68,330,0,AL
+x,Mare Australe,-59.72,350,0,AL
+x,Mare Boreum,59.72,180,0,AL
+x,Mare Chronium,-57.71,150,0,AL
+x,Mare Cimmerium,-19.79,140,0,AL
+x,Mare Erythraeum,-24.75,320,0,AL
+x,Mare Hadriacum,-39.68,90,0,AL
+x,Mare Serpentis,-29.72,40,0,AL
+x,Mare Sirenum,-29.72,205,0,AL
+x,Mare Tyrrhenum,-19.79,105,0,AL
+,Mareotis Fossae,43.68,284.7,1860,FO
+,Margaritifer Chaos,-8.6,338.4,390,CH
+,Margaritifer Sinus,-9.89,335,0,AL
+,Margaritifer Terra,-4.94,335,2600,TA
+,Mari,-52.09,314.1,41.6,AA
+,Maricourt,53.01,288.7,9.9,AA
+,Marikh Vallis,-19.25,3.9,1280,VA
+,Mariner,-34.79,195.5,170,AA
+,Marte Vallis,14.84,183.5,1185,VA
+,Marth,12.86,356.5,98.4,AA
+,Martin,-21.19,290.67,61.4,AA
+,Martz,-34.99,144.1,97,AA
+,Masursky,11.97,327.6,117.9,AA
+,Matara,-49.3,34.52,49.4,AA
+,Matrona Vallis,-7.61,176.1,51,VA
+,Maumee Valles,19.49,306.8,350,VA
+,Maunder,-49.68,1.5,107.5,AA
+,Mawrth Vallis,22.37,343.5,636,VA
+,Mazamba,-27.29,290.25,53.5,AA
+,McLaughlin,21.87,337.5,96.2,AA
+,McMurdo,-84.34,0.9,30.3,AA
+,Medrissa,18.6,303.3,21.2,AA
+,Medusae Fossae,-3.16,197,333,FO
+,Medusae Sulci,-4.94,199.9,190,SU
+,Mega,-1.48,323,18,AA
+,Meget,18.9,107.2,4.6,AA
+,Melas Chasma,-10.29,287.3,547,CM
+,Melas Dorsa,-18.31,288.3,560,DO
+,Melas Fossae,-26.54,287.7,600,FO
+,Melas Labes,-8.5,288.3,90,LA
+,Mellish,-72.62,336,101.7,AA
+,Mellit,7.03,358.2,23.7,AA
+,Memnonia,-19.79,210,0,AL
+,Memnonia Fossae,-23.36,205.6,1597,FO
+,Memnonia Sulci,-6.72,184.7,450,SU
+,Mena,-32.11,341.2,32.5,AA
+,Mendel,-58.81,161,78.6,AA
+,Mendota,35.79,138.3,8.9,AA
+,Meridiani Planum,0.2,357.5,1100,PM
+,Meroe,34.7,75,0,AL
+,Meroe Patera,6.92,68.6,50,PE
+,Mie,48.18,139.6,104,AA
+,Mila,-27.14,339.2,10.6,AA
+,Milankovic,54.39,213.3,118.4,AA
+,Milford,-52.49,318.5,27.3,AA
+,Millman,-53.99,210.2,75,AA
+,Millochau,-21.18,85,115,AA
+,Minio Vallis,-4.25,208.2,88,VA
+,Mirtos,22.07,308.2,5.8,AA
+,Mistretta,-24.65,250.8,14.8,AA
+,Mitchel,-67.47,76.1,138.4,AA
+,Miyamoto,-2.85,353,160,AA
+,Mliba,-39.58,87.9,13.5,AA
+,Moab,19.79,10,0,AL
+,Moeris Lacus,7.91,90,0,AL
+,Mohawk,42.88,354.6,17.5,AA
+,Mojave,7.42,326.9,58.5,AA
+,Molesworth,-27.43,149.1,181,AA
+,Montevallo,15.23,305.6,51.9,AA
+,Morava Valles,-13.29,335.55,325,VA
+,Morella,-9.59,308.5,78.9,AA
+,Moreux,41.78,44.4,138,AA
+,Moroz,-23.46,339.44,123,AA
+,Morpheos Rupes,-36.09,125.5,353,RU
+,Mosa Vallis,-14.74,22.2,171,VA
+,Moss,19.3,109.4,9.1,AA
+,Müller,-25.74,127.7,129,AA
+,Munda Vallis,-5.44,213.7,10,VA
+,Murgoo,-23.66,337.5,24.5,AA
+,Mut,22.37,324.2,6.6,AA
+,Mutch,0.59,304.7,211,AA
+,N. Mareotis Tholus,36.39,273.7,3,TH
+,Naar,22.87,317.8,11.4,AA
+,Naic,24.45,107.4,8.3,AA
+,Nain,41.48,126.8,6.8,AA
+,Naju,44.98,122.8,8.1,AA
+,Naktong Vallis,5.24,32.9,494,VA
+,Nakusp,24.47,324.48,7.5,AA
+,Nan,-26.64,340,1.9,AA
+,Nanedi Valles,4.85,311,508,VA
+,Nansen,-49.98,219.4,81,AA
+,Nardo,-27.53,327.1,26.6,AA
+,Naro Vallis,-3.96,60.6,393,VA
+,Naruko,-35.94,198.19,4.4,AA
+,Naryn,14.73,123.21,3.7,AA
+,Naukan,21.28,329.3,8.4,AA
+,Navan,-25.84,336.4,26.5,AA
+,Nazca,-31.61,93.6,15.5,AA
+,Nectar,-27.73,288,0,AL
+,Nectaris Fossae,-24.26,302.6,650,FO
+,Negele,-35.79,95.9,37.8,AA
+,Neith Regio,37.69,88,0,AL
+,Neive,23.16,107,2.9,AA
+,Nema,20.68,307.8,15.8,AA
+,Nepa,-24.95,340.3,15.5,AA
+,Nepenthes,19.79,100,0,AL
+,Nepenthes Mensae,8.7,119.1,2170,MN
+,Nepenthes Planum,12.46,113.4,1660,PM
+,Nereidum Fretum,-44.68,305,0,AL
+,Nereidum Montes,-38.58,316,1130,MO
+,Nestus Valles,-7.12,201.4,33,VA
+,Never,23.46,105.7,2.9,AA
+,New Bern,21.58,310.8,0.9,AA
+,New Haven,22.07,310.7,1,AA
+,New Plymouth,-15.73,175.8,33.3,AA
+,Newcomb,-24.16,1,252,AA
+,Newport,22.27,311,1.8,AA
+,Newton,-40.48,201.9,298,AA
+,Nhill,-28.73,256.6,22,AA
+,Nia Fossae,-14.74,287.7,384,FO
+,Nia Vallis,-53.79,325.3,133,VA
+,Nicer Vallis,-7.22,201.8,54,VA
+,Nicholson,0.2,195.4,102.5,AA
+,Nier,42.78,106,47,AA
+,Niesten,-28.03,57.7,115,AA
+,Nif,19.89,303.7,8.7,AA
+,Niger Vallis,-35.09,92.2,333,VA
+,Nili Fossae,22.57,76.8,667,FO
+,Nili Patera,8.9,67,70,PE
+,Niliacus Lacus,29.72,330,0,AL
+,Nilokeras,29.72,305,0,AL
+,Nilokeras Fossa,24.75,302.2,265,FO
+,Nilokeras Mensae,31.01,308,463,MN
+,Nilokeras Scopulus,31.61,303.8,765,SC
+,Nilosyrtis,41.68,70,0,AL
+,Nilosyrtis Mensae,34.7,67.9,705,MN
+,Nilus Chaos,25.35,282.8,283,CH
+,Nilus Dorsa,20.29,280.7,272,DO
+,Nilus Mensae,22.27,287.9,210,MN
+,Nipigon,33.7,278.1,9.3,AA
+,Niquero,-38.48,193.91,10.78,AA
+,Nirgal Vallis,-28.13,318,496,VA
+,Nitro,-21.28,336,28.7,AA
+,Nix Olympica,19.79,230,0,AL
+,Njesko,-35.19,85,28,AA
+,Noachis,-44.68,30,0,AL
+,Noachis Terra,-44.68,10,4800,TA
+,Noctis Fossae,-2.77,261.3,725,FO
+,Noctis Labyrinthus,-6.92,257.8,1263,LB
+,Noma,-25.45,335.6,42.1,AA
+,Nordenskiöld,-52.39,201.1,89,AA
+,Northport,18.5,305.4,19.5,AA
+,Novara,-24.85,349.3,86.9,AA
+,Nune,17.51,321.2,8.6,AA
+,Nutak,17.41,329.7,11.2,AA
+,Ocampo,32.7,138.2,7.1,AA
+,Oceanidum Fossa,-61.73,330.6,153,FO
+,Oceanidum Mons,-54.89,318.7,33,MO
+,Ochakov,-42.18,328.1,33.3,AA
+,Ochus Valles,7.12,314.9,104,VA
+,Octantis Cavi,-52.69,313.9,65,CB
+,Octantis Mons,-55.3,317.1,17.8,MO
+,Oenotria Scopulus,-10.98,76.9,1360,SC
+,Oglala,-3.16,321.8,18.2,AA
+,Ogygis Regio,-44.68,295,0,AL
+,Ogygis Rupes,-33.1,305.5,255,RU
+,Ohara,4.87,82.41,10.8,AA
+,Okhotsk,22.97,312.6,1.2,AA
+,Okotoks,-20.98,84.3,22.6,AA
+,Olenek,19.89,305.7,3,AA
+,Olom,22.97,302.2,6,AA
+,Oltis Valles,-23.66,338.3,173,VA
+,Olympia,79.89,160,0,AL
+,Olympia Cavi,84.94,182,860,CB
+,Olympia Mensae,78.27,124,380,MN
+,Olympia Planum,81.91,195,1000,PM
+,Olympia Rupes,85.32,184.54,900,RU
+,Olympia Undae,81.4,180,1100,UN
+,Olympica Fossae,24.75,245.9,420,FO
+x,Olympus Mons,18.4,226,648,MO
+,Olympus Rupes,18.4,226,1800,RU
+,Ome,20.59,104,2.9,AA
+,Omura,-25.35,334.7,8.4,AA
+,Onon,16.13,102.4,3.5,AA
+,Oodnadatta,-52.49,325.8,27,AA
+,Ophir,-9.89,295,0,AL
+,Ophir Catenae,-9.49,300.6,577,CA
+,Ophir Cavus,-9.89,304.9,36.8,CB
+,Ophir Chasma,-3.96,287.5,317,CM
+,Ophir Labes,-10.98,291.5,89,LA
+,Ophir Planum,-8.7,302.5,650,PM
+,Oraibi,17.22,327.6,33,AA
+,Orcus Patera,14.15,178.5,375,PE
+,Ore,16.82,326,7,AA
+,Orinda,45.38,126.9,9.8,AA
+,Orson Welles,-0.2,314.1,124.5,AA
+,Ortygia,59.72,360,0,AL
+,Ortygia Colles,53.79,350.4,268,CO
+,Ostrov,-26.54,331.8,73,AA
+,Osuga Valles,-15.14,321.4,185,VA
+,Oti Fossae,-9.2,243.2,370,FO
+,Ottumwa,24.55,304.2,53.2,AA
+,Oudemans,-9.89,268.1,124,AA
+,Oxia Chaos,0.2,320.1,26.5,CH
+,Oxia Colles,21.48,333.3,569,CO
+,Oxia Palus,7.91,342,0,AL
+,Oxus,19.79,348,0,AL
+,Pabo,-26.94,336.9,8.9,AA
+,Padus Vallis,-4.55,209.9,46,VA
+,Paks,-7.61,317.9,6.8,AA
+,Palana,21.08,102,5.1,AA
+,Pallacopas Vallis,-55,339,660,VA
+,Palos,-2.67,110.8,55.1,AA
+,Panchaia,59.72,160,0,AL
+,Panchaia Rupes,63.74,130,1500,RU
+,Pandorae Fretum,-24.75,44,0,AL
+,Pangboche,17.04,226.38,10.4,AA
+,Paraná Valles,-22.87,349.8,350,VA
+,Paros,21.97,261.8,34.1,AA
+,Parva Planum,-75.85,257,750,PM
+,Pasithea Dorsum,-55.2,318.1,250,DO
+,Pasteur,19.2,24.5,113,AA
+,Patapsco Vallis,23.76,152.5,153,VA
+,Pau,-55.12,59.25,44.8,AA
+,Pavonis Chasma,2.67,248.8,45,CM
+,Pavonis Fossae,4.05,248.5,168,FO
+,Pavonis Mons,0.79,246.6,375,MO
+,Pavonis Sulci,3.96,243.5,429,SU
+,Pebas,-2.54,359.04,5.2,AA
+,Peixe,20.29,312.3,10.3,AA
+,Peneus Patera,-57.81,52.5,133.6,PE
+,Penticton,-38.03,96.65,8,AA
+,Peraea Cavus,-29.62,95.2,55.2,CB
+,Peraea Mons,-31.11,86,21.5,MO
+,Perepelkin,52.49,295.4,112,AA
+,Peridier,25.45,83.8,100,AA
+,Perrotin,-2.87,282,84,AA
+,Persbo,8.45,156.76,19.5,AA
+,Peta,-21.28,350.8,80.5,AA
+,Pettit,12.17,186,98.1,AA
+,Phaenna Dorsum,-53.99,316.9,151,DO
+,Phaethontis,-49.68,205,0,AL
+,Phedra,13.67,123.78,21.3,AA
+,Philadelphia,21.78,311.9,1.6,AA
+,Phillips,-66.46,314.9,190.2,AA
+,Phison,19.79,40,0,AL
+,Phison Rupes,26.44,50.4,177,RU
+,Phlegethon Catena,38.88,256.7,391,CA
+,Phlegra,31.01,172.2,134,AL
+,Phlegra Dorsa,22.77,176,3250,DO
+,Phlegra Montes,40.78,165.2,1352,MO
+,Phoenicis Lacus,-11.87,250,0,AL
+,Phon,15.53,102.7,9.7,AA
+,Phrixi Regio,-39.68,290,0,AL
+,Pica,19.79,306.7,2.2,AA
+,Pickering,-33.6,227.2,115,AA
+,Pina,18.4,111.7,5.1,AA
+,Pindus Mons,39.48,271.3,16.5,MO
+,Pinglo,-2.97,323.1,17.4,AA
+,Pityusa Patera,-66.77,36.9,230,PE
+,Pityusa Rupes,-64.15,29.4,390,RU
+,Piyi,-22.87,106.5,11.4,AA
+,Planum Angustum,-79.69,276.5,200,PM
+,Planum Australe,-83.93,160,1450,PM
+,Planum Boreum,87.98,15,1100,PM
+,Planum Chronium,-59.72,140,550,PM
+,Platte,16.03,113.1,3.3,AA
+,Playfair,-77.97,233.8,64.2,AA
+,Plum,-26.04,340.9,2.5,AA
+,Podor,-44.18,316.8,24,AA
+,Pollack,-7.81,25.2,96,AA
+,Polotsk,-19.89,333.6,31.5,AA
+,Pompeii,18.9,300.8,32.4,AA
+,Poona,23.76,307.6,20,AA
+,Port-Au-Prince,21.08,311.7,0.5,AA
+,Porter,-50.48,246.1,105,AA
+,Porth,21.18,104.1,9.3,AA
+,Portsmouth,22.57,310.8,0.9,AA
+,Porvoo,-43.28,319.1,9.8,AA
+,Poti,-36.29,86.5,31,AA
+,Poynting,8.31,247.1,74,AA
+,Priestley,-54.09,130.6,41.9,AA
+,Princeton,21.68,310.8,1.8,AA
+,Proctor,-47.68,29.5,168.2,AA
+,Promethei Chasma,-82.23,141.52,300,CM
+,Promethei Lingula,-82.92,120,560,LN
+,Promethei Mons,-70.65,87.6,75,MO
+,Promethei Planum,-78.88,90,850,PM
+,Promethei Rupes,-75.34,90.6,1248,RU
+,Promethei Sinus,-64.75,80,0,AL
+,Promethei Terra,-57.71,100,3300,TA
+,Propontis,44.68,175,0,AL
+,Protei Regio,-22.77,310,0,AL
+,Protonilus,41.68,45,0,AL
+,Protonilus Mensae,43.88,49.4,1050,MN
+,Protva Valles,-28.92,299.4,260,VA
+,Ptolemaeus,-45.88,202.4,185,AA
+,Pulawy,-36.49,283.3,51.5,AA
+,Púnsk,20.59,318.8,11.6,AA
+,Pursat,-37.04,130.66,18.3,AA
+,Puyo,83.72,138.69,10.4,AA
+,Pylos,16.82,329.8,19.1,AA
+,Pyramus Fossae,50.68,65.8,270,FO
+,Pyrrhae Chaos,-10.38,331.5,189,CH
+,Pyrrhae Regio,-14.84,322,0,AL
+,Qiba,17.12,103,3.9,AA
+,Quenisset,34.3,40.6,138,AA
+,Quick,18.21,310.7,13.4,AA
+,Quines,-41.88,89.1,10.9,AA
+,Quorn,-5.54,326.3,5.9,AA
+,Rabe,-43.58,34.9,108,AA
+,Radau,16.92,355.2,114.5,AA
+,Rahe,25.05,262.4,34.1,AA
+,Rahway Valles,9.3,173.8,500,VA
+,Rakke,-4.55,316.6,19.2,AA
+,Rana,-25.65,338.1,12.2,AA
+,Raub,42.38,135,7.1,AA
+,Rauch,21.58,301.8,34.1,AA
+,Ravi Vallis,-0.2,319.3,205.5,VA
+,Ravius Valles,46.18,248.7,233,VA
+,Rayadurg,-18.4,102.3,21.8,AA
+,Rayleigh,-75.44,119.1,148.7,AA
+,Redi,-60.32,92.7,62,AA
+,Renaudot,42.08,62.6,64,AA
+,Rengo,-43.48,316.3,13,AA
+,Reull Vallis,-42.28,104.1,945,VA
+,Reuyl,-9.69,166.8,85.9,AA
+,Revda,-24.26,331.5,27,AA
+,Reykholt,40.48,273.7,53.2,AA
+,Reynolds,-74.94,202.1,97.5,AA
+,Rhabon Valles,21.18,268.5,247,VA
+,Ribe,16.42,330.8,11,AA
+,Richardson,-72.41,179.6,95.9,AA
+,Rimac,44.98,136,7.6,AA
+,Rincon,-8.01,316.9,13.6,AA
+,Ritchey,-28.53,309,79,AA
+,Roddenberry,-49.48,355.4,141,AA
+,Romny,-25.35,341.8,5.3,AA
+,Rong,22.47,314.6,8.8,AA
+,Rongxar,26.34,304.5,22,AA
+,Roseau,-41.36,150.42,6.3,AA
+,Ross,-57.51,252,85,AA
+,Rossby,-47.58,167.8,82.5,AA
+,Rubicon Valles,44.68,243,240,VA
+,Ruby,-25.25,342.9,27.3,AA
+,Rudaux,37.98,50.9,107,AA
+,Runa Vallis,-28.43,323.2,39.2,VA
+,Runanga,-26.37,75.86,40.4,AA
+,Rupes Tenuis,81.91,270,650,RU
+,Russell,-54.59,12.4,139.7,AA
+,Rutherford,19,349.3,110.5,AA
+,Ruza,-34,307.2,22,AA
+,Rynok,44.18,121.7,9,AA
+,Rypin,-1.29,319,18.4,AA
+,Sabis Vallis,-5.24,207.5,206,VA
+,Sabo,25.15,311,4.2,AA
+,Sabrina Vallis,11.08,311,237,VA
+,Sacra Dorsa,9.79,293.7,1630,DO
+,Sacra Fossae,21.48,291.5,950,FO
+,Sacra Mensa,24.45,291.9,580,MN
+,Sacra Sulci,22.17,285.3,900,SU
+,Sagan,10.68,329.3,98.1,AA
+,Saheki,-21.53,73.03,85,AA
+,Salaga,-47.18,308.9,27.1,AA
+,Samara Valles,-24.85,340.9,615,VA
+,San Juan,22.87,311.8,0.3,AA
+,Sandila,-25.55,329.6,13.9,AA
+,Sangar,-27.53,335.6,30.9,AA
+,Santa Cruz,21.28,312.7,0.9,AA
+,Santa Fe,19.3,312,20.5,AA
+,Santaca,-41.08,87.3,16,AA
+,Saravan,-16.78,306,47.8,AA
+,Sarh,-64.85,345.43,54,AA
+,Sarn,-77.36,305.3,11.9,AA
+,Sarno,-44.38,305.8,23.2,AA
+,Satka,-42.68,323,18.7,AA
+,Sauk,-44.68,327.4,3.1,AA
+,Savannah,21.97,312.1,0.7,AA
+,Savich,-27.53,96,188.3,AA
+,Say,-28.13,330.3,13.3,AA
+,Scamander Vallis,15.83,28.5,204,VA
+,Scandia,60.22,212.1,0,AL
+,Scandia Cavi,77.16,209.7,425,CB
+,Scandia Colles,66.16,222.8,1365,CO
+,Scandia Tholi,73.83,198,480,TH
+,SchÃ¶ner,19.89,50.5,195,AA
+,Schaeberle,-24.45,50.1,160,AA
+,Schiaparelli,-2.67,16.7,471,AA
+,Schmidt,-72.11,281.9,212.5,AA
+,Schroeter,-1.88,55.6,292,AA
+,Scylla Scopulus,-25.15,18.3,445,SC
+,Sebec,-39.58,99.3,64,AA
+,Secchi,-58.01,101.9,234,AA
+,Sefadu,28.46,324.96,10.8,AA
+,Semeykin,41.48,8.6,76,AA
+,Seminole,-24.16,340.8,20.6,AA
+,Senus Vallis,-5.24,213,20,VA
+,Sepik Vallis,-0.89,294.2,56,VA
+,Sevel,79.18,323.2,2,AA
+,Sevi,18.9,103,3.2,AA
+,Sfax,-7.71,316.5,7,AA
+,Shalbatana Vallis,7.71,317.9,963,VA
+,Shambe,-20.59,329.2,34.2,AA
+,Shardi,9.95,344.62,18,AA
+,Sharonov,27.04,301.4,102,AA
+,Shatskiy,-32.41,345.1,72.5,AA
+,Shawnee,22.47,328.4,17,AA
+,Sian,19.99,311.9,3.8,AA
+,Sibu,-23.06,340.2,18.2,AA
+,Sigli,-20.29,329.1,31.4,AA
+,Silinka Vallis,8.9,331.8,140,VA
+,Simud Valles,19.59,322.2,945,VA
+,Sinai,-19.79,290,0,AL
+,Sinai Dorsa,-13.45,280.4,473,DO
+,Sinai Planum,-13.35,272,900,PM
+,Sinda,15.73,111.2,6.6,AA
+,Singa,-22.47,342.6,12.8,AA
+,Sinop,-23.26,110.5,15.4,AA
+,Sinton,40.4,31.65,65.25,AA
+,Sinus Meridiani,-4.94,360,0,AL
+,Sinus Sabaeus,-7.91,20,0,AL
+,Sirenum Fossae,-34.6,199.1,2735,FO
+,Sisyphi Cavi,-72.92,353.8,430,CB
+,Sisyphi Montes,-69.69,13.9,200,MO
+,Sisyphi Planum,-69.79,5,1100,PM
+,Sisyphi Tholus,-75.71,341.5,25,TH
+,Sithonius Lacus,44.68,115,0,AL
+,Sitka,-4.35,320.7,17.5,AA
+,Siton Undae,75.04,63.2,215,UN
+,Sklodowska,33.4,357.1,124,AA
+,Slipher,-47.48,275.4,127,AA
+,Smith,-65.86,257.1,75.5,AA
+,Soffen,-23.5,140.77,60.1,AA
+,Sögel,21.38,304.8,30,AA
+,Sokol,-42.38,319.3,22.4,AA
+,Solano,-26.74,108.8,8.7,AA
+,Solis Dorsa,-23.06,280.2,878,DO
+,Solis Lacus,-27.73,270,0,AL
+,Solis Planum,-25.25,273.5,1700,PM
+,Somerset,-9.59,308.7,3.3,AA
+,Soochow,16.72,331.1,31.8,AA
+,Souris,19.49,113.2,2.8,AA
+,South,-76.96,22,107.1,AA
+,Spallanzani,-58.01,86.3,72.5,AA
+,Spry,-3.76,321.5,7.8,AA
+,Spur,21.97,307.7,8.4,AA
+,Sripur,-30.81,259.2,23.4,AA
+,Stege,3.76,300.4,77.5,AA
+,Steinheim,54.2,190.57,11.6,AA
+,Steno,-67.77,244.4,106.9,AA
+,Stobs,-4.94,321.6,12.5,AA
+,Stokes,55.6,171.2,66,AA
+,Ston,46.88,122.6,6.9,AA
+,Stoney,-69.59,221.4,171,AA
+,Stura Vallis,22.67,142.4,75,VA
+,Stygis Catena,23.26,150.5,66,CA
+,Stygis Fossae,26.64,149.7,370,FO
+,Styx,29.72,160,0,AL
+,Styx Dorsum,30.81,151.8,83,DO
+,Suata,-18.9,106.6,24.3,AA
+,Subur Vallis,11.67,306.8,26,VA
+,Sucre,23.66,305.3,13.4,AA
+,Suess,-66.87,181.4,79.2,AA
+,Suf,16.32,321.7,9.9,AA
+,Sulak,18.11,281.3,25.7,AA
+,Sulci Gordii,18.7,234.5,400,SU
+,Sumgin,-36.69,311.2,85,AA
+,Sungari Vallis,-40.03,88.84,430,VA
+,Surinda Valles,-28.92,324.9,95,VA
+,Surius Vallis,-61.53,311.6,570,VA
+,Surt,16.82,329.3,9.8,AA
+,Suzhi,-27.43,86,25,AA
+,Swanage,26.44,326.2,18.7,AA
+,Syria,-19.79,260,0,AL
+,Syria Mons,-13.77,255.7,80,MO
+,Syria Planum,-13.06,256.1,740,PM
+x,Syrtis Major,9.89,70,0,AL
+,Syrtis Major Planum,8.41,69.5,1350,PM
+,Sytinskaya,42.38,306.9,93.2,AA
+,Tábor,-35.49,301.6,19.5,AA
+,Tabou,-45.08,324.9,8.3,AA
+,Tader Valles,-48.78,207.5,200,VA
+,Taejin,-35.19,85.6,28,AA
+,Tagus Valles,-6.72,114.4,155.4,VA
+,Tak,-26.04,331.3,5.1,AA
+,Tala,-20.29,112.7,9,AA
+,Talsi,-41.58,310.6,10,AA
+,Tame,-22.77,251.9,13.5,AA
+,Tanaica Montes,39.48,268.9,177,MO
+,Tanais,49.68,290,0,AL
+,Tanais Fossae,38.88,273.4,165.5,FO
+,Tantalus Fluctus,35.69,264,860,FL
+,Tantalus Fossae,50.58,262.5,2400,FO
+,Tara,-44.08,307.1,34,AA
+,Tarakan,-41.18,329.5,39.8,AA
+,Tarata,-3.76,318.7,12.3,AA
+,Tarma,16.52,109.8,8.9,AA
+,Tarsus,23.06,319.7,19,AA
+,Tartarus Colles,19.79,173,1750,CO
+,Tartarus Montes,15.83,167,1070,MO
+,Tartarus Rupes,-6.53,175.6,89.7,RU
+,Tartarus Scopulus,-4.25,177.2,219,SC
+,Taus Vallis,-4.85,211.5,12.6,VA
+,Tavua,15.45,117.52,32.3,AA
+,Taxco,20.68,319.8,17.5,AA
+,Taytay,7.29,340.35,18.4,AA
+,Taza,-43.58,314.7,24,AA
+,Tecolote,-24.55,253.1,51,AA
+,Teisserenc de Bort,0.4,45,119,AA
+,Tejn,15.43,106.4,3.6,AA
+,Telz,21.18,111.1,2.6,AA
+,Tem',41.98,350.5,5.9,AA
+,Tempe,39.68,290,0,AL
+,Tempe Colles,33.7,277.2,36,CO
+,Tempe Fossae,39.88,288.6,2000,FO
+,Tempe Mensa,27.83,288.3,58,MN
+,Tempe Terra,39.68,289,2573,TA
+,Tenuis Cavus,84.64,360,35,CB
+,Tenuis Mensa,81,266.16,130,MN
+,Tepko,15.23,103.4,3.8,AA
+,Terby,-28.03,74.1,174,AA
+,Termes Vallis,-11.08,202.9,48,VA
+,Terra Cimmeria,-34.7,145,5400,TA
+,Terra Sabaea,1.98,42,4700,TA
+,Terra Sirenum,-39.68,210,3900,TA
+,Teviot Vallis,-43.38,102.1,140,VA
+,Tharsis,0,260,0,AL
+x,Tharsis Montes,1.19,247.5,1840,MO
+,Tharsis Tholus,13.35,269.2,158,TH
+,Thaumasia,-34.7,275,0,AL
+,Thaumasia Fossae,-47.18,267.3,1028,FO
+,Thaumasia Planum,-24.45,295.7,650,PM
+,Thermia,19.69,109.1,2.9,AA
+,Thila,17.9,155.42,5.3,AA
+,Thira,-14.44,175.9,22.5,AA
+,Thom,-41.08,92.2,24,AA
+,Thoth,29.72,105,0,AL
+,Thule,-23.36,334.2,13.3,AA
+,Thyles Montes,-69.59,127.3,380,MO
+,Thyles Rupes,-69.59,130.9,675,RU
+,Thymiamata,9.89,350,0,AL
+,Tibrikot,12.46,305,61.9,AA
+,Tignish,-30.71,86.9,22,AA
+,Tikhonravov,13.35,35.8,386,AA
+,Tikhov,-50.78,105.7,111,AA
+,Tile,17.71,331.3,7.4,AA
+,Timaru,-25.25,337.6,17.9,AA
+,Timbuktu,-5.64,322.4,73,AA
+,Timoshenko,41.68,295.9,88.5,AA
+,Tinia Valles,-4.65,211,18.7,VA
+,Tinjar Valles,37.69,124.2,425,VA
+,Tinto Vallis,-3.96,111.4,146.5,VA
+,Tisia Valles,-11.77,45.7,399,VA
+,Tithoniae Catenae,-5.34,277.6,567,CA
+,Tithoniae Fossae,-3.46,278,820,FO
+,Tithonium Chasma,-4.55,275.3,810,CM
+,Tithonius Lacus,-4.94,275,0,AL
+,Tiu Valles,15.73,324.3,1720,VA
+,Tiwi,-27.53,335.2,21.4,AA
+,Toconao,-20.68,285.2,17.7,AA
+,Tokko,22.57,109.4,2.1,AA
+,Tokma,21.28,108.5,3.2,AA
+,Tolon,18.21,104.9,2.7,AA
+,Tomari,19.99,113.7,5.9,AA
+,Tombaugh,3.46,161.8,60.3,AA
+,Tombe,-42.48,315.5,11.6,AA
+,Tomini,16.1,125.8,7.4,AA
+,Tooting,22.87,207.6,27.5,AA
+,Torbay,17.91,114,6.5,AA
+,Toro,16.87,71.76,42.2,AA
+,Torsö,-44.28,308.8,16,AA
+,Torup,-27.93,97.7,45.5,AA
+,Tractus Albus,29.72,280,0,AL
+,Tractus Catena,27.83,257.3,897,CA
+,Tractus Fossae,25.74,258.6,390,FO
+,Trebia Valles,32.11,150,183,VA
+,Trinacria,-24.75,92,0,AL
+,Trinidad,-23.36,109,28,AA
+,Triolet,-36.78,191.86,11.66,AA
+,Trivium Charontis,19.79,162,0,AL
+,Troika,16.82,105.1,13.5,AA
+,Trouvelot,16.03,346.9,154.7,AA
+,Troy,23.16,307.3,9.9,AA
+,Trud,17.71,328.3,2.1,AA
+,Trumpler,-61.53,209.2,78,AA
+,Tsau,49.48,121,6.5,AA
+,Tsukuba,48.58,133.9,1.8,AA
+,Tuapi,17.02,104.3,4.6,AA
+,Tugaske,-31.81,258.8,31.3,AA
+,Tumul,14.74,104.5,8.8,AA
+,Tungla,-40.78,89.5,17,AA
+,Tura,-26.64,338,16.4,AA
+,Turbi,-40.68,308.5,31.3,AA
+,Turma,17.31,108,6.8,AA
+,Tuscaloosa,0,28.7,60,AA
+,Tuskegee,-2.87,323.8,66.7,AA
+,Tycho Brahe,-49.48,146.1,106,AA
+,Tyndall,39.68,169.9,86.8,AA
+,Tyras Vallis,8.31,309.8,68,VA
+,Tyrrhena Dorsa,-23.76,115.6,762.7,DO
+,Tyrrhena Fossae,-22.27,105.7,287,FO
+,Tyrrhena Patera,-21.14,106.53,16,PE
+,Tyrrhena Terra,-14.84,90,2300,TA
+,Tyrrhenus Labyrinthus,-15.83,101.1,93,LB
+,Tyrrhenus Mons,-21.38,106.5,473.4,MO
+,Uchronia,69.79,100,0,AL
+,Udzha,81.89,77.2,45,AA
+,Ultima Lingula,-76.15,145,560,LN
+,Ultimi Scopuli,-77.36,180,1100,SC
+,Ultimum Chasma,-81.15,151.12,350,CM
+,Ulu,22.47,107.3,3.4,AA
+,Ulya,-17.91,111.6,8.6,AA
+,Ulysses Fossae,10.09,236.6,851.4,FO
+,Ulysses Patera,2.86,238.45,58,PE
+,Ulysses Tholus,2.87,238.4,101.7,TH
+,Ulyxis Rupes,-68.38,159.9,390,RU
+,Umatac,42.48,137.2,17.5,AA
+,Umbra,49.68,70,0,AL
+,Uranius Dorsum,23.86,285,503,DO
+,Uranius Fossae,25.45,269.9,394,FO
+,Uranius Mons,26.84,267.8,274,MO
+,Uranius Patera,25.97,267,114,PE
+,Uranius Tholus,26.14,262.3,62,TH
+,Urk,23.16,111.4,2.8,AA
+,Utan,24.26,113.7,4.6,AA
+,Utopia,49.68,110,0,AL
+,Utopia Planitia,49.68,118,3200,PL
+,Utopia Rupes,39.68,90,2550,RU
+,Uzboi Vallis,-29.52,322.9,366,VA
+,Uzer,-1.19,358.24,8.8,AA
+,Vaals,-3.96,327,10.6,AA
+,Valga,-44.38,323.3,17,AA
+x,Valles Marineris,-13.75,300.8,3769,VA
+,Valverde,20.09,304.2,36.3,AA
+,Varus Valles,-8.6,203.8,92,VA
+,Vastitas Borealis,67.27,180,4100,VS
+,Vätö,-43.68,306.3,20,AA
+,Vaux,17.91,327.1,6.3,AA
+,Vedra Valles,19.2,304.4,115,VA
+,Verde Vallis,-0.49,29.8,95,VA
+,Verlaine,-9.2,64,43,AA
+,Vernal,5.81,355.5,57,AA
+,Very,-49.28,182.9,114,AA
+,Viana,19.2,104.7,30,AA
+,Vichada Valles,-19.4,88.1,430,VA
+,Victoria,-2.03,354.5,0.8,AA
+,Vik,-36.09,296,23,AA
+,Vils,39.08,348.2,6.9,AA
+,Vinogradov,-19.99,322.3,223.5,AA
+,Vinogradsky,-56.2,143.8,64,AA
+,Virrat,-30.81,257,53.6,AA
+,Vishniac,-76.55,83.9,86.1,AA
+,Vistula Valles,13.55,308.1,190,VA
+,Vivero,48.98,118.8,27.5,AA
+,Voeykov,-32.11,283.8,76,AA
+,Vogel,-36.79,346.6,121,AA
+,Volgograd,48.08,135.1,1.6,AA
+,Vol'sk,22.97,308.7,8.4,AA
+,Von KÃ¡rmÃ¡n,-64.35,301.5,90,AA
+,Voo,-26.94,340,1.5,AA
+,Voza,23.36,306.4,2.6,AA
+,Vulcani Pelagus,-34.7,345,0,AL
+,W. Mareotis Tholus,35.49,271.9,12,TH
+,Wabash,21.38,326.3,42,AA
+,Wahoo,23.26,326.2,67.2,AA
+,Wajir,-27.04,105.4,12,AA
+,Walla Walla Vallis,-9.79,305.5,24,VA
+,Wallace,-52.59,110.6,173,AA
+,Wallops,46.58,132.7,2,AA
+,Wallula,-9.79,305.6,12.5,AA
+,Warra,20.78,322.3,10.3,AA
+,Warrego Valles,-41.88,267,188,VA
+,Waspam,20.39,303.3,41.8,AA
+,Wassamu,25.55,306.7,17.5,AA
+,Wau,-44.88,317.3,6,AA
+,Weert,19.69,308.2,10,AA
+,Wegener,-64.35,356,76.8,AA
+,Weinbaum,-65.46,114.5,89.4,AA
+,Wells,-59.92,122.1,103,AA
+,Wer,45.68,353.8,3.1,AA
+,Wicklow,-1.98,319.4,22.4,AA
+,Wien,-10.68,139.6,120.4,AA
+,Williams,-18.5,195.7,126,AA
+,Wilmington,21.58,312.5,0.5,AA
+,Wiltz,15.34,159.09,1.2,AA
+,Windfall,-2.08,316.6,17.9,AA
+,Wink,-6.53,318.6,10.5,AA
+,Winslow,-3.76,59.2,1,AA
+,Wirtz,-48.28,334,129,AA
+,Wislicenus,-18.21,11.4,139,AA
+,Woking,5.08,82.92,9.8,AA
+,Woolgar,34.6,274.4,15.5,AA
+,Woomera,48.08,132.6,2.5,AA
+,Worcester,26.64,309.5,24,AA
+,Wright,-58.61,209,115,AA
+,Wukari,-31.81,257.1,38.4,AA
+,Wynn-Williams,-54.8,60.13,67.2,AA
+,Xainza,0.77,356.04,24.6,AA
+,Xanthe,9.89,310,0,AL
+,Xanthe Chaos,11.74,317.75,34,CH
+,Xanthe Dorsa,29.72,325,2700,DO
+,Xanthe Montes,18.21,305.5,500,MO
+,Xanthe Scopulus,19.3,307.4,57,SC
+,Xanthe Terra,2.97,312,2465,TA
+,Xui,15.14,112.6,2.7,AA
+,Yakima,43.08,356.8,13,AA
+,Yala,17.41,321.3,19.8,AA
+,Yalata,21.78,106.1,4.8,AA
+,Yalgoo,4.88,84.15,17.9,AA
+,Yaonis Regio,-39.68,40,0,AL
+,Yar,22.27,320.8,6.4,AA
+,Yaren,-43.59,222.43,9.6,AA
+,Yat,18.11,330.9,7.6,AA
+,Yebra,20.78,105.6,4.4,AA
+,Yegros,-22.27,336.3,14.5,AA
+,Yorktown,22.87,311.3,8.1,AA
+,Yoro,22.77,331.9,9.8,AA
+,Yungay,-43.88,315.2,21,AA
+,Yuty,22.17,325.8,19.9,AA
+,Zarand,-3.35,358.5,2.2,AA
+,Zaranj,11.97,112.98,28,AA
+,Zea Dorsa,-48.58,80.5,265,DO
+,Zephyria,0,165,0,AL
+,Zephyria Mensae,-11.37,172.1,330,MN
+,Zephyria Planum,-0.99,153.1,550,PM
+,Zephyria Tholus,-19.79,172.8,30.5,TH
+,Zephyrus Fossae,23.96,143.7,295,FO
+,Zhigou,-29.12,257.3,22,AA
+,Zilair,-31.81,327,48,AA
+,Zir,18.5,323.4,6.2,AA
+,Zongo,-33.8,318.2,46.9,AA
+,Žulanka,-2.27,317.7,47.1,AA
+,Zumba,-28.41,226.82,3.3,AA
+,Zuni,19.2,330.4,25.1,AA
+,Zunil,7.71,166.1,10.4,AA
+,Zutphen,-13.85,174.2,38,AA
+,[Amet],23.46,302.6,0,AA
+,[Ammonii Rupes],-6.53,175.8,100,RU
+,[Angusta Patera],-80.6,280.5,15.4,PE
+,[Anseris Cavus],-29.72,95.5,35,CB
+,[Apodis Catena],-26.94,103.2,0,CA
+,[Arena Rupes],13.35,70.5,375,RU
+,[Australis Patera],-80.09,308.3,12.7,PE
+,[Australis Tholus],-58.71,37,40,TH
+,[Bathys Planum],-42.68,254,626,PM
+,[Cavi Frigores],-78.98,300.2,228,CB
+,[Cavi Novi],-67.27,30,535,CB
+,[Cerberus Rupes],8.31,164.6,1254,RU
+,[Charitum Tholus],-54.69,319,0,TH
+,[Deva Valles],-7.81,203.1,0,VA
+,[Diacria Patera],34.6,227.4,65.5,PE
+,[Drinus Valles],-22.97,342.5,0,VA
+,[Erythraeum Planum],-34.2,295,1750,PM
+,[Frigoris Scopulus],79.38,176,0,SC
+,[Galaxias Mensae],36.19,147.3,327,MN
+,[Hilo],-44.48,324.5,20,AA
+,[Hyperboreus Scopulus],82.42,200,0,SC
+,[Hypernotius Scopulus],-77.87,88,0,SC
+,[Iaxartes Tholus],71.81,345,53,TH
+,[Isidis Regio],19.79,85,0,AL
+,[Jeki],23.66,307.7,0,AA
+,[Kison Tholus],72.82,2,50,TH
+,[Labeatis Fossae],20.68,265,616,FO
+,[Misk],-0.89,324.5,10,AA
+,[Musmar],24.55,304.3,0,AA
+,[Nepenthes Patera],11.87,89,25,PE
+,[Olympia Planitia],81.4,180,1100,PL
+,[Ortygia Tholus],69.79,352,100,TH
+,[Peneus Mons],-30.91,86.1,0,MO
+,[Pityusa Dorsa],-64.25,29.5,397,DO
+,[Syrtis Major Planitia],9.39,69.5,1262,PL
+,[Terra Meridiani],-7.12,4,1622,TA
+,[Thyles Chasma],-70.8,127.5,235,CM
+,[Tithoniae Catena],-5.44,278,380,CA
+,[Tithoniae Fossae],-6.33,277.5,492,FO
+,[Tono],-44.88,307.8,10,AA
+,[Tyrrhena Mons],-21.35,106.43,143,MO
+,[Ultimi Cavi],-74.33,155.5,320,CB
+,[Wum],15.93,113.8,0,AA

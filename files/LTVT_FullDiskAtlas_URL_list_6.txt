@@ -1,0 +1,124 @@
+* ------------------------------------------ 
+* ATLAS OF FULL DISK LUNAR IMAGES:  URL LIST
+* ------------------------------------------ 
+
+* This is a list of URL's for downloading calibrated full disk images of the Earth's Moon
+* The list can be read by the LTVT Image Grabber:
+
+*   http://ltvt.wikispaces.com/Image+Grabber
+
+* with or without the associated calibration data.
+
+* It is part of a larger set at:
+
+*   http://ltvt.wikispaces.com/Calibrated+Full+Disk+Images
+
+* where the Calibration data for these and additional full disk images can be found.
+
+
+* Please note that the persons who have made their images available for personal viewing 
+* and downloading at the URL's listed below retain all rights to their work.
+
+
+* List prepared by Jim Mosher (jimmosher@yahoo.com), 2009 May 30 (revised 2009 June 03 and 05)
+
+
+* ------------------------------------------------------------------ 
+* Calibrated Full Disk images by various amateurs:
+* ------------------------------------------------------------------ 
+
+
+* Christian Arsidi
+* from: http://www.astrosurf.com/ubb/Forum3/HTML/021919.html
+http://img257.imageshack.us/img257/2391/lalunedu30avril200937imb.jpg
+
+* AstronoMinsk Imagers
+* from: http://objectstyle.org/astronominsk/Moon/Moon2009/Color_20090406/Moon_20090406_IR_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2009/Color_20090406/Moon_20090406_IR.jpg
+
+* from: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090429_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090429.jpg
+
+* from: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090428_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090428.jpg
+
+* from: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090427_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090427.jpg
+
+* from: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090502_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090502.jpg
+
+* from: http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090423_en.htm
+http://objectstyle.org/astronominsk/Moon/Moon2009/Moon_20090423.jpg
+
+* Bareket Observatory
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3082089/page/0/view/collapsed/sb/5/o/all/fpart/1
+http://www.bareket-astro.com/public/moon280409.jpg
+
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3082089/page/0/view/collapsed/sb/5/o/all/fpart/1
+http://www.bareket-astro.com/public/moon01052009.jpg
+
+* Tom Bash
+* from: http://tech.groups.yahoo.com/group/lunar-observing/message/24783
+http://home.roadrunner.com/~tbash/images/Moon_May26.jpg
+
+* Henrik Bondo
+http://ltvt.wikispaces.com/file/view/Col55141_-039a_11mar06_2308UT.jpg
+http://ltvt.wikispaces.com/file/view/Col55147_-112a_2nov06_2216UT.jpg
+http://ltvt.wikispaces.com/file/view/1_FullDisc_Moon_26mar07_1845UT_1512px.jpg
+
+* Daniel Borcard
+* from: http://biol09.biol.umontreal.ca/borcardd/astro/Lune_moslarge.html
+http://biol09.biol.umontreal.ca/borcardd/astro/imagesastro/Lune_mos2.jpg
+
+* Pete Lawrence
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3015414/page/0/view/collapsed/sb/5/o/all/fpart/1
+http://www.digitalsky.org.uk/lunar/2009-03-30_19-15-32_Red-mosaic-final.jpg
+
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3017439/page/0/view/collapsed/sb/5/o/all/fpart/1
+http://www.digitalsky.org.uk/lunar/2009-03-31_20-12-54_Red_mosaic-final_flat_fullsize.jpg
+
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3042812/page/0/view/collapsed/sb/5/o/all/fpart/1
+http://www.digitalsky.org.uk/lunar/2009-04-02_mosaic_Pete-Lawrence.jpg
+
+* Jean-Yves Letellier
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3108240/page/1/view/collapsed/sb/5/o/all/fpart/1
+* and: http://www.astrosurf.com/ubb/Forum3/HTML/021884.html
+http://jeanyves.letellier.perso.sfr.fr/mosa%202mai.jpg
+http://jeanyves.letellier.perso.sfr.fr/2mai%20ombres.jpg
+http://jeanyves.letellier.perso.sfr.fr/2mai%20limbe.jpg
+http://jeanyves.letellier.perso.sfr.fr/28%20fevrier.jpg
+http://jeanyves.letellier.perso.sfr.fr/28%20fevrier%2075%25.jpg
+http://jeanyves.letellier.perso.sfr.fr/31%20mars%202.jpg
+http://jeanyves.letellier.perso.sfr.fr/815%203%20fevrier.jpg
+http://jeanyves.letellier.perso.sfr.fr/lune%2011%20avril.jpg
+
+* Vicente J. Molina 
+*Time of following image is guessed from shadows; geometric accuracy is very low
+* from: http://the-moon.us/wiki/December_23,_2008
+* and: http://fotografialunar.blogspot.com/2008/12/cuarto-creciente.html
+http://img8.imageshack.us/img8/7782/cuartocrecienteweb.jpg
+
+* Alex Sanz
+* Two images in same frame
+* from: http://www.astrosurf.com/asanz/LFR.htm
+http://www.astrosurf.com/asanz/LUN-12-7-07-03-33TU-11.jpg
+
+* Nick Smith
+* from: http://the-moon.us/wiki/March_31,_2009
+http://i.pbase.com/o4/38/657538/1/110763337.qk7ec8P9.2903093.1dayoldMoon.jpg, 110763337_qk7ec8P9_2903093_1dayoldMoon.jpg
+http://k41.pbase.com/o6/38/657538/1/109748126.tXYk98Cn.010309902.jpg, 109748126_tXYk98Cn_010309902.jpg
+
+* George Tarsoudis
+http://www.lunar-captures.com/moon_phases_files/080824_moon_tar.jpg
+
+* Jan Timmermans
+http://www.thefirmament.nl/images/moon/moon_giants/moon_20030921_25d8h_pf_birb_toucam_0000.jpg
+http://www.thefirmament.nl/images/moon/moon_giants/moon_2xb_14d7h_birb_sc3abwraw_2005-01-24.jpg
+http://www.thefirmament.nl/images/moon/moon_giants/moon_5d19h_pf_birb_sc3acolour_2005-01-15.jpg
+http://www.thefirmament.nl/images/moon/moon_giants/moon_20020218_6_days.jpg
+
+* zamb0ni
+* from: http://www.cloudynights.com/ubbthreads/showflat.php/Cat/0/Number/3022577/page/0/view/collapsed/sb/5/o/all/fpart/1
+http://www.flickr.com/photos/zamb0ni/3408992858/sizes/o/
+

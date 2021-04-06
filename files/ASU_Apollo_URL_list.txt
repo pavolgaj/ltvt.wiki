@@ -1,0 +1,10 @@
+* List of web addresses of images calibrated in "ASU_Apollo_Calibrations.txt"
+
+*  12 Jun 2008;  prepared by Jim Mosher (jimmosher@yahoo.com)
+
+http://apollo.sese.asu.edu/METRIC_PREVIEW/AS15-M-0081/AS15-M-0081.SML.png, AS15-M-0081.SML.jpg
+http://apollo.sese.asu.edu/METRIC_PREVIEW/AS15-M-0083/AS15-M-0083.SML.png, AS15-M-0083.SML.jpg
+http://apollo.sese.asu.edu/METRIC_PREVIEW/AS15-M-0085/AS15-M-0085.SML.png, AS15-M-0085.SML.jpg
+http://apollo.sese.asu.edu/data/metric/AS15/png/AS15-M-0418_MED.png, AS15-M-0418_MED.jpg
+http://apollo.sese.asu.edu/data/metric/AS15/png/AS15-M-0580_MED.png, AS15-M-0580_MED.jpg
+http://apollo.sese.asu.edu/data/metric/AS15/png/AS15-M-0580_MED.png, AS15-M-1002_MED.jpg

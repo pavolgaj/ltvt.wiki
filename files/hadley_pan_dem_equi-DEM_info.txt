@@ -1,0 +1,18 @@
+File name: D:\Download\Moon Project\USGS\FTP Files - PigPen\Apollo_15_Hadley_Jan_2007\ISIS_images\hadley_pan_dem_equi.cub
+
+Data format: 16-bit signed integers (MSB first)
+Number of header bytes: 26112
+
+Number of lines (latitudes) : 5468 in steps of -0.000330°
+Number of samples per line (longitudes) : 5055 in steps of 0.000364°
+
+Longitude range (edge to edge) : 2.117364° left to 3.957094° right
+Latitude range (edge to edge) : 26.868898° top to 25.065666° bottom
+
+Base height : 1737.400 km
+Scale factor (raw height deviation data to kilometers) : 0.001
+Scaled no data value : -32.768
+
+Minimum height deviation: -3.083 km; found at Line 4245, Sample 1902
+Maximum height deviation: 0.994 km; found at Line 3526, Sample 4252
+

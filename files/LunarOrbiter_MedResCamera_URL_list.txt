@@ -1,0 +1,43 @@
+* List of web addresses of images calibrated in "LunarOrbiter_MedResCamera_Calibrations.txt"
+
+*  12 Jun 2008;  prepared by Jim Mosher (jimmosher@yahoo.com)
+
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/3121_med_raw.tif.gz, 3121_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4009_med_raw.tif.gz, 4009_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4053_med_raw.tif.gz, 4053_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4116_med_raw.tif.gz, 4116_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4128_med_raw.tif.gz, 4128_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4140_med_raw.tif.gz, 4140_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4152_med_raw.tif.gz, 4152_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4164_med_raw.tif.gz, 4164_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4187_med_raw.tif.gz, 4187_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4188_med_raw.tif.gz, 4188_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/4190_med_raw.tif.gz, 4190_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5021_med_raw.tif.gz, 5021_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5021_med_raw.tif.gz, 5021_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5022_med_raw.tif.gz, 5022_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5026_med_raw.tif.gz, 5026_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5028_med_raw.tif.gz, 5028_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5030_med_raw.tif.gz, 5030_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5053_med_raw.tif.gz, 5053_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5085_med_raw.tif.gz, 5085_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5124_med_raw.tif.gz, 5124_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5163_med_raw.tif.gz, 5163_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/Global/5181_med_raw.tif.gz, 5181_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_3132_med_raw.tif.gz, vhr_3132_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_3133_med_raw.tif.gz, vhr_3133_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_3134_med_raw.tif.gz, vhr_3134_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_3153_med_raw.tif.gz, vhr_3153_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5070_med_raw.tif.gz, vhr_5070_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5075_med_raw.tif.gz, vhr_5075_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5076_med_raw.tif.gz, vhr_5076_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5105_med_raw.tif.gz, vhr_5105_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5125_med_raw.tif.gz, vhr_5125_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5186_med_raw.tif.gz, vhr_5186_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5187_med_raw.tif.gz, vhr_5187_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5188_med_raw.tif.gz, vhr_5188_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5192_med_raw.tif.gz, vhr_5192_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5193_med_raw.tif.gz, vhr_5193_med_raw.jpg
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5204_med_raw.tif.gz, vhr_5204_med_raw.bmp
+http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/data/VH_data/vhr_5204_med_raw.tif.gz, vhr_5204_med_raw.bmp
+
