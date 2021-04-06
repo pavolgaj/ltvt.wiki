@@ -1,0 +1,653 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Go To Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="ToolsMenu.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="CircleDrawingTool.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Go To Window</h1>
+<p class="calibre5">
+In lunar views, the <strong class="calibre12">Go To</strong> window allows you to easily move the center of the view to a particular
+longitude and latitude or to any name listed in the current <a href="LunarFeatureFile.htm">Dot File</a> 
+(typically the IAU-USGS named lunar features list). It also provides a means to
+adjust the X-Y centering of the image in small increments.  When showing the
+<a href="EarthViewer.htm">Earth as viewed from the Moon</a>, most of the options
+are disabled, but you can still use it to mark the location of features by X-Y
+position or geographic longitude and latitude.
+</p>
+<p class="calibre5">
+You can access the <strong class="calibre12">Go To</strong> window in either of two ways:  by selecting
+this option from the <a href="ToolsMenu.htm">Tools menu</a> in the upper left of the 
+<a href="MainForm.htm">Main Window</a>,
+or by right clicking the mouse while it is pointed over the image area.  
+There is a difference between the two methods:  
+<ul class="calibre10">
+<li class="calibre11">If you <b class="calibre12">right click</b>, the current
+position of the mouse (at the time of the right-click) will be filled into the
+X-Y position boxes and the longitude and latitude boxes (if the mouse is on a
+valid longitude/latitude point -- the height of the current mouse point will also 
+be included if, and only if, a 3D DEM is being displayed)</li>
+<li class="calibre11">If you use the <b class="calibre12">Tools</b> menu, the last X-Y and longitude-latitude settings 
+will be retained.</li>
+</ul>
+The <b class="calibre12">right-click</b> method is appropriate if, for
+example, you want to generate an Aerial View of the area around the present mouse postion.
+The <b class="calibre12">Tools</b> method is appropriate if, after changing the centering or rotation, you want 
+to return to a feature or longitude and latitude you had previously located with <b class="calibre12">Go to</b>.
+</p>
+<p class="calibre5">
+However you arrive at the <b class="calibre12">Go To</b> window, there are two modes for specifying the
+location you want to view, and three modes for altering the viewing geometry after
+you have made that selection. It is also possible to simply mark the location on
+the current map without making any other alterations.
+</p>
+<p class="calibre5">
+If you know the <a href="SelenographicCoordinates.htm">selenographic longitude and latitude</a> 
+of the point you want to view, you may simply enter those values in the boxes in the lower half of the window.
+You may also wish to adjust the radial height of the point from the Moon's center.
+This can be done <em class="calibre6">only</em> if the current display is a DEM-generated 
+<a href="MainForm.htm#DEMin3D">three-dimensional image</a>.  In that case,
+an input box will be visible for entering the radius in kilometers, and the point will
+be projected to the correct height in the current view (this works for both Marking and
+Centering the 3D image).  There will also be a button for resetting this input to
+the default radius (the radius input does not affect the action of the GoTo box
+in any mode other than 3D DEM's).  
+</p>
+<p class="calibre5">
+If you are searching for a feature whose name you know, it is
+probably easier to use the drop down list of feature names in the upper half of
+the window.  This list is linked to the current <a href="LunarFeatureFile.htm">Dot File</a>.
+All the names in that file are listed as you can
+verify by clicking the down arrow.  
+If you are using the IAU-USGS Named Lunar Features file, it has been sorted in such a way
+that the first part of the list consists of the names of the primary craters and landing sites 
+of manned and unmanned missions to the Moon. These are followed by features in other
+IAU categories where the name is preceded by the a latinized designation of the type of 
+geologic feature, such as Catena or Rima.  You can learn what these names signify elsewhere.
+This is followed by a list of "dropped" or "disallowed" names for lunar features that
+are currently retained on the IAU-USGS website, but not recommended for use. Such names,
+including a long list of authors whose names were considered by never adopted,
+are listed in square brackets (e.g., <em class="calibre6">[Austen]</em>).  
+Finally this is followed by a very long list of what they USGS calls "satellite features".
+These consist of the name of a primary crater followed by a single capital letter 
+(ocassionally the satellite feature is larger than the primary one).
+</p>
+<p class="calibre5">
+Because the Named Lunar Features list is very long, the easiest way to use the list is to type in the first
+few letters of the feature you are looking through.  
+LTVT will automatically scroll down to the matching alphabetical position in the list. 
+The longitude and latitude values and map selection indicators will change depending
+on which item is highlighted. 
+You can either click on a different name in the list or press Enter or Esc to accept
+the currently highlighted item. 
+You can also move the currently highlighted item with the up and down arrows on
+the keyboard. 
+The selenographic coordinates of the most recently highlighted item in the dot-file 
+list will be in the longitude and latitude boxes.  
+</p>
+<p class="calibre5">
+You will quickly learn a few tricks.  For example, to find a satellite feature, type
+in the full name of the crater followed by a space.  Alphabetically the only matches will
+then be in the satellite features section of the file.  To find a non-crater feature,
+be sure to start with the latinized geologic descriptor.  For example, to find 
+Hadley Rille (latinized name Rima Hadley),
+you need to type "rima h" to get to the right section of the file.  Likewise to find a
+disallowed name, start with "[" .
+</p>
+<p class="calibre5">
+Once you have successfully clicked on a desired feature name, or manually entered
+a pair of coordinates in the longitude/latitude boxes, there are three different 
+things you can do.
+</p>
+<h2 class="calibre1">Limiting the Number of Entries</h2>
+<p class="calibre5">
+Depeding on the dot file you happen to be using, the number of entries needed to
+list all the points in the drop-down box can be quite large.  This is true, for
+example of the Clementine Altimeter data, and even more so of the 2005 Unified
+Lunar Control Network, with more than 250 000 entries.
+Because it takes a long time to populate the list with so many entries, it is desirable
+to have a means to limit the drop-down selections to a few points of special interest.
+This is the purpose of the <b class="calibre12"><i class="calibre6">Flagged entires only</i></b> check box.
+If checked, this restricts the items
+listed in the drop-down box to the specially flagged features in the
+current dot file that display when the Feature Size Threshold in the main window
+is set to -1 (flagged features have a non-null character in the first field).  The
+status of this box is <i class="calibre6">not</i> saved or restored with the other program options,
+but it <i class="calibre6">is</i> automatically checked when one first loads either
+"ClementineAltimeterData.csv" or "2005_ULCN.csv".  In the former case,
+no items are flagged, so the drop-down box is blank.  In the latter case,
+control points carried over from the 1994 ULCN are flagged, and so only those
+appear in the drop-down box.  To see all the points in the dot file, one
+has to manually uncheck this box, close the form, and then re-open it.
+</p>
+<h2 class="calibre1">Button Options</h2>
+<p class="calibre5">
+Clicking the <strong class="calibre12">Mark</strong> button will place a plus mark at the requested
+location on the current map, without making any other alterations.  You will be
+warned if the point requested is not on the visible disk with the current viewing
+geometry.  However, if it is visible but not within the limits of the current view
+it can, of course, not be plotted.  Unlike the normal feature dots, the crosses
+added by the Go To form are not added to the list of features that are automatically
+identified when you point the mouse at them.  This is because LTVT has no way to
+know if the final position you selected is actually a feature selected from the
+current Dot File or a manually entered value. You can adjust the size and color
+of the plus mark on the <a href="ModifyLabels.htm">Dots/Labels Preferences</a> page.
+</p>
+<p class="calibre5">
+The <strong class="calibre12">Center On</strong> button will  shift the X-Y center of the
+current projection so that the feature you want is in the center.  You can then
+zoom in on it by entering a number in the Zoom box in the Main Window and requesting a
+new <strong class="calibre12">Dot</strong> or <strong class="calibre12">Texture</strong> map.  The <strong class="calibre12">Center On</strong>
+option in no way alters the current viewing geometry, it simply shifts the current view left right or up down.
+You could accomplish the same thing by clicking on the feature on the map if you
+knew precisely where it was.  Note that LTVT will warn you (and reject your request)
+if you ask to shift the center to an object that is not visible in the current 
+projection.
+If the centering is successful, plus mark will automatically be placed at the
+center of the new image.  To erase the plus mark, click the <strong class="calibre12">Dot</strong> 
+or <strong class="calibre12">Texture</strong> button a second time.
+</p>
+<p class="calibre5"><i class="calibre6">Note: if, in the current projection, the requested location is on the Moon's farside,
+the <strong class="calibre12">Mark</strong> and <strong class="calibre12">Center On</strong> functions produce a red
+plus mark.</i></p>
+<p class="calibre5">
+The <strong class="calibre12">Aerial View</strong> button does something quite different.  It copies
+the coordinates of the feature you have selected into the sub-observer longitude/latitude
+boxes, then redraws the image using the current settings (Dots/Texture/Zoom).  This is
+no longer the Earth-based view you would see through a telescope.  Rather it is the
+aerial view that would be seen by a distant observer positioned directly over the
+requested feature.  However, the position of the sub-solar point is not altered, so
+you are seeing exactly the same lighting situation as before, only viewed from a 
+different perspective.  This is particularly useful for visualizing how the terminator
+runs between the features when it is close to the limb.
+</p>
+<p class="calibre5">
+Clicking <strong class="calibre12">Cancel</strong> will close the window without making any changes.
+</p>
+<div class="calibre22"></div><h2 class="calibre1">Map Section Information</h2>
+<p class="calibre5">
+To the right of the longitude/latitude input boxes, you will see fields showing
+the index numbers of standard lunar maps containing the indicated position.
+</p>
+<p class="calibre5">
+LTO refers to Lunar Topographic Orthophotomaps, a series of highly detailed maps
+prepared by U.S. Defense Mapping Agency Topographic Center in the 1973-1979 using 
+stereo-mapping techniques applied to photographic information returned by the 
+Apollo 15-17 missions to the Moon.
+The LTO charts follow a 
+<a href="http://the-moon.wikispaces.com/LAC+zone" title="Open site explaining this in a browser window" target="_blank">numbering system</a>, approved by the IAU, that was established 
+by the U.S. Air Force Aeronautical Chart and Information Center for their series of Lunar Aeronautical Chart
+(LAC) maps. The scheme covers the Moon in 144 sections, of which 44 charts, covering
+most of the Moon's earthward side, were actually published.  Near the Moon's equator, 
+the LAC zones cover 20 degrees in longitude by 16 degrees in latitude.
+</p>
+<p class="calibre5">
+The LTO charts further subdivide each LAC zone into 16 parts, first by dividing
+each LAC zone into four quadrants, indicated by the letters A..D, which are
+themselves each divided into four sub-quadrants designated by the numbers 1..4.
+Hence LTO chart 38B3 shows the third sub-quadrant falling within the second quadrant
+of LAC zone 38.  Of the 144x16 = 2304 LTO charts that can be imagined, a total of 215 
+were completed; all representing regions falling in a band within +/-30 degrees of the 
+Moon's equator, and primarily representing longitudes on the Moon's earthward side,
+but including some coverage of the Mare Crisium side of the Moon's farside. 
+</p>
+<p class="calibre5">
+In most cases, the LTO charts provide the best available data for "calibrating"
+Earth-based topographic measurements made by programs such as LTVT.  Each existing
+LTO chart covers a region of 5 degrees in longitude by 4 degrees in latitude and
+has contours at 100 m intervals.  Positions are said to be accurate to 160-500 meters
+horizontally and 30-115 meters vertically with respect to the April 1973 Apollo 15 Datum.
+</p>
+<p class="calibre5">
+The LTO charts are available on-line in the map resources section at the 
+Lunar and Planetary Institute (Houston) webstite:
+</p>
+<a href="http://www.lpi.usra.edu/resources/mapcatalog/" title="Open site in a browser window" target="_blank">http://www.lpi.usra.edu/resources/mapcatalog/</a>
+<p class="calibre5">
+In addition to the LTO charts, a few regions were plotted in even greater detail
+in the Lunar Topophotomap Series.  An index map giving an overview of the regions
+covered by these maps can be found by following the 
+<a href="http://www.lpi.usra.edu/resources/mapcatalog/LTO/references.html" title="Open LTO reference page in a browser window" target="_blank">References</a> link on the pages
+containing either of these series.
+</p>
+<p class="calibre5">
+Finally a few of the earlier LAC maps were redone using the more precise Apollo data.
+These were released as the Lunar Map (LM) Series (the original LAC charts were
+prepared in the early 1960's using Earth-based photography).  The LM maps follow the
+same LAC zone numbering system as the originals, so the LTO map code displayed in
+the LTVT GoTo box can be used to locate any of these materials (with the exception
+of the exact location of the few tiny regions covered by the Topophotomap Series).
+
+</p>
+<p class="calibre5">
+The Rükl numbers refer to sheets in Antonin Rükl's popular 
+<a href="http://the-moon.wikispaces.com/R%C3%BCkl" title="Open site explaining this in a browser window" target="_blank">Atlas</a> of the Moon's visible
+hemisphere.  Rükl's maps cover the Moon in eight rows with up to eleven columns 
+each, for a total of 76 maps (plus others not indicated here), each covering an 
+equal area in the unlibrated Xi-Eta system (see the next item). There are several
+websites with scanned copies of either all or part of Rükl's maps.
+</p>
+<p class="calibre5">
+We believe the indications of the LTO and Rükl map sections is correct, but in 
+some cases we have had to make guesses about where the map boundaries fall. 
+Please <a href="Contact_Support.htm">let us know</a> if the LTVT GoTo box gives erroneous
+information as to the map zone containing a particular longitude and latitude.
+</p>
+<h2 class="calibre1">GoTo by X-Y Position</h2>
+<p class="calibre5">
+In addition to the customary designation of lunar locations in terms of selenographic
+longitude and latitude, LTVT can be directed to move to a point by stating its X (horizontal)
+and Y (vertical) position on the screen.  The origin of this Cartesian system is the center
+of the simulated image with +X normaly to the right and +Y vertically up.  The scale is
+such that the radius of the Moon is exactly 1 unit.  When an unlibrated Moon (longitude and
+latitude of sub-observer point = 0,0) is drawn with north up, these X and Y values correspond
+to the <a href="X-Y.htm">Xi-Eta system</a> used in plotting features in many older lunar Atlases.
+</p>
+<p class="calibre5">
+The <b class="calibre12"><i class="calibre6">Redraw</i></b> button next to the X-Y data input boxes allows you to
+refresh the image in the main LTVT window without having to close the Go To dialog box.
+The new image will be centered in accordance with the values in the X-Y boxes, which
+may differ from the current centering.
+</p>
+<h3 class="calibre7">Interactively Adjusting the Centering of Images</h3>
+<p class="calibre5">
+If you place the cursor in the X- of Y- data box (by clicking on it, or using the
+<i class="calibre6">TAB</i> key), you can then use the <i class="calibre6">UP-DOWN</i> arrows on the keyboard to automatically
+increment or decrement the values they contain.  LTVT will automatically determine
+the amount of adjustment necessary to move the image left-right or up-down by one pixel.
+The increment can be increased by holding down certain combinations of keys:
+the increment is increased to 3 pixels if the <i class="calibre6">SHIFT</i> key is held down while pressing the 
+arrow keys, 9 pixels if the <i class="calibre6">CTRL</i> key is held down, and 27 pixels if <i class="calibre6">both</i> 
+the <i class="calibre6">SHIFT</i> and <i class="calibre6">CTRL</i> keys are held down.  Keep in mind that pressing 
+the <i class="calibre6">UP-DOWN</i> arrows increments/decrements the <i class="calibre6">numeric value</i> in the currently highlighted box.
+Unless the image is inverted, a larger Y value will move the image down and a
+larger X value will move it to the left.  
+Also, intuitively you might think that to move left or right you should press the <i class="calibre6">LEFT-RIGHT</i> 
+arrows, but this is not the case, because Windows needs those keys for editing the text in the boxes.
+So, to nudge the image left or right, you want to highlight the X box and use the
+<i class="calibre6">UP-DOWN</i> arrows.  Also, <i class="calibre6">increasing</i> X normally moves the center to the <i class="calibre6">right</i>,
+which shifts the image to the <i class="calibre6">left</i>, while increasing Y shifts the image down;
+but those relationships are reversed if the image is inverted (as can be requested
+in the <a href="DisplayOptionsForm.htm">Tools...Change cartographic options...</a> menu).
+</p>
+<p class="calibre5">
+The primary purpose of this interactive centering capability is to make it possible
+to accurately overlay images in two copies of LTVT running simultaneously.  A possible
+procedure for doing this is as follows:
+</p>
+<ol class="calibre13">
+<li class="calibre11">Start the two copies of LTVT and load into each one of the two images
+	  you want to compare.</li>
+<li class="calibre11">Make sure they are set to the same Zoom and Rotation.  If you want them
+	  to be re-mapped to the same geometery, make sure they are set for the same
+	  Sub-observer longitude and latitude (one easy way to accomplish all this is
+	  to load the same calibrated photo into both copies, and adjust them so the
+	  same view is displayed.  Then call up the second image in one of the two 
+	  copies.  If the second image is a calibrated photo, be sure to select the
+	  "Load without altering main window geometry" option.</li>
+<li class="calibre11">In the first copy, <i class="calibre6"><b class="calibre12">click</b></i> on some recognizable feature you want to be
+	  the center of the image (e.g., a small peak or crater).</li>
+<li class="calibre11">In the second copy, <b class="calibre12"><i class="calibre6">right-click</i></b> on the corresponding feature,
+	  and from the options presented, select <i class="calibre6">Go to location, mark or create aerial view...</i>.
+	  Press the <b class="calibre12"><i class="calibre6">Redraw</i></b> button to center the image on the desired feature.  Then 
+	  leave the dialog box open, but treat it as a floating toolbar and move it 
+	  to a convenient location on the screen.</li>
+<li class="calibre11">Use the <b class="calibre12"><i class="calibre6">ALT-TAB</i></b> keystroke combination (while holding down 
+	  <i class="calibre6"><b class="calibre12">ALT</b></i> press <i class="calibre6"><b class="calibre12">TAB</b></i>) to toggle between the two copies
+	  of LTVT.  Note whether the image with the floating <i class="calibre6"><b class="calibre12">GoTo X-Y</b></i> 
+	  toolbar needs to be moved left-right or up-down to make it match the other image.</li>
+<li class="calibre11">If a left-right correction is required, click on the X-value data entry box
+	  and then press the <i class="calibre6"><b class="calibre12">UP-DOWN arrows</b></i> on the keyboard to alter the value.
+	  Use <b class="calibre12"><i class="calibre6">ALT-TAB</i></b> after each correction to see if alignment has been
+	  achieved.  If larger corrections are required, hold down the <b class="calibre12"><i class="calibre6">SHIFT</i></b>
+	  key while pressing the arrows. This will increase the motion per keystroke by
+	  five times.</li>
+<li class="calibre11">Click on the Y-value data entry box, and repeat the preceding procedure
+	  to make the up-down centering match the positions in the other copy of LTVT.</li>
+</ol>
+
+To make small modifications to the centering of a single image, it is useful to
+first draw the image with the <a href="MainForm.htm#MarkCenter">Mark Center</a> 
+box checked in the main form.  Then right-click on the center mark and select 
+<i class="calibre6">Go to location, mark or create aerial view...</i>.  This should automatically
+set the initial X-Y values to the current image center, so that you can effectively
+scroll about that center in controlled increments using the present menu.
+
+<h2 class="calibre1">GoTo by Rükl Zone</h2>
+<p class="calibre5">
+This option was added primarily to assist in the preparation of maps for an
+LTVT-based project on <a href="http://the-moon.wikispaces.com/R%C3%BCkl+Index+Map" title="Open site in a web browser window" target="_blank">the-Moon Wiki</a>.
+It permits the current image to be centered on a position specified by the
+Rükl zone number (76 numbered rectangular zones as seen in orthographic
+projection at zero libration, based on Antonin Rükl's printed Atlas of the Moon), 
+either the center of an entire zone, or the center of one of the four quadrants 
+of the specified zone.  If the image is displayed in an atlas orientation with
+zero libration and rotation, the zone boundaries can be superimposed using the
+<strong class="calibre12">Rükl grid</strong> option in the <a href="ToolsMenu.htm#Rukl">Tools menu</a> 
+on the Main Form. Since the Moon is spanned by eight rows of Rükl zones
+from north to south, an LTVT <a href="MainForm.htm#Zoom">Zoom</a> of 8 will produce an image that spans exactly
+one Rükl zone vertically.  It will span more than one Rükl zone horizontally.
+A Zoom of more than 8 will show less than a full zone, while a Zoom of less than
+8 will show more than one zone vertically. Centering on most zones will be correct 
+no matter what rotation and Sub-Observer point are selected, but in general the 
+grid lines will not be.
+There are also some zones that include areas of sky around the Moon and which do
+not have well-defined central longitude-latitude positions.  A warning will be issued
+if you try to center on one of these ill-defined zones or quadrants.  LTVT will GoTo them in an
+X-Y mode (rather than by longitude-latitude), so the centering may be unexpected if
+the map is not being displayed with zero libration and rotation.
+</p>
+<p class="calibre5">
+Special options available in this menu include:
+<ul class="calibre10">
+<li class="calibre11">
+<strong class="calibre12">Auto-plot</strong> :  This automatically goes through the series
+	  of steps used for <em class="calibre6">the-Moon Wiki</em> project; namely, adding the Rükl grid, 
+	  overlaying and labeling the dots with the current dot and label preferences.
+	</li>
+<li class="calibre11">
+<strong class="calibre12">Next</strong> : moves to the next zone selection each time the button is
+	  clicked.  If in the <strong class="calibre12">Center</strong> mode, increments the Rükl
+	  zone number.  If one of the <strong class="calibre12">Quadrants</strong> has been selected,
+	  cycles from NW to NE to SE to SW, then increments the Rükl
+	  zone number and goes to the NW quadrant.  The button only changes the selection.
+	  To initiate the mapping process, click the <strong class="calibre12">Center</strong> button at the bottom of
+	  the form.
+	</li>
+</ul>
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="ToolsMenu.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="CircleDrawingTool.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

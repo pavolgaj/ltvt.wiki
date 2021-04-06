@@ -1,0 +1,507 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Changing File Associations Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="FilesMenu.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="PhotoCalibration_Form.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Changing External File Associations Window</h1>
+<p class="calibre5">
+This form, accessed by the <b class="calibre12">Files...Change External File Associations...</b> option
+in the menu at the upper left of the <a href="MainForm.htm">Main LTVT Window</a>
+allows you to check on and/or change all the <a href="WhatFilesAreNeeded.htm">external files</a> 
+that LTVT uses for plotting dots, drawing textures, and computing geometries; with the exception of 
+the <em class="calibre6">Digital Elevation Model</em> file which is specifed in a <a href="DemOptionsForm.htm">separate window</a>.
+</p>
+<p class="calibre5">
+The choices are divided into two categories:  Texture Files and Others.
+</p>
+<h2 class="calibre1">The Texture File Selection Buttons</h2>
+<p class="calibre5">
+For Texture Files there is an option to use a plain or a graphical file search
+dialog.  The graphical method gives you a thumbnail preview of the image file 
+contents but it can be very slow when browsing among large images.  This is one of
+the few options is available only on an as-needed basis.  Your current selection
+is not saved or restored as a default for the next time you run LTVT.
+</p>
+<p class="calibre5">
+When the texture files are actually used for creating lunar images in the 
+main LTVT window, there are several methods of "painting" on the simulation
+canvas. The default method seems fairly robust and appears to use less memory
+on native Windows systems, but has been found to fail (i.e. the texture images
+come out blank) on certain Windows emulators, such as Wine for Linux.  If you
+are experiencing problems loading or viewing texture images, try checking the 
+<b class="calibre12">Use Windows-emulator compatible rendering methods</b> checkbox.  This forces
+LTVT to use an alternative method of transfering the internal bitmaps to the
+visible canvas which may give better results.  Even if you are using a native
+Windows system you may wish to try this, as the alternative method may work
+better in some configurations.
+</p>
+<p class="calibre5"><i class="calibre6">Note: choosing the "Windows-emulator" mode also affects the way the date
+selection boxes work.  Based on user feedback we understand that some emulators
+running under Linux are incompatible with the entry of dates outside what the
+emulator regards as a "normal" range.  As a result, attempts to use the 
+<a href="SetYearForm.htm">Set Year Form</a> to set the date to early years
+may be rejected. Since some options are set at start-up, full implementation of 
+the switch between compatibility modes may require exiting LTVT and re-starting
+it with the new setting of the checkbox.</i></p>
+<p class="calibre5">
+The files listed as Texture 1, Texture 2, and Texture 3 correspond to the three
+radio buttons under the <b class="calibre12">Dots</b> / <b class="calibre12">Texture</b> / <b class="calibre12">Overlay Dots</b> buttons
+on the <a href="MainForm.htm">Main Form</a>.  You can change both the files that
+are used and the captions that
+appear next to the buttons in the Moon Display section of the main LTVT window, 
+to help you remember what files you have associated with them.  
+The radio buttons are connected
+to the <b class="calibre12">Texture</b> button on the <a href="MainForm.htm">Main Form</a>, and
+control which of three possible reference maps is used to draw the intensities.
+</p>
+<p class="calibre5">
+For <strong class="calibre12">Texture 1</strong> and <strong class="calibre12">Texture 2</strong>, the files selected 
+via this form <b class="calibre12">must</b> be in the -180 to +180° (horizontal)
++90 to -90° (vertical) simple cylindrical format explained under 
+<a href="TextureFiles.htm">About Texture Files</a>.
+</p>
+<p class="calibre5">
+<strong class="calibre12">Texture 3</strong> has additional input boxes that permit using a 
+simple cylindrical format texture file that covers only a portion of the Moon's
+surface. <strong class="calibre12">Left lon.</strong> specifies the 
+<a href="SelenographicCoordinates.htm">selenographic longitude</a> along the right
+margin, while <strong class="calibre12">Right lon.</strong> is the longitude along the right margin.
+The values that are entered will be internally converted to a -180..+180° system, 
+and it will be assumed that the left margin is to the west of the right margin.
+That is, if the left margin is +10° and the right margin is -10° it will 
+be assumed the map runs from +10° to -10° in an eastward direction (a
+span of +340°) rather than from +10° to -10° in a westward direction (a
+span of -20°).  <strong class="calibre12">Top Lat.</strong> and  <strong class="calibre12">Bottom Lat.</strong> 
+similarly refer to the latitude at the top and bottom of the texture map. The values
+must be in the range +90..-90°.
+As an example, the file "clem_uvvis_bmap_N15_045_warp.bmp" derived from
+"clem_uvvis_bmap_N15_045_warp.tiff" at the USGS 
+<a href="http://webgis.wr.usgs.gov/pigwad/down/moon_warp_clementine_750nm_basemap.htm" title="Open page in a web browser window" target="_blank">Warped Clementine website</a> 
+represents a 30° wide square of simple cylindrical projection centered at
+15°N, 45°E.  The correct entries for displaying this file are Left Lon. = 0,
+Right Lon. = 30, Top Lat. = 60, Bottom Lat. = 30.
+</p>
+<p class="calibre5">
+If LTVT is currently in a mode for displaying 
+<a href="TargetPlanetSelectionForm.htm">a planet</a> other than the Moon, and if
+that planet has different polar and equatorial radii, a checkbox will appear 
+next to Textures 1-3 for indicating the latitudes in the texture file are
+"planetographic."  Otherwise LTVT assumes the rows in the texture file represent what
+are called "planetocentric" latitudes.  The planetocentric latitude of a surface point is simply the
+angle that a line from the planet's center to that surface point makes with respect to the equatorial plane of 
+the planet.  Planetographic latitudes (the kind used on Earth) are calculated in
+a more complex way, referenced to the elliptical shape defined by the polar and equatorial radii.
+When the polar radius is smaller than the equatorial one, planetographic latitudes are systematically
+greater than the planetocentric ones, the difference being largest around 45° 
+latitude and vanishing at the equator and poles.
+LTVT always looks for planetocentric latitudes. Checking this box instructs it
+to make the correction necessary to find the proper line in a planetographic texture file.
+</p>
+<p class="calibre5">
+<strong class="calibre12">Earth Texture</strong> specifies the file used for rendering
+<a href="EarthViewer.htm">images of the Earth</a>.  Like <strong class="calibre12">Texture 1</strong> 
+and <strong class="calibre12">Texture 2</strong>, it
+ <b class="calibre12">must</b> be in the -180 to +180° (horizontal)
++90 to -90° (vertical) simple cylindrical format explained under 
+<a href="TextureFiles.htm">About Texture Files</a>.  The planetographic issue does
+not arise here because of the limited use made of the Earth Texture.  
+Although the Earth will be represented as a sphere (causing some
+slight geometric distortion compared to the way it would actually appear in projection) 
+the displayed latitude of each pixel will be the 
+(planetographic/"geographic") one found in the file.
+</p>
+<p class="calibre5">
+Note: LTVT can also render simulations using <a href="PhotoCalibration_Form.htm">user-calibrated photos</a>
+or images taken from Earth. When such an image is <a href="CalibratedPhotoSelection_Form.htm">loaded</a>, 
+a fourth Texture radio button appears in the main LTVT window and it is labeled with the name of the file chosen.
+<b class="calibre12">User-calibrated photos are treated differently and are incompatible with the three 
+texture buttons referred to on the Changing File Associations form.</b>  
+They are <em class="calibre6">not</em> in simple cylindrical projection.
+<b class="calibre12">Do not assign a user-calibrated photo to one of the three main texture buttons.</b>
+</p>
+<p class="calibre5">
+Also note that changing a texture file association does not instantly confirm that the
+file exists or is usable.  
+In the LTVT Main Window, the caption next to the radio button will be gray until
+you click the <b class="calibre12"><i class="calibre6">TEXTURE</i></b> button with that selection chosen.
+If and only if the file can be successfully loaded into memory will the caption
+turn into normal black type.
+</p>
+
+<h2 class="calibre1">The OTHER External File Selection Buttons</h2>
+<p class="calibre5">
+The files that can be specified in the <b class="calibre12">Other External Files</b> section control
+a variety of LTVT functions.  In all cases you will see the file currently being
+used for that purpose.  To substitute a different file, simply click on the 
+desired button.
+</p>
+<p class="calibre5">
+The files in this category include:
+</p>
+<ul class="calibre10">
+<li class="calibre11"><b class="calibre12"><a href="LunarFeatureFile.htm">Dots/Names</a></b>: the "dot file" is
+	  one of the central concepts of LTVT.  It is a list of the positions, 
+	  dimensions and names of features that can be overlaid on the lunar imagery.
+	  Clicking the present button lets you specify which dot file you wish to use.
+	  The names it contains will appear in the <b class="calibre12"><i class="calibre6">GoTo</i></b> box, and it will be used both
+	  in the dots mode and when you ask to <b class="calibre12"><i class="calibre6">Overlay Dots</i></b> on a texture image.
+	  The dot file is typically changed to switch from IAU names to lunar control points
+	  (used for precise calibration of images), or altimeter data (to study elevation
+	  variations).  Internally, the dot file must be in what is called "comma-separated-
+	  values" (<a href="CSV_files.htm">CSV</a>) format, but the file name extension can be anything.  The file
+	  selection dialog provides options for displaying *.CSV, *.TXT and all extensions.
+	  </li>
+<li class="calibre11"><b class="calibre12"><a href="PhotosessionsSearchForm.htm">Photo Search</a></b>: the
+	  <b class="calibre12"><i class="calibre6">Search for Photos</i></b> button in the main window provides a 
+	  capability to automatically scan of list of photo date/times to discover
+	  ones in which a particular feature will be seen in a particular lighting.
+	  Clicking the present button lets you specify the file containing the
+	  list that will be searched. Again, internally, the file must be in CSV format, 
+	  but the file name extension can be anything.  The file
+	  selection dialog provides options for displaying *.CSV, *.TXT and all extensions.</li>
+<li class="calibre11"><b class="calibre12"><a href="CalibratedPhotoSelection_Form.htm">Calibrated Photos</a></b>: 
+	  this file is used for storing the
+	  calibration data generated when you calibrate both Earth-based 
+	  <a href="PhotoCalibration_Form.htm">user photos</a> 
+	  (or orthographically projected map/charts) and
+	  <a href="SatellitePhotoCalibration_Form.htm">satellite photos</a>.
+	  The same file forms the basis of the list you see when you subsequently go to
+	  <a href="CalibratedPhotoSelection_Form.htm">load a calibrated photo</a>. 
+	  By changing the file selection using the current form you can, if you wish,
+	  establish different files for different categories of images:  e.g., full disk
+	  photos, orthographic maps, satellite photos.  Or, by leaving the selection
+	  unchanged you can accumulate all calbirations in a single long file. 
+	  If the file specified in the current dialog does not exist, you will be
+	  prompted to create it the first time you attempt to save calibration data.</li>
+<li class="calibre11"><b class="calibre12"><a href="SetLocationForm.htm">Obs Locations</a></b>: As explained at
+	  this link, in the <b class="calibre12"><i class="calibre6">Change Location</i></b> window LTVT provides
+	  the possibility of selecting observer locations from a drop-down list.
+	  The list is generated from a simple text file of site locations and names.
+	  This button allows you to specify the Observer Locations file you wish to
+	  use.  The observer location is significant if and only if you ask LTVT to
+	  automatically compute the viewing geometry.</li>
+<li class="calibre11"><b class="calibre12"><a href="JPL_EphemerisFiles.htm">JPL Ephemeris</a></b>: LTVT uses ephemeris
+	  files internally to compute the geometry of lunar viewing (Moon's orientation
+	  and Sun angle) on the basis of a user supplied location and Universal Time.
+	  Such a file is <i class="calibre6">not</i> required if you manually enter the positions of
+	  the sub-observer and sub-solar points.  
+	  This file selection differs from the others in the list in that because the
+	  JPL files cover spans of 50 years each, more than one file may be required.
+	  If the user-supplied time does not fall within the span of the file currently
+	  being used, LTVT will automatically look for the correct file in the same
+	  directory.  LTVT will prompt for an ephemeris file if and only if an
+	  appropriate one cannot be found in the same directory as the last one 
+	  loaded.</li>
+<li class="calibre11"><b class="calibre12"><a href="TAI_Offsets.htm">TAI Offsets</a></b>: used for adjusting
+	  Universal Time to the Ephemeris Time used by the JPL Ephemeris.  It is
+	  possible to operate LTVT without specifying a TAI Offset file.  In that 
+	  case a fixed offset is used.</li>
+</ul>
+<h2 class="calibre1">Closing the Form</h2>
+<p class="calibre5">
+Clicking the <b class="calibre12">OK</b> button will change the file associations to whatever is
+specified on the form;  while clicking <b class="calibre12">Cancel</b> (or the normal close window "x"
+in the upper right corner) will close the form without making any changes.
+</p>
+<p class="calibre5">
+If you wish LTVT to use your current File Associations as the defaults the next
+time you run the program, click <b class="calibre12">Save as Default</b>.  You can restore the last
+saved options at any time by clicking <b class="calibre12">Restore Defaults</b>.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="FilesMenu.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="PhotoCalibration_Form.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

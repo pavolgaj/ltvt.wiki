@@ -1,0 +1,361 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Adding Ephemeris Files - Step by Step</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="AccessingHelp.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="TextureFilesStepByStep.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Adding Ephemeris Files - Step by Step</h1>
+<p class="calibre5">LTVT uses <a href="JPL_EphemerisFiles.htm">JPL ephemeris files</a> for
+computing the viewing/lighting geometry.  Each of these files, from the JPL DE405 series,
+covers a 50-year span of time. The files are about 4.7 MB each. If you ask LTVT to compute a geometry for a
+date for it which it does not have a JPL file, it will have to prompt you for it.</p>
+<p class="calibre5">LTVT should prompt you with the name of the file it requires.  There are two possibilities
+for how you should respond:</p>
+<h2 class="calibre1">If you already have the file on your hard drive ...</h2>
+<ol class="calibre13">
+<li class="calibre11">In the file opening dialog, browse to the folder containing the requested file.</li>
+<li class="calibre11">When you see the file you want, click <b class="calibre12">Open</b>.</li>
+<li class="calibre11">LTVT should proceed normally and complete its computation.</li>
+<li class="calibre11">If the current folder is the normal location where you want LTVT to
+     look for JPL ephemeris files then tell it to remember the location by using
+     the <a href="SavingOptions.htm">Save Options</a> function under the <b class="calibre12">Files...</b> menu
+     on the Main Page.  As long as the other JPL files LTVT may need are in the
+     same folder, it should not have to prompt you again.</li>
+</ol>
+<p class="calibre5">
+Note: rather than following the file opening prompts, the location of the the 
+JPL ephemeris files, and all other external files used by LTVT can be specified 
+and/or modified using the <a href="ChangingFilenames.htm">Files...Change External File Associations</a> 
+menu in the main LTVT window.
+</p>
+<h2 class="calibre1">If you do not yet have the required file ...</h2>
+<ol class="calibre13">
+<li class="calibre11">Click on the following link to open the JPL DE405 Ephemeris File Transfer
+   Protocol (FTP) site in your web browser: </li>
+<a href="ftp://ssd.jpl.nasa.gov/pub/eph/export/unix/" title="Open JPL FTP site in your web browser" target="_blank">ftp://ssd.jpl.nasa.gov/pub/eph/export/unix/</a>
+<li class="calibre11">You should see a listing of files much like for a folder on your own hard drive.</li>
+<li class="calibre11">Look carefully through the list to find the requested file.  It should
+   have a name something like "<b class="calibre12">unxp2000.405</b>" for the years 2000-2050.</li>
+<li class="calibre11">When you have found the file you need, double-click on it.</li>
+<li class="calibre11">Windows should prompt you to download the file to your hard drive.</li>
+<li class="calibre11">Download it to your LTVT folder (or, if for some reason you have your JPL files in
+   a different folder, to that folder).</li>
+<li class="calibre11">Tell LTVT to <b class="calibre12">Compute Geometry</b> again, and the request should be successful.</li>
+</ol>
+<p class="calibre5">An alternative way of downloading the file from the JPL FTP folder (instead of
+double-clicking on the file name) is to try dragging the file from the FTP folder
+(on the internet) to your LTVT folder (on the local hard drive).</p>
+
+<h2 class="calibre1">Testing Your Download</h2>
+<ol class="calibre13">
+<li class="calibre11">If the file you downloaded is <b class="calibre12">unxp2000.405</b>, then the <b class="calibre12">Current UT</b>
+   button in the upper left of the LTVT Main Form should now work.  This button
+   should automatically enter the current Universal Date/Time from your computer's
+   system clock (they seem to be synchronized through the internet now days) into
+   the LTVT Date/Time boxes, recompute the geometry and refresh the simulated image.</li>
+<li class="calibre11">The positions of the Moon and Sun in the local sky (shown in the upper right
+   of the LTVT Main Form will only be correct if you have set the observer location
+   to the correct position.  Check this with the <a href="SetLocationForm.htm">Change Location</a> button.</li>
+<li class="calibre11">If the JPL file you downloaded is for some other period of time, try entering
+   dates from that 50-year span in the LTVT Date/Time boxes and clicking <b class="calibre12">Compute Geometry</b>.
+   LTVT should be able to successfully complete the computation.</li>
+</ol>
+<br class="calibre3"/>
+<p class="calibre5">For more information about JPL files, see the <a href="JPL_EphemerisFiles.htm">JPL ephemeris files</a>
+help topic.</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="AccessingHelp.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="TextureFilesStepByStep.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

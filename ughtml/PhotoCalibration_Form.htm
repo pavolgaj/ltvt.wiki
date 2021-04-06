@@ -1,0 +1,694 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The User Photo Calibration Window </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="ChangingFilenames.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="SatellitePhotoCalibration_Form.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The User Photo Calibration Window </h1>
+<p class="calibre5">
+<b class="calibre12"><i class="calibre6">Note: the image in this window is resizable.  To change the amount of the
+user photo that can be seen on the screen simply drag one of the outer corners of the
+form with the mouse.</i></b>
+</p>
+<p class="calibre5">
+This form, accessed under 
+<a href="MainForm.htm">Tools...Calibrate a user photo...</a>  
+on the main LTVT form, allows any undistorted Earth-based photo of the Moon to be calibrated
+for <a href="CalibratedPhotoSelection_Form.htm">loading</a> into LTVT.  Once loaded
+the user-supplied photo acts just like any other <a href="TextureFiles.htm">texture map</a>:  
+it can be used for
+creating simulated views from any angle, and any of the measurements or overlays
+possible on a standard texture map are equally possible directly on the user's photo.
+The only difference is that the standard reference textures cover the entire Moon,
+whereas the user's photo will cover at most half (the visible hemisphere), and often
+much less.  In the simulation the, area without user-supplied intensity information
+is indicated by a uniform user-selectable "no-data" color, with a default of cyan.
+</p>
+<p class="calibre5">
+For close-up views of the Moon taken from space you want to use the 
+<a href="SatellitePhotoCalibration_Form.htm">Satellite Photo Calibration Form</a>
+rather than this one.  For maps such as the LAC and LTO charts produced by the 
+Defense Mapping Agency you want to use the 
+<a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>.
+</p>
+<p class="calibre5">
+The calibration data is maintained in a user-selectable text file. The default is
+PhotoCalibrationData.txt, but it can be altered in the 
+<a href="ChangingFilenames.htm">Tools...Change External Files Associations...</a> menu.
+So you can have many different collections of calibrated photos, if you wish.
+The file itself consists of a series of lines in a <a href="CSV_files.htm">comma separated format</a>.
+The format is explained in more detail in the file header.
+Because there is, at the moment, no mechanism from within LTVT for deleting faulty
+calibrations, if you wish to do so, you will have to open this file with a plain
+text editor, such as NotePad or WordPad, and make the deletions manually.  Editing of 
+the data is also possible, but not normally recommended.  Please <b class="calibre12">do not</b> edit
+this file with a spreadsheet program such as Excel.  Re-saving it from such a program
+can completely alter the format, making it unreadable by Excel.  It is also, of
+course, always wise to keep a backup copy of your calibration data in case something
+goes wrong and you want to return to an earlier state.
+</p>
+<p class="calibre5">
+The calibration process is very simple, and begins by clicking the <b class="calibre12"><i class="calibre6">Open</i></b> 
+button to browse for the photo you want to calibrate for display in LTVT.  
+Any file acceptable to the file-opening dialog can be loaded; but for the projection
+to make sense to LTVT it has to be an undistorted Earth-based image of the Moon
+taken from a known location at a known time.
+</p>
+<p class="calibre5">
+If the loaded image exceeds the size of the viewing window, scroll bars will appear
+at the left and/or bottom as needed.  In addition, three buttons are always present which
+allow you to adjust the size of the image:
+</p>
+<ul class="calibre10">
+<li class="calibre11"><b class="calibre12">0.5 X</b> :  reduces the size of the image by a factor of two.  
+   	This may be useful for gaining an overview of the image being calibrated.
+	</li>
+<li class="calibre11"><b class="calibre12">1:1</b> : restores the image being calbrated to its original pixel scale.
+	  Note that due to truncations errors, a series of 0.5X reductions to something
+	  less than the original size, followed by a series of 2X magnifications may not
+	  return precisely to a 1:1 ratio.  Clicking the present button will always
+	  correct that situation.
+	</li>
+<li class="calibre11"><b class="calibre12">2 X</b> :  increases the size of the image by a factor of two.  
+   	This may be useful for precise positioning of the cursor before clicking on a feature.
+	</li>
+</ul>
+<p class="calibre5">
+If you are working with a large 
+image, and there is a feature of particular interest, you may find it helpful to 
+adjust the scroll bars to center it in the viewing window before increasing the 
+zoom.
+If both the old and the new image, after changing the zoom, 
+exceed the size of the viewing window, then the scroll bars will be automatically 
+adjusted to maintain the current centering.  
+Regardless of the current zoom (which is always indicated to the
+right of the zoom buttons), the pixel positions reported on the calibration 
+form always refer to positions in the image at its original pixel scale.
+</p>
+<p class="calibre5">
+After you have loaded the file you will begin to see a four step process unfold
+in the panel to the right.  Note that the steps require switching back and forth
+between the LTVT Main Window and the Calibration Window.  Although it is possible
+to do this by clicking on the windows with the mouse, it is much more convenient
+to do so with the keyboard.  To switch from the Calibration Window to the Main 
+Window, use the <b class="calibre12">CTRL-TAB</b> keystroke combination (press the key labeled <i class="calibre6">Tab</i> 
+while holding down the one labeled <i class="calibre6">Control</i>). If this does not work, press
+<b class="calibre12">TAB</b> then <b class="calibre12">CTRL-TAB</b>. 
+</p>
+<h2 class="calibre1">Step 1</h2>
+<p class="calibre5">
+Here you are asked to enter the date and <a href="Why_UT.htm">universal time</a> 
+at which the photo was taken.  You are also asked for the coordinates (on Earth)
+of the observing site.  LTVT will use this information when you get to Step 4 to
+calculate the exact geometry under which the photo was taken.  This, in turn determines
+the amount of foreshortening that was present, and how the intrinsic X-Y coordinates
+of the image can be converted to selenographic longitude and latitude.
+</p>
+<p class="calibre5">
+If you have already set the observer location in the main LTVT form, then you can
+simply press the <b class="calibre12"><i class="calibre6">Copy From Main Screen</i></b> button.  This will also copy
+the date and UT, so make sure they are correct for the photo you are working with.
+</p>
+<p class="calibre5">
+An accurate setting of the date, time and observer location is essential for
+a successful calibration because it determines the sub-observer point that will
+be stored in the calibration file, and that, in turn completely determines the
+expected pattern of lunar features as seen from Earth.  The remaining steps 
+merely determine the magnification and rotation of the actual pattern relative
+to this expected one.
+</p>
+<p class="calibre5">
+Normally the location of the sub-observer point is automatically calculated from
+the date/time and observing location you provide, but in some circumstances you 
+may know the location of the sub-observer point (that is
+the viewing geometry) but not know the date and time.  An example is a lunar atlas
+in which features have been plotted as they would be seen from Earth with zero
+librations.  In such circumstances, the User Photo Calibration Window provides a
+way to manually enter the sub-observer coordinates.  You do this by entering "-999"
+for the observer elevation.  If you do so, the preceding observer longitude/latitude
+will be taken as a point on the Moon rather than as a position on Earth.  For example,
+in the example of the lunar atlas you could enter observer longitude = 0, 
+observer latitude = 0, observer elevation = -999.  That would tell LTVT that the
+image being calibrated represents the Moon as seen from directly over its center.
+</p>
+<p class="calibre5">
+The date/time also affects the determination of the sub-solar point, which affects
+sun angles, but not geometry.  In the lunar atlas example, it is not possible to
+interpret shadow lengths, even if they are portrayed on the images, because the 
+intended date/time and hence the sun angle are unknown.
+</p>
+<h2 class="calibre1">Step 2</h2>
+<p class="calibre5">
+In this step you establish a correspondence between a known selenographic longitude
+and latitude and the X-Y system of rows and columns of pixels in your photo.  To
+establish a point of know longitude and latitude, the easiest procedure is to open
+a texture map of known calibration in the LTVT main window.  Although far from
+perfect, the Clementine basemap is suitable for this because it covers the whole
+more and is usually easier to correlate with photos than the Shaded Relief map.
+The key to the procedure is to identify the same feature in both the pre-calibrated
+reference map and in the photo to be calibrated.  You should also keep in mind
+that you will be using two points, and it is wise to choose ones that are both
+definite and widely spaced (so that LTVT can estimate the scale and orientation
+of the photo as accurately as possible).
+</p>
+<p class="calibre5">
+The most accurate calibrations are obtained using the dots from the 
+<a href="LunarFeatureFile.htm">Unified Lunar Control Network</a> (ULCN).
+In that case you can use the Shaded Relief or Clementine map to determine what 
+the dots are meant to represent, but you will probably notice that these images
+are not perfectly aligned with the ULCN.
+</p>
+<p class="calibre5">
+Once you have located an identifiable feature in the main reference map, the best
+procedure is to carefully position the mouse pointer over it and right-click on it.
+In the ensuing menu, select the <b class="calibre12"><i class="calibre6">Set Reference Point</i></b> option.  This will
+silently record the selenographic coordinates of that point (if you want to review 
+the reading go to <b class="calibre12">Tools...</b> or right-click again to view the 
+<a href="MouseOptionsForm.htm">Mouse Options</a> menu, where you will see the
+current Reference Point displayed).  Now go back to the Calibration Window, and 
+in the Step 2 area click <b class="calibre12"><i class="calibre6">Copy From Main Screen</i></b>.  The reference point
+coordinates from the Main Window will be automatically transfered to the Calibration 
+Window.  Now, in the Calibration Window, move the mouse pointer to the corresponding
+point in the image to be calibrated and click on it.  You will see a red "+" mark 
+appear, and the X-Y pixel coordinates of that point will be copied to the appropriate boxes.
+This will also make visible the Step 3 area.
+</p>
+<p class="calibre5">
+If you are using ULCN, in the main window you want to set the reference point on
+the ULCN dot, rather the feature it corresponds to in the Shaded Relief or Clementine
+image.  This is because it is the dot that has the correct coordinates.
+You can do this very easily by using the <b class="calibre12"><i class="calibre6">Nearest dot --&gt; reference point</i></b> 
+option in the <a href="ImageRightClickMenu.htm">right-click menu</a>.
+You then transfer the dot coordinates to the Calibration Window, as explained above,
+and identify the feature referred to in the ULCN.  Then when the load the calibrated
+photo, the ULCN dots will fall exactly on the intended features.  In other words,
+your user-calibrated photo will be more accurate than the professional products.
+</p>
+<h2 class="calibre1">Step 3</h2>
+<p class="calibre5">
+This step is identical to the previous one except that you pick the second of the
+two points.  
+Try to choose points as far apart as possible.  The larger the baseline LTVT
+has to work with, the more accurately it can establish the scale and rotation
+angle.
+</p>
+<h2 class="calibre1">Step 4</h2>
+<p class="calibre5">
+When you have finished selecting the two points, LTVT has nearly all the information
+it needs to calibrate your photo.  The viewing geometry is calculated at this 
+point.  From this LTVT knows how the lunar features are projected onto the image plane, 
+the only unknowns being the scale and orientation of the image frame.  The two 
+calibration points are sufficient to tell it this.  LTVT also needs to be told whether
+your image is a normal or a mirror reversed one (two points are not sufficient to determine 
+this). You make this selection with the "mirror image" check-box.  If you change the mirror-image
+setting this will also trigger a re-computation of the geometry.
+</p>
+<p class="calibre5">
+An <strong class="calibre12"><em class="calibre6">Add Note</em></strong> button will also be available in Step 4.  Clicking this
+button opens a <a href="CommentEntryForm.htm">Comment Entry Form</a> in which you
+can enter a line of text information that will be stored to disk at the end of the line of calibration data
+when you click <b class="calibre12"><i class="calibre6">Save</i></b>.  The added note will be viewable when the
+image is retrieved with the <a href="CalibratedPhotoSelection_Form.htm">Calibrated Photo Selection</a> form.  
+If you do not click the button, no comment will be added.  
+If you enter a comment and change your mind, you can also avoid adding
+the note by changing it to a blank entry.
+</p>
+<p class="calibre5">
+Whenever the Step 4 radio button is "on" you will see a live read-out of 
+selenographic coordinates as you move the mouse over the image being calibrated.
+Ideally the numbers you see should agree exactly with the ones you see in the
+main window when the mouse is pointed at the corresponding feature.  Make sure that
+you have a reasonable calibration, and then click <b class="calibre12"><i class="calibre6">Save</i></b>.  Your calibration
+data will automatically be appended to the calibration data text file specified in the
+<a href="ChangingFilenames.htm">Change External File Associations...</a> window.  
+If the file does not exist, you will be warned that it is about to be created.
+</p>
+<p class="calibre5">
+This completes the calibration process.  You can now view the calibrated photo 
+in LTVT simply by going to the 
+<a href="CalibratedPhotoSelection_Form.htm">Files...Load a calibrated photo...</a>
+window from the LTVT main menu.
+You can verify you have an accurate calibration by overlaying the dots from the
+ULCN in any view.
+</p>
+<p class="calibre5">
+<b class="calibre12">Note:</b> before clicking <b class="calibre12">Save</b>, you can re-do any of the operations in Steps 1-3
+simply by highlighting the radio button you want to modify.  To see the effects of
+you changes, you then need to re-click the Step 4 button and check the plausibility
+of the coordinate read-out as the mouse is moved over the image.  Unfortunately there
+is no easy way to modify the calibration of a previously-calibrated photo, other than
+by manually editing the <b class="calibre12">Photo Calibration Data</b> disk file -- a somewhat 
+intimidating process.  If you do so, note that the date, time and observer location
+listed in the file are, at present, used only for display purposes.  The geometry 
+with which it is initially drawn when loaded into LTVT is determined solely by 
+the longitude and latitude of the sub-observer and sub-solar points listed in the
+calibration file.  However, if you subsequently tell LTVT to <b class="calibre12">Compute Geometry</b>
+it will base the calculation on the date, time and observer location currently
+specified in the Main Window, which may (optionally) be those specified in the
+data file of a user-calibrated photo.
+</p>
+<h2 class="calibre1">Some Variations</h2>
+<p class="calibre5">
+There are many possible variations to the above procedure.  
+For example, if you have been given calibration data by someone else (i.e.,
+the pixel position at which a particular feature appears) you can enter that
+data manually in Steps 2 and 3.
+</p>
+<p class="calibre5">
+Another possibility is that you have a number of photos or drawings or the same
+region that you want to calibrate.  In that case, after registering one image
+to the ULCN you will probably find it easier to register the remaining pictures
+to the first picture rather than registering them each, individually, to the
+ULCN.  This is because once you have a well calibrated photo you will have a
+much greater wealth of "control points" to choose from.  
+</p>
+<p class="calibre5">
+Another possibility is that you may wish to know exactly where a particular
+feature in your photo falls on, say, the Clementine basemap.  In that case,
+even though we know the Clementine map is imperfect, you may choose to copy the
+coordinates from it and use them for your calibration points.  The coordinates
+read from your "calibrated" photo will then be imperfect, but they will agree
+exactly with the Clementine ones, so that if you overlay the images they will
+match exactly.  But because the coordinate positions are not quite right, the
+sun angle and shadow length estimates made from it will be a little off.
+</p>
+<p class="calibre5">
+There is no restriction on the number of times you can calibrate a given photo.
+Each time you press the "Save" button it will produce a new entry in the
+calibration file. So you can have one version registered to the ULCN and another
+registered to the Clementine basemap.  However, this can get confusing since
+they are listed by file name, which will be the same in both cases.
+</p>
+<p class="calibre5">
+To remove calibrations you no longer want, open the calibration data file with
+a simple text processor, such as NotePad or WordPad, and delete the unwanted
+line(s).  Although the file is maintained in a comma-separated-value text format,
+it is best <i class="calibre6">not</i> to open it with a spreadsheet program such as Microsoft
+Excel.  This is because different conventions are used for the decimal point and
+the field separator in different countries, and when you re-save the edited file
+(if you were able to open it at all), the spreadsheet program may change the
+format into something LTVT cannot read.
+</p>
+
+<h2 class="calibre1">Examples of Images that can be Calibrated with this Form</h2>
+<ul class="calibre10">
+<li class="calibre11">
+	  Any photo of the Moon taken from Earth for which the date, time and observer
+	  location are known.  The less distortion the image contains, the better the
+	  calibration will be.  Images taken with a detector (film or CCD) directly 
+	  at the prime focus of the telescope will generally have less distortion than 
+	  those taken with additional optics through the eyepiece.  A good collection
+	  of Earth-based photos covering the Moon's entire near side at a variety of
+	  sun angles can be found in
+	  the <a href="http://www.lpi.usra.edu/resources/cla/" title="Open page in a web browser window" target="_blank">Consolidated Lunar Atlas</a>, 
+	  freely available from the NASA-affiliated Lunar and Planetary Institute in Houston.
+	  Nearly all of these photos were taken from the Catalina Observatory of the
+	  Lunar and Planetary Laboratory of the University of Arizona. The location of
+	  that observatory is included in the prototype 
+	  <a href="SetLocationForm.htm">Observer Locations List</a> provided on the LTVT
+	  download page.
+	  Unfortunately the versions of these images available from the LPI website
+	  suffer from large systematic geometric distortions:  that is the pattern of lunar craters
+	  does not very accurately match the pattern expected for the date and time of
+	  observation.  We do not know if these distortions are present in the printed
+	  pages or were introduced when the images were created for distribution over
+	  the web.  In any event, they make this fine collection of photos less useful
+	  than it might otherwise be.
+	  Hundreds of thousands of additional Earth-based lunar photos can be found 
+	  on the web, although some effort may be required to determine the date, time 
+	  and observer location.
+	  Before starting the calibration it is wise to use the <b class="calibre12">Compute Geometry</b>
+	  button in the main LTVT window to check that the stated information would
+	  place the Moon at a reasonable place in the sky (Moon above horizon, Sun
+	  below horizon) from the suspected observing location and that the lunar phase
+	  approximates that shown in the photo.  You will find that the information
+	  posted is not always reliable.
+	</li>
+<li class="calibre11">
+	  Any photo of the Moon taken from Earth for which the coordinates of the 
+	  sub-observer point can be determined.  For example, the center of any image 
+	  of the Full Moon can be determined by locating the intersection of lines
+	  drawn through two perpendicular diameters.  The lunar longitude and
+	  latitude of the feature at that point can then easily be estimated with LTVT
+	  and entered as the sub-observer point with an observer elevation of "-999".
+	</li>
+<li class="calibre11">
+      Scans of pages from lunar atlases that are plotted in what is
+  	   called an orthographic projection (a distant view from over some well-defined
+  	   point, usually the Moon's center, but sometimes the poles or east/west limbs).  
+  	   Rukl's Atlas and the 
+  	   <a href="http://the-moon.wikispaces.com/Quad+Maps" target="_blank" title="Open website in new window">Lunar Quadrant Maps</a>
+  	   from the Lunar and Planetary Lab are two well known examples in this format,
+  	   as is <a href="http://www.lpod.org/cwm/Maps-AtlasStuff/Neison/1876-Neison-indexmap.htm" target="_blank" title="Open website in new window">Neison's 1876 Map of the Moon</a>.
+  	   To calibrate such atlas pages for loading into LTVT, simply set the observer
+  	   longitude and latitude to zero, and the observer elevation of "-999".  As
+  	   reference points, pick two widely spaced points on the map grid.  Manually
+  	   enter the lunar longitude and latitude at the intersection point and click
+  	   at the pixel position where the intersection point appears in the image viewing
+  	   window.  If the map is labeled in Xi-Eta coordinates rather than longitude-latitude
+  	   you will have to convert the coordinates of the intersection to longitude-latitude
+  	   before clicking.  Do this using the procedure described in the following 
+  	   section.
+	</li>
+<li class="calibre11">
+  	   Any segments of lunar data that have been plotted in an orthographic view
+  	   with a known center point. Not all lunar data is plotted this way.  For
+  	   example, high resolution segments 
+  	   of Clementine data, or Shaded Relief Map, can be downloaded from the 
+  	   <a href="http://pdsmaps.wr.usgs.gov/PDS/public/explorer/html/moonpick.htm" title="Open PDS site in a web browser window" target="_blank">PDS Map-a-Planet</a>
+      site, but an orthographic projection is not an option.  So the maps will not
+      overlay Earth-based views.  To load such data into LTVT use the
+      <a href="LTO_Viewer.htm">Lunar Chart Viewer/Loader</a> instead.
+   </li>
+</ul>
+<br class="calibre3"/>
+<h2 class="calibre1">Calibrating Atlas Pages in Xi-Eta Format</h2>
+<p class="calibre5">
+Some lunar maps presented in orthographic projection are labeled in the Xi-Eta
+system where the Moon is represented in a north (or south) up orientation at
+zero librations with horizontal and vertical distances measured on a linear scale
+running (from limb to limb) from -1.0 to +1.0.
+</p>
+<p class="calibre5">
+The relation between Xi-Eta and the selenodetic longitude-latitudes is actually
+very simple:
+</p>
+<p class="calibre5">
+  Y = Sin(Lat)
+<br class="calibre3"/>
+  X = Cos(Lat)*Sin(Lon)
+</p>
+<p class="calibre5">
+To invert these you can calculate:
+</p>
+<p class="calibre5">
+  Lat = ArcSin(Y)
+<br class="calibre3"/>
+  Lon = ArcSin[X/Cos(Lat)]
+</p>
+<p class="calibre5">and enter the resulting longitude/latitude in the Reference Point boxes.</p>
+<p class="calibre5">
+Alternatively, you can use LTVT's <a href="GotoForm.htm">GoTo form</a> (in its X-Y mode) to mark 
+a point of known Xi-Eta and then determine its longitude-latitude just as if it 
+was a control point (i.e., by right-clicking and setting the Reference Point on it).
+However this is more difficult than it sounds because you have to make sure that
+<a href="X-Y.htm">LTVT's X-Y</a> are the same as Xi-Eta.  This requires setting the
+rotation angle to zero and setting the cartographic mode to central meridian vertical.
+See the <a href="X-Y.htm">X-Y</a> page for directions on how to do that.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="ChangingFilenames.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="SatellitePhotoCalibration_Form.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

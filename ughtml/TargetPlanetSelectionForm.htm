@@ -1,0 +1,388 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Planet Selector</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="CircleDrawingTool.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="ModifyLabels.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Target Planet Selection Form</h1>
+<p class="calibre5">
+The Target Planet Selection Form is displayed by selecting the <strong class="calibre12">Change target planet...</strong> 
+option from the <strong class="calibre12">Tools...</strong> menu in the upper left of the 
+<a href="MainForm.htm">Main Window</a>.  This form permits the geometric
+calculations of the Sub-Observer and Sub-Solar points, upon which the LTVT
+renderings are based to be based on a planet other than the Moon.
+</p>
+<h2 class="calibre1">How It Works</h2>
+<p class="calibre5">
+In its earliest form, LTVT could simulate the lighting of any object by  manual 
+specification of the Sub-observer and Sub-solar points, which could be obtained,
+for example, from the JPL on-line ephemeris.  As the program evolved,
+it became a specialized tool for intepreting lunar textures, using saved copies 
+of the raw JPL data files to automatically set the geometry for the Moon based on a
+specified date, time and observer location.  Likewise, the photo calibration
+includes a copy of the date, time and observer location information from which
+the observing geometry can be reconstructed on the assumption that the object
+depicted is the Moon.  The present option, added in LTVT version 0_21, widens the
+scope to add the other solar system objects for which information is available 
+in the JPL data files.  That information consists of the three dimensional positions
+of the centers of mass of those objects relative to the Sun and Earth, but not
+where their spin axes are pointed, or how the surface features are oriented.
+The latter have been added using forumlas published by the IAU.
+</p>
+<h2 class="calibre1">Available Tools</h2>
+<p class="calibre5">
+Nearly all the LTVT tools are available for the selected object, just as they
+normally are for the Moon.  For example, the <a href="EarthViewer.htm">Earth Viewer</a>
+will show the hemisphere of the Earth visible from the selected planet, and
+the <a href="MoonEventPredictorForm.htm">Moon Event Predictor</a> will permit one
+to determine past and future times at which specified lighting conditions can
+be seen (with the exception that instead of predicting solar colongitude-based
+events it predicts the more relevant Central Meridian recurrences).
+</p>
+<p class="calibre5">
+The <a href="PhotoCalibration_Form.htm">Photo Calibration</a> forms are also
+available, although it would be wise to maintain separate calibration data
+files for each planet.  This is because loading a calibrated photo for a particular
+date, time and location makes sense only in the context of the planet depicted.
+</p>
+<h2 class="calibre1">Limitations</h2>
+<p class="calibre5">
+As an observational tool, this option is most useful for Mars, since that is the
+only planet with surface markings that are both readily detectable by amateur telescopes
+and tied to a rigidly rotating frame.  It is less relevant for objects like Jupiter,
+for which the so-called "System III" coordinate system is used.  Since Jupiter's
+surface features do not rotate rigidly, all observed objects drift, to a greater
+or lesser extent, in this system.  Also, in the absence of a digital elevation
+model, LTVT plots feature locations at the positions they would have on a sphere,
+based on their longitude, latitude and a fixed radius.  As a result, planetary
+textures are mapped to a circular appearance which will not conform accurately to
+the observed shape of Jupiter (which is noticeably flattened along its spin axis).
+</p>
+<h2 class="calibre1">Using *.ini Files to Switch Between Planets</h2>
+<p class="calibre5">
+It is convenient to use the <a href="ChangingIniFiles.htm">Change *.ini file...</a>
+option to create a different <a href="TheINI_File.htm">INI file</a> (for example,
+<em class="calibre6">Mars.ini</em>, <em class="calibre6">Jupiter.ini</em>, and so on) for each
+object you are interested in mapping, and to save the appropriate LTVT options
+to them.  For example, you will want to use different texture and DEM files for
+each, and most of them use different longitude display conventions (-180° to 180°
+for the Moon, but 0° to +360° or -360° to 0° for Mars) which can
+be set and saved under the <a href="MouseOptionsForm.htm">Mouse Options</a>.
+</p>
+<h2 class="calibre1">Planetary Name and Texture Files</h2>
+<p class="calibre5">
+LTVT-readable dot files of all IAU-approved feature names on Mercury, Venus and
+Mars are available on the <a href="Distribution.htm">LTVT website</a>.  There are
+no IAU-approved names for surface features on the gas giants, although there <em class="calibre6">are</em>
+for features on the satellites of them that have been photographed with adequate
+resolution.  
+</p>
+<p class="calibre5">
+Excellent <a href="TextureFiles.htm">texture files</a> for Mercury, Venus,
+Mars, and a number of solar system bodies are available from Map-a-Planet.
+As for the Moon, they should be downloaded in Simple Cylindrical Projection, ideally
+covering the range +90°(N) to -90°(S) in latitude and 180°(West) to 
+180°(East) in longitude (the way of specifying this range of longitude will vary
+from object to object).  Although LTVT is capable of mapping the minor bodies,
+the Target Planet Selection form does not include options for choosing them for
+computation of the Sub-observer and Sub-Solar points.  If you wish to render them
+as they appear from a particular vantage point on a particular date and time, you
+should use the <a href="JPL_Horizons.htm">JPL Horizons</a> on-line ephemeris service 
+to obtain that information.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="CircleDrawingTool.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="ModifyLabels.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

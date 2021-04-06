@@ -1,0 +1,471 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Change Location Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="SetYearForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="ObserverLocationNameForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Change Location Window</h1>
+<p class="calibre5">
+The views created by LTVT are based solely on the locations of the sub-observer 
+and sub-solar points listed in the "Geometry" box in the Main Window.
+The ability to specify the observer's location of Earth, provided by the present
+window, is relevant <em class="calibre6">only</em> if you wish to have LTVT automatically fill
+in those boxes on the basis of observation date and time.  In that case, the
+apparent view of the Moon (and to a lesser extent other <a href="TargetPlanetSelectionForm.htm">target planets</a>)
+ -- in particular, the central feature in the projected disk -- will be slightly 
+different depending on where you are looking from.  Please
+note that LTVT cannot do this automatic computation unless you have downloaded
+a <a href="JPL_EphemerisFiles.htm">JPL ephemeris file</a>.  
+</p>
+<p class="calibre5">
+The "<strong class="calibre12">Observer Location on Earth</strong>" window is accessed by clicking the "Change Location"
+button in the <a href="MainForm.htm">Main Window</a>.
+</p>
+<p class="calibre5">
+There are two main modes for computing the geometry:  geocentric and user-specified.
+</p>
+<h2 class="calibre1">Selecting a Geocentric Observer</h2>
+<p class="calibre5">
+The geocentric view computes the geometry that would be seen by an imaginary observer
+at the center of a transparent Earth.  This standardized position is often used for
+calculating lunar data, for example in the tables published in the <em class="calibre6">Astronomical Almanac</em>.
+The longitude and latitude of the central point on the project disk (the sub-observer point) seen from
+this location are referred to as the "geocentric librations".  They determine how
+much one can see "over the limb" to the east-west and north-south.  They also give
+the Moon a rocking motion quite apparent in photographs.  When you choose the geocentric
+mode, LTVT actually bypasses all computations related to correcting for the offset of
+the observer relative to the Earth's center.
+</p>
+<h2 class="calibre1">Selecting a User-specified Location</h2>
+<p class="calibre5">
+In the "Use this location:" mode, LTVT computes the viewing geometry from a vantage
+point offset from the Earth's center by the amount you specify.  For LTVT to be able
+to do so, you need to tell it your decimal longitude and latitude on Earth. Longitudes
+in the <em class="calibre6">Eastern</em> hemisphere are regarded as <em class="calibre6">positive</em> while those in
+the <em class="calibre6">Western</em> hemisphere are regarded as <em class="calibre6">negative</em>.  Alternatively,
+longitudes in the Western hemisphere can be regarded as extensions of the
+Eastern hemisphere and entered as positive values greater than 180 degrees (a convention
+encouraged by JPL horizons in their printouts), but it is probably safer to enter your
+conventional West longitude with a minus sign.  All decimal entries in LTVT should follow
+the North American tradition of representing the decimal point with a period (.) rather
+than a comma (,). If you enter a value using commas, LTVT will replace the commas with
+periods before trying to interpret it.  You can verify that you have made a sensible entry by clicking the
+<strong class="calibre12">Current UT</strong> button in the main window.  LTVT will tell you the
+expected positions of the Sun and Moon in your sky, and you can verify that these are
+roughly right.
+</p>
+<p class="calibre5">
+The longitude and latitude of the sub-observer point on the Moon as viewed from
+a point on the surface of the Earth define what are called the "topocentric librations".
+They differ only slightly from the geocentric values.  So the longitude and latitude
+on Earth that you enter do not have to be terribly precise.  You have to move many
+kilometers before there is a perceptible difference in the apparent librations.
+This is particularly true of the observer height or elevation, which can be roughly
+described as the height above or below sea level, although in fact it is the height
+relative to something called the geodetic ellipsoid (which can differ from mean sea level
+by many meters).  But even if you were off by several kilometers it would not noticeably affect
+the computation of the sub-observer point on the Moon.
+</p>
+<p class="calibre5">
+For those who are interested, as a way of checking the accuracy of the topocentric
+correction you can try entering your location as being at latitude = 0  and
+elevation = -6378140 m (the value of the Earth's equatorial radius assumed in the USNO
+NOVAS routines used by LTVT).  This puts you at the Earth's center, and you should
+see the same results as in the geocentric mode. On the other hand if you put the
+latitude = +/-90 degrees and elevation = -6378140 m you will get slightly different
+results.  This is because the Earth is flattened at the poles, so if you go down 6378140 meters
+from them you will overshoot the Earth's center by a few kilometers.  Hence you will be
+viewing the Moon from a slightly different point.  You may also be interested in exploring the
+effect of changing your longitude by 180 degrees.  This will show you the effect
+of parallax -- the difference in viewpoints from opposite sides of the Earth.  This
+effect will be greatest when the Moon is low on the horizon, and vanish when it is
+directly overhead, since both observers would then be looking at the Moon along the same line.
+</p>
+<p class="calibre5">
+Please note that the observer location affects primarily the coordinates of
+the sub-observer point.  The position of the terminator relative to the lunar
+features is determined solely by the Universal Time, and is unaffected by the
+observer location.  The observer location also affects the items listed at the
+top of the Geometry panel in the LTVT <a href="MainForm.htm">Main Window</a> 
+(altitude and azimuth of Moon and Sun relative to the local horizontal, and 
+apparent angular diameter of the Moon as seen from the observer's location).
+</p>
+<h2 class="calibre1">Copying Locations from a Disk File</h2>
+<p class="calibre5">
+It is also possible to copy the coordinates of selected locations on Earth from the drop down list
+that appears on the form.  
+For the list to work, LTVT must be able to find and read a file with the name 
+specified in the <a href="ChangingFilenames.htm"> <b class="calibre12">Change external file associations...</b></a> 
+panel.  The default name is <i class="calibre6">Observatory_list.txt</i>. A prototype file is 
+included in the full distribution package. To add, remove, or modify locations 
+you can edit this file with any plain text processor, such as NotePad or WordPad.  
+The format is explained in the header section of the prototype file.
+</p>
+<p class="calibre5">
+There is also an <strong class="calibre12">Add</strong> button which permits you to append the
+current location to the end of the disk file.  Since typing in the drop-down box
+changes the longitude and latitude settings, a separate input box will appear
+that lets you specify the new name you want to appear in the list. 
+The name can include any valid characters, including commas and quote marks, and
+will be saved to disk in its equivalent <a href="CSV_files.htm">CSV format</a> in
+a process transparent to the user.
+There is no rule against having a single name appear in the list with more than one set of 
+coordinates, but you will be warned if this is the case.
+If an observer location file with the name specified in the 
+<a href="ChangingFilenames.htm"> <b class="calibre12">Change external file associations...</b></a> 
+menu does not exist, it will be created, with an appropriate header.
+New names will appear immediately at the end of the list, and be written to the disk file
+for future reference. If you wish to change the sequence in which the names appear
+you will have to manually edit the disk file with a text processor.
+</p>
+<p class="calibre5">
+To use the location list, simply click on the name of the observatory location
+you want to use (as it appears in the drop-down list), or type in the first
+few letters of the name in the "combo" box and click on the name you want or 
+hit Enter ("carriage return") on the keyboard if the name appears in the text box.  
+The information for that observatory will be copied from the file to the appropriate boxes.
+</p>
+<p class="calibre5">
+When a disk file is being used, the last saved copy will be re-read each time 
+the form is opened, so that you can interactively add or delete locations
+using a text processor.
+If you make manual changes in the observer longitude, latitude or elevation boxes, 
+LTVT will scan the list to see if the values correspond to one of the locations
+in the disk file.  If a match is found, the name of that location (as it appears
+in the disk file list) will appear in the "combo" box.  The comparison is done 
+on a "text" basis, ignoring leading and trailing blanks.  If any discrepancy exists 
+(such as additional zeroes at the end of one of the numbers), a match will not be 
+detected.
+</p>
+<p class="calibre5">
+Note that if you wish to select locations from a drop-down list it is your responsibility
+to insure that a properly formatted file exists with the name and location
+specified in the <a href="ChangingFilenames.htm"> <b class="calibre12">Change external file associations...</b></a> 
+menu. 
+LTVT will <i class="calibre6">not</i> prompt you if the specified Observatory Locations file is missing,
+but you can create one of that name (initially containing a single entry) using the 
+<strong class="calibre12">Add</strong> button.
+</p>
+<h2 class="calibre1">Saving Your Choices</h2>
+<p class="calibre5">
+Once you have set the observer position to the one you want, be sure to click
+the <b class="calibre12">Save as Default</b> button.  This will remember both the current User-specified
+position and your Geocentric/Topocentric choice.  Your current selections are recorded
+in the <a href="TheINI_File.htm">LTVT.ini File</a> (or whatever *.ini file you are currently
+using). When LTVT starts up in the future (or when the current *.ini file is re-loaded)
+these settings will be automatically transferred to the <b class="calibre12">Set Location</b> form.
+You can also manually restore them at any time by clicking the <b class="calibre12">Restore Defaults</b> button.
+This function is completely separate from the drop-down list of observer locations
+saved on disk, and does not in any way affect the names or positions stored there.
+</p>
+<p class="calibre5">
+Note that if a special observer location disk file has been temporarily specified in the 
+the <a href="ChangingFilenames.htm"> <b class="calibre12">Change external file associations...</b></a> 
+menu, clicking the <b class="calibre12">Restore Defaults</b> button on the current form will restore
+the default location, but it will <em class="calibre6">not</em> change which disk file is being
+read.  You need to use the <a href="ChangingFilenames.htm"><b class="calibre12">Change external file associations...</b></a> 
+menu to return to the default file.
+</p>
+<p class="calibre5">
+The current observer location preferences are also saved as the defaults if you choose
+<a href="SavingOptions.htm"><strong class="calibre12">Save all options...</strong></a> under the
+<strong class="calibre12">Files</strong> menu on the main page of LTVT. <strong class="calibre12">Save all options...</strong>
+saves not only the observer location preferences but also the paths to the various
+external files, and your current display preferences (Texture, Dots, etc.).
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="SetYearForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="ObserverLocationNameForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

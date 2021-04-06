@@ -1,0 +1,511 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>How LTVT Works</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="SystemRequirements.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="JPL_Horizons.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">How LTVT Works</h1>
+<h2 class="calibre9">Drawing the Moon based on a Known Geometry</h2>
+<p class="calibre5">
+The most basic and original purpose of LTVT is to create a projected image
+of the Moon based on a specified lighting/viewing geometry.  With some basic
+spherical trigonometry, vector geometry and a little very elementary image processing, this turns out to
+be remarkably simple.
+</p>
+<p class="calibre5">
+The fundamental insight is that the viewing <i class="calibre6">geometry</i> (where the center point will be
+and what parts of the Moon will be visible) is totally determined by the selenographic
+longitude and latitude of the sub-observer point (<b class="calibre12">SO</b>); while the <i class="calibre6">lighting</i> (where the
+terminator will fall relative to the surface features) is determined totally by the
+position of the sub-solar point (<b class="calibre12">SS</b>).
+</p>
+<p class="calibre5">
+If these two directions are thought of as vector directions (in the selenographic
+coordinate system), then the direction of the line of cusps <b class="calibre12">LC</b> is the cross product
+<b class="calibre12">SO</b> x <b class="calibre12">SS</b> = <b class="calibre12">LC</b>.
+</p>
+<p class="calibre5">
+Since when we see the Moon in projection we are looking directly along the direction
+<b class="calibre12">SO</b>, that direction can be thought of as the Z-axis of a new coordinate system,
+while <b class="calibre12">LC</b> can serve as the Y-axis, which we can represent vertically on the
+computer screen.  Taking the cross product <b class="calibre12">LC</b> x <b class="calibre12">SO</b> defines the remaining
+X-axis, which will run from left to right.  The three axes are thus expressed as vectors
+in the selenographic system.
+</p>
+<p class="calibre5">
+Given the longitude and latitude of a lunar feature, all we have to do is to convert
+that polar specification into a vector and then project the vector onto the X and Y
+axes just defined.  The results are the projected X-Y position to be plotted on the
+computer screen.  Conversely, given a projected position, it is easy to determine
+the selenographic latitude and longitude, as explained in what follows.
+</p>
+<p class="calibre5">
+The actual drawing is accomplished by going over the image area in a raster pattern
+a row at a time.  Each row has a known Y offset from the projected center, and each
+column in that row has a known X value.  Because the projection has been normalized
+to a system in which the Moon has a radius of 1, the pixel so specified lies off the lunar
+disk (and hence is part of the sky) if (Sqr(X) + Sqr(Y))&gt;1.  If it is on the visible
+disk, the Z-component of the corresponding point on the surface of the sphere can
+be recovered from the condition that (Sqr(X) + Sqr(Y) + Sqr(Z))=1.  Hence we know the
+full vector direction to the point on the sphere we are pointing to, and it is straightforward
+to read out the projections of this vector onto the axes of the selenographic coordinate system.
+From those projections, simple spherical trigonometry gives us the selenographic longitude and
+latitude. And the reference map is organized by longitude and latitude and stored that way in
+the computer's memory, so we simply go the row corresponding to the computed latitude and
+the column corresponding to the computed longitude and copy the intensity found there to
+our similuated map at the current raster point.  This procedure is repeated pixel by pixel
+until all the rows and columns of the simulate image view have been completed.  Remarkably, it
+takes less than a second even on a rather old PC.
+</p>
+<p class="calibre5">
+If one wants to know whether the pixel is in light or in shade, this is also
+straightforward.  One simply takes the dot product of the vector to the surface point
+and the vector to the sub-solar point.  If the dot product is greater than zero the vectors
+are at least partially parallel and the point is in sunlight.  If the dot product is less
+than zero the vectors are anti-parallel and the point is in darkness.  This is how the
+shaded and sunlight portions of the disk are drawn in the DOT mode.  It could easily be
+applied to the gray-scale texture patterns if one wanted a VMA-like rendering.
+</p>
+<p class="calibre5">
+We prefer the elliptical red and blue lines.  These are draw by determining the 
+projected positions of the tip of a vector that points to the locations on the lunar
+sphere where illumination by sunlight starts and ends.  
+This vector is at 90 degrees to the sub-solar direction plus or minus the apparent
+radius of the Sun as seen from the Moon.  
+These lines are actually harder to draw, because they cannot
+be easily incorporated into the raster algorithm, and so are drawn afterwards on top of
+the dot or texture simulation.
+They are small circles generated by the tip of the vector just mentioned as it is
+rotated in a cone about the sub-solar direction.
+</p>
+<p class="calibre5">
+Because in the flattened reference maps the lunar surface markings are (hopefully)
+shown at their correct selenographic longitude and latitude, the result of this
+simple projection process is a map which, although not precisely identical to what we actually
+see, shows recognizable surface features, and, when we point to any of them,
+reads out the correct longitude and latitude and hence, with potentially very
+high precision, the actual sun angle and azimuth.
+</p>
+<h2 class="calibre1">Estimating the Geometry for a Given Date and Time</h2>
+<p class="calibre5">
+Estimating the lunar lighting/viewing geometry for a given date, time and observer
+location is extremely complicated.  This feature was added to LTVT as a convenience,
+but where there is any doubt it is best to look up the geometry in a reliable source.
+</p>
+<p class="calibre5">
+Many approximations and "lunar theories" have been proposed over the years to compute
+both the apparent position of the Moon in the Earth's sky and the rotation of its
+surface features relative to that direction.  Most involve extremely long series
+that have to be evaluated for each computation; and even then, the reliability of
+the results is uncertain.
+</p>
+<p class="calibre5">
+We have adopted a look-up-table approach using the pre-computed positions of the
+Earth, Moon and Sun in a fixed rectangular coordinate system as provided by the
+the JPL Ephemeris files.  Not only is it faster to look up the positions directly
+in the tables, but these are the data to which all the modern series approximations
+are fit.
+</p>
+<p class="calibre5">
+The conversion from rectilinear positions and directions to projected directions
+as seeb in the sky still involves some rather involved and highly technical steps.  For
+this we have adopted the NOVAS Vector Astronomy routines written by George Kaplan
+at the United States Naval Observatory (USNO).
+</p>
+<p class="calibre5">
+Unfortunately, the precise definition and means of computing Sub-observer and Sub-solar
+points are not part of those routines.  Since our eyes (and cameras) see the Moon not as it is at the
+present time, but rather as it appeared when the light we see left it, there are
+issues of light time involved (we are not talking about relativity, just old fashioned
+Newtonian physics).
+</p>
+<p class="calibre5">
+The algorithm we have adopted for computing the selenographic coordinates of the
+sub-observer and geocentric sub-solar points on the Moon based on the JPL ephemerides as
+supplemented by the USNO NOVAS routines is as follows, where PLEPH refers to the
+standard routine used for reading a JPL Ephemeris file and ICRF is the rectangular
+coordinate system in which the positions are expressed, for an observation at T0 in
+ephemeris time, is:
+</p>
+<ol class="calibre13">
+<li class="calibre11"> Use PLEPH to determine the distance from the Earth to the Moon at T0.
+This distance divided by the speed of light gives LT1. (this step could be iterated, but it seems unnecessary)
+</li><li class="calibre11"> Use PLEPH to look up the three Euler angles at T1 = T0 - LT1.
+These give the orientation of the selenographic system in the ICRF.
+(this is the Moon-centered coordinate system being used by the lunar-centric observer
+at T1, the moment he is being observed from Earth)
+</li><li class="calibre11"> Use PLEPH to determine the distance from the Moon to the Sun (or Earth) at T1.
+This distance divided by the speed of light gives LT2.  (this step could be iterated, but it seems unnecessary)
+</li><li class="calibre11"> Use PLEPH to determine the barycentric ICRF coordinates of the Moon and Sun (or Earth) at T2 = T1 - LT2.
+</li><li class="calibre11"> Subtract the two positions to obtain an ICRF vector from the Moon to the Sun (or Earth) at T2.
+(this is the apparent direction of the object as seen by the lunar-centric observer at T1,
+the moment he is being observed from Earth)
+</li><li class="calibre11"> Project this vector onto the selenographic coordinate system computed in Step 2,
+and read out the result in polar format (i.e., spherical longitude and latitude).
+</li></ol>
+<p class="calibre5">
+The identical method is used for calculating the topocentric sub-observer point,
+except by "Earth" it is understood one means the actual observer position, which
+is offset by a known amount from the center of the Earth.
+The magnitude and direction of this offset are given by the NOVAS routines, in which
+we have ignored the tiny correction (of less than a second) from Coordinated Universal Time (UTC)
+to UT1, because its effect is quite neglible at our level of interest (an observer on the
+Earth's surface moves less than half a kilometer in one second of time).
+</p>
+<p class="calibre5">
+Because of a lack of clear documentation as to whether the lunar axis system
+whose orientation is tabulated in the <a href="JPL_EphemerisFiles.htm">JPL DE405 ephemeris files</a>
+is the same as the selenographic axes used for mapping
+and stating feature locations, we regard our present algorithms for computing the
+locations of the sub-solar and sub-observer points as provisional.  As noted
+in the <a href="Limitations.htm">Limitations</a> section, at the level of a few
+hundredths of a degree not even JPL and the USNO appear to completely agree as
+where those points are located, and our results seem to fall between the two.
+The cautious user is advised to manually enter the coordinates of the sub-solar and
+sub-observer points from a source they feel is reliable and expressing them in the
+same selenographic system as that used for stating the feature coordinates in the IAU-USGS
+database, and/or for plotting the feature locations on the reference maps.  In that
+case, LTVT will report highly accurate sun angles and azimuths when the mouse is
+pointed at a feature, since displaying those items requires only a very simple
+trigonometric calculation.
+</p>
+<h2 class="calibre1">Calibrating User Supplied Photos for Use as Textures</h2>
+<p class="calibre5">
+The only requirement for using an image file as a texture reference is that it
+be possible to construct an algorithm for looking up the intensity value at any
+given selenographic longitude and latitude.  That is, one needs a way of going
+from longitude and latitude to image x-y pixels.
+</p>
+<p class="calibre5">
+Since LTVT's main purpose in life to create projections of what the Moon should
+look like as viewed from a great distance (Earth) at a given date time, it is
+ideally suited to predicting the expect x-y array of intensity at the moment of
+the photo.  That is, it knows where every feature will be in the x-y space of the
+photo at the moment it was taken.  The photo is simply a capture of this array
+with some unknown scale and rotation angle.  
+</p>
+<p class="calibre5">
+By identifying two points whose predicted lunar X-Y positions (calculated from their
+stated coordinates relative to the position of the sub-observer point) are known to 
+correspond to specific x-y pixel positions in the image space we have enough information
+to define the complete linear relationship between the two Cartesian systems.
+</p>
+<p class="calibre5">
+To draw the image as it would appear under a different geometry we have only to
+ask at each lunar X-Y position in the new image, what is the selenographic longitude
+and latitude.  Then we convert that to the expected X-Y projection of a point at
+the same longitude and latitude under the lunar geometry in effect at the time of the
+photo and finally make the constant linear transformation from lunar X-Y projection to image
+x-y pixels.
+</p>
+<h2 class="calibre1">Intrepreting Shadow Lengths in Terms of Elevation Differences</h2>
+<p class="calibre5">
+Most LTVT measurement options are accessed via the 
+<a href="ImageRightClickMenu.htm">Right-click menu</a>, 
+when the mouse is positioned over an image.  
+For a description of how LTVT estimates elevation differences on the basis
+of shadow length observations, both when the selenographic coordinates are known
+(as on a reference map) and when they are seen only in projection (as on a user-
+calibrated photo) see the <a href="MouseOptionsForm.htm">Mouse Options</a> page.
+</p>
+<p class="calibre5">
+To obtain accurate measurements, please be sure to follow carefully the guidelines given
+on that page.  The mathematics are rigorous but they are not foolproof: given faulty
+inputs they will produce faulty results!
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="SystemRequirements.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="JPL_Horizons.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

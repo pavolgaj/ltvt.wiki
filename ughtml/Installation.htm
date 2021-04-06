@@ -1,0 +1,462 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Installation -- Step by Step</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="FileOpeningDialogs.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="AccessingHelp.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Installing/Uninstalling LTVT -- Step by Step</h1>
+<h2 class="calibre9">Installing the Lunar Terminator Visualization Tool</h2>
+<h3 class="calibre7">Installing from the Compressed Distribution File</h3>
+<ol class="calibre13">
+<li class="calibre11">
+LTVT is <a href="Distribution.htm">distributed</a> as a compressed folder (<b class="calibre12">LTVT_<i class="calibre6">n_n</i>.zip</b>), where <i class="calibre6">nn</i> 
+is the version number.
+
+</li><li class="calibre11">
+To install the program simply unzip the distribution file, and drag the
+enclosed folder to any convenient location on your hard drive.  
+On most recent 
+versions of Windows, unzipping is automatically performed by double clicking on 
+<i class="calibre6">LTVT_n_n.zip</i>.  
+Otherwise, you can use any of the numerous free file compression / decompression utilities, 
+such as WinZip.  
+When you see the folder inside <i class="calibre6">LTVT_n_n.zip</i> you can drag 
+it the desired position.
+
+</li><li class="calibre11">	
+You are welcome to rename the folder if you wish.
+
+</li><li class="calibre11">	
+The folder, also named <strong class="calibre12"><i class="calibre6">LTVT_n_n</i></strong>, contains the executable program file, <strong class="calibre12">LTVT_v<i class="calibre6">n_n</i>.exe</strong>,
+the help file, <strong class="calibre12">LTVT_UserGuide.chm</strong>, and several additional files.
+
+</li><li class="calibre11">	
+A list of the other files contained in the distribution folder, and what they do, can be found in the 
+<a href="WhatFilesAreNeeded.htm">Overview of LTVT Files</a> help topic.
+
+</li><li class="calibre11">	
+If you wish, to create a shortcut to LTVT on your desktop, right-click click on 
+the <strong class="calibre12">LTVT_v<i class="calibre6">n_n</i>.exe</strong> file in the LTVT folder and select the 
+<i class="calibre6">Send to...Desktop (create shortcut)</i> option. You can also add the program 
+to the Windows Start Menu by selecting <i class="calibre6">Start...Settings...Taskbar and 
+Start Menu...Start Menu...Customize...</i> and then selecting the <i class="calibre6">Add...Browse...</i> 
+option.</li>
+<li class="calibre11">Please note that for full functionality you need to download additional
+files from the internet.  Please see <a href="EphemerisFilesStepByStep.htm">JPL Ephemeris Files Step-by-Step</a> and
+<a href="TextureFilesStepByStep.htm">Texture Files Step-by-Step</a></li>
+</ol>
+<h3 class="calibre7">Testing Your LTVT Installation</h3>
+<ol class="calibre13">
+<li class="calibre11">To launch LTVT, double click on <strong class="calibre12">LTVT_v<i class="calibre6">n_n</i>.exe</strong>.</li>
+<li class="calibre11">If you have installed the complete distribution including the low resolution
+	    texture file you should see a gray texture map of the Moon on a white background.
+	    There will be red and blue lines down the center.  The red line marks the start
+	    of the fully sunlit hemisphere, while the blue line is the border of the
+	    fully shadowed side. Another way of putting this that The
+	    red line is the boundary of the area in which the Sun is fully above the horizon,
+	    while the blue line is the start of the area where the Sun is completely below the horizon.
+	    The sunlight is coming from the right.
+	    The difference between the two is due to the finite
+	    size of the Sun (about one-half degree.  In some views you will also see
+	    a white libration circle, representing a meridian 90 degrees away from the
+	    average sub-observer point.  This is the boundary of the normally visible hemisphere.</li>
+<li class="calibre11">Click <b class="calibre12">Dots</b> and you should see disk, with dots, dark gray on the left and
+     	light gray on the right on a white background.</li>
+<li class="calibre11">Click on the <strong class="calibre12">Texture</strong> button. 
+	</li><li class="calibre11">You should see the image return to the gray-scale texture map, with no dots.</li>
+<li class="calibre11">Click the <strong class="calibre12">Overlay Dots</strong> button.</li>
+<li class="calibre11">You should see a pattern of dots added to the texture map.  These are the
+	    offical locations of a select set of named lunar features.  Point the mouse
+	    at any one of them, and you will see its name and dimensions displayed in
+	    the box at lower right.  You will also see a readout of its selenographic
+	    longitude and latitude as well as the altitude and azimuth of the Sun as
+	    seen by an observer at that point on the Moon's surface.</li>
+<li class="calibre11">Note that the position of the terminator is determined by the values in the 
+	boxes for the longitude and latitude of the sub-observer and sub-solar points.
+	By default the sub-observer point is set to (0,0) and the sub-solar point to longitude = 90,
+	latitude = 0.  You are looking at a simulation of the Moon with zero libration and
+	viewed with the Sun directly to the right. </li>
+<li class="calibre11">Change the number in the <strong class="calibre12">Sub-Solar Point...Longitude...</strong> box to 0.  This puts
+	the Sun directly over the sub-observer point (center of Moon), so the terminator is at the limb. </li>
+<li class="calibre11">Click <strong class="calibre12">Texture</strong> again. The red and blue lines will disappear.
+	  </li>
+<li class="calibre11">Change the number in the <strong class="calibre12">Sub-Observer Point...Latitude</strong> box to 90.
+	This is telling LTVT that you want to generate a view of the Moon as seen from
+	directly over the Moon's north pole. </li>
+<li class="calibre11">Click <strong class="calibre12">Texture</strong>. You should now see how the Moon would look in
+	projection from that vantage point.</li>
+<li class="calibre11">Click anywhere on the image.  You will see that the image is recentered on
+	the point where you clicked.</li>
+<li class="calibre11">Click <strong class="calibre12">Defaults</strong>. The image will go back to its centered position.</li>
+<li class="calibre11">Set the number in the <strong class="calibre12">Zoom</strong> box to 4 and click <strong class="calibre12">Texture</strong>.
+	You will now see an image of the Moon's north pole magnified 4 times compared to the usual scale.
+	It will be rather fuzzy because this is a low resolution texture map.</li>
+<li class="calibre11">Set the number in the <strong class="calibre12">Feature Size Threshold</strong> box to 0 (zero) and
+	click <strong class="calibre12">Overlay Dots</strong>.  You will see a dot for each officially named 
+	feature in the Moon's north polar region.  Point at any of them to discover their names.</li>
+<li class="calibre11">Click <strong class="calibre12">Defaults</strong>. The image will return to its normal size.</li>
+<li class="calibre11">Right-click on any interesting feature and select <strong class="calibre12">Indentify nearest named feature</strong>
+	from the pop-up menu.  A blue dot should appear.</li>
+<li class="calibre11">Right-click near the center of your feature and select <strong class="calibre12">Draw lines towards sub-solar point
+	  (red) and Moon's north pole (blue)</strong> from the pop-up menu.  The blue line
+	  will point towards the north pole and the red line towards the Sun.</li>
+<li class="calibre11">Right-click again near the center of your feature and select <strong class="calibre12">Set reference point</strong> 
+	  from the pop-up menu.  You will see a blue plus mark.  As you move the mouse
+	  around, look in the box in the lower right to see the distance and azimuth of
+	  the mouse point from the blue plus mark.
+	</li><li class="calibre11">Click <strong class="calibre12">Texture</strong> to clear the plus mark from the display.</li>
+<li class="calibre11">Then, right-click on the image and select <strong class="calibre12">Go to...</strong>
+	  from the pop-up menu. Select the name of any feature from the drop-down list
+	  and click the <strong class="calibre12">Mark</strong> button.  A new plus mark will appear at 
+	  the location of the feature you requested (if it is on the side of the Moon
+	  visible in the current geometry).  Alternatively, you can re-center the image
+	  on the desired feature (without altering the viewing geometry) or generate 
+	  an aerial view of the Moon as seen from directly over it using this same feature.
+	</li><li class="calibre11"><strong class="calibre12">Do not</strong> click any of the buttons in the top row.  These all
+	require a JPL ephemeris file in order to automatically compute the Moon's viewing/lighting
+	geometry for you.  See the separate <a href="EphemerisFilesStepByStep.htm">JPL Ephemeris Files Step-by-Step</a>
+	instructions for how to do this.  Then you can explore these buttons as well.
+	Also to see the "HiRes USGS" and "Clementine" views, you will have to tell LTVT
+	where these files are located on your hard drive (assuming you have VMA), or 
+	download them (if you do not).  See the separate <a href="TextureFilesStepByStep.htm">Texture Files Step-by-Step</a>
+	instructions for how.
+	</li>
+</ol>
+
+<h3 class="calibre7">Installing LTVT Updates</h3>
+<ol class="calibre13">
+<li class="calibre11">
+From time to time we may issue updates of the executable (*.exe) program file and
+the User's Guide (*.chm).
+
+</li><li class="calibre11">
+The revised *.exe files will always have new revision numbers, so you may simply
+add them to your LTVT folder and run whichever version you please.  If you like the
+newer version better you can delete the old *.exe file (but <em class="calibre6">not</em> the other files).
+
+</li><li class="calibre11">
+If you receive the new <strong class="calibre12">LTVT_v<i class="calibre6">n_n</i>.exe</strong> in a zipped folder, be sure
+to uncompress it (to *.exe format) before copying it to you LTVT folder.
+
+</li><li class="calibre11">
+The User's Guide will always be called <strong class="calibre12">LTVT_UserGuide.chm</strong>, so if for
+some reason you wish to keep the old version, you will have to rename it.  Otherwise it
+will be overwritten.  If you keep an older User's Guide under a different name, you can
+always re-open it by double-clicking on the file name (in *.chm format).
+
+</li><li class="calibre11">
+To install the new <strong class="calibre12">LTVT_UserGuide.chm</strong>, simply copy it to your LTVT folder.
+All *.exe program versions will then display the <em class="calibre6">new</em> User's Guide.
+</li>
+</ol>
+<br class="calibre3"/>
+<h2 class="calibre1">Un-installing the Lunar Terminator Visualization Tool</h2>
+<ol class="calibre13">
+<li class="calibre11">
+Unlike most modern applications, LTVT writes no files outside its installation
+folder (unless you request it to).
+</li><li class="calibre11">
+To remove LTVT simply delete the LTVT folder and any short-cuts you may
+have created to the executable file.
+</li><li class="calibre11">
+There is nothing else to do!  
+</li></ol>
+<p class="calibre5">
+LTVT <i class="calibre6">does not</i> write to or corrupt your system registry.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="FileOpeningDialogs.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="AccessingHelp.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

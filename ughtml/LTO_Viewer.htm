@@ -1,0 +1,665 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Lunar Chart Viewer/Loader</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="CalibratedPhotoSelection_Form.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="ExportTextureForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Lunar Chart Viewer/Loader</h1>
+<p class="calibre5">
+<b class="calibre12"><i class="calibre6">Note: the Chart Viewer image is resizable.  To change the amount of the
+map that can be seen on the screen simply drag one of the outer corners of the
+main Chart Viewer window with the mouse.</i></b>
+</p>
+<h2 class="calibre1">Overview</h2>
+<p class="calibre5">
+Digital reproductions of a large number of professionally made lunar maps and 
+charts are freely available from the Houston-based Lunar and Planetary Institute 
+(LPI) website at:  <a href="http://www.lpi.usra.edu/resources/mapcatalog/" title="Open site in a brower window" target="_blank">LPI Lunar Map Catalog</a>
+</p>
+<p class="calibre5">
+The Lunar Chart Viewer is a utility of calibrating certain of these maps so that
+the longitudes and latitudes of the features they contain can easily read with 
+a mouse.  Once calibrated, any of these maps can be transfered to the main LTVT
+program just like any other texture or image file.  
+</p>
+<p class="calibre5">
+The map series that can be loaded are those plotted in Mercator, Transverse Mercator and Lambert Conformal Conic projections.  These include:
+</p>
+<ul class="calibre10">
+<li class="calibre11">	
+In Transverse Mercator projection:
+
+<ul class="calibre18">
+<li class="calibre11">Lunar Topographic Orthophotomap (LTO) Series</li>
+<li class="calibre11">Lunar Topophotomap Series</li>
+<li class="calibre11">Lunar Photomaps (Site Traverses)</li>
+</ul>
+</li>
+
+<li class="calibre11">
+In Mercator and Lambert projections (depending on latitude):
+
+<ul class="calibre18">
+<li class="calibre11">Lunar Astronautical Chart (LAC)</li>
+<li class="calibre11">Lunar Map (LM) Series</li>
+<li class="calibre11">Lunar Shaded Relief (LSR) Series</li>
+<li class="calibre11">Geologic Atlas of the Moon (GAM)</li>
+</ul>
+</li>
+</ul>
+<p class="calibre5">
+Details regarding each series can be found in the reference material on the LPI
+site.
+The details regarding the most important of these series are summarized later on this page.
+</p>
+<p class="calibre5">
+For those who might be interested, we have an undocumented utility
+for automatically downloading the JPEG-format map files of an entire LPI series 
+from a user-created list.  
+It is not part of LTVT, but is available on <a href="Contact_Support.htm">request</a>. 
+</p>
+<p class="calibre5">
+In addition to the charts available from the LPI site, the LTVT Chart Viewer can
+be used for loading user-generated high resolution maps downloaded in Mercator Projection from the
+USGS' <a href="http://pdsmaps.wr.usgs.gov/PDS/public/explorer/html/moonpick.htm" title="Open PDS site in a web browser window" target="_blank">PDS Map-a-Planet</a>
+site. If you wish to do this, include the coordinate grid so you will know where
+to click the mouse.  Unfortunately, the positions of features in the PDS products 
+are not, at the moment, reliably plotted relative to the coordinate grid,
+so exact registration with other LTVT images should not be expected.  In principle,
+once loaded and displayed by LTVT in an orthographic view such images can be saved
+and then re-calibrated to the ULCN using the <a href="PhotoCalibration_Form.htm">User Photo Calibration</a> 
+form.
+</p>
+<a name="Using"></a>
+<h2 class="calibre1">Using the Chart Viewer</h2>
+<p class="calibre5">
+The Lunar Chart Viewer/Loader is accessed using the 
+<b class="calibre12"><i class="calibre6">Files...Open an LTO/LAC Chart...</i></b> menu
+option in the <a href="MainForm.htm">LTVT main form</a>.  In order to view a
+chart it must be present as a saved image file (typically in JPEG format).
+</p>
+<p class="calibre5">
+The size of the maps availbable from the LPI site is such that when the details 
+are readily visible, the map greatly exceeds the size of most computer screens,
+making it very difficult to read the coordinate scales, which are typically 
+labeled only along the edges.
+As indicated above, one of the main purposes of the present Chart Viewer/Loader
+is to provide a convenient interactive mouse readout of longitude and latitude 
+so that particular features of interest can be easily located.  To accomplish this,
+a simple calibration procedure is required.  In addition to interpretting the
+map projection, the calibration permits LTVT to correct for the
+scale, rotation, and slight vertical distortion of the digital reproductions.
+With care, the mouse readout should be accurate to within 2-3 pixels.  Often it
+is even better than that.
+</p>
+<p class="calibre5">
+The procedure for calibrating/loading a lunar map is as follows:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+	  Use the <b class="calibre12"><i class="calibre6">Open</i></b> button to locate the image file, which you need
+	  to have previously saved to disk.
+	</li>
+<li class="calibre11">
+	  The <b class="calibre12"><i class="calibre6">Step 1:  Select map type</i></b> radio button should be highlighted.
+	  Within that box, select the category of map you are calibrating, using the
+	  preceding lists as a guide.  For example, if you have opened a Lunar Photomap
+	  the projection is Transverse Mercator and you should select the 
+	  <i class="calibre6">LTO (Transverse Mercator)</i> button.  On the other hand, if you have
+	  opened a GAM chart, it is in the LAC family, and you will need to check the
+	  title information (in the upper left corner) to see if it is plotted in
+	  Mercator Projection (maps within 16 degrees of the Moon's equator) or
+	  Lambert Conformal Conic Projection (maps at latitudes beyond +/-16 degrees).
+	  Again, highlight the appropriate box.
+	</li>
+<a name="VerticalCompression_1"></a>
+<li class="calibre11">
+<b class="calibre12"><i class="calibre6">Vertical compression:</i></b>  This setting can be used to 
+	  <a href="#Refining">refine the calibration</a>.  
+	  It corrects for a vertical squishing which is present in
+	  most of the LPI maps.  In general, the default value of 0.997 will be adequate,
+	  so the calibration procedure normally skips over this to the following step.
+	  However, if you want the best calibration possible, you may wish to come
+	  back and modify this value after you have checked the quality of the initial
+	  results.
+	</li>
+<li class="calibre11">
+	  Once the image has loaded, and the map type selected, the 
+	  <b class="calibre12"><i class="calibre6">Step 2:  Identify  point at left edge</i></b>
+	  button will be highlighted.  Move the map so that you can see the left-most 
+	  longitude ruling at the left-hand edge of the map area (in addition to the 
+	  scroll boxes, you may use the Zoom buttons
+	  at any time to aid in moving about the image).  Copy the coordinates of a point along the
+	  left-hand axis of the map into the boxes as indicated.  For the highest resolution
+	  Photomaps and Topophotomaps the axes are marked in Degrees and Minutes of arc.
+	  You will need to convert these values to decimal degrees by dividing the minutes
+	  by 60 and adding that to the degrees.
+	  Be especially careful to get 
+	  the signs right: for the calibration to work, they must be correctly entered 
+	  as positive (North and East) or negative (South and West) values.
+	  Unfortunately, the maps do not generally indicate if the longitude
+	  and latitude are N/S or E/W.  If you see the longitude numbers getting
+	  <i class="calibre6">smaller</i> as you move from left to right, the map zone is in a negative
+	  (west) longitude region, and you should insert a minus sign in front of the chart
+	  longitude (if the value is greater than 180, the longitude is expressed on a 0-360
+	  degree scale, and you can enter the chart value directly without worrying about 
+	  the sign).  Likewise, if the latitude numbers get <i class="calibre6">larger</i> as you move
+	  down the page, the chart is in the southern hemisphere and you should enter
+	  the chart latitude as a negative number.  Once you have entered the coordinates, 
+	  use the mouse to click on the corresponding point on the map.  
+	  
+	  For a good calibration you want
+	  to pick points with longitudes symmetrically placed at the two margins.  For
+	  the LTO maps these will be at integer longitudes 5 degrees apart, and
+	  easily copied to the boxes.  For the Photomaps and Topophotomaps, a tiny bit of calculation
+	  will be required to convert the numbers given in Degrees and Minutes to 
+	  decimal degrees (divide the minutes of arc by 60 and add to the degrees).
+	  
+	</li>
+<li class="calibre11">
+	  Clicking on the first point will automatically scroll to the right hand
+	  margin and light up the <b class="calibre12"><i class="calibre6">Step 3:  Identify  SAME latitude at right edge</i></b>
+	  button. LTVT takes any difference in the vertical (Y) positions of the two
+	  calibration points as an indication of a twisting of the map; so for a successful
+	  calibration it is quite important that the two calibration points be at the 
+	  same latitude.  For the charts on which the lines of equal latitude are curved
+	  (all but the Mercator maps) it is also very important that the two points be 
+	  symmetrically placed about the center line of the map.  When Step 3 is initially
+	  shown the Calibration Point 2 longitude and latitude values will be automatically
+	  set to what LTVT thinks are the correct values.  For the LTO charts this is a
+	  point at the original latitude, but 5 degrees higher in longitude; for charts 
+	  in the LAC family, it is 20, 24
+	  or 30 degrees higher in longitude depending on the latitude range of the chart.  
+	  LTVT is unable to anticpate the width of the high resolution Photomaps and 
+	  Topophotomaps, because they come in a variety of sizes. For those, you will
+	  have to manually enter the appropriate longitude for a calibration point at
+	  the original latitude, but along the right-hand axis.
+	  Note that the "right edge" calibration point is <b class="calibre12">not necessarily</b> along
+	  the exact right hand margin of the chart.  This is because for many maps in 
+	  the LAC family, especially those in Lambert projection, the maps have some 
+	  extra "bonus" coverage on the left.  As
+	  just explained, you want to use a point that is symmetric (with the left-hand
+	  calibration point) about the vertical
+	  center-line of the map. <b class="calibre12">For a successful calibration, click on the point 
+	  that has the longitude and latitude
+	  appearing in the Step 3 data boxes, even if that is a ruling or two inside
+	  the right margin.</b>
+	  To complete Step 3, use the mouse to click on the map point corresponding
+	  to the longitude and latitude values in the boxes.
+	</li>
+<li class="calibre11">
+	  The calibration should now be complete and you should see a readout of the
+	  selenographic longitude and latitude as you move the mouse over the image.
+	  Check that it is correct at a couple of labeled points on the map, for example
+	  at the corners of the map.  If the readout is not correct, check the signs 
+	  and values of the longitude and latitude numbers entered in the data boxes in 
+	  <b class="calibre12"><i class="calibre6">Step 2</i></b> and/or <b class="calibre12"><i class="calibre6">Step 3</i></b>.
+	  If there is an error, correct the values.  For the new values to take effect
+	  you will need to click on one of the Step 1-3 buttons (it doesn't matter which),
+	  and then manually re-click the <b class="calibre12"><i class="calibre6">Map Calibrated</i></b> button.
+	  The readout should now be correct.  If the calibration is only slightly in
+	  error, see <a href="#Refining">Refining the Calibration</a>.
+	</li>
+<li class="calibre11">
+	  The options available for working with the LTO image within the LTO Viewer
+	  window are limited to zooming in and out and reading longitudes and latitudes
+	  by moving the mouse. Depending on your intentions, this may be quite adequate. 
+	  If you wish to load the image into the main LTVT window for more detailed analysis
+	  click the <b class="calibre12"><i class="calibre6">Transfer to LTVT</i></b> button.  The LTO Viewer window
+	  will close, and the image will be used as a texture to repaint the current
+	  image in the main LTVT window, and a new Texture button will appear, labeled
+	  with the name of the LTO file you have loaded.  Note that this action does not alter the
+	  current viewing geometry.  The particular LTO image you have selected may
+	  or may not contain data relevant to the current window. When it does not you
+	  will typically see a blue "no data" screen.  To locate where the small area 
+	  covered by the LTO is located in the larger scheme of things, click the 
+	  <b class="calibre12">Reset</b> button in the main window, and then zoom in on it, perhaps by 
+	  right-clicking and asking for an aerial view with the zoom box set to a large number.
+	  To get out of the aerial view mode, and return to a normal Earth-based view
+	  of the Moon, set the sub-observer longitude and latitude to (0,0) and re-click
+	  the Texture button.
+	</li>
+</ol>
+<a name="Refining"></a>
+<h3 class="calibre7">Refining the Calibration</h3>
+<p class="calibre5">
+If you decide you wish to correct the mouseclick you made for one of the calibration points,
+simply click on the <b class="calibre12"><i class="calibre6">Step 2</i></b> or <b class="calibre12"><i class="calibre6">Step 3</i></b> radio button 
+(depending on which you want to correct),
+and then re-click on the image.  The new mouse position will overwrite the old one 
+(you can also manually alter the calibration point pixel values).
+Manually click the <i class="calibre6">Map Calibrated</i> button for the new calibration to take effect.
+</p>
+<p class="calibre5">
+If you notice that your calibration is good in longitude at the left and right
+margins, but that there are small errors in latitude that vary systematic as
+you move up and down the screen, then the problem is probably that the map you
+are calibrating has a different vertical compression ratio that the default of
+0.997 assumed by LTVT.
+</p>
+<p class="calibre5">
+One way to minimize the effects of differences in vertical compression is to
+calibrate the map using points along a line of latitude that runs through the
+middle of the map (vertically).  This will split the error equally between the
+upper and lower margins.  An better alternative is to adjust the value in the
+<b class="calibre12"><i class="calibre6">Vertical Compression</i></b> data entry box.  One procedure for doing this is as
+follows:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+	Calibrate the map using points along the top margin.
+	</li>
+<li class="calibre11">
+	Move the mouse to the bottom margin.  Observe where mouse has to be placed
+	for the latitude readout to match the whole number expected at the margin.
+	If you find the mouse overshoots the ruling indicated on the map, then that
+	map is <i class="calibre6">more</i> compressed than LTVT expects.  Click the Step 1 button
+	and adjust the <b class="calibre12"><i class="calibre6">Vertical Compression</i></b> value to a slightly lower value.
+	Manually click the <b class="calibre12"><i class="calibre6">Map Calibrated</i></b> button and check the lower margin
+	again.  By a simple process of iteration (or, if you are mathematically inclined,
+	by a simple calculation of the fractional change necessary in the compression 
+	ratio) you should be able to achieve a
+	calibration that is nearly perfect both vertically and horizontally.
+	</li>
+<li class="calibre11">
+	If you found the mouse fell short of the lower margin, the map is less compressed
+	than LTVT assumes, and you would want to correct the <b class="calibre12"><i class="calibre6">Vertical Compression</i></b> value 
+	in the opposite direction.
+	</li>
+</ol>
+<p class="calibre5">
+This procedure will also work making the initial calibration along the lower
+margin of the map area, and observing if (in order to achieve the correct readout)
+the mouse overshoots or undershoots the upper margin.
+</p>
+<h3 class="calibre7">Viewing the Transfered Charts in the Main LTVT Window</h3>
+<p class="calibre5">
+The LTO maps (and the Topophotomaps even more so) are of much higher resolution
+than most of the images viewed in LTVT.  To see the contours in their native size
+(as seen in the LTO Viewer when the zoom is set at 1:1), you have to set the
+Zoom in the LTVT main window to approximately 131.6 (and four or more times that
+for Topophotomaps). Maps in the LAC family display at something close to their
+native size when the zoom is set to about 33.
+</p>
+<p class="calibre5">
+For the limited portions of the Moon visible
+in these maps all the normal LTVT functions will be available:  for example, you
+can identify IAU named features, overlay altimeter data, measure distances and bearings, etc.
+In principle, if one new the dates and universal times when the underlying photos
+were taken (the Apollo photo numbers, but not the dates, are given in the captions
+to each chart), would could even check the contours by interpreting the shadows 
+in terms of elevation differences.  Like the Shaded Relief and Clementine photomosaics,
+the LPI maps have all been artifically flattened onto an imaginary fixed radius 
+spherical Moon. The LTVT coordinate readouts should be correct
+in any projection.  To see an LTO map in its original "undistorted" form, you
+should right-click at a point near the center and ask for an aerial projection
+centered on that point.  This should look very similar to, but not exactly the
+same as, the Transverse Mercator Projection in which the LTO maps were originally
+drawn.
+Maps in the LAC family will always exhibit some
+degree of distortion because the projections in which they are drawn do not match
+any of the orthographic views available in LTVT.
+</p>
+<p class="calibre5">
+Finally, although the LTO Viewer form will disappear when you click <b class="calibre12"><i class="calibre6">Transfer to LTVT</i></b>,
+it is actually only hidden from you.  If you find you have made a mistake, go to 
+<b class="calibre12"><i class="calibre6">Files...Open an LTO chart...</i></b> and you can resume where you left off,
+clicking <b class="calibre12"><i class="calibre6">Transfer to LTVT</i></b> after making any corrections that might be
+necessary; or, perhaps, after loading an entirely different map.
+</p>
+<h2 class="calibre1">Additional Description of LPI Map Series</h2>
+<h3 class="calibre7">The Lunar Topographic Orthophotomaps (LTO)</h3>
+<p class="calibre5">
+The Lunar Topographic Orthophotomaps (LTO) are a series of 215 high-resolution
+topographic maps of the Moon showing selected 4x5 degree regions near the equator that were
+observed photographically on Apollo missions 15, 16 and 17.  With contours at
+100 m intervals, representing precise heights determined by stereo mapping techniques,
+they, along with 41 even higher resolution Topophotomaps, provide, in most cases, 
+the best available resource for calibrating measurements made with LTVT.
+</p>
+<p class="calibre5">
+The best format for use with LTVT is the 150 dpi jpeg.  For additional information
+about the maps and how they were produced check the <i class="calibre6">References</i> link at the top
+of each webpage.  In particular there is a helpful 
+<a href="http://www.lpi.usra.edu/resources/mapcatalog/LTO/references.html" title="Open page with link to Index Map in a brower window" target="_blank">Apollo Index Map</a> 
+showing the position on the Moon of each LTO chart, as well as the Topophotomaps, 
+indicated as small gray squares within those.
+</p>
+<p class="calibre5">
+The number of the LTO map corresponding to a particular lunar longitude and 
+latitude (and whether or not that map exists) can be easily be determined from 
+the readouts in the <a href="GotoForm.htm">Go To window</a>.  You can manually
+enter a longitude and latitude, select it from the drop down list of named features,
+or simply right click on a point of interest in any LTVT image (right clicking
+and selecting <b class="calibre12"><i class="calibre6">Go To...</i></b> automatically enters the coordinates of the
+current mouse point in the longitude and latitude boxes.
+</p>
+<h3 class="calibre7">Other Map Series</h3>
+<p class="calibre5">
+The Lunar Astronautical Charts pre-date the LTO's.
+They were conceived as a series of maps covering
+the entire Moon in 144 sections, but only 42, drawn from Earth-based observations
+of the Moon's nearside, were ever completed. They can be thought of as a sort
+of annotated version of the Shaded Relief Map.  The later Lunar Map series is essentially 
+the same as the LAC series, but of greater value because it was drawn based on 
+Lunar Orbiter and Apollo imagery.  A couple of the LM charts repeat areas 
+covered in the LAC series, but most are for areas not previously mapped.  
+The LAC and LM series use the same numbering 
+system, based on the initial digits in the LTO number displayed in LTVT's 
+<a href="GotoForm.htm">Go To form</a>. Although LTVT gives you the map number,
+it <i class="calibre6">does not</i> automatically indicate 
+whether an LAC or LM map of the larger area exists. 
+That number in the GoTo box is shown in gray or black type depending entirely on 
+whether an LTO chart including the GoTo point exists.   To determine if there is
+an LAC or LM chart corresponding to the initial digits, you need to
+consult the LAC and LM file lists on the LPI website.  
+</p>
+<p class="calibre5">
+</p>
+<p class="calibre5">
+The Geologic Atlas of the Moon consists of specially color-coded versions of
+each of the 44 LAC charts in which the shadings (with commentary) highlight regions
+with different geologic characteristics.  The maps also show a height profile
+along one section through the map area, with speculation about what might lie
+beneath the surface.  Although the GAM charts are drawn over LAC's, they have
+a unique numbering scheme of their own.  The easiest way to find the number of
+the GAM covering a given is to consult the GAM index map, after first determining the 
+corresponding LAC number using LTVT's <a href="GotoForm.htm">Go To form</a>. 
+The index map gives both the LAC and the GAM number for each map section.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="CalibratedPhotoSelection_Form.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="ExportTextureForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

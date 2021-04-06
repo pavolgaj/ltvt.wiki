@@ -1,0 +1,456 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Overview of LTVT File Structure</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="Distribution.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="TextureFiles.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Overview of Files Required for LTVT to Work</h1>
+<p class="calibre5">
+LTVT consists of a core program and a number of auxilliary files.  It is important
+to understand that for full functionality, some of these files must be supplied
+by you, using the simple instructions provided in this guide.
+</p>
+<p class="calibre5">
+This modular design allows the individual components to be separately updated, and
+provides the users flexibility in the functions and kinds of displays
+they want.  For example, the core program and help files can be updated without
+having to download and re-install a large package; and users can pick and choose
+the JPL ephemeris files that cover the time periods they happen to be interested in.
+It also permits you to employ LTVT to use/view possibly-copyrighted material which we would
+otherwise not be able to distribute to you. For example, texture maps from
+government websites or other lunar mapping programs. This also allows you to set
+your own limits on what size files you are comfortable downloading/displaying with
+your internet connection/hardware. Finally LTVT uses files in as accessible form 
+as possible.  For example, the lunar feature list and
+time correction files can be easily modified with any text processor, while the
+texture reference maps are in JPEG or Windows Bitmap format, which can also be
+easily altered to the user's tastes with any photo editing software.
+</p>
+<h2 class="calibre1">Files that are Included</h2>
+<p class="calibre5">
+The compressed folder (<b class="calibre12">LTVT<i class="calibre6">_nn</i>.zip</b> -- where <i class="calibre6">nn</i> 
+is the version number) in which the "complete" version of LTVT is 
+<a href="Distribution.htm">normally distributed</a> contains the following files:
+</p>
+<ol class="calibre13">
+<li class="calibre11"><b class="calibre12">ReadMe.txt</b> : a brief text file listing and explaining the 
+	contents of the folder.</li>
+<li class="calibre11"><b class="calibre12">LTVT_v<i class="calibre6">n_n</i>.exe</b> : the executable program file.</li>
+<li class="calibre11"><b class="calibre12">LTVT_UserGuide.chm</b> : the current <b class="calibre12">User's Guide</b> (which is what you are reading)
+	in compiled (machine readable) Windows HTML Help format.  This can be opened separately (double-click)
+	or from within the program (go to the Help menu) on any modern Windows PC.</li>
+<li class="calibre11"><b class="calibre12"><a href="TextureFiles.htm">lores.jpg</a></b> : a basic low resolution shaded relief 
+	map of the lunar surface organized by longitude and latitude used for creating simulated 
+	texture maps of the Moon as seen in projection. </li>
+<li class="calibre11"><b class="calibre12"><a href="TAI_Offsets.htm">TAI_Offset_Data.txt</a></b> : A small text file listing the number of
+	seconds difference between Coordinated Universal Time (UTC) and the time system
+	used for retrieving ephemeris data. </li>
+<li class="calibre11"><b class="calibre12"><a href="LunarFeatureFile.htm">Named_Lunar_Features.csv</a></b> : a list of IAU sanctioned names of lunar
+	features, used for plotting and identification.</li>
+<li class="calibre11"><b class="calibre12"><a href="JPL_EphemerisFiles.htm">unxp2000.405</a></b> : a JPL ephemeris file
+	containing lunar and solar position data for the years 2000-2050. </li>
+<li class="calibre11"><b class="calibre12"><a href="SetLocationForm.htm">Observatory_List.txt</a></b> : a sample list 
+	for use by the <i class="calibre6">Set Location</i> form. </li>
+<li class="calibre11"><b class="calibre12"><a href="PhotosessionsSearchForm.htm">PhotoSessions.csv</a></b> : a sample list 
+	for use by the <i class="calibre6">Photo sessions Search</i> utility </li>
+<li class="calibre11"><b class="calibre12"><a href="EarthViewer.htm">land_shallow_topo_2048.jpg</a></b> : a colored
+	texture of the Earth as seen from space taken from NASA's <a href="http://visibleearth.nasa.gov/view_rec.php?vev1id=11656" title="Open site in your web browser" target="_blank">Visible Earth</a> website
+	for use by the <i class="calibre6">Earth from Moon</i> viewing function.</li>
+</ol>
+<p class="calibre5">
+LTVT has been carefully designed to require only those auxilliary files actually
+needed for functionality.  
+If a given file is not present, those functions that do not require it will 
+continue to work.  
+The only truly essential file is <b class="calibre12">LTVT<i class="calibre6">nn</i>.exe</b>, which, all by itself,
+is capable of drawing a black and white shaded map disk representing the phase 
+of the Moon and exact position of the terminator as seen
+from any manually-entered direction in space with the Sun in any other arbitrary direction; and 
+telling you the correct Sun angle and azimuth at each visible longitude and latitude.
+You can look up the directions from the Moon to the Earth and from the Moon to the Sun 
+in a variety of sources, including the <i class="calibre6">Astronomical Almanac</i> or the free on-line ephemeris service 
+of the Jet Propulsion Laboratory (JPL).  
+LTVT can also draw a crude texture map using the low-resolution file included in
+the distribution package.
+However, for convenience and pleasure of use it is highly recommended 
+that you go to the trouble of locating and downloading a few extra files.
+</p>
+<h2 class="calibre1">Files You Have to Supply</h2>
+<p class="calibre5">
+The additional files required to achieve full functionality of LTVT are:
+</p>
+<ol class="calibre13">
+<li class="calibre11"><a href="TextureFiles.htm">High Resolution Texture Files</a> : the single
+	  lunar texture file included as a sample in the LTVT distribution folder is
+	  really adequate only for rendering full disk images.  As explained in the
+	  <a href="TextureFilesStepByStep.htm">Step-by-Step Directions</a> you will 
+	  almost certainly want to add higher resolution
+	  textures, such as the high resolution hand-painted shaded relief map and Clementine
+	  photographic mosaic, available from the distributors of VMA.</li>
+<li class="calibre11">Additional <a href="JPL_EphemerisFiles.htm">JPL ephemeris files</a>:  these files allow
+      LTVT to automatically compute a highly accurate lunar geometry for any date, time 
+      and observer location you specify. A separate 4.7 MB download is required for each
+      50-year long block of time from 1600 to 2200.  The files contain highly precise,
+      machine-readable look-up tables of the positions of the Sun, Earth and Moon in a
+      rectangular coordinate system, as well as the orientation of the Moon's interial
+      axes in that system.  Please note that LTVT has no capability for calculating
+      lunar geometries in the absence of these files, so if you want an automatic
+      computation of the viewing/lighting conditions you <em class="calibre6">must</em> download the
+      appropriate JPL files.  The exact files you need will depend on the years you are
+      interested in.  LTVT will tell you the names of the files that it requires.
+      Follow the <a href="EphemerisFilesStepByStep.htm">Step-by-Step Instructions</a> 
+      for downloading them from the JPL FTP site.</li>
+<li class="calibre11"><b class="calibre12">Maps and Images</b>:  a key feature of LTVT is its ability to compare lunar 
+      data from a variety of sources including maps and Earth-based and satellite
+      photos of the lunar surface.  See the <a href="http://ltvt.wikispaces.com" title="Open site in a web browser window" target="_blank">LTVT website</a>
+      for directions on how to obtain and use these products.</li>
+<li class="calibre11"><b class="calibre12"><a href="DemOptionsForm.htm">Digital Elevation Model</a></b>:  
+      LTVT can create simulations of the Moon's appearance based on computer
+      models of the surface height at selected longitudes and latitudes.  
+      Currently, it can read the moderate resolution global and high resolution
+      polar DEM's available from the Kaguya project in Japan.</li>
+</ol>
+<p class="calibre5">
+These files are all freely available.
+</p>
+<h2 class="calibre1">Files that LTVT will Create</h2>
+<p class="calibre5">
+At your request LTVT will create the following files:
+</p>
+<ol class="calibre13">
+<li class="calibre11"><a href="TheINI_File.htm"><strong class="calibre12">LTVT.ini</strong></a> : a simple text file,
+which you can edit with any text processor.  This is created in the LTVT folder when you invoke the 
+<a href="SavingOptions.htm">Files...Save Options...</a> menu item in the 
+<a href="MainForm.htm">Main Window</a>.  It contains such information
+as the paths to the auxilliary files and whether you want to draw maps with
+dots or textures on start-up.  If you delete this file, the defaults will be automatically
+restored.</li>
+<li class="calibre11"><strong class="calibre12">Saved Images</strong> :  LTVT can save the simulated Moon image you see, exactly as
+it appears, to a disk file.  You may select either JPEG or Windows Bitmap format.
+The reproduced image window will include annotations at the top and bottom giving
+all information necessary to reproduce the view; and also, if the geometry was
+computed, the date, time and observer location that were used.
+Such image files can be saved to the LTVT folder, or anywhere else you choose.
+Saved image files are created using the <b class="calibre12">Save Image</b> button in the
+lower right of the <a href="MainForm.htm">Main Window</a>.</li>
+<li class="calibre11"><strong class="calibre12">Dot Files</strong> : the <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>
+has the optional capability of storing the current circle position and diameter in
+a <a href="LunarFeatureFile.htm">dot file</a>.  This is a simple text file
+created in the current LTVT working directory and given the name <em class="calibre6"><strong class="calibre12">CircleList.txt</strong></em>.
+Internally it is in a comma-separated value format, but it can be opened with any
+text processor and can be deleted when no longer wanted, or when wants to create
+a new <em class="calibre6"><strong class="calibre12">Circles.txt</strong></em>.  As long as the file exists, new circle data will be
+appended to it.  If it does not exist, a new file will be created as needed.
+No control is provided over the name or location of this file.</li>
+<li class="calibre11"><strong class="calibre12">Shadow Measurement Files</strong> :  the <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>
+also has an option to create a Shadow Measurements file.  This is also a simple text file
+created in the current LTVT working directory, and in comma-separated value format.  
+It is given the name <em class="calibre6"><strong class="calibre12">ShadowProfile.txt</strong></em>,
+and lists the results of shadow measurements recorded with the 
+<a href="ImageRightClickMenu.htm">Right-click menu</a> using the 
+<em class="calibre6">Record shadow measurement</em> option (when available). 
+It can be deleted when no longer wanted.  As long as a file of this name exists,
+new shadow measurement data will be recorded to it.  If it does not exist, until
+a new shadow measurement file is created with the <em class="calibre6">Circle Drawing Tool</em>, the shadow
+measurement data is recorded only on the screen.
+No control is provided over the name or location of this file.</li>
+</ol>
+<p class="calibre5">
+LTVT <i class="calibre6">does not</i> write to or corrupt your system registry.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="Distribution.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="TextureFiles.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

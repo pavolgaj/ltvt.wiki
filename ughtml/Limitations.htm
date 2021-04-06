@@ -1,0 +1,565 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Limitations</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="WhereIsTheTerminatorReally.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="Contact_Support.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Limitations and Known Problems with LTVT</h1>
+<ul class="calibre10">
+<li class="calibre11">LTVT is something of a memory hog!  Loading the large high resolution reference
+   maps into memory can strain some older systems.  At present the maps are stored
+   internally as full color 24 bit per pixel RGB bitmaps, even though they are, for
+   the most part, 8-bit grayscale images.  This probably means they are requesting
+   three times as much memory space as they need.  Someone more knowledgeable than
+   ourselves about such things may be able to help use improve this situation.</li>
+<li class="calibre11">When we view the Moon in the sky, it is viewed with a quite arbitrary
+	angle of rotation, depending, among other things on how we hold our head or 
+	look into the telescope eyepiece.  The line of cusps, that is, the line 
+	connecting the points at which the terminator intersects the limb near the Moon's
+	north and south poles, forms a natural reference and was originally the  
+	default mode for LTVT. That is, it attempted to draw
+	the image rotated so that the sunlight always came directly
+	from the right or left.
+	When the Moon is exactly Full, i.e. when one is viewing it from the sub-solar
+	direction, the entire disk appears illuminated and there is no line of cusps.
+	When the Moon is close to, but not precisely, Full, the direction of the line of
+	cusps can change very rapidly giving rise to wild gyrations in the rotation
+	of the rendered image.  Getting used to the layout of the lunar features
+	in these views may take a little practice.  To avoid this disorientation, you
+	can, if you prefer, place LTVT in its "Cartographic mode" (the current default) 
+	in which the central North-South meridian (rather than the line of cusps) vertical,
+	or in the Equatorial or Local Zenith mode (the latter corresponding to the view
+	with the naked eye, binoculars or in an altitude-azimuth or "Dobsonian" mounted telescope 
+	with one's head facing the Moon).
+	In any mode, it is helpful to right-click and use the
+	<a href="MainForm.htm">Draw lines towards sub-solar point and Moon's north pole</a> 
+	tool to verify the orientation of the images.
+	</li>
+<li class="calibre11">
+   Except when creating simulations from <a href="DemOptionsForm.htm">Digital Elevation Models</a>, 
+   LTVT makes no effort to show the correct shading of the lunar features.
+   It simply copies the intensities from the reference map, so the shading you
+   see is whatever it happens to be in the reference map.  If the reference map
+   represents a feature with the Sun to the East, LTVT will render it that way
+   whether the "actual" Sun in the simulation is in that direction or not.
+   </li>
+<li class="calibre11">
+	Dates prior to 1601 cannot be entered into the date-setting control even using the
+	<a href="SetYearForm.htm">Set Date</a> window.  This is entirely a limitation of the standard Windows 
+	date control, which seems incapable of rendering these dates, but it seems a
+	rather minor restriction, since the earliest JPL DE405 ephemeris file gives
+	the planetary positons and lunar orientation only back to 9 December 1599.  
+	We like the feature of the standard control that
+	it automatically adapts to your personalized (national) date rendering scheme.
+	That is, it allows you to enter dates the format you are most familiar with.
+	If anyone really needs to simulate an image of what the Moon would have looked
+	like before 1601, they can always obtain correct coordinates of the sub-solar 
+	and sub-observer points using the online <a href="http://ssd.jpl.nasa.gov/?horizons" title="Open JPL Horizons site in your web browser" target="_blank">JPL Horizons</a> 
+   ephemeris system.
+   Those coordinates can then be entered manually in the Main Window and a simulated
+   image produced.  Be warned that the dates quoted in early references may or
+   may not be in the modern Gregorian calendar system (England was very late to
+   change over) and that hours were not necessarily counted from midnight, as is
+   now the nearly universal system.  Even in the time of Galileo, hours were often
+   counted from sunrise or sunset, and the convention varied from location to location.
+	</li>
+<li class="calibre11">
+	Despite our best efforts, occasional problems may occur as a result of the
+	varying national customs for entering decimal numbers.  Because it is very
+	difficult, if not impossible, to guess how a particular user may choose to
+	enter decimal numbers, we recommend that a period (.) always be
+	used to separate the whole from the fractional part of a decimal number.
+   However, as a "convenience" LTVT will automatically substitute periods for
+   any decimal points it finds in the decimal entry boxes, before trying to make
+   sense of the number.  Therefore, <i class="calibre6">do not</i> use periods or commas for any
+   purpose other than to mark the decimal point.  That is, do not use them as
+   thousands separators.
+   If you encounter serious problems with this issue, the easiest and most reliable
+	way to avoid it is to temporarily change your Windows preferences to the
+	system in which LTVT was written: English (US). 
+	
+	<p class="calibre5">
+	You can accomplish this in the following manner:
+	
+    <ol class="calibre21">
+<li class="calibre11">Click the "Start" button in the TaskBar (usually at the bottom of the screen).
+
+    	</li><li class="calibre11">Select:  Settings... Control Panel... Regional and Language Options...
+
+    	</li><li class="calibre11">On the Regional Options tab (the first on the left) you will find 
+    	"Standards and Formats" (the upper box) set to your local Language.  
+
+    	</li><li class="calibre11">Next to your current Language setting there should be a drop-down arrow.
+    	    Click on that arrow. 
+
+    	</li><li class="calibre11">Scroll to and select *English (United States)*.  
+    	You should now see the sample Number is shown as "123,456,789.00", the Currency as "$123,456,789.00" etc.  
+
+    	</li><li class="calibre11">Click "OK" or "Apply". 
+
+    	</li><li class="calibre11">Double-click on the LTVT program icon.  It should now operate properly, 
+    	with no error messages, but everything will be in the U.S. style decimal system.
+
+    	</li><li class="calibre11">When finished with LTVT, return to the "Regional and Language Options" in 
+    	the Control Panel and set it back to your preferred Language. 
+    </li></ol>
+</p>
+</li>
+<li class="calibre11">The estimates of the
+	lunar geometry for a given time and observer location produced by the 
+	<strong class="calibre12">Compute Geometry</strong> button in LTVT differ slightly  from the values reported (to many decimal
+	places) by the on-line JPL Horizons ephemeris service, even though both are supposedly based
+	on the same ephemeris. The differences in the longitude and latitude of the sub-observer
+   and sub-solar points is typically less than 0.005 degrees.   Normally one would have to assume
+   that the JPL Horizons
+	results are the correct ones, however it has been noticed that the JPL Horizons
+	results also differ even more from the values for a geocentric observer at a given ephemeris
+	time tabulated in the <em class="calibre6">Astronomical Almanac</em> (the definitive print ephemeris,
+	jointly published by U.S. Naval and Royal Greenwich Observatories.
+   In particular, the <em class="calibre6">Astronomical Almanac</em> sub-earth latitudes are
+   systematically higher than the JPL Horizons ones by 0.022 degrees.
+   The authors of LTVT are not professional selenographers
+	so we do not know which, if any, of the three conflicting values are most accurate.
+	The discrepancies may possibly have to do with differences in the way the
+	<a href="SelenographicCoordinates.htm">selenographic coordinates</a> are defined,
+	but the JPL Horizons values show deviations that seem to vary with time (compared to the
+	other two) in a way that is different from what would be expected from a simple difference in axes.
+   We regard our present algorithms for computing the locations of the sub-solar and
+   sub-observer points as provisional, and are working to understand why they differ
+   from the values given by the standard reference resources, and why those resources differ
+   among themselves.
+   </li>
+<li class="calibre11">Even if the lunar geometry could be calculated with absolute precision,
+  there is no guarantee that the texture maps upon which the terminator lines are
+  overlaid are accurately registered to the same system. The mapmaker may have used
+  a slightly different origin, and in addition the positions of the features are not
+  known all that well. On Earth, especially since
+  the advent of GPS, the positions of points are known with extreme accuracy.  The
+  straight line distance from, for example, a point in Denmark to a point in California
+  is known within centimeters or better.  The situation is not at all the same
+  on the Moon.  There have been numerous attempts to establish "control networks"
+  of accurately known lunar features.  We are not selenographers, but from what we
+  have read it appears that even the best and most modern of these have uncertainties in
+  horizontal positions of several kilometers. In this respect, we suggest comparing
+  the Lunar Orbiter airbrush drawing to the Clementine photographic mosaic, and trying
+  overlaying the USGS dot locations on both.  You will notice the dots do not
+  register perfectly with either.
+  Although the Clementine mosaic is much newer, there is no guarantee that it is registered to
+  the selenographic system any more accurately.  Indeed, we understand that some
+  features may be misplaced by as much as 15 kilometers (0.5 degrees).  As to the misregistration
+  of the dots with the rendered features, it is seldom clear if the fault is an error
+  in the official IAU-USGS coordinate list, or the features being placed at the wrong
+  location on the reference maps.  If you really need to
+  know the absolute angle of the Sun over a particular feature at a particular moment,
+  you have at least three choices: (1) point the mouse at the longitude and latitude of
+  the feature as portrayed in the airbrush drawing, (2) point the mouse at the longitude and latitude of
+  the feature as portrayed in the photographic mosaic, or (3) point the mouse at the
+  longitude and latitude as represented by the official dot in the IAU/USGS named feature
+  database.  Each will give a slightly different answer, and it is unclear which is correct.
+  Fortunately in comparing
+  and predicting lighting patterns, the absolute angle of the Sun is irrelevant.  What
+  is important is a relative angles:  if LTVT shows the Sun to be at the same angle on
+  two occasions, the angle displayed may not be precisely correct, but the error will
+  be the same on both occasions; so we know the lighting will be the same. </li>
+<li class="calibre11">
+	For simplicity of computation, LTVT plots the Moon as if seen from a very
+	distant vantage points.  Taking a line from the observer to the center of the
+	projected disk as a reference, the remaining points are projected back using
+	parallel lines to where they would intersect an imaginary flat surface perpendicular
+	to the line of sight.  In such a picture, if the Moon were a perfect sphere we
+	could see exactly to a ring 90° from the sub-observer point; that is, we
+	could see exactly half the sphere.  In fact the Moon is at a finite distance from
+	the Earth, compared to its own diameter -- close enough that it subtends an
+	angle of about 0.5° in the sky.  As the result, the true lines of projection
+	are not parallel, but rather fan out radially from the observer, who is unable to
+	see the last 0.25° of the hemisphere.  There is a corresponding very slight
+	distortion in the apparent radial positions of features as one moves out towards the 
+	limb.  We have chosen to ignore this effect.  As explained below, the rendering of
+	features near the limb is not usually particularly realistic anyway (because of the
+	neglect of the height topography), and even if that were not the case, the final
+	0.25° of the surface is so foreshortened that it would only be at the very
+	highest zooms that one could tell whether it was depicted on not.
+	</li>
+<li class="calibre11">
+	There are actually two projections involved.
+   First, the people at the USGS have compressed the lunar features (some of which 
+   actually extend many kilometers above the plains) onto the flat surface of the 
+   texture map.  This puts everything at the right longitude and latitude, but 
+   erases the height information.  Second, the program takes this flat structure, 
+   drapes it over a sphere of uniform radius, and asks what such a speckled sphere 
+   would look like viewed from a great distance (the second projection onto a flat surface).  
+   As a consequence of the first flattening by the USGS, when you point at a feature, 
+   even a mountain peak, you will always get the correct longitude and latitude 
+   readout no matter how close it is to the limb or what angle it is viewed from.  
+   However, you will completely miss the ups and downs caused by the surface relief.  
+   That is, if you compare the simulation to a photo for a region near the center 
+   of the lunar disk, the match should be good.  But near the limb the photos 
+   will reveal that the actual features which have greater elevations than their
+   neigbors stick out beyond their "theoretical" positions because of the projection 
+   of their true heights above the uniform surface assumed by the program.  In LTVT,
+   such effects will be accurately represented only when simulating the surface
+   in three dimensions using a <a href="MainForm.htm#DEM">Digital Elevation Model</a>.  
+   Even then, the distant,
+   "orthographic" view of LTVT is not precisely what is seen from the finite distance of
+   the Earth.
+
+   Nonetheless, the local sun angle is determined completely by the distance in 
+   latitude and longitude from the sub-solar point, and does not depend on the height.  
+   So if you point to a peak near the limb as represented on the texture map, even 
+   though the projected position is not quite where a photo shows the feature to be, 
+   the mapped position gives exactly the correct longitude-latitude readout, so the 
+   sun angle should be perfectly accurate.
+	</li>
+<li class="calibre11">
+	LTVT's lack of internal knowledge about the relative heights of lunar features
+	(except when drawing from DEM's)
+	also affects the user-photo calibration procedure.  Although the different
+	control points that can be used to calibrate the photo have different elevations
+	on the Moon, the current version of LTVT neglects this height information, even
+	if it is available.  Hence the dots are mapped as if they were on a sphere of
+	constant radius, and the pattern determined in that way will not quite match
+	the pattern actually observed in the photo.  The result will be some small
+	systematic error in the calibration of photos near the limb, giving slightly
+	erroneous readouts of longitude and latitude.  But, as explained above, even
+	if the calibration was "correct" the readout would still be uncertain because
+	height differences between the individual features that are photographed will distort their
+	positions relative to their neighbors.  In contrast to this, the algorithm
+	used for interpreting elevation differences from shadow lengths on user-calibrated
+	photos <i class="calibre6">does</i> correctly handle the fact that the tip of a shadow and the 
+	point casting it will, in general project differently because of their 
+	difference in height, provided the measurements are made on a photo that is
+	displayed with the same foreshortening as when it was originally observed.
+	</li>
+<li class="calibre11">
+	Another potential source of distortion in the calibration procedure is 
+	atmospheric refraction.  When objects outside the Earth's atmosphere are viewed
+	from the ground, the bending of the light rays causes those objects to appear
+	higher in the sky than they actually are.  This effect is greater for objects
+	closer to the horizon.  Because the lower limb is raised more than the upper
+	one, an Earth-based photo of the Moon will be compressed
+	in the (observer's) vertical direction compared to the scale in the (observer's) horizontal
+	direction (which is unaffected by refraction).  Because this effect is normally
+	small, LTVT treats all images as if they represented a perfectly round Moon.
+	Images taken when the Moon is very close to the horizon may have a significant
+	amount of vertical compression (as is apparent to anyone who has noticed the
+	flattened shape of a rising or setting Sun).  If one wants to work with such
+	an image in LTVT it is necessary to prepare a special version in which the
+	the vertical scale has been pre-stretched (using photo processing software) 
+	to achieve an approximately circular shape.
+	</li>
+<li class="calibre11">
+	In the same vein, LTVT assumes that all user-calibrated photos are free of other
+	forms of geometric distortion, and that is used to image a flat test target they
+	would have equal angular scales vertically and horizontally.  This is not true
+	of all systems.  In particular, some video cameras, especially older ones, have 
+	non-square pixels, for example with a 3:4 aspect ratio.  If such images are
+	to successfully calibrated with LTVT they need to be pre-stretched so that the
+	JPEG or BMP version to be imported into LTVT has uniform angular scales in
+	the two directions.	
+	</li>
+<li class="calibre11">The current version of LTVT has been optimized to nearly fill a standard Windows
+  1024x768 dipslay with the taskbar at the bottom. Some versions of Windows draw
+  fatter borders around the windows than others, which may cause unplanned scroll
+  bars to appear around the margins. If this is the case, setting the Windows desktop
+  preferences to "Windows Classic" will generally solve the problem.  
+  The image drawing window was 
+  originally restricted to 641x641 pixels but can now be resized. The new settings
+  are not remembered, so the resizing, if desired, has to be repeated each time
+  the program is opened.</li>
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="WhereIsTheTerminatorReally.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="Contact_Support.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

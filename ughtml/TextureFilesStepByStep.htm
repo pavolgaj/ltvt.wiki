@@ -1,0 +1,607 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Adding Texture Files - Step by Step</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="EphemerisFilesStepByStep.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="ChangingTextureFiles.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Adding Texture Files - Step by Step</h1>
+<p class="calibre5">LTVT creates its simulated maps of the Moon by copying at each
+projected position the intensity of the pixel at that longitude and latitude in
+a reference <a href="TextureFiles.htm">Texture File</a>.  The larger and more
+detailed the reference map, the more detailed and realistic the simulation can be.</p>
+<p class="calibre5">In the LTVT <a href="MainForm.htm">Main Window</a> there are radio buttons
+for drawing the texture with three different textures.  The LTVT distribution
+folder contains only two textures: a Low Resolution Shaded Relief map adapted
+from a very accurate and detailed hand-painted (airbrush) image created by the United States
+Geological Service (USGS) in the 1960's, and a color image of the Earth. 
+We call the first of these two files "<b class="calibre12">lores.jpg</b>" (Texture 1).
+For the other two radio buttons to work (<b class="calibre12">High Resolution Shaded Relief</b>
+and <b class="calibre12">Clementine Photo Mosaic</b>, or whatever you choose to call them -- the 
+labels are user-selectable), you need to associate texture files with them.
+If you click them before associating a file, LTVT will ask you to locate on your
+hard drive the files you want to use.  Likewise LTVT will complain if you try
+to render an <a href="EarthViewer.htm">image of the Earth</a> without having an Earth texture on hand.</p>
+<p class="calibre5">
+By default, LTVT assumes files of the following names will be associated with these two options:
+
+<ul class="calibre10">
+<li class="calibre11">Texture2_File = hires.jpg</li>
+<li class="calibre11">Texture3_File = hires_clem.jpg</li>
+</ul>
+
+We have chosen these names because they are the names of the corresponding texture
+files supplied with the very popular (and free) 
+<a href="http://the-moon.wikispaces.com/VMA" target="_blank" title="Open site about VMA in a web browser window">Virtual Moon Atlas</a> (VMA).
+But like the "universal remote controls" sold for controlling TV/Cable/DVD, you can
+associate any texture files you like with the three radio buttons in LTVT.  The only
+requirement is that they have a format similar to the VMA reference maps: that is, they
+need to represent the intensities at the various longitudes and latitudes on the Moon
+in a rectangular format. The pixels need to represent uniform steps in longitude 
+and latitude (but not necessarily the same in the two directions). For Textures 1 and 2,
+the longitudes need to run from -180° (West) at the left to +180° (East)
+at the right, and +90° (North) at the top to -90° (South) at the bottom (Texture 3
+is more flexible).  The file can be of any size your computer's memory can handle,
+from huge (many pixels per degree) to tiny (very few pixels per degree).  In general, the
+larger (more detailed) the reference map, the more you can zoom in on the simulation.
+</p>
+<p class="calibre5">
+VMA is an excellent program that has many features that LTVT does not offer:  listing the current
+phases and age of the Moon, information and overlays about the geology and points of interest of the named features,
+links to an extensive database of high resolution photography of selected features, an
+ability to generate animated fly-bys over the equatorial regions of the Moon, automatic pointing
+of GoTo telescopes and much more.  We recommend it highly.
+</p>
+<p class="calibre5">In the following we will assume you already have a copy of VMA on your hard drive.
+If you do not, we suggest you consider downloading it.
+The "Expert" Version (formerly a 14.2 MB download) provides the USGS shaded relief texture
+map <b class="calibre12">hires.jpg</b> (7.4 MB file).  You can optionally choose to
+download the "Texture high resolution Photographic / Clementine / Full globe" texture (see the Textures topic
+on the VMA Download page), in which case <b class="calibre12">hires_clem.jpg</b> (33.4 MB file) will be 
+added to the Textures folder. These files,
+which both have a resolution of 32 pixels per degree (of lunar surface) or approximately 1 km per pixel,
+are located in the TEXTURES folder of the completed VMA installation.   
+The latest "Pro" version reportedly includes a Clementine map with 500 m resolution (64 pixels per degree),
+which is the native resolution of the Clementine photographic data, as well as a rather
+low resolution Lunar Orbiter composite.
+Reference maps with similar or even higher resolution can also be "ordered" directly from the USGS (see below).
+</p>
+<h2 class="calibre1">How to Use Your Existing VMA Texture Files in LTVT</h2>
+<p class="calibre5">
+If you wish to use LTVT to draw simulations using the VMA texture files, you can
+simply copy them into the LTVT folder.  However it is not necessary to do this, and
+it might even violate the VMA author's copyright on those materials.  It is our
+intention that LTVT not require copying existing files.  It merely reads them in
+a slightly different way.  Something like looking at a book with a different pair of glasses.
+To link to your existing VMA texture files (without copying them) do the following:
+</p>
+<ol class="calibre13">
+<li class="calibre11">If you are seeing this topic because you have just installed LTVT and clicked the <b class="calibre12">Texture</b>
+    button asking for a <b class="calibre12">High Resolution Shaded Relief</b> or <b class="calibre12">Clementine Photo Mosaic</b> 
+    without realizing that you first have to associate external files with those buttons, then either
+    skip to the instruction about browsing to the VMA file, or <b class="calibre12">Cancel</b> the file opening dialog
+    and proceed to the following step.</li>
+<li class="calibre11"> Under the <b class="calibre12">Files</b> menu in the upper right of the LTVT <a href="MainForm.htm">Main Window</a>, 
+     select the <b class="calibre12"><a href="ChangingFilenames.htm">Change external file associations...</a></b> option.  
+     This will open a new form, in which you will see the captions and the files currently associated with the
+     three radio buttons listed in the upper panel.
+   </li><li class="calibre11">Click on the Texture 2 <strong class="calibre12">Change button</strong></li>
+<li class="calibre11"> Assuming you don't have <b class="calibre12">hires.jpg</b> in your LTVT folder, LTVT will prompt you for it.
+   </li><li class="calibre11"> Browse to the VMA Textures file.<br class="calibre3"/>
+   It should be located in a location something like this:
+<code class="calibre15">
+C:\Program Files\VirtualMoon\Textures\
+</code>
+</li><li class="calibre11">Within that folder you should see <b class="calibre12">hires.jpg</b>.
+   </li><li class="calibre11">Select that file (or whatever one you want to use as "<b class="calibre12">HiRes USGS</b>" in LTVT and click Open.
+   </li><li class="calibre11">The path to the new filename should be automatically inserted into the External File Associations page -- click Close.
+   </li><li class="calibre11">Now when you click <b class="calibre12">Texture</b> in the main window with the the Texture 2 radio button
+   selected, the file you just specified should open (it may initially take some time) 
+   and you should see a high resolution simulation using it as the reference image.
+   </li><li class="calibre11">Confirm this by setting the Zoom to a relatively high value, say 5, and clicking <b class="calibre12">Texture</b>.
+   The simulated image should look sharp.
+   </li><li class="calibre11">Repeat these steps, should you wish to do so, to associate a VMA file with the
+   Texture 3 (<b class="calibre12">Clementine Photo Mosaic</b>) radio button in LTVT.
+   You should be able to find a suitable <b class="calibre12">hires_clem.jpg</b> file in your VMA Textures folder.
+   </li><li class="calibre11">To <a href="ChangingTextureFiles.htm">force LTVT to remember</a> these 
+   locations, so you don't have to repeat this
+   process every time you start the program, go to <a href="SavingOptions.htm">Save Options</a>
+   under the <b class="calibre12">Files...</b> menu on the Main Page,
+   or click the <b class="calibre12">Save as Default</b> button at the bottom of the <strong class="calibre12">Change External
+   File Associations</strong> dialog.  .  If you forget, you should be prompted when you exit LTVT.
+   </li><li class="calibre11">The next time you start LTVT the files should open without prompting from the VMA folder.
+</li></ol>
+<p class="calibre5">
+These are basic instructions for getting a usable set of texture maps.  For more
+information about the maps themselves, and why it takes so long for them to load
+the first time LTVT starts, see the <a href="TextureFiles.htm">Texture Files</a> help topic.
+As explained there, you can significantly reduce the loading time by converting the JPEG reference maps
+into Bitmap (*.bmp) files on your hard drive.  You may also wish to alter the brightness,
+contrast or sharpness.  If you do any of these, and wish LTVT to use files with other than the default names,
+ you need to make sure it knows which files
+you want to use.  In the absence of instructions to the contrary, LTVT looks for the
+preceding file names (<b class="calibre12">lores.jpg</b>, <b class="calibre12">hires.jpg</b>, <b class="calibre12">hires_clem.jpg</b>) and does not issue
+prompts if it finds them. The most reliable way to override these choices is with
+the <a href="ChangingFilenames.htm">Change external file associations</a> option
+under the <b class="calibre12">Files...</b> menu on the Main Form.  This will open a special window
+that lets you specify the names of the files you want to use, and the captions
+that will be displayed next to the radio buttons.
+</p>
+<br class="calibre3"/>
+<h2 class="calibre1">About the Low Resolution USGS Texture File</h2>
+<p class="calibre5">
+Because of its simple technique of rendering the simulated image by looking up a
+single pixel in the reference map, the LTVT simulations of the full lunar disk
+tend to look a little grainy.  They look better if a lower resolution source map
+is used.
+</p>
+<p class="calibre5">
+Because VMA uses a more sophisticated rendering scheme, it does not include a
+separate low resolution map.  We provide a suitable <b class="calibre12">lores.jpg</b> in the distribution
+folder, but you can easily create one on your own.  To create a low resolution
+shaded relief reference map, follow these steps:
+</p>
+<ol class="calibre13">
+<li class="calibre11">Open <b class="calibre12">hires.jpg</b> in the VMA <i class="calibre6">TEXTURES</i> folder
+    with your favorite photo-editing software.</li>
+<li class="calibre11">Change the image size to something on the order of 2000 pixels wide by 1000 pixels
+    high (5 or 6 pixels per degree), retaining the original aspect ratio (there is 
+    nothing special about these particular choices: choose anything that works for you).</li>
+<li class="calibre11">Save the result in your LTVT folder as <b class="calibre12">lores.jpg</b> (if in JPEG format) or, perhaps better,
+    as <b class="calibre12">lores.bmp</b> (if in Bitmap format).  The bitmap format will occupy more space
+    on your hard drive, but it will load a little faster the first time it is read into memory by LTVT.</li>
+<li class="calibre11">
+	  Tell LTVT you want to use this new file by activating the 
+	  <a href="ChangingFilenames.htm">Change File Associations</a> 
+	  form using the <b class="calibre12">Files...Change external file associations</b> option in the main menu.
+	</li>
+</ol>
+<p class="calibre5">
+Alternatively you can request a low resolution texture map directly from the free 
+PDS Map-a-Planet service.
+</p>
+<br class="calibre3"/>
+<h2 class="calibre1">Adding Custom Texture Files from the USGS PDS Map-a-Planet Service</h2>
+<p class="calibre5"> 
+As explained on the <a href="TextureFiles.htm">About Texture Files</a> page, you
+can easily create custom reference maps using the Planetary Data Service's Map-a-Planet
+web-server.  This requires a small amount of effort, but you can actually produce
+maps better than the ones provided with VMA.
+</p>
+<p class="calibre5">
+There are actually now at least 
+<a href="http://the-moon.wikispaces.com/Map-a-Planet" title="Open page in a web browser window" target="_blank">two separate versions</a> of Map-a-Planet available
+on the web.  To create a custom reference map with the old Map-a-Planet:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+	  Go to the PDS's <a href="http://pdsmaps.wr.usgs.gov/PDS/public/explorer/html/data_set.htm" title="Open page in a web browser window" target="_blank">Data Set Explanations</a> page
+     and familiarize yourself with the kinds of maps that can be drawn.
+   </li>
+<li class="calibre11">
+	  Open the <a href="http://pdsmaps.wr.usgs.gov/PDS/public/explorer/html/moonpick.htm" title="Open PDS site in a web browser window" target="_blank">PDS Map-a-Planet</a> home page
+     for Moon maps.
+	</li>
+<li class="calibre11">
+	  Click on the kind of product you are interested in (Clementine Basemap, Shaded Relief,
+	  LIDAR coded shaded relief, etc.).
+	</li>
+<li class="calibre11">
+	  You will be given three options for generating a map of that kind.  Select <b class="calibre12">Advanced Version/FORMS BASED</b> .
+	</li>
+<li class="calibre11">
+	  Ask for a <b class="calibre12">Simple Cylindrical Projection</b> with the <b class="calibre12">Latitude Box</b> 
+	  set to <b class="calibre12">180</b>, the <b class="calibre12">Longitude Box</b> to <b class="calibre12">360</b> and the <b class="calibre12">Center</b> left at <b class="calibre12">(0,0)</b>.   
+	</li>
+<li class="calibre11">
+	  Set the <b class="calibre12">Resolution</b> to whatever you want in <b class="calibre12">Pixels per Degree</b> or <b class="calibre12">Kilometers per Pixel</b>.
+	  As noted on the <a href="TextureFiles.htm">Textures page</a>, 30 pixels per degree (about 1 km/pixel)
+	  produces a JPEG image of about 45 MB.  There are also various <b class="calibre12">Stretch</b> options which have
+	  to do with how the range of intensities in the original imagery will be altered
+	  to create a more pleasing appearance on the screen.  Try experimenting with
+	  a small area to see what these options actually do.  Finally you can ask Map-a-Planet
+	  to add a selenograph <b class="calibre12">Grid</b> to the image, but this is probably <i class="calibre6">not</i> desirable unless
+	  you want to check on whether LTVT is reading out the coordinates properly.  Because the grid provided
+	  by the PDS MapMaker program is only 1 pixel wide, when LTVT looks up intensities in the
+	  reference map, it may well miss the grid lines, leading to an unpredictable appearance.  Also, near the
+	  Moon's north and south poles, a grid will add a considerable amount of clutter.
+   </li>
+<li class="calibre11">
+<b class="calibre12">Submit</b> your request. Note that if you request a resolution that will lead
+	  to the generation of a file greater than about 125 MB in size (roughly 50 pixels per degree or more),
+	  you will receive a message that you need to "order" the image, rather than
+	  displaying it immediately.  Such orders are free, and you will be sent a link to
+	  the completed image by an e-mail.  Also note that requesting resolutions much greater than
+	  about 64 pixels per degree (0.5 km per pixel) will result in larger files, but you
+	  will not be able to see significantly more in them.
+	</li>
+<li class="calibre11">
+	  Assuming your requested image is smaller than 125 MB, it will be downloaded
+	  in real time and displayed in your browser window.  
+	</li>
+<li class="calibre11">
+	  In Internet Explorer, once the image has completely downloaded, right-click
+	  on it and request the <b class="calibre12">Save picture as...</b> option.  In other browsers,
+	  do the equivalent.  If you are using the e-mail service, right click on the
+	  image link they give you, and request <b class="calibre12">Save target as...</b>.
+	</li>
+<li class="calibre11">
+	  Once you have downloaded the image to disk, you should consider whether you
+	  want to convert it to the slightly larger Windows bitmap format for faster
+	  loading (see the <a href="TextureFiles.htm">About Texture Files</a> page).
+	</li>
+<li class="calibre11">
+	  You may also want to alternate the brightness or contrast of the image using
+	  photo-processing software.  If so, make the changes you want and save them to disk.
+	</li>
+<li class="calibre11">
+	  You then need to inform LTVT that you want to use it for drawing maps. 
+	  To do this activate the <a href="ChangingFilenames.htm">Change File Associations</a> 
+	  form using the <b class="calibre12">Files...Change external file associations</b> main menu item.
+	</li>
+<li class="calibre11">
+     Once you have things working as you wish you should do a <a href="SavingOptions.htm">Save Options...</a>
+     using the <b class="calibre12">Files...</b> menu on the <a href="MainForm.htm">Main Form</a>,
+     or click the <b class="calibre12">Save as Default</b> button at the bottom of the <strong class="calibre12">Change External
+     File Associations</strong> dialog.  If you forget, LTVT
+     should remind you about the changed file names when you attempt to exit the program.
+   </li>
+</ol>
+<p class="calibre5">
+The directions for the 
+<a href="http://www.mapaplanet.org/explorer/moon.html" title="Open PDS site in a web browser window" target="_blank">new Map-a-Planet</a> are much the same, except that it offers additional lunar
+textures including a new USGS global Lunar Orbiter mosaic.
+</p>
+<br class="calibre3"/>
+<h3 class="calibre7">Caution:</h3>
+<p class="calibre5">
+Map-a-Planet cannot be trusted to always deliver precisely what you request.
+Occasionaly the downloads will terminate with incomplete images, or you may ask
+to save it too soon, resulting in
+an image corresponding to less than the full 360x180 degrees expected by LTVT.
+Since LTVT always expects a 360x180 degree reference map, it will stretch whatever it
+finds to those dimensions, and hence give inaccurate results if the size is not
+what it assumes.
+Be sure to check that Map-a-Planet delivers what you requested.  In the Windows
+operating system, pointing at the downloaded file (or right-clicking on it and asking
+for Properties) should reveal its pixel dimensions.
+If you requested a 10 pixel per degree download, the file should measure 10x360 = 3600 pixels
+wide by 10x180 = 1800 pixels high.  
+If your saved file does not have the expected dimensions you need to try again!
+</p>
+<br class="calibre3"/>
+<h2 class="calibre1">A Note about Alignment</h2>
+<p class="calibre5">
+The images created by PDS Map-a-Planet, using the options mentioned above, are
+continuous.  That is, the right-hand edge (-180° longtiude) represents the 
+identical position to the left-hand edge (+180° longtiude), and likewise for 
+the top and bottom.  But the intervening space has to represented by a finite number
+of pixels.  For example, if you request 1 pixel per degree, there will be 180 pixel-wide columns,
+the first representing the intensity of the Moon from -180 to -179° longitude,
+that is, at an average longitude of -179.5°.  When given a longitude, LTVT 
+determines what box to look in for the intensity by counting the offset from the "pixel"
+that corresponds to 0 degrees.  If your reference map contains an even number of
+pixels (as in the example given here), the center will fall on a boundary between
+pixels;  if the total number of columns is odd, it will fall in the middle of one.
+If you blow the LTVT image up with a very high Zoom, so that you can see the individual
+pixels, you will see that LTVT reads "zero" longitude on a boundary when the reference
+map has an even number of pixels (the usual case), and in the center of a pixel when the
+number is odd.  If you ask PDS Map-a-Planet to add grid lines, it has to choose a particular
+pixel to map as the line.  When the correct position falls on a pixel boundary, PDS MapMaker 
+rounds down to the next whole pixel.  Because pixel numbers are counted from left to right and top 
+to bottom on the screen, this means that when you look at an LTVT simulation at very
+high Zoom, if your PDS reference map has grid lines and intrinsic number of pixels is even, 
+the LTVT mouse pointer will read zero at the left and lower edges of the PDS lines.  
+If the intrinsic number of pixels is odd, the mouse point will read zero in the centers of
+the PDS lines. When the resolution of the underlying map is low, we believe LTVT is
+representing the indended longitudes and latitudes more accurately than the PDS grid
+lines, since it does not have to round the readings to the nearest whole pixel.
+When the underlying image is of high resolution, the difference is insignficant.
+</p>
+<p class="calibre5">
+A much more serious problem is that in most of the available reference maps, 
+features are not placed at precisely their correct positions.  The Clementine
+basemap is <a href="http://astrogeology.usgs.gov/Projects/ControlNetworks/Moon/" title="Open PDS site in a web browser window" target="_blank">notorious</a> 
+for showing features misplaced by 15 km or more. 
+This leads to obvious misregistrations when one texture is overlaid on another.
+Although the USGS has begun to issue 
+<a href="http://webgis.wr.usgs.gov/pigwad/down/moon_warp_clementine_750nm_basemap.htm" title="Open PDS site in a web browser window" target="_blank">new global texture maps</a> 
+with the features supposedly corrected to their proper positions, Map-a-Planet may
+or may not be delivering these products.
+selenographic positions,
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="EphemerisFilesStepByStep.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="ChangingTextureFiles.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

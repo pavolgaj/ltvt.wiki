@@ -1,0 +1,393 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Earth Viewer</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="PopUpMemo.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="FAQ.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Earth Viewer</h1>
+<p class="calibre5">
+This optional view, which replaces the normal lunar one in the main window, 
+illustrates the positions of the Moon and Sun with respect to surface features on the
+Earth.  It is activated a  <b class="calibre12">Tools...Show Earth viewed from Moon</b> command
+in the <a href="MainForm.htm">Main Form</a>.
+Like other Main Window menu options, it can also be activated using a keyboard
+shortcut, in this case <em class="calibre6"><strong class="calibre12">ALT-T-E</strong></em> (holding down the 
+<em class="calibre6"><strong class="calibre12">ALT</strong></em> key and pressing <em class="calibre6"><strong class="calibre12">T</strong></em> then 
+<em class="calibre6"><strong class="calibre12">E</strong></em>).
+</p>
+<h2 class="calibre1">External File Requirements</h2>
+<p class="calibre5">
+For this feature to work you will need a <a href="TextureFiles.htm">Texture File</a> 
+cataloging the appearance of the Earth's surface features, and an 
+<a href="EphemerisFilesStepByStep.htm">Ephemeris File</a> covering the time(s) 
+you are interested in.  Samples of both are included with the full 
+<a href="Distribution.htm">download</a>.  Alternatively, you can use the 
+<a href="ChangingFilenames.htm">Files..Change external file associations...</a>
+menu in the Main Window to select a different Earth texture.  The only requirements
+are that it cover the Earth in simple cylindrical projection (equal steps of longitude
+and latitude), running from -180 to +180° left to right and +90 to -90° from
+top to bottom and be in JPG or BMP format.
+</p>
+<h2 class="calibre1">Explanation of Display</h2>
+<p class="calibre5">
+The Earth View is obtained by generating a north-up distant view of the Earth
+centered on the point (indicated by a reference mark) at which a line drawn from 
+the Earth's center to the Moon's center intersects the sea-level surface.  
+The Moon will be approximately at the zenith at this point.  
+The red and blue lines indicate the division of the Earth into sunlit and dark 
+hemispheres, the same as they do in the lunar displays.
+Observers near the center of the image will see the Moon high in the sky, 
+while those near its periphery will see it near the horizon, either rising or
+setting.  Those on the side that is not shown cannot see it at all; while those
+on the side beyond the red line will be viewing it in daylight, and those on the
+side beyond the blue line will be viewing it at night.
+</p>
+<p class="calibre5">
+As the mouse is moved over the Earth image, various information will be displayed 
+in the Mouse Readout box in the the lower right of the Main Screen.  This is
+similar to the information that is displayed (after clicking <strong class="calibre12">Compute Geometry</strong>)  
+in the Geometry panel in the upper right; however it is computed for a sea level
+observer at the indicated longitude and latitude (determined by the mouse position).
+The information includes the altitude and azimuth of the Sun and Moon for an observer
+at the indicated geographic location, the
+angular separation between the centers of the Sun and Moon as seen by the observer (known as the
+"elongation" and listed as the Sun-Observer-Target or SOT angle in <a href="JPL_Horizons.htm">JPL Horizons</a>), 
+the percent illumination
+computed from the angle between the observer and Sun as seen from the Moon's center
+(known as the "phase angle" and listed as the Sun-Target-Observer or STO angle in JPL Horizons),
+and the angular diameter of the Moon based on the IAU radius of 1737.4 km and the
+distance from the observer to the Moon's center.
+</p>
+<h2 class="calibre1">Available Controls</h2>
+<p class="calibre5">
+Most of the controls that normally apply to lunar images are disabled when viewing
+Earth textures.  This is in part because the purpose of this special view is 
+different, and in part because a difference in the traditional way latitudes are defined on 
+the Moon (constant radius sphere) and the Earth (flattened ellipsoid) makes the
+formulas for distances and bearings invalid.  Clicking on the Earth image will
+not recenter it, nor do the <strong class="calibre12">Zoom</strong>, <strong class="calibre12">Rotation</strong>, <strong class="calibre12">Grid</strong> 
+and Orientation settings have any effect.
+However, the <strong class="calibre12">Gamma</strong> setting can still be adjusted to modify the
+brightness and contrast.  Likewise, if you <a href="ImageRightClickMenu.htm">right-click</a> 
+on the Earth image, the only options available are to use the <a href="GotoForm.htm">GoTo control</a> 
+to Mark a longitude and latitude of a point of interest and the <strong class="calibre12">Label</strong> control, 
+for adding labels at the mouse position.
+</p>
+<p class="calibre5">
+Like all other LTVT images, the Earth image can be saved to disk (with or without
+annotations) by using either the Save button
+or from the Files... menu.
+</p>
+<h2 class="calibre1">Technical Details</h2>
+<p class="calibre5">
+The rendering of the Earth image in LTVT does not take into account the Earth's 
+flattening (which distorts latitudes from where they would project from a sphere)
+nor the finite distance from Moon to Earth (which makes less than a full hemisphere
+visible).  Nonetheless, it knows the longitude and latitude that was coded with
+each pixel in the original texture file, so if that source image was correctly
+registered, LTVT will display the intended longitude and latitude for whatever
+feature is currently being pointed for (even though they may not displayed precisely
+at the locations where they would be seen from the Moon).  Equally, or perhaps
+more, importantly, the computed data depends on the map only for returning a
+longitude and latitude from which the displayed information is to be computed.
+In other words, if the Mouse Readout panel says that the Sun and Earth have a
+certain geometry when viewed from sea level at 110W/5S on a certain date and time,
+those should be the correct data for that location whether the mouse is pointing
+to precisely that point or not.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="PopUpMemo.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="FAQ.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

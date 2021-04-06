@@ -1,0 +1,512 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>LTVT.ini</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="TAI_Offsets.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="FileOpeningDialogs.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The LTVT.ini File</h1>
+<p class="calibre5">
+This file is used to save certain of the LTVT program options and assumptions
+so that they can be automatically restored each time you re-start the program.
+</p>
+<p class="calibre5">
+<strong class="calibre12">LTVT.ini</strong> is created, and updated, via the 
+<a href="SavingOptions.htm">Files...Save all options...</a> menu in the upper left corner
+of the <a href="MainForm.htm">Main Page</a>.  It will also be created/updated
+if you change the default <a href="SetLocationForm.htm">observer location</a>,
+or if you change the paths/names to the <a href="ChangingFilenames.htm">auxilliary files</a>
+used by LTVT (in which case you will be prompted to save the new paths/names when you exit LTVT).
+If you wish to change the current choices you can, with some care, manually edit 
+<strong class="calibre12">LTVT.ini</strong> using any simple text editor.  If <strong class="calibre12">LTVT.ini</strong>
+becomes corrupted you can erase it.
+</p>
+<p class="calibre5">
+The <strong class="calibre12">LTVT.ini</strong> file is strictly optional.
+LTVT contains a set of default options which it will use in the absence of instructions
+to the contrary in a <strong class="calibre12">LTVT.ini</strong> file.
+</p>
+<p class="calibre5">
+Beginning with LTVT_v0_21, once the program has started (always using <em class="calibre6">LTVT.ini</em>
+for that purpose) a different *.ini file can be selected using the <a href="ToolsMenu.htm">Tools menu</a>
+in the Main Screen.  When that is done, the current options will be overwritten
+with those in the selected file, and all the option-saving buttons will save their
+values to it.  This makes it easy to switch between various modes of operation
+with different preferred settings.
+</p>
+<p class="calibre5">
+The items that may be stored in <strong class="calibre12">LTVT.ini</strong>, and their default
+settings, are as follows (there is no significance to the order in which the
+lines appear, other than that "[LTVT Defaults]" must appear first):
+</p>
+<pre class="calibre14"><code class="calibre15">[LTVT Defaults]
+Draw_Dots_on_Startup=no
+Feature_size_threshold=-1
+LTVT_Window_Top=0
+LTVT_Window_Left=11
+LTVT_Window_Height=744
+LTVT_Window_Width=994
+DEM_File=LALT_GGT_MAP.IMG
+DEM_includes_cast_shadows=yes
+DEM_Photometric_Mode=Lunar_Lambert
+DEM_cast_shadow_color=$000000
+LommelSeeliger_NoData_color=$000000
+DEM_multiplied_by_texture=no
+Multiplied_DEM_gamma_boost=1
+Multiplied_DEM_intensities_boost=1
+Display_DEM_computation_times=no
+Show_DEM_info=no
+Stay_in_DEM_mode_on_refresh=no
+Draw_terminator_on_DEM=no
+DEM_grid_step_multiplier=1
+Start_with_current_UT=no
+Cartographic_orientation=Cartographic
+Invert_image_left-right=no
+Invert_image_up-down=no
+Terminator_lines=yes
+Libration_circle=no
+Libration_Circle_Color=$FFFFFF
+Sky_Color=$800000
+DotMode_SunlitColor=$C0C0C0
+DotMode_ShadowedColor=$808080
+NoData_Color=$FFFF00
+ShadowLineLength_pixels=300
+LabelFont_Name=MS Sans Serif
+LabelFont_CharSet=0
+LabelFont_Style=0
+LabelFont_Size=8
+LabelFont_Color=$00FF00
+Label_XOffset=7
+Label_YOffset=0
+RadialDotOffset=no
+IncludeFeatureName=yes
+UseFullCraterNames=no
+IncludeFeatureSize=no
+IncludeUnits=no
+IncludeDiscontinuedNames=no
+DotSizeInPixels=2
+MediumCraterStartingDiameter=50
+LargeCraterStartingDiameter=100
+NonCraterDotColor=$00FFFF
+SmallCraterDotColor=$FF0000
+MediumCraterDotColor=$00FF00
+LargeCraterDotColor=$0000FF
+CraterCircleColor=$FFFFFF
+ReferencePointColor=$FFFF00
+SnapShadowPointsToPlanView=no
+AnnotateSavedImages=yes
+SavedImageUpperLabels_Color=$FF0000
+SavedImageLowerLabels_Color=$008080
+Cursor_Type=normal
+Longitude_Convention=centered
+RefPt_readout=none
+Linux_Compatibility_Mode=no
+Correct_for_Ephemeris_Time_TAI_Offset=yes
+TAI_Offset_Data_File=TAI_Offset_Data.txt
+Crater_File=Named_Lunar_Features.csv
+Photo_File=PhotoSessions.csv
+Calibrated_Photo_File=PhotoCalibrationData.txt
+Observatory_List_File=Observatory_List.txt
+JPL_Ephemeris_File=UNXP2000.405
+Texture1_Caption=Low Resolution Shaded Relief
+Texture1_File=lores.jpg
+Texture2_Caption=High Resolution Shaded Relief
+Texture2_File=hires.jpg
+Texture3_Caption=Clementine Photo Mosaic
+Texture3_File=hires_clem.jpg
+Texture3_MinLon_deg=-180
+Texture3_MaxLon_deg=180
+Texture3_MinLat_deg=-90
+Texture3_MaxLat_deg=90
+EarthTexture_File=land_shallow_topo_2048.jpg
+Geocentric_Observer=yes
+Observer_East_Longitude=0.000
+Observer_North_Latitude=0.000
+Observer_Elevation=0.0
+</code></pre>
+<p class="calibre5">
+The items to the left of the equals signs are called "keys" and should not be altered
+in any way.  The values to the right of the equals signs can be altered at your discretion,
+although they may not be recognized if they do not conform to the exact syntax expected by the program.
+Where a "yes" or "no" is indicated, LTVT actually only looks at the first character: a "y"
+(as is "yes") in taken to mean you want the option, anything else is treated as a "no").
+Numerical entries should, as shown, follow the North American convention of using
+a period (.) rather than a comma (,) for the decimal point.
+The filenames can include full paths to point to files outside the LTVT folder.
+</p>
+<p class="calibre5"> The listing above contains four items related to the position and size of the
+overall LTVT window on the screen at the time that <em class="calibre6"><strong class="calibre12">Save all options...</strong></em>
+was clicked:
+<pre class="calibre14"><code class="calibre15">LTVT_Window_Top=0
+LTVT_Window_Left=11
+LTVT_Window_Height=744
+LTVT_Window_Width=994
+</code></pre> 
+When this *.ini file is loaded (either at start-up or on <em class="calibre6"><strong class="calibre12">Change *.ini file...</strong></em>,
+the screen configuration will be automatically reset to those values.  If you want to go
+back to the "factory-preset" default window size, you should manually delete these four
+lines from the *.ini file and reload it.
+</p>
+<p class="calibre5">
+Note that the default extension for the texture files is *.jpg.  LTVT can also use *.bmp files
+which, as
+noted in <a href="TextureFiles.htm">About Texture Files</a>, will load significantly faster.
+To be sure LTVT knows you are wanting to use the *.bmp files, it is best to alter
+the extensions in <strong class="calibre12">LTVT.ini</strong>.
+</p>
+<p class="calibre5">
+Colors stored in the LTVT.ini file are in what is called "hexadecimal" format.  
+This format looks like $AABBCC.  The first two digits are the blue intensity, 
+the second two are green and the last two are red.  Hexadecimal digits are just 
+like decimal but instead of 0..9 they go through 0..9,A,B,C,D,E,F (16 possible values), 
+with "F" being the largest.  
+For example, $00FF00 is a full intensity green (called "Lime");  
+while $008800 is the same hue, but half as strong.  
+Colors can be set by modifying the values in the LTVT.ini file, but 
+<a href="ModifyLabels.htm">Change Label Options...</a> also permits all 
+possible variations by selecting 
+"Custom" colors (and it is safer to do it that way).
+</p>
+<p class="calibre5">
+The list of program default options indicated above is used in the absence of a 
+<b class="calibre12">*.ini</b> file, or in the event that a specified value cannot be deciphered.
+Per the default instructions, LTVT will attempt to draw the first map in Texture mode
+using a reference file called "lores.jpg" in the program folder.
+The locations of the Sub-solar and Sub-observer
+points are <i class="calibre6">not</i> part of the <b class="calibre12">LTVT.ini</b> file.  On start-up the Sub-observer
+point is set to (0,0) and the Sub-solar point to (+90,0). This creates a standard
+cartographic orientation with the center of the map at the origin of the selenographic
+coordinate system.  The Sun is over the Moon's equator, shining from the right and
+producing a morning terminator along the central meridian.
+</p>
+<p class="calibre5">
+If you ask LTVT to compute the locations of the Sub-observer and Sub-solar points,
+it will look for a <a href="EphemerisFilesStepByStep.htm">JPL ephemeris file</a>
+called "UNXP2000.405" and perform the computations assuming a geocentric observer.
+LTVT will attempt to convert the <a href="Why_UT.htm">Universal Time</a> you supply
+into ephemeris time using the small corrections in <a href="TAI_Offsets.htm">TAI_Offset_Data.txt</a>.
+Finally, the predictions will be adjusted from the native Principal Axis system
+of the JPL DE405 ephemeris to the <a href="SelenographicCoordinates.htm">selenographic system</a>
+(most likely used in preparing the reference maps displayed by LTVT) using the small
+correction angles specified.
+</p>
+<p class="calibre5">
+You can, at any time, check and/or modify the current list of external files associated
+with LTVT by using the <a href="ChangingFilenames.htm">Change File Associations</a> 
+form, which is accessed by selecting <b class="calibre12">Change external file associations...</b>
+under <b class="calibre12">Files...</b> in the LTVT main menu.
+</p>
+<p class="calibre5">
+Note: since this page was originally written, separate <b class="calibre12"><i class="calibre6">Save as Default</i></b>/
+<b class="calibre12"><i class="calibre6">Restore Defaults</i></b> buttons have been added to many of the pages.  
+The <a href="SavingOptions.htm">Tools...Save options...</a> menu choice on the main
+page is now essentially just an automated way of executing all the <b class="calibre12"><i class="calibre6">Save as Default</i></b>
+buttons in sequence.  
+</p>
+<h2 class="calibre1">Running Multiple Copies of LTVT</h2>
+<p class="calibre5">
+There is no restriction of the number of separate copies of LTVT that can be run
+simultaneously, however there is a potential for a conflict between the LTVT.ini
+files.  If you run more than one instance of a single copy of LTVT, all will share,
+on start-up, the same LTVT.ini file in the working folder.  Hence saving options as defaults
+in one copy may cause those options to be loaded as defaults in the other copies.
+To run totally independent copies you need to create separate copies of the LTVT.exe
+file in separate folders, so that each can create its own LTVT.ini or use the
+<a href="ChangingIniFiles.htm">Change *.ini file...</a> dialog to select a uniquely-named
+*.ini file for each.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="TAI_Offsets.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="FileOpeningDialogs.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

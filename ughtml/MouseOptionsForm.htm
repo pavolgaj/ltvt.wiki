@@ -1,0 +1,770 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Mouse Options Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="DisplayOptionsForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="DemOptionsForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Mouse Options Window</h1>
+<p class="calibre5">
+This form can be activated from the <b class="calibre12">Tools...Change mouse options...</b> menu
+item on the <a href="MainForm.htm">Main Form</a>, or by right-clicking the mouse while it is over the image area.
+</p>
+
+<p class="calibre5">
+<b class="calibre12">Cursor Options</b>:  The two radio buttons allow you to select the cursor,
+that is the symbol used as the mouse pointer, when you are moving the mouse over
+the LTVT simulated Moon image.  The choices are the the normal default pointer
+(usually a small arrow) or a cross-hair (a "plus" like mark).  The cross-hair
+cursor is considerably more precise, but it can be hard to see against a gray background.
+</p>
+<br class="calibre3"/>
+<p class="calibre5">
+<b class="calibre12">Longitude Convention</b>:  The three radio buttons let you select between the
+three systems of east-west longitude display in use in planetary imaging.  "East"
+is defined as the direction in which the fingers of one's right hand curl if the
+thumb is pointed along the planet's spin axis.  LTVT <em class="calibre6">always</em> represents 
+east longitudes as positive values and west ones as negative, however different
+ranges are customarily used in different situations.  Reporting longitudes as -180° (West)
+to +180° (East) is common for the Earth and <a href="SelenographicCoordinates.htm">Moon</a>.  
+Most planetary longitudes were
+traditionally reported in a -360° (West) to +0° (East) "planetographic" system
+(usually with the sign omitted), because if the
+planet rotates from west to east this gives a number for the sub-observer point longitude
+that increases in absolute value with time.  The -0° (West) to +360° (East) 
+"planetocentric" system is becoming increasingly popular for scientific work, and
+both systems are used on many planets.  In addition to the difference in the
+range of longitudes, the "planetographic" system reports longitudes computed by
+reference to a flattened ellipsoid.  LTVT always reports the planetocentric 
+longitudes, which are simply the angle that a line to the surface point makes with
+the plane of the planet's equator.
+
+</p>
+<br class="calibre3"/>
+<p class="calibre5">
+<b class="calibre12">Reference Point Read-out Options</b>:  Using the <a href="ImageRightClickMenu.htm">Right-click menu</a>
+when the mouse is placed over the simulated Moon image, it is possible to set a
+<a href="MainForm.htm#ReferencePoints">Reference Point</a>.  The radio buttons in this section allow you to select
+the kind of information you want to see displayed as you move the mouse over the image.
+The information will tell you things about how the mouse point is related to the
+reference point.  The data requested is displayed in the lower right area of the
+main screen.
+</p>
+<p class="calibre5">
+There are six possible modes:
+</p>
+<ul class="calibre10">
+<li class="calibre11"><b class="calibre12">Elevation at mouse point as read from current DEM</b>: This is the default, but will display
+	 data only if a <a href="DemOptionsForm.htm">Digital Elevation Model file</a> 
+	 is present and has been loaded by clicking the <a href="MainForm.htm#DEM">DEM button</a>
+	 in the Main Window.</li>
+<li class="calibre11"><b class="calibre12">Display mouse point pixel location and intensity value(s) in source or displayed image</b>: 
+	 This option will display the location and intensity of the point in the source image (typically
+	 a texture file or user-calibrated photo) used to generate the pixel
+	 displayed at the current mouse point. The pixel location is express in I,J coordinates
+	 with I = row measured from top (first row = 0) and J = column measured from
+	 left (first column = 0).  The intensity of the raw pixel (before Gamma correction) is displayed in both the RGB
+	 (red-green-blue, possible values 0..255 each) and HSV (hue-saturation-value, possible
+	 values 0..360°, 0..100%, 0..100%).  These should be compatible with the way
+	 locations and intensities are reported in Photoshop. For computed images
+	 (not based on an underlying saved image) the readout gives the displayed pixel values 
+	 on the monitor at the mouse point.</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><b class="calibre12">Distance and azimuth</b>: This option tells you how far it is from the 
+	 reference point to the mouse point.  The distance is measured along a great
+	 circle, and expressed in both degrees (relative to the Moon's center) and distance
+	 (assuming an arc on a sphere of radius 1737.4 km).  The azimuth is also displayed.
+	 This is the angle from a northward pointing meridian through the reference point to
+	 the line pointing towards the mouse point, measured as if on a clock face.
+	 This readout is most precise when used on a flattened selenographic map, such
+	 as those from PDS Map-a-Planet or VMA.  When applied to a user supplied photo,
+	 small errors may occur in distances towards and away from the Moon's limb,
+	 because the topographic elevation of a feature will cause it to project a
+	 little closer to or farther from the limb than it would on an idealized
+	 constant radius lunar sphere.</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="ShadowMeasurements"></a>
+<li class="calibre11"><b class="calibre12">Shadow measurement modes</b>: LTVT shadow measurments involve setting
+	  the Reference Point at either the start or end of a shadow segment.  LTVT
+	  will automatically draw a line indicating possible locations where that
+	  shadow can originate or terminate. Pointing the mouse at this line produces
+	  an interactive interpretation of the shadow based on the assumption that it
+	  actually starts or ends at the point being pointed to.
+	   
+    <ul class="calibre18">
+<br class="calibre3"/>
+<li class="calibre11"><b class="calibre12">Direct shadow length mode</b>
+    	 In this mode, the Reference Point is set at the location of a shadow-producing 
+    	 feature.  When that point has been
+    	 selected, a red line will appear.  The direction of this line indicates the
+    	 path of the sunlight streaming over the feature as seen in projection from
+    	 the observer's position. As the mouse is moved along
+    	 this line, you will see a readout showing the angular distance (relative to
+    	 the center of the Moon) to the three-dimensional final shadow point (assuming
+    	 it falls where the mouse is pointed), and an interpretation of that distance in terms of
+    	 a difference in heights.  When the mouse points to the observed end of the shadow you
+    	 will have a readout of the difference in elevation between that point and
+    	 the shadow-casting reference point. When such measurements
+    	 are being made, the <a href="ImageRightClickMenu.htm">Right-click menu</a> will include
+    	 an option to <em class="calibre6"><strong class="calibre12">Record shadow measurement</strong></em>. This will mark
+    	 the current mouse point and print the current elevation difference on the screen. 
+    	 The mark is drawn using the same size and color as the current Reference Mark.
+    	 In addition, if the <em class="calibre6"><strong class="calibre12">Snap shadow points to plan view</strong></em> 
+    	 box is checked under <em class="calibre6"><strong class="calibre12">Dot Options</strong></em> in the 
+    	 <a href="ModifyLabels.htm">Dot/Label Preferences</a> menu, a second mark is
+    	 drawn indicating where the shadow tip would appear in projection if it was
+    	 at the same height as the shadow-casting point.  In a user-calibrated image,
+    	 this corrects for the distortion in the observed positions of two points
+    	 due to perspective.  In measurments made on a flattened map it has no effect
+    	 (since the features are already all shown at the same height). Finally, if 
+    	 a <em class="calibre6"><strong class="calibre12">shadow points file</strong></em> has been initiated using the 
+    	 <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>, the coordinates of the
+    	 shadow starting and ending points, the elevation difference, and the distance
+    	 from the shadow measurement reference point to the current measurement point
+    	 are all recorded to that file.
+    	  </li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><b class="calibre12">Inverse shadow length mode</b>:  This is the same as the preceding mode
+    	 except that the reference point is set at the tip of the shadow and a red line
+    	 is drawn back in the direction from which the sunlight is coming.  Move the
+    	 mouse back from the reference point to the bright pixel producing the shadow
+    	 and you should obtain an accurate readout of the elevation differences between
+    	 those two points.  The same options regarding recording the measurement apply.
+    	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><b class="calibre12">Ray height mode</b>: As in the <b class="calibre12">Direct shadow length mode</b>, the Reference 
+    	 Point is set on a feature over which the sunlight is streaming at an angle A, 
+    	 and, as in that mode, again a red line is automatically drawn in the direction
+    	 of the sunlight streaming over the reference feature. The difference is that
+    	 in this mode LTVT recognizes that the Sun has a finite size, and the readout
+    	 tells you, as a function of distance along the red line, the radial elevation of
+    	 two points of interest realtive to the Reference Point:  one is the elevation
+    	 from which the upper rim of the Sun would just be seen peaking over the feature
+    	 at the reference point (in other words the first elevation at which any sunlight
+    	 would be felt), the other is the elevation from which the Sun is first seen 
+    	 completely above the Reference Point (that is, the height above which features
+    	 at the mouse point are fully bathed in sunlight).  At present this mode has
+    	 been implemented <b class="calibre12">only</b> for use on flattened selenographic maps, such
+    	 as the USGS Shaded Relief or the Clementine photomosaic.  If you attempt to
+    	 exit this form with this mode selected while displaying a user calibrated
+    	 photo you will be warned that the readouts will not be valid.  You will not
+    	 be prevented from doing this, but you will be warned!  There is no option
+    	 for recording the ray height measurements, either on the screen or to a 
+    	 disk file.
+       </li>
+</ul>
+</li>
+</ul>
+<p class="calibre5">
+<small class="calibre17"><i class="calibre6">Notes about LTVT shadow measurments: 
+<br class="calibre3"/>
+<br class="calibre3"/>
+<ol class="calibre13">
+<li class="calibre11">
+    The following formulas for interpretting shadow lengths
+    in terms of elevation differences apply <b class="calibre12">only</b> to the intense black "full"
+    shadows that are easily recognized in lunar observations and on lunar photos. 
+    These are areas in which the Sun would be fully or partially invisible to an observer
+    on the lunar surface.   
+    Differences in surface slope also produce more subtle changes in surface brightness
+    as a result of the differences in illumination angle: slopes away from the Sun are
+    typically darker than slopes facing the Sun more directly, even though the Sun is
+    fully visible from both locations.
+    These less intense darkenings are sometimes referred to as "penumbral shadows."
+    The following tools and forumulas <b class="calibre12">do not</b> apply to them.
+  </li>
+<li class="calibre11">
+    In order to interpret shadows, LTVT must know where the Sun was in the selenographic
+    coordinate system.  In other words, <b class="calibre12">you cannot expect accurate results unless
+    you are sure the position of the sub-solar point is set to a latitude and longitude
+    appropriate for the observation you are analyzing.</b>  The subsolar point used
+    for the shadow calculations is the one specified in the input boxes on the
+    <a href="MainForm.htm">Main Form</a> at the time the <strong class="calibre12">Texture</strong> 
+    (or <strong class="calibre12">Dots</strong>) button was last clicked.  If you attempt to make
+    shadow measurements on a user-calibrated photo with a sub-solar point that differs
+    from the one specified in the photo calibration data, you will be given an
+    opportunity to overwrite the values in those boxes with the numbers from the
+    calibration data for the current photo and redraw the texture.
+  </li>
+<li class="calibre11">
+    The readouts of ray heights and elevation differences are valid <b class="calibre12">only</b> 
+    when the mouse is pointed at a location along the red line drawn automatically
+    by LTVT.  The shadow casting feature and the tip of the shadow it produces
+    are <b class="calibre12">always</b> connected by a ray of light following this path.  
+    Indeed, the red line is a useful tool for detemining exactly what feature goes
+    with what shadow.  In general, as one moves along the red line
+    the shadow starts with an illuminated pixel in the direction towards the Sun, 
+    and ends an illuminated pixel on the side away from the Sun.  The shadow is
+    the continuously dark interval between these two points.  If there are any bright
+    pixels falling between the points you are trying to measure, then there is a 
+    new shadow-casting feature sticking up into the sunlight, and the shadow 
+    consists of at least two parts.
+    <b class="calibre12">Pointing the mouse off the red line, or making measurements between points
+    that are not separated by a continuous interval of darkness will give 
+    erroneous results!</b>
+</li>
+<li class="calibre11">
+    Measurements based on shadow lengths give the elevation difference between 
+    two very specific points: the starting and ending points of the shadow.  
+    Whether knowing the height difference between those particular two points is useful 
+    or not depends on what you trying to accomplish.  For example, if you are
+    trying to evaluate the depth of a lunar crater, you cannot generally expect 
+    to make an accurate estimate unless you happen to have an observation in 
+    which there is single shadow connecting a point on the rim to a point on the
+    floor.
+  </li>
+<li class="calibre11">
+    In addition to all of the above, <b class="calibre12">for a measurement to be valid you must be
+    able to see simultaneously both the shadow-casting feature and the tip of the
+    shadow it produces</b>.  And this is not always the case.  For example, when craters
+    are seen near the limb with a back-lighting, the shadow produced by light
+    streaming over the limbward rim will often produce a shadow whose tip falls
+    on the inner wall of the crater, hidden from view by the crater's earthward rim.
+  </li>
+</ol></i></small>
+</p>
+<h2 class="calibre1">A Brief Description of the Math used for Deriving Elevation Differences</h2>
+<p class="calibre5">
+Two rather different methods of calculation are used 
+depending on whether the measurement is being made on
+a flattenend selenographic map (where the shadow line, when plotted in longitude
+and latitude follows a great circle through the sub-solar point); or on a 
+user-calibrated image, where the shadow casting feature and the tip of the
+shadow it produces are connected by a ray in the projected direction of the 
+sunlight (which flows in a direction whose projection is perpendicular to the
+general direction of the terminator's "line of cusps").  
+</p>
+<h3 class="calibre7">Calculations Based on Angles Measured on Selenographic Charts</h3>
+<p class="calibre5">	 
+In the normal <b class="calibre12">direct shadow length mode</b>, the calculation is based on 
+the sun angle, A, at the
+peak and the angular distance, B, from the peak to the tip of the shadow.  
+The sun angle, A, is the same as that normally displayed
+by LTVT, and a positive value means that the center of the Sun is above the
+local horizontal at the peak.  The distance B is determined using a vector method
+that assumes the final point can be found by following the the projected three-dimensional
+direction of the sunlight from the observed projected shadow-casting position to 
+the observed project final position.  The formula used to calculate the height
+difference, H, is:
+<br class="calibre3"/>
+<br class="calibre3"/>
+  H = R x ([Cos(A-B)/Cos(A)] - 1)
+<br class="calibre3"/>
+<br class="calibre3"/>
+where R = 1737.4 km is the radius of the Moon.  It is an exact formula for the
+difference in elevation (relative to the Moon's center) between the point at
+the tip of the shadow, and the point on the peak casting the shadow. 
+Note that because the Sun has a finite size, the tip of the shadow may not 
+be perfectly well defined. There is a gradation from full shadow (corresponding 
+to the last point on the surface from which no Sun at all can be seen) to full
+light (corresponding to the first point on the surface at which the complete
+Sun is visible).  Since the formula uses the angle, A, for the center of the
+Sun, you should try to set the mouse at the corresponding point in the middle
+of the gradation at the tip of the shadow.  
+</p>
+<p class="calibre5"> 
+The formula used in the <b class="calibre12">Inverse shadow length mode</b> is the same, but this
+time, instead of using a fixed sun angle, A, set at the Reference Point, as the 
+mouse is moved back along the red line towards the shadow-casting peak,
+the angular distance, B, and the local sun angle, A, are continuously updated.
+As a result, when the mouse points at the shadow casting point (the first bright
+pixel encountered along the red line), the readout will give the elevation
+of that point relative to the tip of the shadow.
+This is often more useful than the "direct" shadow length mode, especially if 
+one is interested in the elevation of the feature producing a particular
+point in the shadow pattern.
+The exact feature causing the shadow is seldom obvious, but drawing the line
+back from the shadow tip will always point exactly to it.
+The feature casting the shadow is the first bright pixel you find tracing
+backwards along this line.
+</p>
+<p class="calibre5">	 
+In the <b class="calibre12">Ray height mode</b>, as in the normal direct <b class="calibre12">Shadow length mode</b>,
+the Reference Point is set on a shadow casting feature.  But this time
+the readout tells how high the grazing rays of sunlight from the Sun's upper and
+lower limbs are relative to the elevation at the Reference Point.  
+After traveling a distance B (measured as an angle with the respect
+to the center of the Moon), the radial height H of the ray, compared to its
+starting height is given by:
+<br class="calibre3"/>
+<br class="calibre3"/>
+  H = R x ([Cos(A)/Cos(A-B)] - 1)
+<br class="calibre3"/>
+</p>
+<p class="calibre5">
+Again, because of the finite size of the Sun there are actually two grazing
+rays of interest: one (with a larger A) cast by the Sun's upper limb and one
+(with a lower A) cast by the lower limb.  The readout will tell you the
+distance B and the height of these two rays relative to the starting height.
+The lower ray, labeled as the "minimum ray ht." is for an angle of A + the 
+solar radius, while the upper ray is for an angle of A - the solar radius.  
+If the Reference Point is properly set on the point over which the sunlight is
+streaming, such as a peak, then for any given distance B beyond that point,
+the mimimum height can be thought of as the level below which everything will
+be in total darkness, while the "maximum" height is that above which everything
+is in full sunglight.
+</p>
+<p class="calibre5">
+ This formula can also be applied to the case in which the sunlight is streaming
+ over the broad "flat" surface of a featureless mare (the lunar "seas" as Galileo
+ called them).  In that case, the angle at the point of tangency is exactly zero.
+ However there are actually two graze points located roughly along the red and blue
+ lines drawn by LTVT.  Setting the Reference Point on the blue terminator line corresponds
+ to the point at which the last light from the Sun's upper limb is just grazing the surface.
+ The minimum ray height at any given distance, B, from the blue line will tell you
+ the height below which everything is in total darkness.  Simialrly, setting the
+ reference point on the red terminator line and looking at the maximum ray height
+ will tell you how far you have to be above the surfact (at distance B) to be fully
+ in the sunlight.  A problem with using the formula in this case is that it is
+ seldom obvious where the graze point is located; and if the floor of the mare is
+ sloping, it may not be exactly where LTVT puts the red and blue lines.
+</p>
+<p class="calibre5">
+For illustrated derivation of this simple trigonometric method, which shows why
+it is completely correct whenever accurate selenographic coordinates for the start
+and end points of a shadow can be determined, see <b class="calibre12">"For an explanation of the math involved in calculations of peak heights and shadow lengths download the pdf HERE"</b> document under 
+<b class="calibre12">"5. Some Helpful Files"</b> on the <a href="Distribution.htm">LTVT download page</a>.  
+</p>
+<br class="calibre3"/>
+<h3 class="calibre7">Calculations Based on Shadows Seen in Projection in Photographs</h3>
+<p class="calibre5">
+The preceding methodology is not directly applicable to images recorded from 
+Earth or by satellites because the differences in the heights of the features being measured will
+distort their positions as seen in projection.  Magically, these distortions are
+exactly of a magnitude and direction to turn the shadow-connecting lines that, when 
+plotted on a selenographic
+map in longitude and latitude, follow <a href="FAQ.htm#ShadowDirection">great circles</a> 
+through the sub-solar point, into <a href="FAQ.htm#ShadowDirection">straight lines</a>  
+as seen in projection.  However, although the math and the approach
+looks totally different it is, in some deeper sense, the identical problem expressed
+from a different viewpoint.  That is, if you could accurately spot on a photo the starting
+and ending points of a shadow that is plotted on a chart, or conversely, accurately
+plot on a chart the locations of the starting and ending points of a shadow you see
+on a photo, you would get the same result either way.
+</p>
+<p class="calibre5">
+Most methods we have seen for analyzing shadows seen on Earth-based photos are either
+incorrect or they make extremely complicated corrections for the tilting
+of the lunar surface and the skewing of the shadow directions.  We do not know
+if the method used in LTVT is new (most likely it is not) but we find it elegant, 
+easy to implement and (almost) completely rigorous.
+</p>
+<p class="calibre5">It is as follows:</p>
+<ol class="calibre13">
+<li class="calibre11">
+The image you see in LTVT (projected with the original sub-observer point) is an 
+exact replica of the projected Moon seen in the telescope, but viewed through a small window.  
+Because of the calibration process, LTVT knows where this window falls relative 
+to the larger projected lunar disk; and as you move the mouse over the calibrated 
+image it reports this position as the X-Y coordinates relative to the center of 
+the projected disk scaled to a system in which the radius of the Moon equals 1 unit.  
+</li>
+<li class="calibre11">
+The key to the problem is to understand the projected direction of the incident 
+sunlight in this system (more precisely the direction of the rays of light from 
+the center of the sun, which form the core of the shadow tip).  
+In mathematical terms, this direction can be thought of a vector, and its direction 
+is, at any instant, constant over the entire Moon. It is also easy to calculate.  
+The selenographic longitude and latitude of the sub-solar point on the Moon 
+specifies the tip of the vector relative to the Moon's center in polar coordinates.  
+In the selenographic system the components of the Sun vector are simply the 
+x-y-z components of this line.  
+When viewed from Earth, we see the same vector projected into a system where the 
+axis pointed towards the Earth is the sub-observer point; and the transformation 
+of the sun vector into this new system requires only taking its components relative 
+to these new (and slightly different) axes. Projecting the selenographic sun vector
+into the x-y-z system of the photo (with the z-axis along the sub-observer selenographic
+direction) is slightly messy, but straightforward. We then have the three-dimensional 
+sun vector in the same system in which we see the Moon projected in the sky.  
+The value of the sun vector is that is that it tells us exactly how the rays of
+sunlight will be pointed in our photo.  If we can see both a feature and the tip of 
+the shadow it produces from Earth, then those two points <b class="calibre12">must</b> be connected 
+by a ray of sunlight, and all those rays are exactly parallel to the projected 
+Sun vector we have just calculated.
+</li>
+<li class="calibre11">
+To make a shadow length to elevation measurement in LTVT, when you have the mouse 
+over one end of the shadow you set a "reference point" seen in projection at 
+(<b class="calibre12">x1</b>, <b class="calibre12">y1</b>).  On the assumption that this is the projection of a feature 
+on the surface of a sphere of radius 1, this can be instantly transformed into a 
+three dimensional vector representing the radial displacement from the Moon's 
+center to the feature:  we already have the <b class="calibre12">x1</b> and <b class="calibre12">y1</b> 
+components and the <b class="calibre12">z</b> component is simply <b class="calibre12">z1</b> = 
+√(1 - <b class="calibre12">x1</b>**2 + <b class="calibre12">y1</b>**2).  Call this vector <b class="calibre12">V1</b>.
+</li>
+<li class="calibre11">
+LTVT then draws a red line from this projected point indicating the direction of the projected rays of sunlight (the projected sun vector, <b class="calibre12">S</b>, described above).  We know the other end of the shadow *must* lie on this line.
+</li>
+<li class="calibre11">
+When you point to the end of the shadow, seen in projection at some point 
+(<b class="calibre12">x2</b>,<b class="calibre12">y2</b>) on the red line, LTVT then asks what fraction, <b class="calibre12">f</b>, 
+of the vector <b class="calibre12">S</b> has to be added to the vector <b class="calibre12">V1</b> to get a projection 
+at (<b class="calibre12">x2</b>,<b class="calibre12">y2</b>).  The calculation of <b class="calibre12">f</b> is actually trivial, because you 
+simply have to ask what fraction of <b class="calibre12">S</b>x (the x-component of <b class="calibre12">S</b>) you 
+have to add to get from <b class="calibre12">x1</b> to <b class="calibre12">x2</b> (because the red line has been 
+drawn in the direction of <b class="calibre12">S</b>, the step from <b class="calibre12">y1</b> to <b class="calibre12">y2</b> will 
+automatically and simultaneously fall into place).
+</li>
+<li class="calibre11">
+We conclude that the feature seen at (<b class="calibre12">x2</b>,<b class="calibre12">y2</b>) must, in fact, be the 
+projection of a feature which, in three dimensions is at position   
+<b class="calibre12">V2</b> = <b class="calibre12">V1</b> + <b class="calibre12">f</b>*<b class="calibre12">S</b> .
+</li>
+<li class="calibre11">
+The quantities displayed by LTVT when making shadow length measurements on an 
+Earth-based photo are the angle between the two points as seen from the center 
+of the Moon, which is simply the arc-cosine of the dot-product of <b class="calibre12">V1</b> and 
+<b class="calibre12">V2</b>; and the difference in radial elevation, which is simply the difference 
+in the lengths of the two vectors, scaled up from a 1 unit radius sphere to the 
+actual lunar radius (about 1740 km).
+</li>
+</ol>
+<p class="calibre5">
+To us this approach appears completely rigorous, and applicable to features of 
+any size at any position on the lunar sphere with three small caveats:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+As in all other shadow measurements, both the shadow producing feature and the tip of the shadow it casts must be simultaneously visible.  This is usually but not always the case.  For example, near the Moon's limb, the tip of the shadow cast by sunlight streaming over the limbward rim of the crater can be hidden by the earthward rim.
+</li>
+<li class="calibre11">
+Small errors can be introduced in the LTVT calibration procedure because the x-y positioning of the image relatively to the larger projected disk of the Moon is based on the identification of features of known selenographic longitude and latitude and LTVT's assumption that it knows where such features should appear in projection.  Because LTVT does not have an internal height model, if the features are unwisely chosen (peaks of tall mountains, or floors of deep craters), the image may be positioned a bit too close or too far from the limb. But this should have a relatively small effect on a differential measurement made between two points, especially if they are displaced in a direction parallel to the limb.
+</li>
+<li class="calibre11">
+The assumption that the reference point is exactly on the sphere of radius 1740 km is rarely going to be correct, but it will rarely be much different this error affects only the overall scaling of the result.  E.g., if the correct length of V1 is 1745 km rather than 1740 km, the height difference obtained will be in error by only the ratio 1745/1740 or less than half a percent.
+</li>
+</ol>
+<p class="calibre5">
+As a rule, the effects of error sources (2) and (3) should be evident as discrepancies in the results when you try measuring a given shadow in the two possible directions:  first start with the peak as the reference point and move the mouse to the shadow tip; then switch to the "inverse" shadow mode, setting the reference point at the shadow tip and moving the mouse to the peak.
+</p>
+<br class="calibre3"/>
+<h3 class="calibre7">Calculations Based on Shadows Seen on Satellite Photos</h3>
+<p class="calibre5">
+Photos of the Moon taken by satellites are treated in exactly the same way as
+Earth-based photos, with the exception that the translation from the mouse position
+in the LTVT window to the pixel positions in the original photo is a bit more
+complicated.
+</p>
+<p class="calibre5">
+The direction of the shadow casting line is computed as a straight line following
+the direction of the three-dimensional ray of sunlight in the original image which
+is then translated into the positions at which those pixels appear in the LTVT
+main window.
+Although the pixels in the original image fall along a straight line, the line 
+in the main window will usually be curved.
+When the mouse is placed at the shadow endpoint, this is translated back to the
+corresponding position on the straight line in the original image, from which the
+three-dimensional position of that endpoint can be determined since the amount
+of solar vector that has to be added to reach that point on the line is known.
+</p>
+<h3 class="calibre7">Calculations Based on Shadows in Non-original Projections</h3>
+<p class="calibre5">
+The shadow measuring tool actually treats all user-calibrated photos in the
+manner just described for satellite-based photos: that is, however the pixels
+are displayed on the LTVT screen, the red line is derived from a straight line
+drawn from the start point in the solar direction in the original image, and the result 
+is based on the location of the final mouse point on that straight line in the
+original image.  Hence one should obtain consistent results for the difference 
+in elevation between two points connected by a shadow in a user-calibrated
+photo regardless of how that photo is displayed in the LTVT main window (e.g.,
+aerial vs. original view).
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="DisplayOptionsForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="DemOptionsForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

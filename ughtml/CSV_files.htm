@@ -1,0 +1,366 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>CSV Files</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="JPL_Horizons.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="About_DEM_files.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">CSV Files</h1>
+<p class="calibre5">
+Many of the data files read and written by LTVT, including the <a href="LunarFeatureFile.htm">dot files</a>, 
+<a href="CalibratedPhotoSelection_Form.htm">photo calibration data</a> and list of 
+<a href="SetLocationForm.htm">observer locations</a>, are text files written in what is called a
+<a href="http://en.wikipedia.org/wiki/Comma-separated_values" title="Open Wikipedia in a web browser window" target="_blank">comma separated values</a> (CSV) format.  Sometimes these are
+explicity identified as *.csv files, sometimes they are identified as text files (*.txt).
+As the name implies, CSV files
+consist of lines of data in which the values to be read are separated by commas.
+In addition, to permit commenting the files, LTVT typically ignores blank lines and 
+lines beginning with and asterisk (*) character; although this is not part of the 
+CSV "standard" (to the extent that there <em class="calibre6">is</em> a CSV standard).
+</p>
+<p class="calibre5">
+This format was selected because of the ease with which the results can be reviewed
+and modified with a simple text processor, and because data in this format can be
+easily loaded into spreadsheet programs for sorting or other processing.
+However two problems arise: (1) if the information is textual in nature it may itself
+contain commas, and (2) in many countries commas are used as decimal points (in those
+countries, semicolons are typically used as the CSV data value separator).
+</p>
+<h2 class="calibre1">Delimiting text sequences</h2>
+<p class="calibre5">
+Prior to version 0_21, LTVT dealt with problem (1) by avoiding commas (in Windows
+file names and URL's they can be replaced with a %2C character sequence), or by placing
+information that might contain commas as the last item at the end of the line.
+</p>
+<p class="calibre5">
+Beginning with version 0_21, LTVT adheres to the more rigorous CSV convention
+(at least as observed by Microsoft Excel), of using a simple ASCII double quote 
+(") character to delimit text values that contain internal commas.  To avoid
+ambiguity, a double quote character is placed at the start and end of every
+data item that contains an internal double quote character or comma.  In addition
+any internal double quote characters repeated as a sequential pairs.  On read-back
+of the data item, the bracketing double quotes are removed and the internal
+double quotes restored to their original form. 
+</p>
+<p class="calibre5">
+If you manually edit an LTVT data file, be sure to leave the system of double quotes
+in place and to bracket any edited text item containing an internal comma or double quote
+with double quote characters at the start and end of the data item (and to repeat any
+true double quote characters within the item).  The results of reading items that
+do not conform to this syntax may not be predictable.
+</p>
+<h2 class="calibre1">Dealing with decimal point conventions</h2>
+<p class="calibre5">
+It would be very difficult to make LTVT reliably capable of reading and writing CSV files
+in both the North American (decimal point = ".", separator = ",") and European
+(decimal point = ",", separator = ";") styles while maintaining compatibility with
+the user's spreadsheet software.  If you are in country that does not use the
+North American style and need to edit an LTVT *.csv file with a spreadsheet program 
+the recommended solution is to use the Windows <strong class="calibre12">Control Panel</strong> 
+(<em class="calibre6">Windows key...Settings...Control Panel...</em>)
+temporarily set the <em class="calibre6">"International Settings"/"Regional and Languages"</em> to 
+<strong class="calibre12"><em class="calibre6">English (US)</em></strong> (click <strong class="calibre12"><em class="calibre6">Apply</em></strong> or 
+<strong class="calibre12"><em class="calibre6">OK</em></strong>).  After you have stored your work to disk
+you can then restore you system to your normal regional setting.
+</p>
+<p class="calibre5">
+The alternative is to avoid spreadsheet programs entirely by opening the LTVT
+CSV files with a simple text editor such as Notepad or WordPad ((<em class="calibre6">Windows key...Open with...</em>),
+rather than double-clicking on the file name (which will likely cause your
+spreadsheet software to try to open it).
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="JPL_Horizons.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="About_DEM_files.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

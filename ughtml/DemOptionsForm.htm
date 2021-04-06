@@ -1,0 +1,522 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>DEM Options Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="MouseOptionsForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="ContourDrawingTool.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The DEM Options Window</h1>
+<p class="calibre5">A <em class="calibre6">Digital Elevation Model</em> (DEM) is a <a href="About_DEM_files.htm">file</a> listing (in a gridded 
+computer-readable form) the height of the lunar (or planetary) surface from the Moon (or planet's) center at 
+selected longitudes and latitudes (typically at fixed intervals in each). LTVT can read a variety of such files, but the
+file itself must be downloaded from the internet.  See the
+<a href="http://ltvt.wikispaces.com/Digital+Topography" title="Open LTVT website in a web browser window" target="_blank">LTVT website</a>  
+for directions on obtaining LTVT-readable DEM files related to the Moon and other
+planets. 
+</p>
+<p class="calibre5">
+This form, activated from the <a href="ToolsMenu.htm">Tools...Change DEM options...</a> menu
+item on the <a href="MainForm.htm">Main Form</a>, controls the choice and
+use of the file employed for creating DEM-based surface lighting simulations. 
+One frequently selected option not contained this form is the choice of whether
+the simulation should be rendered in two dimensions (intensities displayed on "flattened" sphere) 
+or three dimensions (full projections in space). That choice is made with a
+<a href="MainForm.htm#DEMin3D">check box</a> in the Main Window.
+</p>
+
+<h2 class="calibre1">Buttons</h2>
+<p class="calibre5"><strong class="calibre12">DEM file</strong>: This button, at the top of the form, lets you 
+specify the name of the disk file containing the DEM data.  The data in the file 
+will not actually be loaded into memory until it is needed, generally after you
+have clicked <strong class="calibre12">OK</strong> to confirm your choice, and then clicked the
+<strong class="calibre12">DEM</strong> button in the main window.
+</p>
+<p class="calibre5"><strong class="calibre12">DEM info</strong>: This button, near the bottom of the form, displays 
+a <a href="PopUpMemo.htm">pop-up memo</a> box with information about
+the DEM currently loaded into program memory. This information consists of parameters
+deduced from reading the file header and binary data, including the range of 
+longitude and latitude covered, the sizes of the steps in each, and the location 
+and magitude of the points of maximum and minimum elevation.  Note that this
+information refers to the <em class="calibre6">currently loaded</em> DEM.  If no DEM has yet been
+loaded into memory, of if you use the <strong class="calibre12">DEM file</strong> button to choose a tentative new
+file name after opening the form, you will be asked if you want to load
+the file current specified on this form.  Answering yes will overwrite any DEM
+currently in memory with the specified one.  Although loading a DEM from this
+form will work, DEM loading can be a slow process and, once started, you will have no
+opportunity to abort the operation, as you would if the loading had been initiated 
+by clicking the <strong class="calibre12">DEM</strong> button in the main window.
+</p>
+<p class="calibre5">
+Click <b class="calibre12">OK</b> to adopt the new options you have selected, or <b class="calibre12">Cancel</b> to ignore the changes,
+close the form, and continue with the old options.  
+Note that if you change any of the options mentioned above, clicking <b class="calibre12">OK</b> will
+have no effect until the next time you request a <a href="MainForm.htm#DEM">DEM-based map</a>
+(by clicking <strong class="calibre12">DEM</strong> in the Main window).
+</p>
+<p class="calibre5">
+If you wish LTVT to use your current DEM Options as the defaults the next
+time you run the program, click <b class="calibre12">Save as Default</b>.  You can restore the last
+saved options at any time by clicking <b class="calibre12">Restore Defaults</b>.
+</p>
+<h2 class="calibre1">Options:</h2>
+<ul class="calibre10">
+<li class="calibre11"><strong class="calibre12">Grid step multiplier</strong> :  In computing the simulations,
+	  LTVT has to determine local slopes, and whether features are blocked from 
+	  the Sun and observer, by testing points in the DEM separated from the point
+	  of interest by a small amount.  The default is to sample points in intervals
+	  of plus or minus the distance of one latitude grid step.  This can lead to noisy results.  
+	  The number specified in this box will increase the step by the stated factor,
+	  giving a smoother result, but with some loss of spatial resolution.
+	  This choice also significantly impacts computation time when computing cast
+	  shadows (requiring a step-by-step search for features blocking the view from
+	  the Sun) or in three dimensions (requiring a similar search for features blocking 
+	  the view from the observer's angle).  The smaller the step, the longer these
+	  searches take.  In addition, many of the higher resolution DEM's seem oversampled,
+	  with little variation in height from pixel to pixel.  As a result it is
+	  often useful to set the value in this box to 3, 4 or an even higher number 
+	  (it does not need to be an integer).
+	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><strong class="calibre12">Photometric Model</strong> : The brightness of each pixel in the
+	  DEM simulation is based on the tilt of the local surface element and the angle
+	  at which it is struck by the Sun. Three choices are offered:
+	  <ul class="calibre18">
+<li class="calibre11"><strong class="calibre12">Lambertian</strong> : Lambert's law is the simplest description
+	  	of diffusely reflecting surfaces and predicts a brightness proportional to
+	  	the cosine of the Sun's angle with respect to the local surface normal (a line
+	  	perpendicular to the surface element), and independent of the way the surface
+	  	is tilted with respect to the observer. It can be written: B = Cos(I), where
+	  	B is the "brightness" and I is the "angle of incidence" (of the Sun). 
+	  	This gives a fairly realistic representation of most planets and the Moon 
+	  	at many phases, but produces a shaded (spherical) appearance, with surface topography remaining 
+	  	faintly visible, at Full Moon.  This does not coincide with the observed
+	  	appearance of the Full Moon, which is flat and featureless (aside from albedo markings), 
+	  	with no limb darkening.</li>
+<li class="calibre11"><strong class="calibre12">Lommel-Seeliger</strong> : This is the simplest model that
+	  	reproduces the flat, shadowless appearance seen at Full Moon.  The
+	  	brightness of a surface element depends both on the Sun's angle of incidence
+	  	(I) and on the "angle of emittance" (E) between the surface normal and the
+	  	direction to the observer:  B = Cos(I)/(Cos(I) + Cos(E)).  Although this is
+	  	better at Full Moon, at other phases it produces a brightening at the limb
+	  	much greater than anything that is observed. </li>
+<li class="calibre11"><strong class="calibre12">Lunar-Lambert</strong> : This is a weighted mean of the brightnesses
+	  	expected by the Lommel-Seeliger and Lambertian models, introduced by A. McEwen
+	  	of the U.S. Geological Survey.  It goes from pure Lommel-Seeliger at Full
+	  	Moon to pure Lambertian at a phase angle of 104° or more from Full (phase 
+	  	angle = 0°).  For phase angles from 0 to 104°, LTVT uses the weighting 
+	  	polynomial recommended by McEwen in a 
+	  	<a href="http://adsabs.harvard.edu/cgi-bin/nph-bib_query?1996LPI....27..841M" title="Open link to paper in a new browser window">1996 paper</a></li>.  
+	  	Although more complex theoretical models are available, this is said to
+	  	perform about as well as any of them. Note that although the Lunar-Lambert
+	  	is supposed to approximate the observed variation in brightness from center
+	  	to limb, the normalization of the overall intensity at different phases is
+	  	somethat arbitrary, and has no clear relation to the variation in the overall
+	  	brightness of the real Moon with phase.  For example at a perfect Full phase,
+	  	McEwen's formula gives a completely arbitray constant intensity of 0.5 across
+	  	the whole Moon (the actual intensity seen on the real Moon is everywhere
+	  	significantly higher at this phase than at any other phase).
+	  </ul>
+	  In all cases, the pixel levels (on a scale of 0..255) are set in proportion 
+	  to the square-root of the model intensity to approximately correct for the 
+	  "gamma" of the typical computer display.
+	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><strong class="calibre12">Undefined intensities:</strong> :  As explained above, the 
+	  Lommel-Seeliger model, and by extention the Lunar-Lambert model which uses it
+	  require knowledge of the angle between the surface normal and the the direction
+	  to the observer.  The surface brightness is not defined in situations where this
+	  angle exceeds 90°.  Normally, these regions would be blocked from view by
+	  the three-dimensional nature of the surface; however, when the simulation is
+	  generated in the two-dimensional mode, longitudes and latitudes where the surface
+	  tilt is such that the surface would not be visible need nonethess to be represented
+	  on the flattened sphere. This box lets the user select the color to used for
+	  painting these areas where no intensity is defined.
+	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><strong class="calibre12">Compute cast shadows</strong> : All DEM-based simulations are
+	  initially shaded in accordance with the tilt of the local surface relative
+	  to the direction to the Sun.  Additional exploration of the DEM is needed
+	  to determine if that point is blocked from seeing the Sun at all by some more 
+	  distant point (that is, whether it is in a cast shadow).  Checking this box
+	  tells LTVT to perform those extra steps and render the cast shadows, giving
+	  a more realistic simulation.
+	</li>
+<li class="calibre11"><strong class="calibre12">Cast shadow color</strong> :  The cast shadows are normally rendered
+	  in black, the same as any other point of zero intensity (such as a surface
+	  whose "normal" vector is tipped more than 90° from the Sun).  You can set this
+	  box to a different color if you wish to see the additional areas added by the
+	  cast shadow computation. You will observe that cast shadows always start at a
+	  pixel that is already black because it is tipped away from the Sun.
+	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<li class="calibre11"><strong class="calibre12">Multiply by last texture</strong> :  The surface brightness computed 
+	  in the DEM calculation can be thought of as numbers ranging from 0 (black)
+	  to 1 (white).  They do not accurately reflect the variations in the intrinsic
+	  reflectance (or "albedo") of the lunar surface, which makes maria dark and
+	  highlands bright.  Checking this box will multiply the computed numbers into
+	  a "normal" intensity map of the Moon, such as the Clementine basemap or a
+	  high quality photo of a perfect Full Moon, approximating
+	  the Moon's albedo variations, and may give a more realistic rendering.  
+	  Unfortunately, there is no really proper source to use for this:  the
+	  Clementine basemap is dominated by surface slopes rather than albedo variations
+	  near the poles, and no single Full Moon image will accurately map the albedo
+	  variations in all regions of the libration zones. In principle, surface reflectance
+	  information for planetary surfaces can be deduced from the intensity of the return
+	  beam in the laser altimeters used to measure surface heights, but such data does
+	  not seem to be widely available nor particularly precise. Whatever source is used,
+	  you may wish to use a "lightened" version of the "albedo" map, since multiplying 
+	  by the 0..1 values representing the DEM-computed surface variations (or, more precisely,
+	  the square root of those values, to compensate for the gamma of the computer display) will dim 
+	  the starting levels. To compensate for that dimming, two subcontrols are
+	  available when the <em class="calibre6">Multiply by last texture</em> mode is in use:
+	  <ul class="calibre18">
+<li class="calibre11">
+<strong class="calibre12">Gamma boost</strong>: The value in this input box is used to 
+	  	  multiply the overall gamma of the final screen rendering.  The effect is
+	  	  identical to multiplying the current Gamma setting in the 
+	  	  <a href="MainForm.htm">Main Window</a> by this number.
+	  	</li>
+<li class="calibre11">
+<strong class="calibre12">Intensity boost</strong>: The value in this input box is used to 
+	  	  multiply the numbers computed by the photometric model.  For example, a 
+	  	  value of 2 will turn the intensity of 0.5 computed from the Lunar-Lambert
+	  	  model at Full Moon into an intensity of 1.0.  Since the square roots of
+	  	  these numbers are then multiplied into the pixel levels (on a scale of 0..255) 
+	  	  in the "albedo" image, too high a setting can cause that level to exceed the maximum
+	  	  displayable value (255). 
+	  	</li>
+</ul>
+</li>
+<br class="calibre3"/>
+<li class="calibre11"><strong class="calibre12">Draw red-blue terminator lines</strong> :  Red-blue terminator lines
+	  are normally drawn or not drawn on LTVT images based on your choice on the
+	  <a href="DisplayOptionsForm.htm">Cartographic Options</a> menu.  They tend to
+	  be in the way, and hide features, on DEM-based simulations, where the location 
+	  of the terminator is usually-self evident.  Hence the choice in the Cartographic Options
+	  menu is ignored, and you can choose to include or exclude the terminator
+	  lines from DEM-based simulations with this checkbox.
+	</li>
+<li class="calibre11"><strong class="calibre12">Stay in DEM mode when image refreshed</strong> :  Since DEM-based
+	  simulations can take some time to compute, clicking on the image to recenter,
+	  or otherwise refreshing the Main Window image will normally revert to the
+	  Texture mode.  Check this box if you want to go directly to a new DEM-based
+	  simulation.
+	</li>
+<li class="calibre11"><strong class="calibre12">Correct 3D simulations for perspective</strong> : By default, 
+	  LTVT DEM simulations are drawn in orthographic perspective, that is they
+	  represent the view that would be seen by an inifinitely distant observer.
+	  The finite distance of actual observers on Earth causes them to see slightly
+	  less of the limb than would be expected from the inifinitely distant viewpoint.
+	  At the expense of slightly longer computation times, this option does a full
+	  three-dimensional ray tracing, and shows the features as they actually appear
+	  from Earth.
+	</li>
+<li class="calibre11"><strong class="calibre12">Display computation times</strong> : If this box is checked, 
+	  LTVT will display the time it takes to complete the drawing of the  
+	  simulation each time the <a href="MainForm.htm#DEM">DEM button</a> in the 
+	  Main Window is clicked. If the box was checked at the time the DEM was
+	  loaded, the information displayed by the <strong class="calibre12">DEM info</strong> button
+	  (see above) will include how long it took to read the data from disk and 
+	  to scan through it searching for the maximum and minimum elevation values 
+	  (the maximum elevation is used to speed up subsequent calculations).  
+	</li>
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="MouseOptionsForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="ContourDrawingTool.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,525 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Circle Drawing Tool</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="GotoForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="TargetPlanetSelectionForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Circle Drawing Tool</h1>
+<p class="calibre5">
+The <strong class="calibre12">Circle Drawing Tool</strong> allows to easily determine the center 
+longitude/latitude and diameter of circular lunar features, such as craters and basins.
+It can also be used for drawing circles on the simulated lunar surface for any
+other purpose.
+</p>
+<p class="calibre5">
+You can access the <strong class="calibre12">Draw circle...</strong> tool in either of two ways:  by selecting
+this option from the <a href="ToolsMenu.htm">Tools menu</a> in the upper left of the 
+<a href="MainForm.htm">Main Window</a>,
+or by right-clicking the mouse while it is in the image area over the point
+you want to be the initial center of the circle.  
+There is a difference between the two methods:  if you <b class="calibre12">right click</b>, the current
+position of the mouse (at the time of the right-click) will be filled into the
+longitude and latitude boxes; if you use the <b class="calibre12">Tools</b> menu, the last latitude 
+and longitude will be retained.  The <b class="calibre12">right-click</b> method is appropriate for
+making a measurement of a feature at the mouse postion.
+The <b class="calibre12">Tools</b> method is appropriate if you want to re-create a previously drawn
+circle; say on a different image.
+</p>
+<p class="calibre5">
+The meaning of the input boxes should be self-evident.  In addition to selecting
+a color for the circle, you can specify its center longitude and latitude (in 
+selenographic degrees), and its diameter.  The diameter is specified in kilometers,
+with the understanding that this represents an arc length on the surface of a
+spherical Moon. If a diameter in degrees (measured as seen from the Moon's center) 
+is wanted, it can be converted to kilometers in the usual fashion.  An arc length
+of 360 degrees at the Moon's surface covers a distance of pi (3.14...) times 
+the Moon's diameter, or about 10916 km (LTVT uses the IAU recommended lunar radius of 1737.4 km).   
+Note that the circle will be drawn as if it were on that sphere,
+and as seen in projection the circles will generally look like ellipses.
+</p>
+<p class="calibre5">
+The circle is drawn when you click the <b class="calibre12">Draw</b> button.  More than one circle
+can be drawn.  All the circles drawn since opening the window are erased when
+you click <b class="calibre12">Clear</b>.  To preserve one circle, and begin drawing a second, 
+use the <b class="calibre12">Close</b> button to exit the window; then re-open it with via the 
+<i class="calibre6">Tools...Draw circle...</i> option in the main LTVT window.  This will preserve
+the numbers in the data entry boxes, but the previously-drawn circles will not
+be erased when you click <b class="calibre12">Clear</b>.
+</p>
+<p class="calibre5">
+If you wish, you can plot a plus-mark symbol at the center of the circle being 
+drawing.  The presence or absence of this mark is determined by the status of 
+the <b class="calibre12">Show center</b> checkbox.  The size of the plus mark is one pixel less than
+that used for drawing <a href="MainForm.htm#ReferencePoints">Reference Points</a>, 
+which is in turn related to the current Dot Size.  You can adjust all these symbol 
+sizes in the <a href="ModifyLabels.htm">Dot/Labels Preferences</a> window. 
+The color of the plus mark is always that of the circle being drawn. Changes
+in the status of the <b class="calibre12">Show center</b> checkbox will take effect the next time
+you draw a new circle.  To re-draw the present circle <i class="calibre6">without</i> a center
+mark, uncheck the <b class="calibre12">Show center</b> checkbox, then click <b class="calibre12">Clear</b> and <b class="calibre12">Draw.</b>
+</p>
+<p class="calibre5">
+The <strong class="calibre12">Circle Drawing Tool</strong> will remain floating on the screen until
+you close it by clicking the "<b class="calibre12">x</b>" in the upper right, the <b class="calibre12">Close</b> button, or
+by pressing the <b class="calibre12">ESC</b> key.  Like all windows, it can also be closed with the
+<b class="calibre12">ALT-F4</b> keystroke combination
+</p>
+<h2 class="calibre1">Adjusting the Circle Interactively</h2>
+<p class="calibre5">
+The values in the <strong class="calibre12">Circle Drawing Tool</strong> data entry boxes (the
+longitude, latitude, and diameter) can all be adjusted using the <b class="calibre12"><i class="calibre6">UP-DOWN arrow</i></b>
+keys on the keyboard. To use this feature, place the cursor in the data box of
+interest (by clicking on it, or using the <i class="calibre6">TAB</i> key). Each keystroke of the 
+<b class="calibre12"><i class="calibre6">UP</i></b> arrow will increment the number, while the <b class="calibre12"><i class="calibre6">DOWN</i></b> 
+arrow decrement the values. This equivalent to manually changing the number, then
+clicking the <b class="calibre12">Clear</b> and <b class="calibre12">Draw</b> buttons. LTVT will automatically determine
+the amount of adjustment necessary to alter the circle by about one pixel.  
+How much change this requires depends on the current Zoom.
+If you hold down the <i class="calibre6">SHIFT</i> key while pressing the arrow keys, the increments
+are increased to about five times the previous amount.  Windows uses the <i class="calibre6">LEFT-RIGHT</i> arrows on the
+keyboard for moving through the digits in the data entry boxes and that function
+has not been disturbed here: the <i class="calibre6">LEFT-RIGHT</i> arrows have <i class="calibre6">no</i> effect
+on the appearance of the circle.
+</p>
+<p class="calibre5">
+If the circle is being drawn on a calibrated photo, and that photo has been
+accurately calibrated to an accurate lunar control network, then once the circle
+has been adjusted to match a feature of interest, the numeric values can be taken
+as accurate estimates of the true position and diameter of the feature.
+</p>
+<h2 class="calibre1">Drawing a Circle To Represent the Moon's Limb</h2>
+<p class="calibre5">
+Many amateurs are interested in the features they are seeing at the Moon's physical
+edge (the "limb") on a particular night.  The region of the Moon we can see is
+a circle centered on the sub-observer point and with a diameter (as seen from
+the Moon's center) equal to 180 degrees minus the angular diameter of the Moon (as seen
+from the observer's vantage point -- typically about 0.5 degrees; the exact value, in
+arc-seconds, being given in the <b class="calibre12">Geometry</b> panel in the LTVT main window).
+The diameter of this circle, in degrees, can be converted to an equivalent number
+of kilometers using the method previously described.  The typical diameter of 179.5 
+degrees is equivalent to a diameter of 5443 km for an idealized spherical Moon
+with a radius of 1737.4 km.
+</p>
+<p class="calibre5">
+When LTVT generates an Earth-based view for a particular time and place (using
+the <i class="calibre6"><b class="calibre12">Compute Geometry</b></i> button the main form), one can optionally
+include a <a href="DisplayOptionsForm.htm#LibrationCircle">Libration Circle</a>, 
+which is simply a line at 90 degrees east and west longitude -- the traditional 
+limit of visibility at "mean libration".  Because of the Moon's tipping relative
+to the line of sight,
+the LTVT simulation will show we can see a bit beyond this line, in a wedge-shaped
+zone.  If one goes to an aerial view of the limb region (say as portrayed in
+the Shaded Relief map), for a closer look at the features, the libration circle
+is retained, but it can be hard to visualize exactly where the limb (the actual
+limit of visibility for that night) will fall.  
+</p>
+<p class="calibre5">
+The Circle Drawing Tool can be used to automatically draw the actual limb circle
+by selecting <b class="calibre12"><i class="calibre6">Draw observer's limb</i></b> from the <a href="MainForm.htm#Tools">Tools</a> menu
+at the top of the main screen.  This will compute the selenographic coordinates 
+of the sub-observer point based on the current date/time and observer location
+specified at the top of the main screen, and copy them into the longitude/latitude
+boxes of the Circle Drawing Tool.  It will then calculate the exact diameter
+corresponding to the observer's limit of visibility on a 1737.4 km radius sphere
+(based on his distance from it), and copy that value as well.  Finally, it will
+click the <b class="calibre12"><i class="calibre6">Draw</i></b> button, creating a circle in the current color.
+</p>
+<p class="calibre5">
+This menu sequence, which can be initiated at any time by invoking the ALT-T-L keystroke
+sequence from the main screen, does not change the sub-observer point listed in the
+main screen Geometry Input/Output boxes.  This permits the current observer's limb
+circle to be superimposed on any view.  However the LTVT user needs to be careful
+that the current date/time and observer location are really the ones corresponding
+to the limb circle they wish to see.
+</p>
+<h2 class="calibre1">An Alternative Way to Draw Circles</h2>
+<p class="calibre5">
+An alternative way of drawing circles is to set up a <a href="LunarFeatureFile.htm">Dot File</a>
+listing the center coordinate(s) and diameter(s) of the circle(s) one wants to draw.
+This file can be left open in any simple text processor, such as Notepad or Wordpad.
+In the main window, you can temporarily designate this as the current dot file using
+the <b class="calibre12"><i class="calibre6">Files...Change external file associations...</i></b> window.  And you can
+draw the dots with circles around them if you choose the <i class="calibre6"><b class="calibre12">Draw circles</b></i> 
+option in the <i class="calibre6">Moon Display</i> panel.
+</p>
+<p class="calibre5">
+LTVT re-reads the current dot file every time you click the <i class="calibre6"><b class="calibre12">Overlay Dots</b></i> button in
+the main window.  So if you have the temporary dot file open, after you make a
+change, all you have to do is click the <i class="calibre6">Save File</i> option (usually <i class="calibre6">CTRL-S</i>) in the 
+the word processor, then click <i class="calibre6"><b class="calibre12">Overlay Dots</b></i> in LTVT.
+</p>
+<p class="calibre5">
+Note that in Dot Files, the latitude is listed <i class="calibre6">before</i> the longitude, 
+contrary to the convention used everywhere else in LTVT.  This confusing difference
+in conventions was selected because the USGS-IAU Gazetteer of Lunar Features lists
+the longitude and latitude of lunar featurs in this order.
+</p>
+<a name="Record_Button"></a>
+<h2 class="calibre1">Using the Record Button to Create a Dot File</h2>
+<p class="calibre5">
+The <strong class="calibre12">Record</strong> button provides a simple way to create a
+<a href="LunarFeatureFile.htm">dot file</a> containing the coordinates and
+diameters of user-selected features.  Each time the <strong class="calibre12">Record</strong>  
+button is clicked the values in the current circle drawing input boxes will be 
+added to the file "<strong class="calibre12">CircleList.txt</strong>" in the LTVT application folder (if a file of
+that name does not already exist, one will be created).  This file can be
+selected as the current Dot File using the 
+<a href="ChangingFilenames.htm">Files...Change external file associations...</a>
+menu, and if this is done, the newly recorded dots can be displayed as they are
+added (using the <strong class="calibre12">Overlay Dots</strong> button in the 
+<a href="MainForm.htm">Main Window</a>).  All circles added with the 
+<strong class="calibre12">Record</strong> button are assigned the default name "1" and the
+feature type code "AA".  You can use any simple Text Processor (such as Notepad
+or Wordpad) to open "<strong class="calibre12">CircleList.txt</strong>" (in the LTVT application folder) and overwrite
+the default names with more appropriate ones (and, if you wish, to change the
+feature type code).  The list can be merged with any other dot file by using
+a text processor to copy and paste the feature entries.
+</p>
+<a name="ShadowMeasurementFile_Button"></a>
+<h2 class="calibre1">Initiating a Shadow Measurements Disk File</h2>
+<p class="calibre5">
+The <strong class="calibre12"><em class="calibre6">Create shadow pts file</em></strong> button provides a means to initialize
+a disk file for storing <a href="MouseOptionsForm.htm#ShadowMeasurements">shadow measurements</a>.  Like "<strong class="calibre12">CircleList.txt</strong>" this is
+a simple text file of comma-separated values in the LTVT application folder.  It
+is called "<strong class="calibre12">ShadowProfile.txt</strong>".  Measurements are written to the file by hovering
+the mouse over a shadow point and choosing <strong class="calibre12"><em class="calibre6">Record shadow measurement</em></strong> 
+from the <a href="ImageRightClickMenu.htm">Right-click menu</a>.
+</p>
+<p class="calibre5">
+The reason "<strong class="calibre12">ShadowProfile.txt</strong>" is initiated in the Circle Drawing Tool is that
+in addition to recording the longitude and latitude of the shadow start and end
+points and the corresponding elevation difference, it records the distance on the
+lunar sphere of the mouse click point from a fixed shadow "center" point.  
+The reference point used for this purpose is the center of the current circle
+determined by the Circle Drawing Tool.  A typical application is to initiate a
+shadow points file with the circle centered on a crater.  The file will then
+list the elevation differences as a function of radial distance from the crater's
+center.  Assuming the crater is cylindrically symmetric, if the measurements are
+referenced to a relatively fixed height, such as the crater rim (in "direct" shadow
+measurement mode), this can be considered a profile of the crater's shape from center to rim.  
+A separate program (called the <em class="calibre6"><strong class="calibre12">Crater Shadows Simulator</strong></em>) 
+for reading files in the  "<strong class="calibre12">ShadowProfile.txt</strong>" format, and plotting crater profiles
+from them, is available on the <a href="http://ltvt.wikispaces.com/Crater+Shadows+Simulator" title="Open site in a web browser window" target="_blank">LTVT website</a>.  The information can also be analyzed and plotted with a
+spreadsheet program, such as Excel. Alternatively, a shadow measurements file
+can be initiated with the Circle Tool centered on a point on the shadow-casting
+crest of a hill.  Measurements of height differences to that crest made in "inverse"
+shadow length mode from a relatively fixed reference height (such as a surrounding
+mare plain or the flat floor of a flooded crater), will then trace out the height
+profile of the crest along its length.
+</p>
+<p class="calibre5">
+As with "<strong class="calibre12">CircleList.txt</strong>", no control over the name or location of "<strong class="calibre12">ShadowProfile.txt</strong>" 
+is provided. When the desired measurements have been recorded, the file should be
+moved and/or renamed.  If a new file is initiated, any previous one called 
+"<strong class="calibre12">ShadowProfile.txt</strong>" will be erased and overwritten (after asking permission). 
+If permission is not granted, new results may continue to be written to the old
+file, however the distances will continue to be referenced to the original center
+point established when the file was intitialized. Initiating "<strong class="calibre12">ShadowProfile.txt</strong>"
+in multiple copies of LTVT running simultaneously is undesirable since only a single
+disk file will exist, and each copy will record distances relative to its own center
+point. 
+</p>
+<p class="calibre5">
+When a fresh copy of LTVT is started, shadow measurement data will <em class="calibre6">not</em> be
+appended to "<strong class="calibre12">ShadowProfile.txt</strong>" even if a file of that name already
+exists.  The reason is that the center point for referencing the measurement distances
+has not been established.  The only way to record new measurements to a disk file is
+to initiate a new "<strong class="calibre12">ShadowProfile.txt</strong>" with the Circle Drawing Tool,
+which will erase and overwrite the old one.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="GotoForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="TargetPlanetSelectionForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

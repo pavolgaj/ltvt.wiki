@@ -1,0 +1,659 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Calibrated Photo Selection Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="CommentEntryForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="LTO_Viewer.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Calibrated Photo Selection Window</h1>
+<p class="calibre5">
+This form can be accessed either by selecting the <b class="calibre12"><i class="calibre6">Files...Load a calibrated photo...</i></b> 
+option in the main window menu bar, or by clicking the <b class="calibre12">Find Photos</b> button in
+the lower right corner of the main screen.  If you use the <b class="calibre12">Find Photos</b> button,
+the <b class="calibre12">Sort</b> and <b class="calibre12">Filter List</b> options (explained below) will be automatically
+checked, so you will see a list of calibrated photos depicting the object at the
+center of the current LTVT main window view, arranged in order of descending sun
+angle, or ascending colongitude (if the <strong class="calibre12"><em class="calibre6">Colongitude</em></strong> checkbox is checked).  
+If you access the present form via the <i class="calibre6"><b class="calibre12">Files...</b></i> menu, the
+check boxes determining these options will be left in the last state.  This is
+useful, for example, when calibrating and testing photos, where you may want an
+unsorted list in which the last-calibrated photo can be found at the end of the
+list.
+</p>
+<p class="calibre5">
+<em class="calibre6">Note: for <a href="TargetPlanetSelectionForm.htm">target planets</a> other than the Moon,
+Central Meridian longitude is used in place of solar colongitude.</em>
+</p>
+<p class="calibre5">
+However you access this form, it allows you to load as a texture any file that has been calibrated in the 
+<a href="PhotoCalibration_Form.htm">User Photo Calibration Window</a> or the 
+<a href="SatellitePhotoCalibration_Form.htm">Satellite Photo Calibration Window</a>.
+It also allows you to search through those photos and find the ones that show
+a particular lunar (or planetary) feature at a particular sun angle. 
+The procedure is extremely simple.
+</p>
+<p class="calibre5">
+On the left you will see a clickable list of the
+calibrated images currently listed in the calibration file indicated in the
+line near the top of the form (normally <b class="calibre12">PhotoCalibrationData.txt</b> in the
+LTVT program folder).  If you use more than one file with calibration data, you
+can switch between them using the <b class="calibre12">Change</b> button in the upper left, or with
+the <a href="ChangingFilenames.htm">Tools...Change External File Associations...</a>
+menu item in the main LTVT window.
+</p>
+<p class="calibre5">
+Each time you open the form, the available photos in the current file of calibrated data will be
+automatically listed.  You can change the which photos will be listed by using the <b class="calibre12">Filter List</b>
+option, or the way they are displayed using the <b class="calibre12">Sort</b> option.  If you change
+either of these options, or the calibration data file to be searched, you need to manually click
+the <b class="calibre12">List Photos</b> button to refresh the list.
+</p>
+<p class="calibre5">
+Normally, the list shows all the names of all the calibrated photos in the current cal
+file.  If the <b class="calibre12">Filter List</b> option has been selected, only those calibrated 
+photos containing a lunar feature at a particular lunar longitude and latitude will be displayed.
+In addition, the available file names will be preceded by two numbers.  The first
+number normally represents the sun angle (number of degrees Sun is above horizon) and the
+second number the Sun's azimuth (angle in degrees measured clockwise from north)
+at the feature. These may be compared to the values these numbers would have at the requested
+feature position using the Sub-solar Point currently listed in the main window.
+That sun angle and azimuth is given in a text line just above the box listing
+the available photos. If the numbers are similar, then the photo in the list
+will have a similar lighting to the photo currently being displayed (assuming
+the Sub-solar Point in the Main Window is appropriate for that image).  Map images,
+which are calibrated giving -999 for the observer elevation, are given the artificial
+sun angle values of Altitude = 90, Azimuth = 0, which places them a the top of
+the filtered list.  Images listed as having a negative sun angle will normally
+show the requested feature in darkness (that is, it will not be visible in them).
+</p>
+<p class="calibre5">
+The listing of sun angle and azimuth values can be changed to one of solar colongitude 
+(90° minus the longitude of the sub-solar point) and latitude by checking 
+the <strong class="calibre12">Colongitude</strong> box.  Colongitudes start at 0° near First Quarter
+and increase through the lunar cycle.  A Last Quarter Moon has a colongitude near
+180°.  The Full Moon is near 90° and the New Moon near 270°.
+The colongitude/solar latitude mode is particularly helpful for comparing images
+of the Moon's polar regions, which, like the Earth's poles, experience seasons.
+Each month, when the Sun returns to the same colongitude, the polar peaks cast 
+shadows in the same direction, but the length of those shadows will be shorter
+or longer depending on the Sun's latitude.  For most purposes, solar altitudes
+at the poles don't capture this variation as well, since at different times of
+the year a given altitude can be achieved with the Sun at vastly different
+azimuths.
+</p>
+<p class="calibre5">
+Since colongitudes (and librations) are not dependent on the feature of interest,
+they can be listed independent of whether the <b class="calibre12">Filter List</b> option has been 
+selected, or not.
+</p>
+<p class="calibre5">
+When the <b class="calibre12">Filter List</b> option has been selected, the decision as to whether 
+the feature is visible is based on the pixel dimensions
+of the photo (as recorded in the calibration file).  Some photos have margins consisting
+of labels or other non-lunar data.  LTVT has no record of this, so on occasion it
+will list a file even though the feature actually falls in this marginal area (and
+therefore is not actually visible).  For this reason, the text line above the
+list will also indicate where the requested feature falls in the currently selected 
+image expressed as a fraction of that image's width ("X" : measured from the left) 
+and height ("Y" : measured down from the top).  In addition, a mark is drawn over 
+the thumbnail to indicate where the requested feature is located.  The mark is 
+drawn using the same size and color as the current 
+<a href="MainForm.htm#ReferencePoints">Reference Mark</a> in the main window.
+</p>
+<p class="calibre5">
+The <strong class="calibre12">List Librations</strong> option (if selected) will cause the longitude
+and latitude of the Sub-Observer point for each photo to be listed preceding the file name.
+The presence or absence of this listing does not affect the sort order.
+</p>
+<p class="calibre5">
+The files are normally listed in the order they are encountered in the
+calibration file. If the <b class="calibre12">Sort</b> option has been selected, that order will
+be modified.  For a non-filtered list, the file names will be arranged either 
+alphabetically (case-insensitive) or by colongitude (if that
+box is checked).
+For a filtered list, they are arranged in order of descending sun angle,  
+or ascending colongitude (if the <strong class="calibre12"><em class="calibre6">Colongitude</em></strong> checkbox is checked)..  
+Because no sunlight can fall on an object if the sun angle is much less than zero,
+the items at the end of the filtered list (the ones with large negative sun angles)
+represent photos where the object of interest is theoretically within the field,
+but not visible because it was in darkness at the time of the observation. 
+In the colongitude mode, the photos are listed in order of increasing colongitude (the
+way the Sun moves in the lunar cycle). The value of the colongitude does not
+guarantee a feature will be in sunlight. Photos for which the Sun's position 
+does not appear to be meaningful (typically maps and other products with an
+artifically set sub-observer point) are assigned an arbitrary value of "-99.99" 
+and appear at the start of lists sorted by colongitude and at the end of ones 
+sorted by sun angle.
+</p>
+<p class="calibre5">
+When the list is not filtered, the file names can be preceeded by the numeric
+values of the colongitude and/or libration data.  Their presence does not affect
+the sort order.  When sorted, an un-filtered list is always printed in alphabetical 
+order based on the file names.
+</p>
+<p class="calibre5">
+If you have just calibrated a photo, it is best to <b class="calibre12">List Photos</b> with 
+<b class="calibre12">Sort</b> and <b class="calibre12">Filter List</b> unchecked.  The last photo calibrated will
+then always appear at the end of the list and be easy to find.  To avoid having
+these boxes automatically checked, access the <b class="calibre12">Calibrated Photo Selector</b> 
+form using <b class="calibre12"><i class="calibre6">Files...Load a calibrated photo...</i></b> in the main window
+menu bar (rather than clicking the <b class="calibre12">Find Photos</b> button).
+</p>
+<p class="calibre5">
+When you change the contents of the list box (by clicking <b class="calibre12">List Photos</b>, or 
+by closing and re-opening the form), LTVT will try to keep highlighted
+the last photo selected.  It does this by searching for a file with the same
+name as the last one that was highlighted.  Because it is possible for a
+calibration file to contain the same file multiple times, this may, in that case,
+be the same photo, but with one of those alternative calibrations.
+</p>
+<p class="calibre5">
+To review the available items simply click on their names in the list on the left 
+(or use the keyboard to move up and down).  A single image file can
+appear more than once if you have done multiple calibrations on it. As each item
+is highlighted you will see a thumbnail and a complete listing of the calibration
+data on the right. The line above the <b class="calibre12">List Photos</b> button will display the
+full path to the file, showing you where it is located on the hard drive. 
+</p>
+<p class="calibre5">
+When a photo is selected, the items appearing in the white boxes on the right can be modified.  If
+you do make a change it will affect only the current loading of the image, and
+not in any way affect the data stored on the disk.  Also please note that the <i class="calibre6">Mirror
+code</i> is a kind of multiplying factor applied along the lunar X-axis.  Only values
+of +1 (normal image) and -1 (mirrored image) are meaningful.  If you forgot to
+notice that an image was mirrored during the calibration process, you can correct that
+at this stage (you can also correct the error by carefully editing the calibration data
+text file with a plain text editor).
+</p>
+<p class="calibre5">
+The <strong class="calibre12">Copy Info</strong> button copies file name and the date and time 
+of the currently displayed image to the Windows clipboard.  This is useful
+for creating lists of photos showing particular features with different
+lightings.
+</p>
+<p class="calibre5">
+A <strong class="calibre12">Note</strong> button appears next to the <strong class="calibre12">Copy Info</strong> button
+if a comment associated with the image is present in the calibration data (comments
+are items appearing, separated by a comma, after the photo file name in the calibration line).
+Clicking the <strong class="calibre12">Note</strong> button displays the comment in a 
+<a href="PopUpMemo.htm">Pop-up Memo</a> window.
+</p>
+<p class="calibre5">
+Once you have located the image you want to display, simply click the <i class="calibre6"><b class="calibre12">Select</b></i>
+button, or <b class="calibre12"><i class="calibre6">Cancel</i></b> if you change your mind and don't want to load 
+a picture after all. You can also press the <b class="calibre12"><i class="calibre6">Enter</i></b> on the keyboard to
+load the currently-highlighted selection. It is equivalent to clicking <i class="calibre6"><b class="calibre12">Select</b></i>,
+making it possible to select a calibrated photo entirely with the keyboard: using
+the up-down arrows to highlight the desired photo and <b class="calibre12"><i class="calibre6">Enter</i></b> to select it.
+</p>
+<p class="calibre5">
+Below these buttons is a series of radio buttons which give you further control over what
+will happen when the picture is loaded. The default option (each time you start
+LTVT) is (Overwrite) <b class="calibre12">Sun Angle</b>.  If you wish to measure sun angles and/or 
+shadow lengths and the photo you are loading, be sure to select this or any of
+the other options <i class="calibre6"><b class="calibre12">except</b></i> the first one.
+</p>
+<li class="calibre11">
+<b class="calibre12">Load without altering main window parameters</b> repaints the image in the 
+main LTVT window using the selected photo as the texture.  That is, it will be
+re-projected in accordance with the sub-observer point currently specifed in the
+main window, and displayed with the current zoom, centering and orientation of
+the main window.  This is useful for comparing the selected file photo to the
+one currently being displayed.  Or if you wish, for example,
+to correct a series of calibrated photos taken on different days to the same 
+geometry (e.g., an unlibrated Moon or an aerial view centered over a particular feature). 
+However, the terminator position shown in the main LTVT window will be that currently 
+specified there, and have no relation to the actual
+terminator position in the photo(s).
+You should <b class="calibre12"><i class="calibre6">not</i></b> attempt to interpret shadow lengths on a photo loaded
+in this mode, because the terminator position and sun angles will be displayed
+using the previous sub-solar point, which <b class="calibre12"><i class="calibre6">will not be correct</i></b> for this photo..
+</li>
+<br class="calibre3"/>
+<li class="calibre11">
+<b class="calibre12">Overwrite Sun Angle</b> will leave the
+current date and observer location in the main window unchanged, but will replace
+the sub-solar point with the correct coordinates for the selected image.  
+This is very similar to the previous option, except that the terminator will be
+redrawn at the correct location for the photo that has just been loaded, and
+as a result it will be possible to make valid sun angle and shadow length measurements
+by moving the mouse over the new image.
+Note that if you click <b class="calibre12">Compute Geometry</b>, the position of the sub-solar 
+(and sub-earth) point will be recalculated based on the date/time entered in the 
+main window (which is probably not correct for the photo just loaded).  
+Hence, if you click <b class="calibre12">Compute Geometry</b>, the sun angle and shadow length 
+results will no longer be valid for this photo.
+</li>
+<br class="calibre3"/><br class="calibre3"/>
+<li class="calibre11">
+<b class="calibre12">Overwrite Sun and Observer Angles</b> will leave the
+current date and observer location in the main window unchanged, but will replace
+the sub-observer and sub-solar points with the values of the selected image.  
+When you choose this option you will initially see the calibrated photo in the 
+same viewing geometry under which it was taken, 
+but, if you wish, you can re-map it to the main windows current date/time and observer
+location simply by clicking <b class="calibre12">Compute Geometry</b>.  
+As in the previous mode, up until you click <b class="calibre12">Compute Geometry</b> it is safe to 
+interpret shadow lengths on such a photo.  
+Once you click <b class="calibre12">Compute Geometry</b> it is not, because the
+sun angles and viewing geometry will have no relation to those under which the
+photo was recorded.
+</li>
+<br class="calibre3"/><br class="calibre3"/>
+<li class="calibre11">
+<b class="calibre12">Overwrite Date/Time/Location</b> not only overwrites the sub-observer and 
+sub-solar points in the the main window, but also replaces the 
+date, time and observer location with those from the photo's calibration file.
+This option is useful if you wish to view the calibrated photo from different
+angles, but get back to the original geometry by clicking <b class="calibre12">Compute Geometry</b>.  
+Since the sub-observer and sub-solar points in the photo's calibration file are
+based on this same computation from the date, time and location, this will restore
+the photo's sub-observer and sub-solar points. This allows you to view the photo
+in different ways, but return to a view in which it is safe to interpret shadow 
+lengths simply by clicking <b class="calibre12">Compute Geometry</b>.  This is also a good choice
+for re-calibrating a previously calibrated photo.  After loading a copy using
+the old calibration data, you can simply select <b class="calibre12">Copy from Main Screen</b>
+in the <a href="PhotoCalibration_Form.htm">User Photo Calibrator</a> to re-use
+the old date/time/location information.  You are then free to select two new
+calibration points.
+</li>
+<br class="calibre3"/><br class="calibre3"/>
+<li class="calibre11">
+<b class="calibre12">Display at original scale and orientation</b> does all of the above but also
+sets LTVT to the cartographic (north pole up) viewing mode, sets the optional rotation
+angle to match the orientation of the original photo, sets the zoom to match its
+pixel scale, and finally sets the image center to the midpoint between the two
+calibration points.  This option is particularly useful if you wish to prepare
+simulated textures that represent the area around the photo with the same scale
+and orientation.  Such texture maps could be used, for example, as a basemap for
+positioning a series of similar photos into a mosaic. This option can give unexpected
+results when the photo being loaded was taken from a satellite.  This is because
+the close-in view from a spacecraft does not translate in any simple way into an
+equivalent orthographic view. To restore LTVT to its
+normal scale, orientation and centering, click the <b class="calibre12">Reset</b> button on the main form.
+</li>
+<p class="calibre5">
+<small class="calibre17"><i class="calibre6">
+Note: when this last option is selected, if the original photo was mirrored, then
+the view in the LTVT main window will also be mirrored. It does this by selecting
+the <b class="calibre12">Invert LR</b> option in the 
+<a href="DisplayOptionsForm.htm">Tools...Change Cartographic Options...</a> window.  
+Since changing from mirrored to non-mirrored is not part of the <b class="calibre12">Reset</b> process
+in the main window,
+after loading a mirrored image be sure to check that the status of the <b class="calibre12">Invert LR</b> 
+checkbox in the <b class="calibre12">Tools...Change Cartographic Options...</b> menu is as you wish.
+Also, many satellite photos will come up with a blank screen when loaded in this mode.
+This is because, as explained below, LTVT computes an effective sub-observer point
+that approximates the view seen by the satellite.  But the satellite views are often
+narrow fields of view taken from a skewed angle.  If you see a blank screen and want 
+a better impression of what the camera saw, reduce the LTVT Zoom (possibly to 1) and
+reclick <b class="calibre12">Texture</b>.  You will then have an impression of what part of the Moon the
+spacecraft was over, what part of the surface it was pointed out, and how tilted that 
+was.
+</i></small>
+</p>
+<p class="calibre5">
+When a user-supplied texture is loaded a radio button labeled with the
+name of the image file will appear in the main LTVT window in addition to the 
+normal three texture selection radio buttons.  Once the user-supplied photo has 
+been loaded you are completely free to switch between it and the other three textures.
+</p>
+<p class="calibre5"><b class="calibre12">Notes</b></p>
+<ol class="calibre13">
+<li class="calibre11">
+	   A "calibration" in LTVT means that a relationship has been established between
+	   lunar longitudes and latitudes and pixel positions in the original image.
+	   LTVT creates its views by interrogating that original image to find the intensity
+	   it needs to represent each lunar longitude/latitude point displayed on the screen.
+	   This relationship is re-established, on the basis of the information in the
+	   calibration file, each time the image is loaded; but once loaded it is fixed.
+	   That is, if a photo loads in such a way that the lunar lon/lat 0/0 is represented
+	   by the intensity at pixel (103,402) that same intensity will represent lon/lat 0/0
+	   no matter where it appears on the screen.  In other words, a given photo can be
+	   remapped into any geometry with no effect at all on the coordinate readout of
+	   specific features.
+   </li>
+<li class="calibre11">
+	   For Earth-based photos the geometric relationship is determined by the
+	   sub-observer point recorded in the calibration file and the two calibration points.
+	   The date/time information in the calibration file can be used to recompute
+	   the sun angles, but it does not affect the geometric calibration.
+   </li>
+<li class="calibre11">
+	   For satellite-based photos the geometric relationship is determined by the
+	   satellite location and elevation and the ground point location, as recorded 
+	   in the calibration file, along with the two calibration points (in this 
+	   terminology an Earth-based photo could be regarded as a satellite photo taken
+	   from a great distance with the sub-satellite and ground points at the Moon's
+	   apparent center).  As with Earth-based photos, the date/time information in 
+	   the calibration file can be used to recompute sun angles, but it does not 
+	   affect the geometric calibration.  A further complication in loading 
+	   space-based photos is that their intrinsic geometry is different from the
+	   simple orthographic projections into which all LTVT images are remapped.
+	   Thus even when you ask for a satellite photo to be displayed at its 
+	   "original scale and orientation" this is not entirely possible, because
+	   no orthographic view will precisely match the distortions due to perspective
+	   captured on the film.  In an effort to produce an orthographic view 
+	   approximating what the satellite saw LTVT uses the data in the calbiration
+	   file to compute the equivalent sub-observer point for a similar Earth=based 
+	   view. This equivalent sub-observer point is determined by calculating the
+      line of sight connecting the spacecraft to the ground point (the point at which
+      the camera is pointed) on the Moon's surface.  The equivalent sub-observer point
+      is then obtained by "translating" this direction to the Moon's center, and determining
+      the intersection of the line-of-sight vector with the Moon's surface. 
+      If you select any of the options other than "Load without altering main window geometry"
+      this effective value will be automatically copied into the sub-observer lon/lat
+      boxes on the main LTVT form.  The observer location information in the main
+      form is <b class="calibre12"><i class="calibre6">not</i></b> altered when you load a satellite photo or an
+      Earth-based photo with the observer elevation listed as -999.
+   </li>
+<li class="calibre11">
+	   The geometry with which the selected photo will be initially drawn 
+      when loaded into LTVT (if you select one of those options) is determined solely by 
+      the longitude and latitude of the sub-observer and sub-solar points listed in the
+      calibration file, or as compute for satellite photos as just explained.  
+      If you subsequently tell LTVT to <b class="calibre12">Compute Geometry</b>
+      it will base the calculation on the date, time and observer location currently
+      specified in the Main Window, which may (if you choose that option) be those specified in the
+      data file of the calibrated photo.
+      LTVT makes no check that the sub-observer and sub-solar point coordinates calculated
+      in this way match those in the file.  
+      So if you manually edit the calibration data for an Earth-based photo, take care to keep
+      the coordinates consistent with the date, time and location.
+  </li>
+</ol>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="CommentEntryForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="LTO_Viewer.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

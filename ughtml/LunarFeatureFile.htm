@@ -1,0 +1,702 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Lunar Features File</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="JPL_EphemerisFiles.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="TAI_Offsets.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Dot Files</h1>
+<h2 class="calibre9">The IAU/USGS Named Lunar Features File</h2>
+<p class="calibre5">
+The definitive list of IAU (International Astronomical Union)-sanctioned names of
+lunar features is maintained by the <a href="http://planetarynames.wr.usgs.gov" title="Open USGS website in your web browser" target="_blank">United States Geological Survey</a>.
+</p>
+<p class="calibre5">We have downloaded and slightly rearranged all the lunar names from that website
+into the file <strong class="calibre12">Named_Lunar_Features.csv</strong>, and made it available on
+the <a href="Distribution.htm">distribution page</a>.
+The information retained includes the name, diameter and official latitude and longitude of
+each feature.
+There are also a number of features whose names appear in square brackets.
+These are features whose names appear on the USGS list, but whose current IAU status
+is "dropped, disallowed".  That is, the names were once proposed or actually used, 
+but are no longer recommended.
+</p>
+<p class="calibre5">
+This file is in <a href="CSV_files.htm">comma-separated-value</a> (.csv) format, 
+which can be read by any text
+processor, as well as being opened by spreadsheet programs. However, great caution
+should be exercised in opening the file with a spreadsheet program in countries where
+the convention is to use a comma to represent decimal points.  In those countries
+"comma-separated-value" files are actually separated by semi-colons; so not only
+will the present .csv file probably not open properly with a spreadsheet program,
+but re-saving it after modifications will corrupt the format.  In such situations
+please make modifications <i class="calibre6">only</i> with a simple text processor.
+</p>
+<p class="calibre5">
+ The first column
+(preceding the first comma) is used for flagging certain features that we
+feel are useful lunar landmarks because they are visible under a wide variety of
+lighting conditions.  If the <strong class="calibre12">Feature Size Threshold</strong> box on LTVT's 
+<a href="MainForm.htm">Main Page</a> is set to a negative value (such as the default
+of -1), only these features will be displayed and identified. Setting the 
+<strong class="calibre12">Feature Size Threshold</strong> to zero will display <em class="calibre6">all</em> named
+features visible in the current view.</p>
+<p class="calibre5">
+There is nothing particularly special about our choice of flagged features, so
+feel free to edit the marks in the first column of <strong class="calibre12">Named_Lunar_Features.csv</strong>
+to create your own list of favorite features.  Further details of how to do this
+are given in the comments at the top of the file.
+</p>
+<p class="calibre5">
+The tables on the USGS website include additional information about the origins 
+of the names and the persons after whom the features were named.  Additional information
+of this sort may be found in VMA and even more information by visiting such 
+websites as <a href="http://the-moon.wikispaces.com/" title="Open the-Moon Wiki website in your web browser" target="_blank">the-Moon Wiki</a>.
+</p>
+<p class="calibre5">
+It is interesting to use the <strong class="calibre12">Overlay Dots</strong> feature of LTVT to
+compare the official IAU-USGS positions to the locations of the corresponding
+features on the hand-drawn and photographic reference maps.  You will find that
+they do not register perfectly.  Some features are rendered an entire crater width
+or more away from their official positions (the LTVT dots).  You will also notice that the positions
+of features shown in the Clementine photomosaic supplied with VMA, or from PDS Map-a-Planet,
+do not agree perfectly with the earlier hand drawn shaded relief map from Lunar Orbiter.  
+The misregistration you see is an inherent limitation of the source materials, and not a defect of LTVT.
+</p>
+<p class="calibre5">
+The most accurately plotted lunar feature positions currently available are those
+in the <a href="http://webgis.wr.usgs.gov/pigwad/down/moon_warp_clementine_750nm_basemap.htm" title="Open USGS website in your web browser" target="_blank">"warped" Clementine</a>
+products produced by the USGS.  These can be loaded as optional 
+<a href="TextureFiles.htm">texture files</a> (Texture 3) and the inaccuracies in
+ the official IAU-USGS positions will be apparent when they are overlaid on these.
+</p>
+<h2 class="calibre1">Alternative Dot Files</h2>
+<p class="calibre5">
+<em class="calibre6">Note: in addition to the files described below, dot files for plotting many 
+other kinds of lunar information on maps
+and photos, as well as IAU names for <a href="TargetPlanetSelectionForm.htm">target planets</a> 
+other than the Moon, can be found on the LTVT <a href="http://ltvt.wikispaces.com/Dot+Files" target="_blank" title="Open distribution site in a new window">Dot Files</a> 
+distribution webpage.
+They are explained on that page.</em>
+</p>
+<p class="calibre5">
+The <b class="calibre12">Named_Lunar_Features.csv</b> file supplied with the full distribution of LTVT
+is by no means the only one of interest.  
+The LTVT <a href="http://ltvt.wikispaces.com/Downloads" target="_blank" title="Open distribution site in a new window">distribution site</a> includes, for
+example, a downloadable file containing something called the 
+<a href="http://astrogeology.usgs.gov/Projects/ControlNetworks/Moon/" target="_blank" title="Open Brent Archinal's Lunar Control Network site in a new window">1994 Unified Lunar Control Network</a>
+(ULCN) in an LTVT-compatible .csv format.
+This consists of 1478 points on the Moon's surface whose selenographic longitude, 
+latitude and elevation are very accurately known.
+They are the "control points" that are, ideally, supposed to be used in the
+preparation of lunar maps.  
+Some are accompanied by names or descriptions.  They all have numbers.
+Using the <a href="ChangingFilenames.htm">Change File Associations</a> form you
+can request LTVT to use the 1994 ULCN instead of <b class="calibre12">Named_Lunar_Features.csv</b>. 
+Since the ULCN positions are supposed to be very accurate (errors rarely more than
+1 km), if you plot the ULCN positions on the reference maps, then the misregistration
+you see can assumed to be errors in the positioning of the reference imagery.
+If you plot these points on your lunar map, when you point the mouse at them you
+will see not only the descriptive name of the point (if it has one), but also the
+its elevation.  All of the points in this file have been marked as features of
+"special interest," so when you click <b class="calibre12">Overlay Dots</b>, they will display even 
+if the <b class="calibre12">Feature size threshold</b> is set to zero.  The 1994 ULCN points can
+be color coded by elevation using the three-color scheme available in the 
+<a href="ModifyLabels.htm#CraterCategoriesBySize">Dots/Labels Options</a> menu.
+Please note that when the control point is a crater, the position refers to the
+crater's center, but the elevation data appears to represent an average point
+on the rim rather than on the crater's floor.
+</p>
+<p class="calibre5">
+The 1994 ULCN is extremely useful for determining the proper 
+<a href="PhotoCalibration_Form.htm">calibration</a> of 
+user-supplied ground-based photos.  This is because the available full disk lunar
+imagery (such as the Shaded Relief and Clementine Basemap 
+<a href="TextureFiles.htm">texture files</a>) cannot be relied on to show 
+lunar features in quite their correct positions.  The coordinate positions given
+in the 1994 ULCN are presumably much more accurate, and hence will better match
+the positions seen in an actual photo of the Moon.  If you overlay the
+1994 ULCN dots on one of the texture maps you will usually be able to identify
+what feature on your photos corresponds to the control point.  You can then
+set the reference point on the control point dot (thereby recording its correct
+coordinates) and identify the corresponding feature on your photo.  When you then
+load your calibrated photo, the control points should overlay the intended features
+almost perfectly.  Near the limb some small discrepancies may be observed because
+of the differences in elevation which cause some control points to be projected
+closer to or farther from the limb, something that LTVT does not presently take 
+into account (plotting them as if they were all on a fixed radius sphere).  
+Hence you need to mentally shift the higher elevation points a bit towards the
+limb and see if that improves the fit.
+</p>
+<p class="calibre5">
+Another file of interest is one containing the positions and elevations of some
+72,548 points on the Moon's surface measured with the 
+<a href="http://nssdc.gsfc.nasa.gov/database/MasterCatalog?sc=1994-004A&amp;ex=4" target="_blank" title="Open website in a browser window">Clementine laser altimeter</a>.
+None of the items in this file have been marked as features of "special interest," 
+so you will <i class="calibre6">have</i> to set the <b class="calibre12">Feature size threshold</b> to zero in order 
+to see them.  But please use caution:  this data set is best displayed at a relatively
+high zoom.  If you ask LTVT to plot <b class="calibre12">all</b> 72,458 points on the default zoom=1 plot,
+it will not only take a long time, but you may run out of memory!  When you do plot
+the data, you will see it comes in linear streaks corresponding to the orbits of
+the Clementine satellite in which it was collected.  When you point the mouse at
+a particular point it will tell you both the measured elevation (relative to a
+1738 km radius sphere) <i class="calibre6">and</i> the orbital revolution number in which the data 
+was collected.
+</p>
+<small class="calibre17">
+<p class="calibre5">
+Note: the Clementine laser altimeter dot file was transcribed from the ASCII data 
+file 'gltm2bpr.tab' (see 'gltm2bpr.lbl' for an explanation of the format) in 
+the <a href="http://pds-geosciences.wustl.edu/missions/clementine/gravtopo.html" target="_blank" title="Open website in a new window">'topo' directory</a> of the PDS at 
+Washington University.
+We know nothing more about the quality, completeness or relibility of these data.
+</p>
+</small>
+<p class="calibre5">
+We have also placed on the LVT download page our transcription of the 
+<a href="http://pubs.usgs.gov/of/2006/1367/" target="_blank" title="Open webpage describing ULCN 2005">ULCN 2005</a>,
+which was released to the public on Dec. 20, 2006.  The original of this file
+was prepared by researchers at the USGS. It is an effort to correct a network of
+some 272931 points that was used, in 1997, to register the images of the Clementine
+basemap.  As with the 1994 ULCN, it was thought (in 1997) that the longitude, latitude 
+and radial distance (from the Moon's center) of each of these points was known.
+Unfortunately, the 1997 calculations were incorrect.  
+</p>
+<p class="calibre5">
+The massive amount of work that went into the 2005 ULCN has not yet been 
+peer-reviewed, and we are uncertain if it is truly an improvement over the 1994
+ULCN or not. The great bulk of the points that were added seem to be arbitrary 
+registration marks that were used to build the Clementine mosaic basemap from 
+tiles of about 40x40 km on a side, and may not correspond to actual points on 
+the lunar surface. Hence the elevations associated with them probably, if anything,
+indicate an average elevation of the unknown features used to align the images.
+Nonetheless, the 2005 ULCN includes what are said to be
+improved values for the points of the the 1994 ULCN, as well as the much larger
+set of Clementine data.  In the dot file we have flagged those entries that
+represent 1994 ULCN points.  Therefore, if you download the 2005 ULCN dot file
+and display the dots with a Feature Size Threshold of -1 you will see just the
+updated positions of the 1994 points (with their new names in the 2005 UCLN).  
+We have also rounded the longitudes and latitudes to 0.0001 degrees and the
+elevations to the nearest meter (in the original these are given to 0.000001 degrees
+and 1 centimeter, respectively).
+</p>
+<p class="calibre5">
+A few lists of lunar features presented as dot files for automated plotting
+by LTVT are available on other websites.  Several such lists including ones
+giving the positions of craters with known depths are available on Kurt Fisher's 
+page of <a href="http://members.csolutions.net/fisherka/astronote/plan/craterdepth/CraterDepthsApolloEra.html" target="_blank" title="Open Kurt's website in a browser window">Apollo-era Crater Depths</a>.
+At least some of Kurt's lists seem to have been edited to remove observations that
+did not correspond to IAU-named features, and the originally-reported positions
+may have been altered to match the IAU list; so it is wise to consult the original
+sources to determine what the lists represeent.
+</p>
+<h2 class="calibre1">Creating a Custom Dot File</h2>
+<p class="calibre5">
+You are also quite free to prepare Dot Files of your own, such as ones representing 
+features or parameters of special interest to you. LTVT will happily plot the
+positions of data of any kind.  For example, you might want to enter and plot the
+coordinates of a series of proposed features at the Moon's South Pole or historic
+named featues that are no longer part of the IAU list.
+You need only specify, for each dot, a lunar
+longitude and latitude, a name, and a numeric value of some kind (it can be the dummy value "0" if you like).
+</p>
+<p class="calibre5">
+The dot files are simple text files, although they may have any extension you like.
+The format is as follows:
+</p>
+<b class="calibre12">
+<code class="calibre15">
+USGS1<br class="calibre3"/>
+<br class="calibre3"/>
+* A sample Dot File with an explanation of the column contents<br class="calibre3"/>
+<br class="calibre3"/>
+* Flag, Name, Latitude, Longitude, Numeric Value, FT code, Additional Data<br class="calibre3"/>
+<br class="calibre3"/>
+ , Abul Wafa,  0.2, 115.7, 4.05, CD, more columns can be added here<br class="calibre3"/>
+x, Agrippa,    4.1,  10.5,    3, CD, LTVT will ignore them<br class="calibre3"/>
+<br class="calibre3"/>
+</code>
+</b>
+<p class="calibre5">
+It is very important that the first five characters in the first line of the 
+file be the letters <b class="calibre12">USGS1</b>. 
+This tells LTVT it is reading a Dot File.  If LTVT does not see this code it will reject
+the entire file. It is also useful to know that LTVT
+ignores all blank lines and lines starting with a <b class="calibre12">*</b> (asterisk) in the first column.
+In the example shown here (a fragment from Kurt Fisher's Crater Depths file) a comment line
+has been added to explain what the "fields" (separated by the commas) are used for.
+</p>
+<p class="calibre5">
+The first field is a "flag" field. Placing a non-blank character in this field
+will cause that entry to be displayed when the 
+<a href="MainForm.htm#Feature_Threshold">Feature Threshold Size</a> is set to -1.
+</p>
+<p class="calibre5">
+The second field is the Name.  This is what will be used for the label (if you
+ask to label the point) and what you see when you point the mouse at the plotted dot.
+</p>
+<p class="calibre5">
+The next two fields <i class="calibre6">must</i> contain the feature's latitude (in degrees North)
+and longitude (in degrees East).  Note that this is backwards to the usual convention
+in LTVT of referring to coordinates in the order longitude/latitude. 
+</p>
+<p class="calibre5">
+The fifth field <i class="calibre6">must</i> contain a data value that can be interpreted as a number 
+(LTVT needs to be able to interpret it as a number to compare it to the Feature Size Threshold you
+specify).  If you do not have a number in mind, enter something arbitrary, like "0".
+</p>
+<p class="calibre5">
+The sixth field contains an optional Feature Type code.  These are basically the
+codes from the <a href="http://planetarynames.wr.usgs.gov" title="Open USGS website in your web browser" target="_blank">IAU list</a> of
+lunar features. The feature type code affects how the data are displayed and labeled.
+In the absence of a recognized code, LTVT treats the data as an entry for a 
+"non-crater" feature with a dimension in kilometers.  Among the standard IAU/USGS 
+codes AA and SF are used for craters (AA being the main named craters and SF 
+the lettered satellite features).  Features with these codes (and <i class="calibre6">only</i> these codes)
+are color-coded according to size in accordance to the color scheme selected on
+the <a href="ModifyLabels.htm">Dots/Labels Preferences</a> page.  Features with
+all other codes (or no code) are given the "non-crater color".  In addition to
+the standard codes, several custom ones have been added to accomodate the additional
+Dot File lists that have been added to the <a href="Distribution.htm">distribution page</a>.
+For example, the code CN causes LTVT to treat an entry as a Control Network point:  
+the Numeric Value is regarded as a radial elevation in kilometers.
+The code AT represents a Clementine Altimeter entry.  The Numeric Value is the
+satellite's revolution number (the alitude reading is used as the Name). 
+The code CD has been added to represent crater depths.  As shown in the preceding
+fragment, the depth is given in kilometers, but for display purposes it is scaled up to
+meters by multiplying by 1000.  For purposes of the Feature Size Threshold, LTVT 
+looks at the raw, unscaled value; so if you want to see all listed craters with
+depths exceeding 2.5 km, you enter that value in the Feature Size Threshold box.
+To see all listed craters, you enter 0. 
+</p>
+<p class="calibre5">
+You may add as many additional data fields as you like. This may be useful for
+annotating the list or adding additional parameters that you are interested in. 
+For example, the 1994 ULCN list has fields giving a sequential numeric code for
+each data point and a "set number" indicating the source of the data.
+LTVT has no problem with such additional data, but since it does not know how 
+to interpret it, it is ignored.
+</p>
+<p class="calibre5">
+As noted above, there may be problems creating or editing files in this format
+using a spreadsheet program, such as Microsoft Excel, in countries where commas
+are used as decimal points.  In such cases, it is usually possible to create and/or
+edit a file of this type by temporarily Windows system settings to <b class="calibre12">English (United States)</b> 
+under <b class="calibre12">Start...Settings...Control Panel...Regional and Language Options...Regional Options</b>. 
+When you are finished, simply setting it back to your prefered mode. 
+Alternatively, it is always safe to create and/or edit the file using a simple text editor.
+</p>
+<a name="USGS_Codes"></a>
+<h2 class="calibre1">Feature Type Codes</h2>
+<p class="calibre5">
+As explained above, each entry in an LTVT-readable dot file includes a Feature Type
+code. In some cases, LTVT may display the data slightly differently, depending on
+the code it sees. Most of the codes have been taken over from the USGS list of Named
+Lunar Features.
+</p>
+<p class="calibre5">
+The codes used by the USGS (for lunar features) are:
+</p>
+<ul class="calibre10">
+<li class="calibre11">AA :  (principal named) crater</li>
+<li class="calibre11">AL :  albedo feature</li>
+<li class="calibre11">CA :  catena, catenae (chain of craters)</li>
+<li class="calibre11">DO :  dorsum, dorsa (ridge)</li>
+<li class="calibre11">FO :  fossa, fossae (long, narrow depression)</li>
+<li class="calibre11">LC :  lacus (lake or small plain)</li>
+<li class="calibre11">LF :  landing site name (features at or near Apollo landing sites)</li>
+<li class="calibre11">ME :  mare, maria (sea, large circular plain)</li>
+<li class="calibre11">MO :  mons, montes (mountain, mountain range)</li>
+<li class="calibre11">OC :  oceanus (very large dark area)</li>
+<li class="calibre11">PA :  palus, paludes (swamp, small plain)</li>
+<li class="calibre11">PL :  planitia, planitiae (low plain)</li>
+<li class="calibre11">PR :  promontorium, promontoria (cape, headland)</li>
+<li class="calibre11">RI :  rima, rimae (fissure)</li>
+<li class="calibre11">RU :  rupes (scarp)</li>
+<li class="calibre11">SF :  satellite feature (lettered companion to a principal named crater)</li>
+<li class="calibre11">SI :  sinus (bay, small plain)</li>
+<li class="calibre11">VA :  vallis, valles (valley)</li>
+</ul>
+<p class="calibre5">
+LTVT responds differently to the features with codes AA and SF than to the
+remaining non-crater codes.  In particular, the dots for features with these codes that
+fall in different size classes are colored differently.  The size information is
+ignored in plotting features in the other categories.
+</p>
+<p class="calibre5">
+Entries in dot files that have been prepared from sources other than the USGS
+Planetary Gazetteer have been assigned additional codes as follows:
+</p>
+<ul class="calibre10">
+<li class="calibre11">AT  :  Clementine altimeter (LIDAR) data point</li>
+<li class="calibre11">CN  :  1994 ULCN control network point</li>
+<li class="calibre11">CN5 :  2005 ULCN control network point</li>
+<li class="calibre11">GD  :  GLR Lunar Dome Catalog feature</li>
+<li class="calibre11">CD  :  crater depth (code added by Kurt Fisher)</li>
+</ul>
+<p class="calibre5">
+Clementine altimeter points are treated quite differently than others because the
+radial altitude of the point (from the Moon's center) is stored as its name, while
+the numeric entry (usually used for diameter or height) represents the orbital
+revolution number.  Control network points are treated the same as any other
+non-crater features, except that in the mouse readout array on the main screen
+they are identified as control points.  The GLR Dome Catalog uses a naming scheme
+very similar to that used by the USGS for satellite craters:  namely the name
+of a parent crater followed by a numeric suffix.  Features with the codes "CD" 
+and "GD" are 
+treated identically the same as crater entries with codes "SF".  That is they
+are plotted in different colors depending on their diameter, and they can be
+labelled either with the full name, or just with the suffix.
+</p>
+<h2 class="calibre1">Additonal Information in Certain Dot Files</h2>
+<p class="calibre5">
+As indicated above, LTVT normally ignores everything beyond the feature
+type code, but LTVT dot files can contain any number of additional fields.  When
+a featue of interest is found in a plot, the dot file can always be opened with a text
+processor to recover the additional information.
+</p>
+<p class="calibre5">
+In the case of certain feature type codes, LTVT anticipates the existence of 
+additional fields whose contents (if present) are displayed in the 
+<a href="MainForm.htm#MousePosition">Mouse Position</a>
+panel of the LTVT main window:
+</p>
+<ul class="calibre10">
+<li class="calibre11">
+	  1994_ULCN.csv : ULCN entry number and set number. All points have an alphanumeric
+	  entry number. Most points have a common name (often misspelled according to the 
+	  current IAU conventions). Where possible 1994 ULCN points are displayed 
+	  according to their common names; if they do not have one, the alphanumeric 
+	  code is substituted. To determine the control point code number for a
+	  point displayed by common name you need to open 1994_ULCN.csv and examine
+	  the relevant line. Each control point also has a set number that identifies the source 
+	  of the data (Set 1 - Apollo Network; Set 2 - Telescopic Network; 
+	  Set 3 - Mariner 10 Network; Set 4 - Galileo Network). Some caution should be
+	  excerised in comparing the positions or elevations of two points that come
+	  from different sets. The set number is automatically displayed in the 
+	  Mouse Position panel when you point at one of these points.  
+	  
+	</li>
+<li class="calibre11">
+	  2005_ULCN.csv : set number and estimated vertical precision (EVP) in meters. 
+	  Set numbers are the same as for the 1994 ULCN with the addition of a new set 
+	  (Set 5) for the Clementine basemap registration points. The EVP is said to be 
+	  the author's confidence in the radial position of each value, although we 
+	  understand by private communication that the actual uncertainties are always
+	  larger than this. Not all the points have an EVP. Only 22 of ULCN 2005 control 
+	  points have common
+	  names, and these seem to be points from the 1994 ULCN that were held in fixed
+	  positions through some ill-defined procedure.  The remainder of the points
+	  are identified by alphanumeric codes.  If the point appeared in the 1994 ULCN
+	  the same code is used to refer to it; but, as explained in the preceding 
+	  note, LTVT does not normally display the alphanumeric code numbers when 1994
+	  ULCN is being displayed, since the common names are generally much more
+	  informative.  To relate a ULCN 2005 point to the 1994 ULCN you have to open 
+	  the latter with a text processor (such as WordPad) and see the code exists
+	  in it. In general the 1994 ULCN points have just one or no letter prefix, 
+	  whereas the new points added from the Clementine Network begin with a two-letter
+	  prefix.  When you point at a ULCN 2005 control point, the Mouse Position readout
+	  will indicate the full alphanumeric control point code, the elevation in kilometers
+	  relative to the Moon's center, the EVP (if it exists, expressed in +/-kilometers),
+	  and the set number.  In the ULCN 2005 it is possible that the set number
+	  indicates nothing more than the why the point was measured.  The existing documentation
+	  is unclear, but it appears that all the old points have been remeasured on
+	  the Clementine images, although the new positions may have been averaged with
+	  or biased towards the old ones in some way.
+	</li>
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="JPL_EphemerisFiles.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="TAI_Offsets.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,601 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Dot/Label Options Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="TargetPlanetSelectionForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="DisplayOptionsForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Dot/Label Options Window</h1>
+<p class="calibre5">
+This form is accessed by using the <a href="ToolsMenu.htm">Tools...Change dot/label preferences...</a> item in the
+menu at the upper left of the <a href="MainForm.htm">Main Window</a>, and it
+controls the style of the feature name labels which can be optionally added
+next to the dots in the LTVT display, as well as the annotations that can be
+automatically added to saved LTVT images.  
+</p>
+<h2 class="calibre1">The Feature Label Options Panel</h2>
+<p class="calibre5">
+Dots appear automatically on LTVT images drawn with the <b class="calibre12">Dots</b> button in the 
+Main Window, and can be added to texture images with the
+<b class="calibre12">Overlay Dots</b> button or with the <b class="calibre12">Identify nearest feature</b> option in
+the right-click mouse menu.  
+What the dots represent is controlled by the content of the file associated with
+them in the <a href="ChangingFilenames.htm">Files...Change External File Associations...</a> menu.
+Each dot has associated text consisting of two parts: a "name" and a "feature size".
+</p>
+<p class="calibre5">
+The ususual data file is <a href="LunarFeatureFile.htm">Named_Lunar_Features.csv</a>, a text file 
+<a href="Distribution.htm">distributed</a> with LTVT which consists of the complete current
+list of IAU-approved lunar feature names as maintained by the United States Geological Survey (USGS)
+Astrogeology Branch on their <a href="http://planetarynames.wr.usgs.gov/" target="_blank" title="Open the IAU-USGS website in a browser window">Planetary Nomenclature website</a>. 
+When this list is being used, the dots are plotted at the coordinates of the IAU named lunar features and
+the text associated with them is the IAU feature name and diameter;  but using optional files they
+can be, for example, reference points in the Unified Lunar Control Network (in which
+case the text is the feature name and radial distance from the Moon's center), or
+Clementine altimeter points (in which case the first part of the text is the altitude 
+relative to a 1738 km radius sphere and the second part is the satellite's orbital revolution
+number).
+</p>
+<p class="calibre5">
+The full text corresponding to the
+dots is <i class="calibre6">always</i> displayed (if you point to them) in the <b class="calibre12">Mouse Position</b>
+panel on the <a href="MainForm.htm#MousePosition">Main LTVT Form</a>.  
+You also have the ability to explicitly label the dots
+directly on the image. Use the <b class="calibre12">Change Font</b> button to select the color, size 
+and style of the labels. Use the remaining input and check boxes to specify where
+you want the text placed in relation to the dot, and how much information you want
+to print on the image.
+</p>
+<ul class="calibre10">
+<li class="calibre11"><b class="calibre12">Feature name</b>: when this is checked, the label will start with the
+	  information in the name field of the dot file.  For dots specifed as
+	  satellite features (e.g., "Ptolemaeus A") only the suffix  
+	  will be used ("A" in this case).</li>
+<li class="calibre11"><b class="calibre12">Parent name</b>: check this if you want LTVT to print the entire name.</li>
+<li class="calibre11"><b class="calibre12">Feature size</b>: the feature size field in the dot file can be printed
+	  independently of the the name field.  I.e., you can have either or both.
+	  If you request both, the size is printed in parenthesis after the name.
+	  For labeling purposes, the size does not have to be a numeric value.</li>
+<li class="calibre11"><b class="calibre12">Units</b>: if you ask LTVT to include the size, you can also ask it
+	  to print the units in which the size is expressed.  Since the dot file does 
+	  not list the units used for individual dots, LTVT has to make a guess based
+	  on the feature type code.  The default guess is kilometers (km).</li>
+</ul>
+<p class="calibre5">
+A <b class="calibre12">Label</b> button
+appears in the <b class="calibre12">Moon Display</b> panel of the <a href="MainForm.htm#Label">Main Form</a> 
+if and only if there are
+dots in the current display. Clicking the <b class="calibre12">Label</b> button automatically labels
+all the dots visible in the display area.  If you prefer, you can add 
+the automatically generated label text to individually points by right-clicking
+near the dot you wish to label and asking LTVT to <b class="calibre12">Label nearest dot</b>.
+Finally you can  add an arbitrary user-supplied label
+at any point in the image (not necessarily a dot) by right-clicking the mouse and 
+choosing <b class="calibre12">Add label...</b>.
+User-supplied labels are added as if the mouse position at the moment of the right
+click was a dot, but the feature name written is the one you supply.
+</p>
+<p class="calibre5">
+Please note that the automatic labelling function provided by LTVT is fairly
+rudimentary.  LTVT does not do any sophisticated checking to make sure the labels
+will be legible. For example, the label may be partially or completely out of the image area, so that its end
+may be lost. As another example, in a few rare cases the IAU-USGS assigns two names to a single position.
+In that case, only the first name will be used.  This also occurs if two feature locations
+plot to the same pixel position at the current map scale.  However if two names plot to
+nearby, but different, pixels, then the names may be printed on top of one another.
+</p>
+<h3 class="calibre7">Using the Feature Label Options Panel</h3>
+<p class="calibre5">
+You should see a sample label ("Ptolemaeus") near the top of the <b class="calibre12">Feature Label Options</b> window.
+Click the <b class="calibre12">Change Font</b> button to modify the font (size, color, style, etc.).
+After clicking <b class="calibre12">OK</b> you will see a sample of what the text will look like.
+</p>
+<p class="calibre5">
+If you want to modify the location of the label relative to the dot, specify the
+<strong class="calibre12">Horizontal</strong> and <strong class="calibre12">Vertical</strong> offsets 
+you want in the <strong class="calibre12">Offset from dot</strong> numeric entry boxes.  
+These are expressed as an integral number of screen pixels, and they move the positions
+of newly added labels to the right and down the screen.  The effect will not 
+be apparent until you actually print labels on an image.
+</p>
+<p class="calibre5">
+As alluded to above, most of the features in the USGS/IAU list are designated as 
+satellite features (USGS code = "SF"), and their names consist of a parent crater plus a letter suffix. 
+It is conventional in lunar maps to show only the letter suffix of such features. 
+This reduces clutter in the labeled maps; however, it may not
+always be obvious which parent crater a given letter goes with.
+Use the first check box if you want to label satellite craters with the full name including the 
+name of the parent crater plus the letter suffix.  
+Note that when you point at a plotted dot you will <i class="calibre6">always</i> see the full name
+and dimension of the feature in the mouse information area in the lower right of the
+main LTVT screen, regardless of how these checkboxes are set -- they apply only to
+the dot labels overprinted onto the simulated image.
+Also, since this option applies only to features with USGS code = "SF" it has no 
+effect when you are using a dot file other than the USGS/IAU list.
+</p>
+<p class="calibre5">
+The position of the satellite feature letters can be altered by selecting the 
+<strong class="calibre12">Radial offset</strong> option.  This option uses the lunar
+cartographic convention of placing the letters on the side of dot towards the
+parent feature after which the satellite is named.  The pixel offset is the sum
+of the font size and the the value currently specified in the 
+<strong class="calibre12">Horizontal offset</strong> box.  The radial offset is applied
+only to satellite feature names that are printed without the parent feature name and
+even then, only if a matching parent crater name can be located in the current dot file.
+If the parent feature cannot be located, or is not a crater, the letter is 
+printed directly over the dot.  Also, if the option to include the parent names
+has been selected, the satellite feature labels are printed with the same offsets
+as all others (normally starting to the right of the dot).
+</p>
+<h3 class="calibre7">Clearing Labels</h3>
+<p class="calibre5">
+To clear labels from the display, click the <b class="calibre12">Dots</b> or <b class="calibre12">Texture</b> button
+to restore the original display.
+</p>
+<h2 class="calibre1">The Dot Options Panel</h2>
+<p class="calibre5">
+This panel allows you to control the basic color scheme of the dots, including 
+size and color, independent of the label options; and also whether certain 
+kinds of dots will be excluded from the automatic plotting and labeling.
+</p>
+<h3 class="calibre7">Include discontinued features:</h3>
+<p class="calibre5">
+The list of lunar feature names maintained at the USGS includes a number of names which
+have been "disallowed" by the IAU.  These include craters that were once designated
+by satellite feature letters but have since been given their own unique primary names,
+as well as a fairly long list of authors names that was once proposed, but never
+adopted.  Such "dropped" or "discontinued" names appear in square brackets, for example,
+[Austen], a name once proposed for a large shallow depression in Ptolemaeus.
+These names are included in the list distributed with LTVT, but they are not part
+of the official lunar nomenclature, and they tend to add clutter to the maps, especially
+when a new name has replaced the dropped one.  
+Although you can <a href="GotoForm.htm">Go To</a> any of these features, they will
+be included in the automatic labeling and identifications <i class="calibre6">only</i> if you check
+the third checkbox.
+</p>
+<a name="CraterCategoriesBySize"></a>
+<h3 class="calibre7">Crater categories by size:</h3>
+<p class="calibre5">
+When dealing with the IAU feature names list, we have found it useful to have
+a graphic scheme for distinguishing large from small craters, and craters from
+non-crater features (such as mare, rilles, and mountains). For IAU craters, a
+three color scheme is available and you can adjust the colors and the break-points,
+which are the diameters (in kilometers) where the color changes from one to another.
+The breakpoints do not have to integer values.
+</p>
+<p class="calibre5">
+Although intended primarily for craters and satellite features in the IAU list, 
+the three color scheme is applied to all dots with the following 
+<a href="LunarFeatureFile.htm#USGS_Codes">feature type codes</a>: <b class="calibre12">AA, SF, CN, CN5, GD,</b> 
+and <b class="calibre12">CD</b> (provided the size field can be interpreted as a number).  In other
+words, this feature can be used to color-code topographic control points by their
+elevations and craters by their depths.  Note that in the 1994 and 2005 Control
+Networks (codes CN and CN5), the "sizes" tend to be large numbers, such as 1734.512 km,
+so all the dots will fall in the right-most (maximum size) category unless you set 
+the breakpoints to appropriate values.
+</p>
+<p class="calibre5">
+All dots that do not bear one of these codes (e.g., all non-crater features in 
+the IAU list), and those for which the diameter cannot be decoded as a simple number, 
+are drawn with the <b class="calibre12">non-crater color</b>.
+</p>
+<h3 class="calibre7">Dot diameter/ref mark size:</h3>
+<p class="calibre5">
+For representing craters and non-crater features, the box specifying the 
+<b class="calibre12">size</b> of the dot symbols applies equally to all dots (i.e.,
+all dots, regardless of type or color are plotted using the currently-specified
+dot diameter).
+The dot is drawn as a circle with approximately the requested diameter in pixels.
+</p>
+<p class="calibre5">
+Setting the dot size to zero is equivalent to requesting that the dots be 
+drawn in a transparent color.
+The requested dots (based on the feature size threshold) are effectively
+plotted, but they are not visible.  Feature information will still be displayed in
+the Mouse Position box on the main screen if the mouse is pointed close
+to one of these effective dot position.  
+The dots can also be labeled just as if they were visible (i.e., by clicking
+the <i class="calibre6">Label</i> button in the main window, or by right-clicking and selecting
+<i class="calibre6">Label nearest dot</i>.
+</p>
+<p class="calibre5">
+This input box also regulates the size of the plus marks used for various purposes, 
+including representing <a href="ImageRightClickMenu.htm#ReferencePoints">Reference Points</a> 
+and the centers of circles drawn with
+the <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>.
+The plus mark consists of central pixel with arms extending from it.  
+The arms extend out by an amount determined by this <b class="calibre12">Dot Size</b> input box.
+The central point of the <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>
+is drawn with arms extending by the current Dot Size;  for all other plus marks,
+the arms extend by the current Dot Size plus one pixel. If the requested arm length
+is zero, only the central pixel is drawn; if the requested length is less than
+zero, no mark is drawn.  Based on these rules, plotting of the central point of
+circles can be suppressed by setting the Dot Size to -1 or less.  Drawing of
+Reference Marks can be suppressed by setting the Dot Size to -2 or less.
+</p>
+<h3 class="calibre7">Feature circle color:</h3>
+<p class="calibre5">
+In the <a href="MainForm.htm#MoonDisplay">Moon Display</a> section of the main 
+LTVT form you can ask for circles (representing the diameter of that feature as 
+listed in the dot file) to be drawn around the dots.
+Use this box to select the color you want to use to draw those circles.
+</p>
+<h3 class="calibre7">Reference mark color:</h3>
+<p class="calibre5">
+The <a href="GotoForm.htm">Go To...</a> and 
+<a href="ImageRightClickMenu.htm">Right Click</a>menus allow you to mark points on
+the lunar image, and to set the reference point used for measuring distances
+and shadow lengths.  The position of this point is normally marked by a plus mark 
+symbol drawn in an aqua (cyan) color.  In rare instances this is difficult to
+see against the image background.  This box allows you change the color to 
+a different value.  The size and color selected on this form also apply to the
+mark used to indicate feature locations in the 
+<a href="CalibratedPhotoSelection_Form.htm">Calibrated Photo Selection</a> form,
+and the mark used to indicate the mouse point when the 
+<strong class="calibre12">Record shadow measurement</strong> choice is selected from the 
+<a href="ImageRightClickMenu.htm">Right-click menu</a>.
+</p>
+<h3 class="calibre7">Snap shadow points to plan view:</h3>
+<p class="calibre5">
+This option affects the program's behavior when choosing  
+<strong class="calibre12">Record shadow measurement</strong> from the 
+<a href="ImageRightClickMenu.htm">Right-click menu</a> while making
+shadow length measurements on a user-calibrated photo. In such photos, the
+effects of perspective often distort the apparent locations of the shadow start
+and end points because of their difference in elevation.  For example, the
+shadows within the bowl of a crater near the Moon's limb may look very short
+even though they extend halfway across the crater floor; and likewise, the full
+length of the shadow cast by a peak under the same circumstances may be largely
+hidden by the peak itself.  This option (if selected) will mark not only the
+mouse click position, but add a second mark projected radially outward from 
+that point to the same spherical surface as the other end of the shadow.  
+This gives a view of the shadow measurement points in relation to
+the shadow start points that is distorted only by foreshortening (and not by the
+differences in height).  If the measurements are made on a photo displayed as
+an overhead (aerial) view, then the points snapped to "plan view" give an 
+accurate picture of how the shadow edge would look as observed from above, provided
+one end or the other of the shadow is at a constant height.  This is useful for
+interepretting, for instance, the shadow measurements made of points inside the
+bowl of a crater relative to its constant height rim; or of a peak relative to
+points on a constant height plain.
+</p>
+<h2 class="calibre1">The Saved Image Label Options Panel</h2>
+<p class="calibre5">
+LTVT images saved to disk with the <b class="calibre12">Save Image</b> button at the lower right
+of the main window, normally consist of an exact copy of the contents of the
+642x642 pixel viewing window, together with annotations added above and below
+the image which provide information necessary to reconstruct the image at a future
+time or on another computer.
+</p>
+<p class="calibre5">
+The upper labels give information on the assumed geometry, such as the coordinates
+of the sub-observer and sub-solar points, as well as the exact centering and
+zoom of the image.
+</p>
+<p class="calibre5">
+The lower labels identify the file used for the background texture and, when
+the geometry was based on a date, time and observer location, give that data.
+</p>
+<p class="calibre5">
+By unchecking the checkbox you can completely suppress the annotations.  This
+is useful for producing bare LTVT images which can be easily merged together 
+(with a program like <a href="http://www.geocities.com/jgroveuk/iMerge.html" title="Open iMerge webpage in a browser window" target="_blank">iMerge</a>) 
+to form a large-scale (high resolution) basemap 
+covering an arbitrarily large part of the Moon's surface.  Such a basemap, computed
+for the date and time of the observations is useful for guiding the placement of
+images in a mosaic of lunar images.
+</p>
+<p class="calibre5">
+The remaining boxes allow you to select the color of the annotations added above
+and below the saved images.  At present, there is no option for altering the
+size or style of the font.
+</p>
+<h2 class="calibre1">The Save as Defaults/Restore Defaults Buttons</h2>
+<p class="calibre5">
+If you wish LTVT to use your current Dot/Label Options as the defaults the next
+time you run the program, click <b class="calibre12">Save as Default</b>.  You can restore the last
+saved options at any time by clicking <b class="calibre12">Restore Defaults</b>.
+</p>
+<p class="calibre5">
+Regardless of whether they are the defaults or not, click <b class="calibre12">OK</b> to adopt the 
+current options you have selected, or <b class="calibre12">Cancel</b> to ignore the changes,
+close the form, and continue with the old options.  
+Note that changing the Dot/Label options and clicking <b class="calibre12">OK</b> will
+have no effect <b class="calibre12">until</b> the next time you ask for a new <b class="calibre12">Dots</b> or 
+<b class="calibre12">Texture</b> map.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="TargetPlanetSelectionForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="DisplayOptionsForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

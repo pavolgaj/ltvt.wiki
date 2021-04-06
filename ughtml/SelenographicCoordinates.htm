@@ -1,0 +1,504 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Selenographic Coordinates</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="Why_UT.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="X-Y.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">What are Selenographic Coordinates?</h1>
+<p class="calibre5">
+Selenographic coordinates are a system of longitude and latitude used for describing
+the location of lunar surface features in a way very comparable to the system of
+geodetic longitude and latitude used on Earth.
+</p>
+<p class="calibre5">
+As on Earth, latitude measures the distance north or south of an equator defined
+to be approximately 90 degrees from the rotation axis, while longitude is measured east and
+west from an arbitrarily chosen central meridian.  On Earth this prime meridian
+passes through a point in Greenwich, England.  On the Moon, the origin of the coordinate
+system passes through a point near an obscure feature provisionally called Fossa Casals or Fossa Cauchy.
+Unlike on Earth there is no physical monument to mark that point, however it has
+physical significance: it is near the point that is most nearly, on average, pointed towards
+the center of the Earth.  Unfortunately, there are several definitions of what
+this might mean.
+</p>
+<p class="calibre5">
+Another significant difference is that for "mapping purposes," that is for defining
+the  longitude and latitude of surface points, the Moon is regarded as a perfect
+sphere (even though it is not).  So mathematically, one can draw a radial line from the
+Moon's center through a given point, by drawing a line at the stated angles using
+simple spherical trigonometry.  On Earth, by contrast, longitudes and latitudes are
+traditionally defined in terms of a projection onto a flattened ellipsoid, and a
+radial line drawn as described above will not pass through the stated point. The
+geodetic system evolved this way because positions on Earth were determined astronomically
+with reference to the local vertical, the only reference direction that was easily measurable
+in former times.  Because of the Earth's flattening this direction does not, in general, pass
+through the Earth's center, and hence the odd system in which the precise formulas for
+the distance and bearing from one point to another are extremely complicated.  Lunar positions
+have all been determined by examining the way the features look in projection.  Since the
+Earth-bound observer has no means of determining the local direction of gravity of the Moon,
+the system of interpreting the projected positions in a simple spherical system is not only
+easier, but more natural; even though the Moon is probably more flattened and distorted than
+the Earth.  With the advent of GPS it would probably be easier to refer
+to positions on Earth in the same way, but we are stuck with expressing locations in the
+flattened-ellipse geodetic system by a long history.
+</p>
+<p class="calibre5">
+However, the selenographic system is less simple than it might be due to small ambiguities and
+large historic changes in the definitions.  Over the years various definitions for how the system
+should be tied to the surface features have been proposed and used.  The small differences
+are in the position of the origin of longitude and latitude, which can be taken either
+as the point which, on average, is pointed most exactly towards the Earth as determined by
+astronomical observations, or as the inertial axes of the physical body of the Moon, based
+on more theoretical arguments.  There is of course, no guarantee that what is pointed towards
+the Earth today was the same in the past, nor will remain the same in the future.  So, in the end,
+the selenographic coordinate system is usually defined by assigning a fixed value to an arbitrarily chosen feature.
+In recent times, this has usually been the crater Mosting A (5.2W/3.2S).
+</p>
+<p class="calibre5">
+The big change in the selenographic system is in what is regarded as East and West.  Early astronomers found it
+natural to refer to the side of the Moon that is towards the Earth's eastern horizon
+when the Moon is on the meridian (overhead) as being "eastward".  This put Mare Crisium,
+one of the dark lunar "seas" easily visible to the naked eye, on the Moon's West Limb.
+This system of directions is still used in referring to positions on the Sun, but in
+the 1960's, the IAU (International Astronomical Union) reversed the East-West convention
+on the Moon.  Since then, Mare Crisium has been regarded as being on the Moon's East Limb.
+</p>
+<p class="calibre5">
+When selenographic coordinates are expressed as numbers only, longitudes in the
+direction of Mare Crisium are currently regarded as positive, with the system
+starting at zero at the Moon's central meridian.  The numbers can be expressed
+either on a scale of 0..360 degrees (in which 0..180 degrees is the Moon's Eastern hemisphere
+ -- including Mare Crisium -- while 180..360 degrees represents the Western hemisphere).
+Alternatively, the numbers can be expressed as -180..0 for West and 0..+180 for East.
+LTVT accepts longitudes (both on the Moon and Earth) expressed in either the 0..360 or
+the -180..+180 system). Whatever is entered it will be reduced to a reasonable number
+by adding or subtracting multiples of 360 degrees.  For display purposes, you can
+switch between these systems by selecting the preferred <em class="calibre6"><strong class="calibre12">Longitude Convention</strong></em>
+on the <a href="MouseOptionsForm.htm">Mouse Options</a> form.  This is especially
+useful when displaying textures for objects other than the Moon where the 0..+360
+or -360..0 systems (often without the sign being explicitly shown) are used.
+</p>
+<p class="calibre5">
+Latitudes have always been, and continue to be expressed on a system of 0..+90 for
+positions North of the equator and 0..-90 for positions to the South.  Latitudes greater
+in magnitude than 90 degrees have no meaning and are rejected by LTVT.
+</p>
+<h2 class="calibre1">Mean-Earth versus Principal Axis Systems</h2>
+<p class="calibre5">
+Positions on the Moon are generally expressed as rectangular positions or polar angles
+(longitude and latitude) with respect to a system of axes.  The two main systems are
+the Principal Axis System (PA) and the Mean-Earth Rotation Axis System (MA).  As we
+understand it, the PA system is defined in terms of the Moon's gravitational field, which
+can be studied through its effect on orbiting spacecraft; while the MA system attempts
+to use the Moon's rotation pole for one axis and set the other two so that the central
+meridian passes though the point on the equator which, on average, is pointed towards the Earth.
+The difference between these two systems is slight, but seems to be defined by certain
+constants that appear in the highly abstruse mathematical theory of lunar librations.
+In rough terms these three constants, known as p1, p2 and tau can be thought of as the tiny
+twisting motion needed, about each axis to go from the PA to the MA system (or back).
+</p>
+<p class="calibre5">
+Traditionally, cartographic (mapping) products attempt to plot the positions of features
+in the MA system; while theoretical modeling, for the most part, refers to the PA axes.
+The official documentation of the <a href="JPL_EphemerisFiles.htm">JPL DE405 ephemeris</a>
+is extremely skimpy on this issue, but to the best of our knowledge DE405 gives very
+precise predictions for the orientation of the Moon's PA axes in something called the
+International Celestial Reference Frame (ICRF). It also gives very precise postions for
+the Sun, Moon and Earth in the same ICRF system.  So if one simply projects the predicted direction
+from Sun to Moon onto the DE405 lunar axes one obtains the coordinates of the sub-solar point
+in the PA system.
+</p>
+<p class="calibre5">
+Since mapping products, such as the <a href="TextureFiles.htm">USGS Shaded Relief Map</a>
+and the <a href="TextureFiles.htm">Clementine Photomosaic</a> and the
+<a href="LunarFeatureFile.htm">USGS Named Features</a> list most likely use some kind
+of MA system, LTVT will achieve its greatest accuracy if the sub-observer and sub-solar points
+are given in the same system.  Therefore, if you use the <b class="calibre12"><a href="MainForm.htm">Compute Geometry</a></b> feature,
+LTVT attempts to correct the native PA system sub-observer and sub-solar coordinates
+obtained by reading the DE405 ephemeris files into their equivalent MA system values.
+Then, if the source maps were perfectly accurate (which they are not), LTVT could
+tell you exactly the right angle from any position you point to, to the sub-solar point.
+</p>
+<p class="calibre5">
+The values we use for making this correction are somewhat arbitrarily taken from a
+journal article:  J. Chapront, M. Chapront-Touze, and G. Francou, "Determination
+of the lunar orbital and rotational parameters and of the ecliptic reference system
+orientation from LLR measurements and IERS data," <i class="calibre6">Astron. Astrophys</i>. <b class="calibre12">343</b>, 624633 (1999):
+</p>
+<code class="calibre15">
+<strong class="calibre12">p1</strong>  = -78.9316 arc-sec
+  <strong class="calibre12">p2</strong>  =  +0.2902 arc-sec
+  <strong class="calibre12">tau</strong> = +66.1898 arc-sec
+</code>
+<p class="calibre5">
+Chapront <em class="calibre6">et al.</em> explain that <em class="calibre6">"<strong class="calibre12">p1</strong> and <strong class="calibre12">p2</strong> are 
+the components of the unit vector of 
+the polar MA axis on the equatorial PA axes, and <strong class="calibre12">tau</strong> is the angle measured from 
+the first equatorial MA axis to the ascending node of the PA equator on the MA 
+equator and then from the node to the first PA axis."</em>
+In layman's terms, <strong class="calibre12">p2</strong> can be approximated as a clockwise (CW) twist of the MA axes
+relative to the PA ones about the Earth-Moon axis as
+viewed from the Earth;  <strong class="calibre12">p1</strong> as a counter-clockwise (CCW) twist about the PA East-West axis,
+viewed from the direction of Mare Crisium;  and <strong class="calibre12">tau</strong> as a CW twist about the North-South axis as viewed from over the
+Moon's north pole. Mathematically this is equivalent to saying that: 
+</p>
+<p class="calibre5">  <strong class="calibre12"><code class="calibre15">M = R<sub class="calibre23">x</sub>(-p2) R<sub class="calibre23">y</sub>(p1) R<sub class="calibre23">z</sub>(-tau) P</code></strong></p>
+<p class="calibre5">
+where <strong class="calibre12">P</strong> represents a vector expressed in the PA system transformed to one 
+(<strong class="calibre12">M</strong>) expressed in 
+the MA system, by a series of CW rotations by the amounts indicated about the PA axes (<strong class="calibre12">z</strong> being the rotation/pole axis, 
+<strong class="calibre12">x</strong> towards Earth and <strong class="calibre12">y</strong> in a direction orthogonal to these two). 
+As explained in words above, the same transformation can be achieved by decoding "stationary" vectors 
+in coordinate systems obtained by applying the inverse operation 
+(the same operations but in reversed sequence with reversed signs) to the coordinate axes. 
+</p>
+<p class="calibre5">
+The result of all of this is that the position of the Sub-Earth point (commonly
+known as the librations in longitude and latitude) is numerically different in the MA versus the PA system.
+The longitude in the MA system is larger (more positive) by 0.018 degrees (this comes from <strong class="calibre12">tau</strong>);
+while the latitude in the MA system is smaller (more negative) by 0.022 degrees (this comes from <strong class="calibre12">p1</strong>).
+The longitude of the sub-solar point is similarly affected by <strong class="calibre12">tau</strong>, but its latitude can be higher
+or lower than in the MA system because when it is to the Moon's east or west it is raised or lowered by <strong class="calibre12">p2</strong>,
+while at the intermediate positions it is raised or lowered by <strong class="calibre12">p1.</strong>
+The total difference in numerical positions of the Sub-Earth point in the MA versus the PA systems
+corresponds to an offset on the lunar surface of less than 1 kilometer.  This is
+very small compared to the inherent imprecisions of 10 km or more in most mapping products you are
+likely to use with LTVT.  So making this correction is largely academic, but we attempt to do so
+for completeness.
+</p>
+<p class="calibre5">
+Please note that there is no guarantee that the default values of <strong class="calibre12">p1</strong>, <strong class="calibre12">p2</strong> and <strong class="calibre12">tau</strong> generate the
+actual MA system used by the producers of the reference maps, or that they are precisely applicable
+to the DE405 PA axes.  JPL memos associated with the release of more recent ephemerides cite slightly
+different values, but use of those corrections would alter the positons of the MA axes by less than 0.002°.  
+Because this is so abstruse a subject, no direct button or menu option is provided for viewing/editing
+the angular offsets used by LTVT in converting from PA to MA coordinates.  However, if you manually
+insert values in the <a href="TheINI_File.htm">LTVT.ini file</a> (which can be edited with any text processor) 
+they will overwrite the default ones
+each time you restart LTVT or restore the <a href="DisplayOptionsForm.htm">Cartographic options</a> 
+to their default values (read from the .INI file).  The values of the rotations, expressed in
+decimal arc-seconds should be entered using the following "keys" (the key words must be spelled exactly,
+but the numeric data can be whatever you like, in this case numbers released with the DE421 ephemeris):
+</p>
+<ul class="calibre10">
+<li class="calibre11">SelenographicAxisCorrection_p1_arcsec=-78.56</li>
+<li class="calibre11">SelenographicAxisCorrection_p2_arcsec=0.30</li>
+<li class="calibre11">SelenographicAxisCorrection_tau_arcsec=67.92</li>
+</ul>
+<p class="calibre5">
+If you want LTVT to report positions of the Sub-observer and Sub-solar points on the Moon in the
+native lunar Principal Axis system of the JPL ephemeris, you can manually set the three
+small selenographic axes rotation angles in the <a href="TheINI_File.htm">LTVT.ini file</a>
+ to zero, then restart LTVT or restore the <a href="DisplayOptionsForm.htm">Cartographic options</a> 
+to their default values.  To restore the LTVT
+default values, delete the entries entirely and restart LTVT.  As with all other parameters
+listed in <a href="TheINI_File.htm">LTVT.ini file</a>, the default value will be assumed if
+there is no explicit entry to the contrary.  LTVT will then report the positions of the
+Sub-observer and Sub-solar points in a Mean Earth/Rotation Axis system that is probably close
+to the one assumed by the preparer of the reference map.
+</p>
+<p class="calibre5">
+Please also note that except in drawing three dimensional simulations from <a href="DemOptionsForm.htm">DEM data</a>,
+LTVT does not attempt to model the actual shape of the Moon, said to be something
+like an egg with one axis pointed towards the Earth. Instead it simply gives
+the most accurate possible sun angle for each longitude and latitude.  The actual position
+of <a href="WhereIsTheTerminatorReally.htm">the terminator</a>, which reflects both the
+local shape and topography, has to be determined by "calibrating" the LTVT predictions
+against observations taken under the same lighting conditions.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="Why_UT.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="X-Y.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,752 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>LTVT FAQ</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="EarthViewer.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="SystemRequirements.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<a name="Top"></a>
+<h1 class="calibre8">Frequently Asked Questions</h1>
+<a href="#Scroll_bars">Where are the scroll bars?</a>
+
+<a href="#Undo">How do I un-do the last change I made?</a>
+<br class="calibre3"/>
+<a href="#RedAndBlueLines">The position of the terminator in my photo doesn't exactly match the red and blue lines predicted by LTVT.  What is wrong?</a>
+<br class="calibre3"/>
+<a href="#ClementineMisregistration">I just overlaid the IAU dot pattern on a Clementine image from PDS Map-a-Planet.  Why aren't the dots centered on the craters?</a>
+<br class="calibre3"/>
+<a href="#AerialViewUndo">I just created an aerial view, how do I get back to the normal view?</a>
+<br class="calibre3"/>
+<a href="#Rotation1">I changed the rotation angle, but the image didn't change</a>
+<br class="calibre3"/>
+<a href="#Rotation2">I changed the rotation angle, where did my crater go?</a>
+<br class="calibre3"/>
+<a href="#MosaicBasemap">I want to make a lunar mosaic.  Can I create a basemap to guide the placement of my images?</a>
+<a href="#MultiDayMosaic">How do I make a mosaic of images taken on different days?</a>
+<br class="calibre3"/>
+<a href="#MouseOverlay">How can I use LTVT to prepare a mouse-over overlay for my web presentation?</a>
+<br class="calibre3"/>
+<a href="#ShadowDirection">Why are the red lines representing the sun direction sometimes straight and sometimes curved?</a>
+<br class="calibre3"/>
+<a href="ShadowAngle">Why do I get a different result for the length of the shadow using the shadow mode vs. the distance &amp; bearing mode?</a>
+<br class="calibre3"/>
+<a name="Scroll_bars"></a>
+<h2 class="calibre1">Where are the scroll bars?</h2>
+<p class="calibre5">
+One of the biggest hurdles those experienced with other lunar simulation programs may have to cross is LTVT's totally different concept of navigation over the image.  Unlike VMA there are no scroll bars and no slider for zoom. LTVT's concept is of an adjustable size simulated image being viewed through a fixed size window. 
+
+The zoom of the simulated image is set numerically, which we find more precise, flexible and repeatable than a slider. 
+
+You make small left-right or up-down moves around the simulated image by clicking on the point you want to be the new center. You make large moves by telling LTVT where you want to go using the <a href="GotoForm.htm">GoTo</a> 
+window.  This is similar to VMA's "Find" function, but far more powerful:  you can specify the new center by feature name, X-Y position, or selenographic longitude and latitude.  While making the move you can also either maintain the simulated image in its current geometry or automatically change the viewing geometry so that when you GoTo the desired location you are seeing it from a bird's eye aerial view; or you can ask LTVT to simply place a marker at the requested point without changing the image at all.
+</p>
+<p class="calibre5">
+Sometimes you may wish to make very small adjustments to the centering of an image
+in the LTVT viewing window; as, for example, if you are trying to precisely align the images
+in two copies of LTVT running simultaneously.  One way to make such adjustments is
+to use the X-Y centering option in the <a href="GotoForm.htm">GoTo</a> menu.  The X data entry
+box affects the horizontal position, while the Y data entry box affects the vertical
+position.  If you click on either of these boxes, you can increment or decrement the
+numbers they contain using the <i class="calibre6">UP-DOWN</i> arrows on the keyboard (the LEFT-RIGHT ones do
+not work for this purpose).  Each keystoke will repaint the image after a shift of
+approximately 1 pixel.  Holding down the <i class="calibre6">SHIFT</i> key while pressing the arrows
+will exaggerate the motion by five times.  Before doing this, make sure you have
+set the X-Y values to those of the point you want to be the initial center of the
+image.  You do this by right-clicking on the object you want to be at the center,
+and then (in the right-click pop-up menu) selecting the <i class="calibre6"><b class="calibre12">GoTo...</b></i> option.
+</p>
+<a href="#Top">Top of form</a>
+<a name="Undo"></a>
+<h2 class="calibre1">How do I un-do the last change I made?</h2>
+<p class="calibre5">
+Sorry! LTVT does not have an un-do feature. However if you make a mistake in setting
+most of the options you can either click <b class="calibre12">Cancel</b> or <b class="calibre12">Restore Defaults</b>.
+To restore <i class="calibre6">all</i> options to their "factory" settings, simply delete or temporarily
+rename the LTVT.ini file in the program folder.  The next time LTVT is started it will
+be operating with the default settings (you may have to re-associate the external files
+to get it working again).  
+</p>
+<p class="calibre5">
+Before making a major change in image centering you may find it useful to right click
+on the image and choose <b class="calibre12">Go to... Center</b>.  
+Accessing the <b class="calibre12">Go to..</b> menu with a right-click places the lunar coordinates 
+of the current mouse point in the <b class="calibre12">Go To</b> boxes.  
+On the other hand, accessing the <b class="calibre12">Go to..</b> menu through <b class="calibre12">Tools</b> does 
+not disturb the coordinates stored in the boxes, so you
+can get back to the original lunar point whatever the new geometry.
+So if you save the current coordinates with a right click, you can then, at any 
+future time, get back to the original
+location by <b class="calibre12">Tools...Go to...Center</b>. 
+</p>
+<a href="#Top">Top of form</a>
+<a name="RedAndBlueLines"></a>
+<h2 class="calibre1">The position of the terminator in my photo doesn't exactly match the red and blue lines predicted by LTVT.  What is wrong?</h2>
+<p class="calibre5">
+The red and blue lines generated by LTVT represent the predicted position of the terminator on an idealized spherical Moon.  More precisely, if by "horizontal plane" we understand a plane through the observer and perpendicular to a radial line from the Moon's center to the point of observation, then the red line is drawn where the Sun's upper limb is tangent to the local horizontal plane, and the blue line where the Sun's lower limb is tangent to the same plane.  In other words, they represent the boundaries of the regions where the Sun is either fully visible or fully invisible -- but only on an idealized spherical Moon.
+</p>
+<p class="calibre5">
+The real Moon is not at all a perfect sphere, and hence you may or may not be in sunlight
+at these points depending on the local surface slope and topography.
+</p>
+<p class="calibre5">
+To know the true position and appearance of the terminator, the LTVT predictions
+have to be "calibrated" by comparison with a photograph (or other observation) taken
+under similar lighting conditions.  The exact lighting pattern will always be the
+same when the terminator is at a given predicted position relative to the Moon's
+surface feature, but it is impossible to know exactly how it will appear without
+comparison to some earlier observation when the predicted terminator was at the
+same position.
+</p>
+<a href="#Top">Top of form</a>
+<a name="ClementineMisregistration"></a>
+<h2 class="calibre1">I just overlaid the IAU dot pattern on a Clementine image from PDS Map-a-Planet.  Why aren't the dots centered on the craters?</h2>
+<p class="calibre5">
+Unfortunately, the PDS imagery and the IAU dot list are the best we have -- but 
+neither is perfect.  Both the Clementine mosaic and the Shaded Relief reference
+maps do not always show features in their exact selenographic positions.  Likewise
+the coordinates given in the IAU list are not always exact.  When one sees a mismatch
+between the dots and images it is rarely obvious which is at fault.
+</p>
+<p class="calibre5">
+At present, the best available selenographic positions are those available in
+what is called the <a href="http://astrogeology.usgs.gov/Projects/ControlNetworks/Moon/" target="_blank" title="Open Brent Archinal's Lunar Control Network site in a new window">1994 Unified Lunar Control Network</a>
+(ULCN).  An LTVT-compatible file of these positions, which can be substituted for the usual
+<a href="LunarFeatureFile.htm">Feature Names</a> file, is available on the
+<a href="Distribution.htm">distribution page</a> (USGS geodesist Brent Archinal has
+several times announced a much expanded control network, but it does not yet
+seem to have been publicly released).  If you overlay the ULCN points on a
+Clementine image and find that they do not coincide, then the error is most likely
+with the Clementine image (although even the ULCN coordinates can be off a little).
+</p>
+<p class="calibre5">
+At the moment there is very little that can be done to correct these uncertainties
+in the available reference materials.  Although it seems unlikely that a better Clementine
+mosaic will be produced, we do understand that Jennifer Blue, also at the USGS,
+is gradually revising the coordinates in the IAU Feature Name list so that they
+will eventually all be listed at their correct selenographic control-network positions. 
+But completion of that project is probably several years off.
+</p>
+<p class="calibre5">
+A user-supplied ground-based photo, if free from optical distortion, can actually
+be registered better than the Clementine or Shaded Relief mosaics by calibrating
+it to a pair of ULCN points.  The selenographic positions of the other features
+shown in it, can then be read off to high accuracy.
+</p>
+<p class="calibre5">
+These issues are of importance because although LTVT is capable of predicting the 
+selenographic position of the Sun to very high
+accuracy, the sun angles it gives over a particular feature are 
+accurate only if the position of that feature (in the same selenographic system) 
+is accurately known.  
+</p>
+<a href="#Top">Top of form</a>
+<a name="AerialViewUndo"></a>
+<h2 class="calibre1">I just created an aerial view, how do I get back to the normal view?</h2>
+<p class="calibre5">
+When you create an aerial view, the lunar coordinates of the center point are
+saved in the <b class="calibre12">Go To</b> boxes, and the coordinates of the sub-observer point
+are set equal to those values.  Assuming the original view was based on the
+currently entered date, time and observer location, you can get back to the original
+view with the following two steps:
+</p>
+<ol class="calibre13">
+<li class="calibre11">Click the <b class="calibre12">Compute Geometry</b> button. This will restore the sub-observer
+	coordinates to their original values.</li>
+<li class="calibre11">Use <b class="calibre12">Tools...Go to... Center</b> (without altering the values in the lon-lat boxes) to
+	get back to the original longitude and latitude.</li>
+</ol>
+<p class="calibre5">
+Note that you <i class="calibre6">do not</i> want to access the <b class="calibre12">Go to..</b> menu by right-clicking
+on the image, since that will overwrite the longitude and latitude it contains with
+values corresponding to the current mouse point.
+</p>
+<a href="#Top">Top of form</a>
+<a name="Rotation1"></a>
+<h2 class="calibre1">I changed the rotation angle, but the image didn't change</h2>
+<p class="calibre5">
+Changing the optional rotation angle in the <b class="calibre12">Tools...Change Cartographic Options...</b> 
+menu does not have any immediate effect on the image.  
+To see a simulation drawn with the new rotation angle, you need to click <b class="calibre12">Dots</b> or
+<b class="calibre12">Texture</b> in the main window.
+</p>
+<a href="#Top">Top of form</a>
+<a name="Rotation2"></a>
+<h2 class="calibre1">I changed the rotation angle, where did my crater go?</h2>
+<p class="calibre5">
+The concept of LTVT is of a large simulated Moon viewed through a small fixed window.
+When you move about the image, you are changing the X (horizontal)- Y (vertical)
+offset of the viewing window from the center of the simulated Moon.
+When you perform a rotation, LTVT is rotating the Moon about <i class="calibre6">it's</i> center,
+<i class="calibre6">not</i> the center of the current viewing window.
+Hence if you are using a high zoom (so that only a small piece of the simulated
+Moon is visible) and are looking through a window offset from the Moon's center,
+then when you perform the rotation, the image you were looking at will rotate
+out of the fixed field of view.
+</p>
+<p class="calibre5">
+To prevent the currently visible feature from rotating out of the field, do 
+the following:
+</p>
+<ol class="calibre13">
+<li class="calibre11">Set the new rotation angle you wish in <b class="calibre12">Tools...Change Cartographic Options...</b></li>
+<li class="calibre11">Instead of clicking <b class="calibre12">Dots</b> or <b class="calibre12">Texture</b>, right-click in the center
+	of the current image and select <b class="calibre12">Go to...Center</b>.  Right-clicking will copy
+	the lunar coordinates of the current mouse point into the <b class="calibre12">Go to</b> boxes.
+	When you select <b class="calibre12">Center</b> the image is redrawn using the new rotation
+	angle, but centered at the old lunar longitude and latitude.</li>
+</ol>
+<a href="#Top">Top of form</a>
+<a name="MosaicBasemap"></a>
+<h2 class="calibre1">I want to make a lunar mosaic.  Can I create a basemap to guide the placement of my images?</h2>
+<p class="calibre5">
+Everyone making a lunar mosaic will face unique challenges:  for example, if the images were obtained by eyepiece projection, geometric distortion may make it difficult to get pieces to fit together; while if the telescope used an alt-az mount, each image will be rotated a little differently compared to the next.  But in all cases, maintaining accurate registration of distant features, that is, placing them in their proper positions in the overall scheme of the mosaic is a problem that has to be faced.  Some of the lunar mosaics posted on the internet appear to have been guided by an accurate basemap, but others seem to have been assembled at the whim of how the pieces happened to fit together, resulting in what seems, to the experienced observer, an odd placement of distant features relative to one another.  
+</p>
+<p class="calibre5">
+Because the geometry of the Moon as seen from Earth is constantly changing, finding a suitable basemap can be difficult. This is where LTVT comes in.
+</p>
+<p class="calibre5">
+A simulated basemap, produced as described above and in greater detail below, can then be used as the base layer in any photo-processing software that understands layers (such as Photoshop, PaintShop, or the freeware GIMP).  This layer can be turned on or off as necessary to guide in the placement of the user's own high resolution tiles, and when the mosaic is completed, it can be deleted.  In a few cases, distortion in the original frames may make it impossible to achieve good overlap while honoring the basemap placement; but at least it will serve as a reality check for how far off one is getting from the way the Moon really should look at the date and time of the observation.
+</p>
+<p class="calibre5">
+The procedure for using LTVT to create a basemap for a mosaic is as follows:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+	  Calibrate a photo from the start of the observing session.
+	</li>
+<li class="calibre11">
+	  Calibrate a photo from the end of the observing session.
+	</li>
+<li class="calibre11">
+	  Load the first photo into the LTVT main window using the "Display at original scale and orientation" option.
+	</li>
+<li class="calibre11">
+	  In the main window, note the Zoom setting needed to match the pixel scale of your photo.
+	</li>
+<li class="calibre11">
+	  In the Tools...Change cartographic options... menu, note the rotation angle that LTVT has to apply to a standard
+central meridian north-south Moon to make it agree with your photo.
+	</li>
+<li class="calibre11">
+	  Load your second and note the same data.
+	</li>
+<li class="calibre11">
+	  Manually set the Zoom and optional Rotation Angle to the average of the values noted above.
+	</li>
+<li class="calibre11">
+	  Set the date and time to the middle of your observing session.
+	</li>
+<li class="calibre11">
+	  Select the Shaded Relief or Clementine Texture and tell LTVT to "Compute Geometry".
+	</li>
+<li class="calibre11">
+	  You now have a large simulated image of what the Moon looked like at the middle of your observing run, with a pixel scale and orientation matching your average raw photo.  You are seeing a small piece of it in the LTVT window.
+	</li>
+<li class="calibre11">
+	  Move about the LTVT image by clicking with the mouse, saving enough (un-annotated) tiles to disk to cover the area of your planned mosaic.
+	</li>
+<li class="calibre11">
+	  Re-assemble the LTVT tiles into a basemap with iMerge.
+	</li>
+</ol>
+<p class="calibre5">
+To assemble LTVT-created tiles of the Shaded Relief or Clementine Mosaic with 
+<a href="http://www.geocities.com/jgroveuk/iMerge.html" title="Open iMerge website in a new window" target="_blank">iMerge</a>
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+     Drop the tiles one-by-one into iMerge.
+	</li>
+<li class="calibre11">
+     Drag each new tile to roughly align it with the previous tiles, then right-click in the area
+     where the new tile overlaps with the previously assembled ones to have iMerge automatically 
+     fine-tune its alignment.  A couple of right-clicks may be necessary to achieve a perfect
+     alignment.
+	</li>
+<li class="calibre11">
+     Save the completed basemap to disk.
+	</li>
+</ol>
+<p class="calibre5">
+Because the LTVT-created tiles are all pieces of identically the same simulated image, iMerge can re-assemble the tiles perfectly, painlessly, and very quickly.
+</p>
+<a href="#Top">Top of form</a>
+<a name="MultiDayMosaic"></a>
+<h2 class="calibre1">How do I make a mosaic of images taken on different days?</h2>
+<p class="calibre5">
+LTVT does not, at present, have the ability to display more than one user-supplied photo at a time, so you cannot create a mosaic on-the-fly in the LTVT window.  But it can easily correct images taken on different days, or even by different observers, to a uniform scale for later assembly using the photo-processing software of your choice.
+</p>
+<p class="calibre5">
+LTVT can be used to create a mosaic of images taken on completely different days.  This can be accomplished by using LTVT to re-project them all to a common geometry (such as an unlibrated north-up Moon).  To do this:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+     In <a href="DisplayOptionsForm.htm">Tools...Change cartographic options...</a> select the "central meridian vertical" view and turn off the libration circle and terminator lines.
+	</li>
+<li class="calibre11">
+     In the main LTVT window set the sub-observer point to selenographic longitude/latitude (0,0) or whatever you like -- (0,0) is the unlibrated Earth-based view.
+	</li>
+<li class="calibre11">
+     Using <a href="CalibratedPhotoSelection_Form.htm">Files...Load a calibrated photo...</a> load your images using the "Load without altering main window geometry" option.  You will now see your photo re-mapped to a standard lunar atlas-type view.
+	</li>
+<li class="calibre11">
+	  Adjust the Zoom to the value you wish to use, and save the image to disk for assembly into your mosaic (depending on the scale you select, it may have to be saved in several pieces with different centerings obtained by clicking around the image with the mouse).
+	</li>
+</ol>
+<p class="calibre5">
+Because the re-projection process is never going to be completely perfect you should not expect these images to overlap as well as raw images from a single session.
+</p>
+<a href="#Top">Top of form</a>
+<a name="MouseOverlay"></a>
+<h2 class="calibre1">How can I use LTVT to prepare a mouse-over overlay for my web presentation?</h2>
+<p class="calibre5">
+Mouseovers are a popular way of labeling lunar photographs on the web.  The labels
+appear when the mouse hovers over the image, and disappear when it is withdrawn.
+The effect is most commonly implemented by using what is called a transparent GIF
+image file (containing the labels on a transparent background) that is displayed
+over the original image when the mouse is in position.  Such files are typically
+very tiny, and hence add much less overhead than overlaying a second copy of
+the complete image with labels.
+</p>
+<p class="calibre5">
+Preparing a transparent GIF overlay using LTVT and the image processing software of
+your choice is quite easy.  The basic steps are as follows:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+<a href="PhotoCalibration_Form.htm">Calibrate</a> the photo you wish to label for display on the internet.
+	</li>
+<li class="calibre11">
+<a href="CalibratedPhotoSelection_Form.htm">Load the calibrated photo</a> 
+	  into the main window using the "Display at original scale and orientation option." 
+	  You should now see the image you intend to display, or at least a portion of it.
+	</li>
+<li class="calibre11">
+	  Under <a href="DisplayOptionsForm.htm">Tools...Change Cartographic Options...</a>
+	  set the Sunlit and Shadowed colors for the Dots Mode to the same value.
+	</li>
+<li class="calibre11">
+	  In the main window, add the labels you want to your image.  When you have
+	  achieved the effect you want, click the <b class="calibre12">Dots</b> button and re-draw the
+	  labels on the uniform background color selected in the previous step.  
+	  If you have made no change to the LTVT geometry settings, the labels will 
+	  have the exact scale and orientation as your photo.
+	</li>
+<li class="calibre11">
+<b class="calibre12">Save</b> the LTVT Dots Mode image to a .bmp (Windows Bitmap) disk file.
+	</li>
+<li class="calibre11">
+	  Open the saved image in your favorite photo processing software (such as
+	  Photoshop, Paintshop, or the freeware The Gimp), convert it to GIF format,
+	  and then select the LTVT background color as the transparent color.
+	</li>
+<li class="calibre11">
+	  Adjust the left-right and up-down positioning of the overlay, crop it to match the
+	  dimensions of your photo, and save to disk.
+	</li>
+<li class="calibre11">
+	  You now have a transparent GIT overlay suitable for use in an internet mouseover.
+	</li>
+</ol>
+<p class="calibre5">
+<b class="calibre12">Note</b>: If the image you wish to label on the internet is larger than can be
+displayed at one time in the LTVT window, then you need to save the LTVT label image
+as several separate tiles, and re-assemble them into the larger image you desire
+using something like iMerge (see the preceding directions about making mosaics).
+</p>
+<a href="#Top">Top of form</a>
+<a name="ShadowDirection"></a>
+<h2 class="calibre1">Why are the red lines representing the sun direction sometimes straight and sometimes curved?</h2>
+<p class="calibre5">
+When you use the <i class="calibre6">Shadow Measuring Tool</i> (found under <a href="MouseOptionsForm.htm">Mouse Options</a>),
+LTVT draws a red line starting at the point where you click the mouse and extending
+in the direction in which the tip of the shadow cast by that point will be found
+(or the reverse).
+The line line represents the projection of a ray of sunlight.  In an actual
+photograph of the Moon, this line will always be straight line.  When projected
+onto the lunar surface (the selenographic longitude-latitude system), this array of possible
+shadow points will be a curve, and seen as such when viewed in projection.
+</p>
+<p class="calibre5">
+Consider, for example, a situation in which one photographs the full disk of the Moon
+at Last Quarter, with the sunlight coming exactly from the left and the sub-solar point
+exactly on the equator at the left limb.  The terminator
+will then divide the Moon down the center, with the left side bright and the right
+side dark.  Now consider a point on the central meridian at a latitude of 45 degrees 
+north.  The ray of sunlight grazing the surface at this point travels to the right 
+and may intercept a lunar peak if that peak sticks up far enough above the surface.
+Since the ray follows a straight line space, the possible points in the photo at
+which the ray may strike a surface are connected to the point of interest by a
+horizontal straight line (the direction of the sunlight as seen in projection).  
+But the farther to the right of the central meridian that peak is, the higher
+above the lunar surface it must be to intercept the ray.  If we trace one of these
+peaks back to the lunar surface we need to follow a radial line towards the Moon's
+center, and the point of intersection we find with the idealized constant radius
+surface used for calculating latitudes will be at a point less than 45 degrees
+latitude.  The farther the peak is from the central meridian, the greater its
+height and the lower the latitude of its base.  Hence, even though the possible
+shadow points are connected by a straight line in the original photo, when projected 
+onto the idealized ("flat") lunar sphere, they follow a great circle away from the 
+sub-solar point.
+</p>
+<p class="calibre5">
+Similarly, when a user-calibrated photo is mapped to a geometry other than its
+original one (e.g., an Earth-based view mapped to a simulated aerial view), the
+original pixel positions are distorted into the new shape.  In such situations,
+LTVT will distort the red line in exactly the same way, so that it will follow
+the pixels that form a straight line in the original, but they will not, in general,
+be perfectly straight in any other projection.
+</p>
+<p class="calibre5">
+Finally, note that some satellite photos, particularly those from the Apollo Moon 
+missions are taken from such close range that although in the original view the
+lines connecting a surface feature and the places at which it can cast a shadow
+will still be straight, they may not be parallel to each other.  In three dimensional
+space these lines represent parallel rays of light, but as seen in projection
+they may appear to diverge or converge.  This is the same effect of perspective
+as when we see the rails of a railroad appear to diverge or converge; or even more
+aptly, the crepescular rays formed by the solar shadows from a passing cloud.  
+In all these cases, what are in reality parallel straight lines appear non-parallel
+(though still straight) when seen in perspective.  
+</p>
+<p class="calibre5">
+Hopefully LTVT keeps all this straight, because it calculates the red line by
+moving in tiny increments along the three-dimensional path of the solar ray and
+asking where each of those points would appear as seen in projection on the film
+plane.
+</p>
+<a href="#Top">Top of form</a>
+<a name="ShadowAngle"></a>
+<h2 class="calibre1">Why do I get a different result for the length of the shadow using the shadow mode vs. the distance &amp; bearing mode?</h2>
+<p class="calibre5">
+As mentioned in the answer to the <a href="#ShadowDirection">previous question</a>, 
+when you use the mouse on a user-calibrated photo in the <i class="calibre6">Shadow Measuring</i> mode,
+LTVT regards the scene as a two-dimensional record of shadows generated in a
+three-dimensional world.  The starting and ending points are at different elevations
+relative to the Moon's center, and the angle reported is the true angle between
+those points (as measured between the lines -- of different length -- connecting 
+them to the Moon's center).
+</p>
+<p class="calibre5">
+But in general, LTVT is unaware of the differences in elevation of various features,
+so when the mouse is used in its <i class="calibre6">Distance and Bearing</i> mode, LTVT is working
+in the idealized world of a constant radius sphere.  The angle reported is computed
+based on the "measured" longitude and latitude of the two endpoints.  But for the
+longitude and latitude to be correct, the Moon's features would have to have been 
+flattened before they were photographed (giving a result like the Clementine Mosaic 
+or Shaded Relief Map). Because the Moon was not flattened, features that are
+higher than average will be photographed closer to the limb than would be expected
+in the absence of height variations, and the longitude/latitude values obtained without
+consideration for the height differences will reflect these errors. Hence if the
+start and endpoints of a shadow are at different elevations, the angular length
+returned by the <i class="calibre6">Distance and Bearing</i> tool will be a slightly incorrect approximation
+based on slightly inconsistent longitude and latitude values.  The result returned
+by the <i class="calibre6">Shadow Measuring</i> tool is the correct angular span (measured about the
+Moon's center).  
+</p>
+<p class="calibre5">
+The preceding should not be an issue in those few cases where the <i class="calibre6">Shadow Measuring</i> 
+tool is used for measuring the start and endpoints of shadows plotted on a lunar chart 
+(such as the Clementine Mosaic, the Shaded Relief Map or and LTO/LAC Chart).
+In those cases, the lunar features <i class="calibre6">have</i> been pre-flattened, so (to the
+extent that the charts are accurate) the longitude and latitude should be correct
+independent of the height of the feature.  For these charts, both the <i class="calibre6">Shadow Measuring</i>
+and the <i class="calibre6">Distance and Bearing</i> tools follow great circles, and they should
+return the same result for the angular length of the shadow.
+</p>
+<a href="#Top">Top of form</a>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="EarthViewer.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="SystemRequirements.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

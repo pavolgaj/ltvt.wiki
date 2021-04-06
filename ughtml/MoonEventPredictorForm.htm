@@ -1,0 +1,488 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Moon Event Predictor Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="ObserverLocationNameForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="LibrationTabulatorForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Moon Event Predictor Window</h1>
+<p class="calibre5">
+The <strong class="calibre12">Moon Event Predictor</strong> (MEP), activated by clicking the <b class="calibre12">Predict</b>
+button in the lower right corner of the <a href="MainForm.htm">Main Form</a>, 
+is in a sense a completely separate and independent program called by LTVT.  
+Its purpose is to tabulate past and
+future times when the lunar lighting conditions meet certain criteria. The form
+will be preset with values from LTVT, but you are quite free to alter any of them.
+There are two distinct modes in which it operates.
+</p>
+<p class="calibre5">
+This form can also be used with <a href="TargetPlanetSelectionForm.htm">target planets</a> other than the Moon, 
+with the understanding that what are called librations
+in longitude and latitude on the Moon are actually the position of the sub-observer
+point on the planet's surface, expressed in the planet's longitude and latitude system.
+The labels on the Moon Event Predictor form, and in its output, will change to reflect
+the currently selected planet, and the displayed longitude range will follow the convention
+selected by the user under <a href="MouseOptionsForm.htm">Mouse Options</a>.
+</p>
+<h2 class="calibre1">Colongitude/Central Meridian Mode</h2>
+<p class="calibre5">
+<em class="calibre6">Note: for <a href="TargetPlanetSelectionForm.htm">target planets</a> other than the Moon,
+the form searches for recurrences of Central Meridian longitude, rather than solar
+colongitude.</em>
+</p>
+<p class="calibre5">
+In the <strong class="calibre12">Colongitude Mode</strong> MEP searches for dates and times when
+the colongitude of the Sun on the Moon matches the value you enter in the input
+box.  Since the Sun passes through a full run of 360 degrees in selenographic longitude
+each month, every possible colongitude will occur once, and each occurrence will be listed.
+</p>
+<p class="calibre5">
+If the current target planet is something other than the Moon, PSS (like MEP)
+substitutes a search on Central Meridian longitude for the one on colongitude.
+</p>
+<p class="calibre5">
+The box labeled <strong class="calibre12">Allowable Latitude Error</strong> is for flagging, or filtering, those 
+occurrences in which the Sun's latitude falls within the specified
+range of the specified value.  This is indicated by a "+" mark at the end of the listing row.
+The interest in the Sun's latitude (called the "Solar Inclination" in VMA) is that
+the colongitude by itself is not sufficient to completely define the lunar lighting
+conditions.  When the sub-solar point is north of the Moon's equator, the terminator will
+be twisted one way, while when it is south of the equator it will be twisted the other. 
+Hence although the lighting at the point where the terminator crosses the Moon's equator 
+will be similar, the terminator can lie at quite different positions relative to 
+features far to the north or south.  This is not normally relevant for searches
+based on Central Meridian longitude, but is still included and can be used if
+desired. An <strong class="calibre12">Allowable Latitude Error</strong> of 180° or more will effectively
+include all possible solar latitudes
+</p>
+<p class="calibre5">
+When you first enter the Moon Event predictor, the current values of the colongitude
+(or Central Meridian longitude) and solar latitude (as well as the currently displayed date and time) will be 
+automatically copied over from the Main Screen.  You can manually overwrite these
+numbers, or click the <strong class="calibre12">Calculate</strong> button to re-calculate them based
+on the date and time appearing on the form.  Note that the Sun's longitude
+and latitude on the Moon depends only on the date and time.  It does not depend
+on the observer's location.
+</p>
+<p class="calibre5">
+To search for the matching events, click the <strong class="calibre12">Tabulate</strong> button.
+In this calculation the observer's location, as specified in the boxes in the upper
+right, is used to estimate the topocentric librations and the positions of the Moon
+and Sun in the observer's sky at the moment the colongitude has the requested value.
+The Moon and Sun positions are not corrected for refraction.
+The observer location has no effect on the colongitude, and the same dates will be
+listed for any observer; only the librations and Moon/Sun positions will differ.
+Date/times at which the colongitude is as requested, but the Moon (based on the
+stated observer location) would be below the horizontal are grayed-out, since they
+would not be visible from that location.
+</p>
+<p class="calibre5">
+There is also a check-box that allows you to <strong class="calibre12">Filter</strong> the output.
+In the Colongitude mode, the listing will be confined to those
+lines in which the Sun's latitude falls within the range of "allowable error"
+that you have specified.
+</p>
+<h2 class="calibre1">Sun Angle Mode</h2>
+<p class="calibre5">
+In the <strong class="calibre12">Sun Angle Mode</strong> is quite different.
+MEP attempts to search for dates and times when the Sun reaches
+a specified angle in the sky as viewed from a specified location on the Moon.
+The form is pre-filled with the longitude and latitude of the center of the last view
+generated in LTVT.  For example, if you used Go To... to center the view on a particular
+feature before calling MEP, the coordinates of that feature will be in the latitude
+and longitude boxes.  Similarly, if you recentered the LTVT simulation by clicking on
+a particular point of interest, the coordinates of that point, and the angle and azimuth
+of the Sun as viewed from that point (based on the Sun's position as specified in
+the Sub-solar Point longitude/latitude boxes in the Main Window) will be in the MEP boxes.
+</p>
+<p class="calibre5">
+The search for matching sun angles can be tricky. For example, if the
+angle requested is near the zenith, the Sun may approach that angle but never quite
+reach it in a given month.  Also if you have entered the desired sun angle manually, it
+is quite possible that the Sun may <em class="calibre6">never</em> reach the angle you want.  For example,
+if the target area you specify is near the pole, the Sun will never rise more than a few
+degrees above horizontal.  The current search algorithm is a bit slow and not particularly elegant.
+It first checks the specified interval of time in 60 minute segments (or such other interval
+as the user requests) to see if
+the the target value lies between the sun angle values at the start and end of any of those segments
+segment. Such segments are then examined more carefully to find the exact Universal Time
+(to the nearest second) at which the actual sun angle crossed the target value.  In rare
+instances, this algorithm may miss events where the requested sun angle is very close to
+a maximum or minimum:  the fact that the Sun angle passed through the target value during the segment
+may not be reflected in the endpoints. It is also conceivable that the sun angle could pass
+through the target value more than once during a single search interval.  In that case MEP
+will find only one of those instances.  To avoid such lapses, a shorter search segment can
+be specified, but the length of the search will be increased in proportion.  Conversely, increasing the
+size of the search interval will speed up the search, but at the risk of missing an occasional event
+meeting the user's criteria.
+</p>
+<p class="calibre5">
+It is probably best to stick to low sun angles and features at reasonable latitudes.
+In such cases, you will tend to find that a particular low sun angle occurs twice per
+month, once with an azimuth near 90 degrees (= a sunrise event, since azimuths are measured
+clockwise from selenographic north), and once with an azimuth near 270 degrees (= a sunset event).
+Both kinds of events will be listed, but you will probably be interested in only one or the other.  
+The <strong class="calibre12">Allowable Azimuth Error</strong> setting helps to flag events with an azimuth in a particular range.
+They will be indicated by a "+" mark at the end of the listing line; and, if you wish,
+you can <strong class="calibre12">Filter</strong> the printout to show only those lines.  
+</p>
+<p class="calibre5">
+It is also possible that,
+due to the librations, the region you are interested in may not be on the visible disk
+at the moment the lighting is as you requested.  This is also indicated by flags at the
+end of the line, but it should only happen for features quite close to the limb.
+</p>
+<p class="calibre5">
+Finally there is a button at the bottom of the output listing window that allows you
+to alter the font size or style of what is displayed in the window.  Since the lines are
+rather long, this may conceivably be necessary to make them fully visible.  
+There are also buttons to <strong class="calibre12">Abort</strong> the listing currently in progress
+and to <strong class="calibre12">Clear</strong> the contents of the memo box.
+</p>
+<h2 class="calibre1">Additional Information</h2>
+<p class="calibre5">
+The Observer Location input area works very similarly to the <a href="SetLocationForm.htm">Change Location</a>
+form in the Main Window.  Indeed, when the present form is first opened, the 
+location information is copied over from the Main Window.  Subsequent to that, 
+the location can be modified without changing the one currently in effect in
+the Main Window.
+</p>
+<p class="calibre5">
+When an <strong class="calibre12">Observer Location</strong> on the Earth's surface is specified, the altitude and
+azimuth of the Moon and Sun as seen from the observer's location are listed (for
+the indicated time) at the end of each line.  The altitude is defined as the distance 
+of the object's center above the horizontal (or equivalently, 90 degrees minus its
+distance from the zenith). As in the Main Window, these numbers are not corrected
+for atmospheric refraction, and it should be noted that even if they were, the 
+observer's actual horizon (as defined by a line of distant objects) may be significantly 
+above or below the horizontal direction. 
+Azimuths are measured clockwise (looking down on the
+observer) from the direction towards the Earth's north pole.
+</p>
+<p class="calibre5">
+If the <strong class="calibre12">Geocentric Observer</strong> box is checked, it is not
+meaningful to give altitudes and azimuths.  Instead, several traditional
+measures of the Moon's phase are given at the end of the line.  These are the
+Moon's geocentric elongation from the Sun (the angle between their centers as seen by this
+imaginary observer), the theoretical percent illumination (again as seen from
+the Earth's center), and the Moon's "age" defined as the fractional number of
+days since the last New Moon.  A New Moon is, incidentally, defined as the moment
+when the Moon and Sun are at the same ecliptic longitude as seen from the Earth's
+center, so it depends only on the current time, and (unlike elongation and
+percent illumination) is the same for all observers.
+</p>
+<p class="calibre5">
+<em class="calibre6">Note: for <a href="TargetPlanetSelectionForm.htm">target planets</a> other than the Moon,
+the form attempts to display as "age" the fractional number of days since a recent 
+geocentric conjunction of the planet and Sun, however the logic of routine used to
+determine which was the most recent conjunction is not as careful as that used for
+the Moon. As a result the number may be erroneously long (counting from a conjunction
+prior to the most recent one) or may even be negative (counting from a future conjunction).</em>
+</p>
+<p class="calibre5">
+These quantities are provided mainly for historical interest.  None of them are
+particularly good predictors of when the terminator will be seen in a particular
+juxtaposition to the surface features.  For lunar "age" this is partly because the 
+changing librations in longitude cause the terminator to start each lunation at
+a different longitude, and partly because the lunations vary in length and speed
+of phase change per day.  Many lunar atlases are arranged by "age", and the Moon 
+is frequently said to have a certain lighting pattern
+when it is at a particular age; but as the LTVT Moon Event Predictor shows,
+the Moon's age when the Sun passes over a given feature can easily vary by +/-0.5 days.
+The percent illumination shows similar variations. 
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="ObserverLocationNameForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="LibrationTabulatorForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,473 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Image Right-Click Menu</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="ContourDrawingTool.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="SetYearForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Image Right-Click Menu</h1>
+<p class="calibre5">This <b class="calibre12">pop-up menu</b> is invoked by right-clicking the mouse when it is 
+positioned over the image area in the <a href="MainForm.htm">Main Window</a>.
+</p>
+<p class="calibre5">The choices available are :</p>
+<p class="calibre5">
+<em class="calibre6">Note: when using LTVT to view an <a href="EarthViewer.htm">image of the Earth</a> 
+(with the Moon's position projected onto it),
+only the <strong class="calibre12">Go To</strong>, <strong class="calibre12">Label</strong>, <strong class="calibre12">Help</strong> and 
+<strong class="calibre12">Cancel</strong> options are available.</em>
+</p>
+<ul class="calibre10">
+<li class="calibre11"><a href="MouseOptionsForm.htm"><b class="calibre12">Mouse options...</b></a>:
+  	   This opens a form which lets you select the kind of cursor you would like to use (arrow or crosshair);
+  	   and what kind of supplementary information about the mouse point will be displayed
+  	   if you set a Reference Point (see below).</li>
+<li class="calibre11"><b class="calibre12">Draw lines towards sub-solar point (red) and planet's north pole (blue)</b>:
+  	   draws lines from the point where the mouse was at the moment of the right click.  The lines are arcs
+  	   of great circles in the stated directions.  Because of the curvature of the Moon 
+  	   (or target planet being displayed), they will not appear straight and the (projected) angle 
+  	   between them will appear different from the readout of solar azimuth
+  	   elsewhere on the form (which is effectively measured in an overhead view).  
+  	   These lines are useful for orientation. In general, especially for user-calibrated
+  	   images, the great circle towards the sub-solar point is not the same as the direction
+  	   in which shadows will be cast (determined by the direction of the three dimensional
+  	   rays of sunlight as seen in projection).  To see the latter use the <i class="calibre6">Shadow Measuring Tool</i>
+  	   found under <a href="MouseOptionsForm.htm">Mouse Options</a>.  For a more complete
+  	   representation of the north-south (and east-west) directions, you can add
+  	   a <a href="#Grid">coordinate grid</a> at whatever angular spacing you desire. </li>
+<li class="calibre11"><a href="GotoForm.htm"><b class="calibre12">Go to location, mark or create aerial view...</b></a>: 
+  	   this is nearly identical to the
+      <b class="calibre12">Go to lon/lat...</b> item in the Main Window <a href="ToolsMenu.htm">Tools menu</a>, with
+      a subtle difference.  The difference is that when you invoke <b class="calibre12">Go to...</b> with
+      a right click, the coordinates of the mouse at the moment of the right click will be used
+      to <b class="calibre12">overwrite</b> the existing values in the longitude and latitude boxes of the <b class="calibre12">Go to...</b>
+      form.  This allows you, for example, to make a MARK at the current mouse position, or to
+      go to an aerial view centered at the exact position specified by the mouse.
+      By contrast, when you invoke <b class="calibre12">Go to...</b> from the <b class="calibre12">Tools</b> menu,
+      the previously-set position remains filled in.  This is useful for going back to a previous
+      center position if you have wandered off.
+      <b class="calibre12">If you want to re-center on a previously selected named-feature after invoking <i class="calibre6">Go to...</i> with
+      a right-mouse-click, then you need to
+      re-click on that feature's name in the drop-down list</b>.  Otherwise the numbers
+      in the <b class="calibre12">Go to...</b> longitude and latitude boxes will be those of the right-click
+      mouse position, <b class="calibre12">not</b> the feature whose name appears above.
+      A right click <b class="calibre12">Go to...</b>
+      followed by clicking the <b class="calibre12">Center On</b> button, will simply re-center the current view on
+      the mouse point.  It is equivalent to left clicking on the image.
+  	 </li>
+<li class="calibre11"><b class="calibre12">Identify and label nearest named feature</b>:
+  	   LTVT normally displays only the names of the dots plotted in the current view (the number of
+  	   dots is determined by the Feature Size Threshold, and can be altered by changing that number).
+  	   This option allows you to identify features not yet represented by a dot.  To do so, right click
+  	   when the mouse is near the feature of interest.  A dot will be placed at the location of the
+  	   named feature in the current <a href="LunarFeatureFile.htm">dot file</a> closest to your mouse click. 
+  	   The color of the dot is that used for Reference Points,
+  	   as specified on the <a href="ModifyLabels.htm">Dot/Label Options</a> page, and
+  	   a label (and feature size circle) will be added using your current preferences. 
+  	   The diameter of the dot is that specified for normal dots (on the same page).
+  	   Note that not all lunar featues have names.  If a dot does
+  	   not appear over the feature you have pointed to, then there is no name for
+  	   it in the current dot file.</li>
+<li class="calibre11"><b class="calibre12">Identify nearest named feature and all features sharing name</b>:
+  	   This is similar to the previous function expect that in addition to identifying
+  	   and dotting the named feature closest to the mouse click position, dots are added 
+  	   and labeled for all features sharing the same root name.
+  	 </li><li class="calibre11"><b class="calibre12">Label nearest dot</b>:
+  	   When there are dots present in the LTVT simulation, either from clicking the <b class="calibre12">Dots</b> or
+  	   <b class="calibre12">Overlay Dots</b> buttons or from using the <b class="calibre12">Identify nearest named feature</b> option
+  	   just described, a <a href="#Label"><b class="calibre12">Label</b></a> button will be found in the
+  	   Moon Display panel of the main form.  That button automatically labels <i class="calibre6">all</i> the
+  	   dots visible in the LTVT window.  The present right-click option allows you
+  	   to selectively label a single dot.  When you select this right-click option, the dot
+  	   closest to the mouse point will be automatically labeled with the same information
+  	   and in the same format as if the label were generated by the main 
+  	   <a href="#Label"><b class="calibre12">Label</b></a> button; however only the one dot will be
+  	   labeled instead of all of them.</li>
+<li class="calibre11"><b class="calibre12">Additional information regarding nearest dot</b>:
+  	   when the mouse is pointed at a dot, summary information from the 
+  	   <a href="LunarFeatureFile.htm">Dot File</a></li> is displayed in the mouse
+  	   readout area in the lower right of the <a href="MainForm.htm">Main Screen</a>.
+  	   Selecting this menu choice displays extended information in a 
+  	   <a href="PopUpMemo.htm">pop-up memo</a> window. This includes the feature's
+  	   longitude, latitude and size as listed in the file, and for IAU-named features 
+  	   can include the "name origin" if that field exists in the dot file, and the
+  	   form will have a <strong class="calibre12"><em class="calibre6">Web link</em></strong> button to a related page
+  	   on <a href="http://the-moon.wikispaces.com" title="Open site in a web browser window" target="_blank">the-Moon Wiki</a> (which can be used if an internet connection
+      is available).
+  	 <li class="calibre11"><b class="calibre12">Count dots</b>:
+  	   displays the total number of superimposed dots visible in the display window.
+  	   If the Feature Size Threshold is set to 10 km, for example, this will give
+  	   the number of features of that size or larger in the current field of view.</li>
+<li class="calibre11"><b class="calibre12">Add label...</b>: permits you to add a completely arbitrary
+      user-supplied text label at the position of the mouse click.  You can control
+      the font and placement of the label relative to the click position by setting
+      the options you want on the <a href="ModifyLabels.htm">Dot/Label Options</a> page.
+    </li>
+<li class="calibre11"><a href="CircleDrawingTool.htm"><b class="calibre12">Draw circle...</b></a>: opens the
+  	   Circle Drawing Tool.  When accessed via the Right-Click
+  	   menu, the center of the circle will be preset to the position at which the 
+  	   mouse was clicked.  The diameter will retain its last value.</li>
+<li class="calibre11"><a href="ContourDrawingTool.htm"><b class="calibre12">Draw contours...</b></a>: opens the
+  	   Contour Drawing Tool, which can be used to add height contours to the
+  	   present image based on the data in the current <a href="DemOptionsForm.htm">Digital Elevation Model</a> (DEM)
+  	   file. This function works only if such a file has been previously loaded,
+  	   that is, if height information is displayed when the <em class="calibre6">Elevation at mouse point</em>
+  	   option is selected in the <a href="MouseOptionsForm.htm">Mouse Options</a>.  
+  	   To load a DEM, click the <strong class="calibre12"><em class="calibre6">DEM</em></strong> button in the <a href="MainForm.htm">Main Screen</a>.</li>
+<a name="ReferencePoints"></a>
+<li class="calibre11"><b class="calibre12">Set reference point</b>:
+  	   this option is used for measuring distances and interpretting differences in
+  	   height between lunar features.  The point at which you right-clicked will
+  	   be indicated by small plus mark (+). The size and color of the mark can be specified 
+  	   on the <a href="ModifyLabels.htm">Dots/Labels Preferences</a> page. 
+  	   In the simplest mouse mode, as you move 
+  	   the mouse around the rest of the
+  	   image you will be told the great circle distance (in both degrees and kilometers), as
+  	   well as the azimuth (in degrees clockwise from selenographic north) from the reference point.
+  	   The result is displayed in the lower right area of the main window.
+  	   The reference point longitude and latitude will be remembered by the program until you ask to clear it.  So it       is quite possible to accurately measure the distance and angle from a feature in one view to a feature
+  	   in a completely different view.  Note that this is a simple spherical trigonometric calculation
+  	   based solely on the selenographic coordinates of the two points, and has nothing to do
+  	   with the lighting/viewing geometry.  The distances given are on the surface of the sphere, and
+  	   not the lengths seen in projection.  The reference point can also be used
+  	   for measuring the relative heights of surface features on the basis of either
+  	   the lengths of the shadows they cast, or the distance beyond the terminator at
+  	   which they stick up into the sunlight.  This is explained in more detail on
+  	   the <a href="MouseOptionsForm.htm"><b class="calibre12">mouse options</b></a> page.
+  	   Reference points are also useful for calibrating images so they can be
+  	   loaded as textures.  Both earth- and space-based photos are calibrated by
+  	   identifying two points of known lunar longitude and latitude.  If you set
+  	   the reference point to a particular feature (or dot) in the main LTVT window
+  	   you can automatically copy its coordinates into the calibration form.
+    </li>
+<li class="calibre11"><b class="calibre12">Nearest dot --&gt; reference point</b>:
+  	   This variant of <b class="calibre12"><i class="calibre6">Set Reference Point</i></b> automatically and precisely
+  	   copies the coordinates of the nearest dot into the reference point without
+  	   your having to click on it.  This is especially useful when calibrating a
+  	   user or satellite photo to a lunar control network.  By copying the coordinates
+  	   of the control point dot in the main window and transfering those to the
+  	   calibration form (with the <b class="calibre12"><i class="calibre6">Copy</i></b> button on that form) you can
+  	   very accurately associate a feature on the image to be calibrated with a
+  	   control point.  It is also useful for measuring distances from a dot. 
+  	   Although the sun angle associated with the reference point is automatically 
+  	   set to a value appropriate for the dot, shadow measurement lines are not
+  	   drawn even if the mouse is otherwise in one of the shadow length measuring 
+  	   modes.
+  	   The longitude, latitude and Sun angle at the reference point can, at any
+  	   time, be viewed in the <a href="MouseOptionsForm.htm"><b class="calibre12">mouse options</b></a> window.     
+  	 </li>
+<li class="calibre11"><b class="calibre12">Record shadow measurement</b>:
+  	   When making a <a href="MouseOptionsForm.htm">shadow measurement</a>, this
+  	   causes the current elevation difference to be printed on the screen at the
+  	   mouse click position. If the <strong class="calibre12">Snap points to plan view</strong> option
+  	   is selected in the <a href="ModifyLabels.htm">Dot/Label Preferences Menu</a>,
+  	   an additional mark is placed that shows the projected position corrected for 
+  	   the higher or lower elevation of the mouse click point. In addition, if
+  	   a shadow measurements disk file has been intiated with the 
+  	   <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>, the current result
+  	   will be written to that file.  This option is visible only when LTVT is in
+  	   the Direct or Inverse shadow measuring mode.
+  	 </li>
+<li class="calibre11"><b class="calibre12">Help</b>:
+  	   Brings up the current information in the Windows help viewer.     
+  	 </li>
+<li class="calibre11">
+<b class="calibre12">Cancel (click here or press ESC key)</b>: this provides two options for closing
+      the right-click pop-up menu without taking any action.  If you use the ESCape key
+      (upper left corner of most keyboards) you won't have to move the mouse.
+    </li>
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="ContourDrawingTool.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="SetYearForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

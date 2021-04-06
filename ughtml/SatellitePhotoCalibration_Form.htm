@@ -1,0 +1,611 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Satellite Photo Calibration Window </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="PhotoCalibration_Form.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="CommentEntryForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Satellite Photo Calibration Window</h1>
+<p class="calibre5">
+<b class="calibre12"><i class="calibre6">Note: the image in this window is resizable.  To change the amount of the
+satellite photo that can be seen on the screen simply drag one of the outer corners of the
+form with the mouse.</i></b>
+</p>
+<p class="calibre5">
+This form, accessed under 
+<a href="MainForm.htm">Tools...Calibrate a satellite photo...</a>  
+on the main LTVT form,  allows you to calibrate a photo of the Moon taken from a spacecraft so
+that it can be <a href="CalibratedPhotoSelection_Form.htm">loaded</a> into LTVT 
+for analysis or re-mapping to another geometry.  The procedure and philosophy
+are very similar to the <a href="PhotoCalibration_Form.htm">User Photo Calibration</a> 
+procedure.  The main difference is that instead of the observer's location on 
+Earth, you need to supply the location and elevation of the spacecraft in relation
+to the Moon, and the direction in which the camera was pointed.  These are
+supplied in the form of the lunar longitude and latitude of the <i class="calibre6">nadir</i> point
+(the point on the Moon directly below the spacecraft), the spacecraft's elevation
+above the lunar surface, and the lunar coordinates of the <i class="calibre6">principal ground point</i>
+(the point on the Moon at which the center-line of the camera is pointed.  This
+information is used to predict the expected pattern of the lunar features on the
+film assuming they are situated on a flat featureless sphere being viewed by a
+pin-hole camera.  In other words the pattern is calculated by drawing lines from
+the expected points on the surface of the sphere to the camera, and determining where
+those lines intersect the flat plane of the film, very much like the artist dotting 
+the contours of his model on a glass viewing screen in the famous engravings by
+<a href="http://www.acmi.net.au/AIC/durer_glass.gif" title="Open image in a web browser window" target="_blank">Albrecht Durer</a>.
+The actual pattern on the film is assumed to be the same, differing only in
+magnification and rotation, which, as for Earth-based photos, is completely
+determined by identifying two features.  This assumption seems to be correct
+for most satellite photos.  One definite exception is the photos taken with the
+Panoramic Cameras on the later Apollo Moon missions.  For those, the image is
+scanned onto long strips of film rolled over a circular drum.  This allows a
+very wide angle to be photographed in focus, but the data is compressed (along 
+the long direction of the film -- compared to how it would appear if imaged to
+a flat film plane) by a factor proportional to the cosine of the angle away from
+the center.  The present satellite calibration form (since it assumes a flat
+film plane) can be used with such photos only if special stretched versions
+are prepared to remove the linear compression (which would require a special
+purpose program).
+</p>
+<p class="calibre5">
+If you also know the date and time at which the satellite photo was taken, this
+information will be included in the calibration file, and will permit an accurate
+determination of sun angles, and hence the evaluation of shadow lengths when
+the image is loaded into the main window.
+</p>
+<p class="calibre5">
+Since the basic procedure for operating this form is identical to the 
+<a href="PhotoCalibration_Form.htm">User Photo Calibration</a> procedure, only
+the differences will be described here.
+</p>
+<h2 class="calibre1">Step 1</h2>
+<p class="calibre5">
+Enter in these boxes as much as you know about the circumstances of the satellite
+photo.  The date and time are used only to estimate sun angles, so it is possible
+to calibrate a satellite photo geometrically without entering the date/time.  
+Although the features will then display in their correct positions it will not
+be possible to interpret the shadow lengths in terms of elevation differences
+because the sun angles will not be valid.  One collection of Lunar Orbiter
+Photos appears in the book by Bowker and Hughes that is reprodroduced as the 
+<a href="http://www.lpi.usra.edu/resources/lunar_orbiter/" target="_blank" title="Open website in new window">Lunar Orbiter Atlas of the Moon</a> on the Lunar and 
+Planetary Institute website.  The dates and times at which these photos were taken
+is listed in the 
+<a href="http://www.lpi.usra.edu/resources/lunar_orbiter/book/table2.shtml" target="_blank" title="Open website in new window">Table 2.-Photographic Support Data</a>
+on that site.  
+For your convenience we have transcribed that information into an easier to
+read text/spreadsheet format available on the <a href="Distribution.htm">LTVT download page</a> 
+(in theory, LTVT could automatically look up this data, but it does not do so at present).
+The dates and times of the Ranger spacecraft photos on the same site are given in the
+captions to those photos.  Unfortunately although the photo location may be
+indicated, the dates and times of Apollo photos
+are rarely available. However a list of estimated times for the Apollo Metric camera
+series is available on the LTVT download page. Also, many of the images provided on the LPI website
+seem to have considerable geometric distortion, which may make precise calibration
+difficult.  For the Lunar and Orbiter images in Bowker and Hughes, much higher
+resolution and more geometrically accurate versions are available from the USGS
+website described <a href="#MoreSatellitePhotos">below</a>.  Better versions of
+the Apollo Metric images (with support data) are also becoming available from 
+Arizona State University's Apollo Image Archive project.
+</p>
+<p class="calibre5">
+The location of the spacecraft and the ground point are essential for an accurate
+calibration.  This information is often available in the captions to the 
+<a href="http://www.lpi.usra.edu/resources/" target="_blank" title="Open website in new window">satellite photos</a> on the Lunar and 
+Planetary Institute website, and for Lunar Orbiter, in our transcription mentioned
+above.  The positions needed for the calibration are the
+selenographic longtiude and latitude of the point directly below the spacecraft 
+(on a radial line to the Moon's center -- often called the <b class="calibre12"><i class="calibre6">nadir point</i></b>),
+and its elevation above the surface in kilometers.  Also needed is the 
+<b class="calibre12"><i class="calibre6">principal ground point</i></b> which is the selenographic longtiude and 
+latitude of the point on the Moon's surface at which the camera is pointed.  
+This is not necessarily the center of the photo, particularly for high resolution 
+Lunar Orbiter images which were originally in a long skinny format that has been
+divided into three parts called H1, H2, and H3.  H1 and H3 are from parts of the
+film that are considerably off-axis.
+</p>
+<h2 class="calibre1">Step 2-3</h2>
+<p class="calibre5">
+These are identical to the same steps in the 
+<a href="PhotoCalibration_Form.htm">User Photo Calibration</a> procedure, to
+which you are referred.
+</p>
+<h2 class="calibre1">Step 4</h2>
+<p class="calibre5">
+This step is similar to the comparable one in the 
+<a href="PhotoCalibration_Form.htm">User Photo Calibration Form</a>.  However,
+since satellite photos are not in orthographic projection, the readout of X-Y 
+coordinates refers not to the lunar Xi-Eta system, but rather to a similarly 
+oriented system in the satellite film plane.  These are converted to lunar longitude
+and latitude by projecting the line of site from the camera back through the film
+plane and determining the point at which it intercepts an idealized constant
+radius lunar sphere.  As with Earth-based photos, this can be used for verifying
+that other points in photo are properly calibrated (before clicking the SAVE button).
+When the satellite photo is later loaded into the main LTVT window, the inverse
+operation is used to determine what pixel should be displayed at a given lunar
+longitude and latitude: that is, a line is drawn back from that longitude and
+latitude on the same idealized lunar sphere to the camera, and the intensity shown at that 
+point is the image intensity at the pixel where this line intercepts the 
+film plane.  Hence the satellite photo will be mapped to the main window using
+the longitude and latitude associations displayed in this step.  
+</p>
+<p class="calibre5">
+Although zoom and rotation values will be displayed, this is not always meaningful
+for satellite photos because they have their own unique perspective, and are not 
+simply magnified and rotated versions of the standard LTVT orthographic view.
+</p>
+<p class="calibre5">
+As with Earth-based photos, once you have convinced yourself that you have a
+plausible calibration, you want to click the <b class="calibre12"><i class="calibre6">Save</i></b> button.  Your calibration
+data will automatically be appended to the calibration data text file specified in the
+<a href="ChangingFilenames.htm">Change External File Associations...</a> window.  
+If the file does not exist, you will be warned that it is about to be created.
+</p>
+<p class="calibre5">
+This completes the calibration process.  You can now view the calibrated photo 
+in LTVT simply by going to the 
+<a href="CalibratedPhotoSelection_Form.htm">Files...Load a calibrated photo...</a>
+window from the LTVT main menu.
+You can then verify that you have an accurate calibration by overlaying the dots from the
+ULCN in any view.
+</p>
+
+<a name="Lookup_Button"></a>
+<h2 class="calibre1">The "Look up" Button</h2>
+<p class="calibre5">
+This is an experimental feature for speeding up the calibration of the small
+Clementine tiles available from the 
+<a href="http://pds-imaging.jpl.nasa.gov/cgi-bin/Clem/jpl_clsearch.pl" title="Open page in a web browser window" target="_blank">PDS Clementine Server</a>.  On that server, when one finds the thumbnail of an image
+of interest, clicking on the thumbnail brings up a page with the full size image
+in GIF format and a small accompanying text file with the extension *.LBL is 
+available at the click of a button. The *.LBL file contains the support information
+needed by LTVT (date, time, camera position and pointing), and much more. 
+If one downloads both the *.GIF image and the *.LBL file, then after converting 
+the *.GIF file to an LTVT-compatible format (JPG or BMP), and loading it into the
+Satellite Photo Calibrator form, clicking <strong class="calibre12">Look up</strong> will search for
+a corresponding *.LBL file.  If it can be found, the information it contains will
+be automatically copied to the corresponding boxes.  For example, if the frame 
+"lub5504r.246.gif" has been converted to "lub5504r.246.bmp", and the latter loaded 
+into the Calibrator window, then clicking <strong class="calibre12">Look up</strong> will search for
+"lub5504r.246.lbl" and, if found, copy the information needed for <strong class="calibre12">Step 1</strong>.
+</p>
+<p class="calibre5">Please note that this works only for this particular set of Clementine photos.
+For Lunar Orbiter, Apollo, and other satellite images you will need to manually
+look up and enter the support data.</p>
+<p class="calibre5">
+An even more experimental feature is the ability to automatically complete 
+<strong class="calibre12">Steps 2-3</strong> for the subset of Clementine tiles that were used in
+creating the so-called 
+<a href="http://pubs.usgs.gov/of/2006/1367/" title="Open page in a web browser window" target="_blank">ULCN 2005</a>.
+In the example just cited, after loading the Clementine support data from 
+"lub5504r.246.lbl", LTVT will look for a corresponding file "lub5504r.246.csv"
+containing the pixel locations of control points of known longitude and latitude
+that fall within the frame.  If such a file can be found, LTVT will automatically
+determine the two most widely spaced of them and automatically copy their information
+into the boxes for Steps 2 and 3, thus completing the calibration in a completely
+automated fashion.  The procedure for creating the <a href="CSV_files.htm">*.csv file</a> is too esoteric to
+explain here.  Anyone interested may contact <a href="Contact_Support.htm">Jim Mosher</a>.
+</p>
+<br class="calibre3"/>
+<a name="MoreSatellitePhotos"></a>
+<h2 class="calibre1">Additional Sources of Satellite Photos</h2>
+<p class="calibre5">
+In addition to the excellent satellite photography resources at the NASA-affiliated
+<a href="http://www.lpi.usra.edu/resources/" target="_blank" title="Open website in new window">Lunar and Planetary Institute</a> website,
+much higher resolution versions of many Lunar Orbiter photos are available from
+the US Geological Survey's 
+<a href="http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/statusmaps.html" target="_blank" title="Open website in new window">Lunar Orbiter Digitization Project</a>.
+In addition to being of much higher resolution, they appear to have been scanned
+with better geometric accuracy, and hence register more accurately to the Unified Lunar Control
+Network points.  Links to the high resolution USGS scans are also accessible via
+the LPI's new 
+<a href="http://www.lpi.usra.edu/resources/lunarorbiter" title="Open page in a web browser window" target="_blank">Lunar Orbiter Photo Gallery</a>.
+The page giving links to the available images of a given Lunar Orbiter photo set
+can be found there by entering a URL like: 
+<a href="http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4108" title="Open page in a web browser window" target="_blank">http://www.lpi.usra.edu/resources/lunarorbiter/frame/?4108</a>, meaning set 108 from 
+Lunar Orbiter IV.  For frames lacking high resolution USGS scans, scans of photographic
+prints in the LPI collection are available.
+</p>
+<p class="calibre5">
+Because the high resolution scans of the Lunar Orbiter photos are in a compressed 
+TIF format, a rather elaborate pre-processing
+is required to make them loadable with LTVT.  As example, suppose you have learned
+from the LPI website that you would like to look at LO-IV-077-H2:
+</p>
+<ol class="calibre13">
+<li class="calibre11">
+	Go to the alphabetical index on the Lunar Orbiter Digitization Project site and download 4077_h2_raw.tif.gz
+	</li>
+<li class="calibre11">
+	Use something like WinZip or <a href="http://www.7-zip.org" target="_blank" title="Open website in new window">7-zip</a> to extract 4077_h2_raw.tif
+	</li>
+<li class="calibre11">
+	Open 4077_h2_raw.tif with the Windows Picture and Fax Viewer or a photo processing 
+	software such as PhotoShop and re-save it as 4077_h2_raw.JPG
+	</li>
+<li class="calibre11">
+	Open 4077_h2_raw.JPG in the present Satellite Photo Calibration Window and
+	calibrate it for loading into the main window of LTVT
+	</li>
+</ol>
+<p class="calibre5">
+The high-resolution Lunar Orbiter photos actually consist of three contiguous 
+segments exposed at the same time. Although normally scanned and printed in pieces
+it is actual easier to work with them in LTVT if they are reassembled into the
+orginal long skinny format.  So in the above example, one should consider
+downloading not just 4077_h2_raw.tif, but also its two companion pieces: 
+4077_h1_raw.tif and 4077_h2_raw.tif.  The three pieces can then be pasted together
+and saved as a single JPEG image with something like Photoshop.  The resulting images,
+measuring about 4375 pixels high by 16300 pixels long (including margins) and
+occupy about 7 MB of disk space each.
+</p>
+<p class="calibre5">
+The advantages of working with the full long strips are: (1) there are more features
+available for calibration -- choosing one near each end is usually sufficient to
+achieve a good overall calibration; (2) that single calibration is sufficient
+for studying all the features in the three sub-frames; (3) features at the boundaries
+between the subframes can be seen in a single view.  Aside from the three
+sub-frames of a single exposure, it is probably not desirable to combine additional
+Lunar Orbiter images to cover still larger areas.  This is because frames with
+different LO numbers will have been taken at different times and the geometry
+is unlikely to overlap properly.  Indeed, in some cases they were intentionally
+taken as stereo pairs at different viewing angles.  The two-point LTVT calibration
+procedure is appropriate only for a single view taken with a single known
+geometry.
+</p>
+<p class="calibre5">
+A possible procedure for using Photoshop to assemble a set of three Lunar Orbiter 
+subframes into a single JPEG file is as follows:
+</p>
+<ol class="calibre13">
+<li class="calibre11">Load the H1 TIF frame.</li>
+<li class="calibre11">Set the background color to black.</li>
+<li class="calibre11">Expand the canvas size to the right, resetting it to 16300 pixels wide.</li>
+<li class="calibre11">Load the H2 TIF frame in a separate window; select ALL; and paste it over 
+	the H1 frame.</li>
+<li class="calibre11">You will now have two layers.  Set the blending mode to LIGHTEN.</li>
+<li class="calibre11">Use Photoshop's <i class="calibre6">Move Tool</i> to shift the H2 layer to the right so it's left edge
+	properly overlaps the extreme right edge of the H1 image.  The overlap is
+	usually very slight and the proper positioning can be judged by the appearance
+	of the lunar features (or the fiducial marks on the film).</li>
+<li class="calibre11">Close the H2 window, and open and add the H3 image as a third layer.</li>
+<li class="calibre11">Combine the images using the <i class="calibre6">Layers...Flatten Image</i> command.</li>
+<li class="calibre11">Save the result as a JPEG file.</li>
+</ol>
+<p class="calibre5">
+If memory is tight, you may wish to use Photoshop's <i class="calibre6">Edit...Purge...Clipboard</i>
+function between operations and flatten the layers as you go.  Note that the left-right
+direction on the Lunar Orbiter strips downloaded from the USGS site generally run 
+north-south on the Moon.  Hence, to locate suitable calibration points it is
+useful to display the image in the main LTVT window with the rotation angle set
+to +90 degrees.
+</p>
+<p class="calibre5">
+For Lunar Orbiter frames that did not appear in Bowker and Hughes, support
+information can be found in a 1971 publication by Anderson and Miller (NSSDC 71-13),
+available on-line as a 
+<a href="http://ser.sese.asu.edu/LO/NSSDC7113/nssdc7113.html" title="Open page in a web browser window" target="_blank">PDF file</a> from Arizona State University.
+</p>
+<p class="calibre5">
+Arizona State University is also in the process of scanning at high resolution
+the complete library of Apollo photographs of the Moon.  As these become available,
+the images are support data are being placed in their 
+<a href="http://apollo.sese.asu.edu/webmap-bin/apollo.pl" title="Open page in a web browser window" target="_blank">Apollo Image Archive</a>.
+These are very large files in *.PNG or *.TIF format and they need to be converted to *.JPG 
+(for small file size) or *.BMP (for faster acess) before using with LTVT.
+Much lower resolution versions of nearly all Apollo images are available on the
+LPI's older <a href="http://www.lpi.usra.edu/resources/apollo/" title="Open page in a web browser window" target="_blank">Apollo Image Atlas</a>.
+Higher resolution scans of some are available
+on the NASA-sponsored Apollo Flight Journal pages, and on several private sites,
+but unfortunately most of the photographic support data needed for an accurate calibration
+seems to exist only on microfiche at the National Space Science Data Center.
+In some cases, the time at which the photos were taken can be guessed within a
+few minutes by a careful reading of the Flight Journal pages, which may contain
+remarks about features which the command module was passing over at a certain
+time into the flight.  The time at which it was passing over intermediate features
+can then be interpolated based on the angular distance (which can be determined with
+LTVT) and the orbital period.  Although a lot of work, this procedure can be
+successfully applied to images taken with the Metric Camera operating in its VERT mode.
+That is because the camera position can be assumed to be directly over the photo
+principal point at the elevation specified on the LPI website.  For additional
+information about Apollo images and support data see 
+<a href="http://the-moon.wikispaces.com/Apollo+Program" title="Open page in a web browser window" target="_blank">the-Moon Wiki webpage</a>.
+</p>
+<p class="calibre5">
+As indicated at the start of this page, photos taken with the Apollo Panoramic Camera
+can be calibrated by the present version of LTVT only if they are pre-processed to
+remove the compression along the direction of the film strips.
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="PhotoCalibration_Form.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="CommentEntryForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

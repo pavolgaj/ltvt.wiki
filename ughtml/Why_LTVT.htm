@@ -1,0 +1,425 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>Why LTVT?</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="TitlePage.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="What_LTVT_can_do.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">Why LTVT?</h1>
+<p class="calibre5">
+There are many other products that produce very similar looking
+maps of the Moon, including the excellent and highly popular free
+<i class="calibre6">Virtual Moon Atlas</i> (VMA) of Christian Legrand and Patrick Chevalley.
+So why bother to create another?
+</p>
+<p class="calibre5">
+The main reason is that the Lunar Terminator Visualization Tool (LTVT) has a highly
+focused and specialized purpose:  to show where the terminator is expected to
+lie with the greatest possible precision.
+</p>
+<p class="calibre5">
+The genesis of LTVT was the effort of one its authors to compare the famous 
+1609-1610 lunar drawings of Galileo Galilei to modern photographs taken under
+similar lighting conditions.  That story is told in part on his 
+<a href="http://www.pacifier.com/~tpope/Moon_Page.htm#VMA" title="Open site in your web browser" target="_blank">website</a>.
+</p>
+<p class="calibre5">
+In brief, it seems theoretically possible to guess the dates on which Galileo's drawings
+were made by comparing the features he shows to those which would have been visible
+from his home on various nights.  But it soon became evident that although VMA 
+gave an excellent overall impression of what the Moon must have looked like in 
+those days, it first did not show the expected position of the terminator very clearly 
+(there are large digital steps in the arc), and second, even to 
+that accuracy did not agree with other predictions of where the terminator should lie.
+</p>
+<p class="calibre5">
+To resolve this confusion, the author had to resort to looking up the position of 
+what is called the sub-solar point on the Moon (for the days in question) using 
+the online <a href="http://ssd.jpl.nasa.gov/?horizons" title="Open JPL Horizons site in your web browser" target="_blank">JPL Horizons</a> ephemeris system,
+and manually plotting the points at 90 degrees from it.  
+This is very tedious, but it turned out VMA was not showing the terminator in the
+right place, primarily because it was not correctly illustrating, for these distant dates, the 
+left-right and up-down rocking motions of the Moon called "librations".
+</p>
+<p class="calibre5">
+It occurred to the author that to accurately determine the location of the terminator
+relative to the lunar features one need only know the longitude and latitude of 
+the sub-solar point.  Nothing else affects this.  Also, to accurately know the
+centering of the image as seen from Earth one need only know the so-called sub-earth 
+(or, more accurately, sub-observer point).  These two points completely determine
+what we see.
+</p>
+<p class="calibre5">
+Having had some previous experience with image processing software, and inspired 
+by the example of Legrand and Chevalley, it occurred to the same author that it
+should not be terribly difficult to color a projected globe of the Moon with
+the appropriate known gray-scale intensities at each longitude and latitude, and
+then superimpose the exact terminator lines on it.  
+Indeed it took only a couple of days to produce a functioning rudimentary
+program for doing this:  the geometrical equations for projecting dots at known
+positions on a sphere onto a flat plane are not particularly difficult.
+But the fundamental philosophy was rather different.  Legrand and Chevalley wanted
+to approximately simulate the appearance of the Moon around the present time, using 
+simplified algorithms for
+calculating the geometry as seen from Earth.  I wanted to draw it exactly, based on how
+someone more knowledgeable than myself told me how it should be oriented:  
+namely allowing JPL to go through the highly complex and technical drudgery involved 
+in computing the correct geometry.  
+</p>
+<p class="calibre5">
+As a result, a program which, for its purpose, was both simpler and more flexible
+than VMA evolved.  For example, the manual input of orientation data makes 
+it easy to generate views of the Moon as seen in projection, not just from the Earth,
+but from any other arbitrarily selected distant vantage point (such as from over 
+the Moon's north or south poles, or directly over a crater away from the Moon's 
+equator -- tasks that, as far as I know, is not generally possible in VMA). 
+</p>
+<p class="calibre5">
+However, the necessity of having to look up the correct geometry using the JPL on-line
+ephemeris system for each new time being considered soon became rather burdensome; so
+the author again asked if there might be a better way.  After much further investigation
+he discovered that there were computer routines in the public domain for directly 
+interrogating the machine-readable ephemeris files on which the JPL Horizons output is
+based, and also for doing the complex calculations necessary to compute, from the data
+in those files, the exact geometry of the Moon as viewed from the Sun.  Moreover the
+files can be downloaded from JPL, and although they require a moderate amount of disk
+space (about 4 MB for each 50 years of interest) computing solar system positions by reading them
+is not only far more accurate, but actually faster than using the approximation
+schemes found in most ephemeris programs.  Unfortunately the author also discovered
+that there are some very slight yet inexplicable (to him) discrepancies between 
+the lunar geometries returned by JPL Horizons and the equally definitive printed <em class="calibre6">Astronomical Almanac</em>.
+The differences are very slight (at most a few hundredths of a degree in lunar longitude and latitude), 
+and LTVT actually seems to estimate geometries somewhere between the two.  Nonetheless the
+reason for the differences is puzzling.
+</p>
+<p class="calibre5">
+As the result of the addition of this internal capability to estimate the correct
+lunar-solar-earth geometry at any given moment, LTVT has become more similar to VMA,
+yet it retains the original concept of being able to verify the results by manually
+entering the coordinates of the sub-solar and sub-earth points (which completely 
+determine the view) from a reliable outside source such as JPL or the Astronomical Almanac.
+Hence the accuracy of the program in plotting the terminator and determining sun angles
+is limited only by the reliability of the source from which the geometry is obtained.
+</p>
+<p class="calibre5">
+But the program remained something of a kludge, fully understood and operable only by
+its original author.
+</p>
+<p class="calibre5">
+But now, with much encouragement and creative input from Danish pathologist and Moon enthusiast
+Hendrik Bondo, LTVT has evolved into the present product, which we hope retains the
+original quest for great accuracy, yet combines that with an easy to use intuitive 
+bare-bones interface.
+So with all that said, we have chosen to jointly offer LTVT to you, not as a replacement for VMA,
+but as a supplement to that fine product.
+</p>
+<p class="calibre5">
+There may well be other products that are capable of portraying the position of
+the lunar terminator at a particular time with equal accuracy, and perhaps with greater realism.  
+We have not had the patience to try them all. Many are commercial products 
+that cannot be tested thoroughly without purchasing a license. Most also appear
+to have highly complicated user interfaces that would require a considerable
+effort to learn.  The ability in LTVT to manually enter the coordinates of the 
+sub-solar and sub-observer points appears to be unique.  We are not aware of any 
+other product that allows the user to draw an accurate projection of the Moon based 
+on a user-supplied viewing/lighting geometry.
+</p>
+<p class="calibre5">
+We hope you will agree that LTVT is simple, accurate and easy to use.  
+Best of all it is completely free!
+</p>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="TitlePage.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="What_LTVT_can_do.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

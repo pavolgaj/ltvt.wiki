@@ -1,0 +1,951 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The LTVT Main Window</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="AccuracyAndInterpretation.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="FilesMenu.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The LTVT Main Window</h1>
+<p class="calibre5">
+If LTVT is working properly, you should see hints when the mouse is pointed at
+any of the items on the main form, other than the three menus in the upper left
+and the 641x641 pixel image drawing window.  If desired, the image drawing area 
+can be made larger or smaller by dragging the edges of the main window with the
+mouse. The size of the image will be adjusted in accordance with the specified
+Zoom factor:  it will take that number of widths or heights (whichever is less)
+to display the full diameter of the nominal 1737.4 km Moon (or other planet,
+if one is selected). Larger image display areas are convenient, but take longer to refresh.
+</p>
+<p class="calibre5">
+The most important thing to know about the image drawing window is that if you
+left-click the mouse while it is anywhere in this area it will <i class="calibre6">re-center</i>
+the simulated image (without in any way altering the lighting/viewing geometry).
+If you right-click the mouse while in the image area you will get a 
+<a href="ImageRightClickMenu.htm">pop-up menu</a>
+of helpful options that you may wish to use.  It is also important to understand
+that LTVT determines the lighting/viewing geometry from the positions of the
+sub-observer and sub-solar points given in the data entry boxes (if you have downloaded
+an ephemeris file these can be automatically calculated with <b class="calibre12">Compute Geometry</b>); 
+and in the default mode, the image is drawn 
+with the terminator's line of cusps vertical (up and down on the screen). 
+Since the line of cusps is the most natural reference
+when looking at lunar images, this is the usual orientation in which you will see
+representations of the whole Moon at various phases.  However, placing the line of 
+cusps vertically requires a rotation of the image, and for some combinations of sub-observer 
+and sub-solar points (especially near New and Full Moons where the two are nearly parallel 
+and the direction of the line of cusps changes rapidly) this will produce an unfamiliar
+orientation.  
+For those who prefer, LTVT can be made to operate in a 
+<a href="DisplayOptionsForm.htm">Cartographic Mode</a> in which
+the central meridian (the north-south line in the middle) of the whole Moon image is
+forced to run vertical up and down the screen.  
+In this mode the image orientation will be similar to that found in most lunar atlases,
+but the terminator will be shown at an angle determined by how far the Sun is above or
+below the Moon's equator.
+The entire image can also be rotated through an arbitrary angle and/or inverted to exactly match
+a photograph or a view through the telescope eyepiece (see 
+<a href="DisplayOptionsForm.htm">Cartographic Options</a>).
+</p>
+<p class="calibre5">Three menus are available at the top of the window, in the upper left:</p>
+<ul class="calibre10">
+<li class="calibre11"><b class="calibre12"><a href="FilesMenu.htm">Files</a></b></li>
+<ul class="calibre18">
+<li class="calibre11">Provides functions related to disk files, including which will be used
+  	 and searched, and saving the current screen graphic.</li>
+</ul>
+<a name="Tools"></a>
+<li class="calibre11"><b class="calibre12"><a href="ToolsMenu.htm">Tools</a></b></li>
+<ul class="calibre18">
+<li class="calibre11">Also you to customize the drawing parameters and perform several other
+  	 functions.</li>
+</ul>
+<li class="calibre11"><b class="calibre12">Help</b></li>
+<ul class="calibre18">
+<li class="calibre11"><b class="calibre12">User's Guide</b>: opens the present Help file.</li>
+<li class="calibre11"><a href="JPL_EphemerisFiles.htm"><b class="calibre12">Obtaining JPL ephemeris files...</b></a>:
+  	   opens the Help page explaining where on the internet JPL files can be downloaded.</li>
+<li class="calibre11"><a href="ChangingTextureFiles.htm"><b class="calibre12">Obtaining texture files...</b></a>:
+  	   at any one time, LTVT allows a choice of three texture files, which provide 
+  	   graphic coverage of the entire Moon.  This help topic explains
+  	   where additional texture files can be obtained, how they may be modified, and the steps
+  	   necessary to inform LTVT that you want to change files on the next startup.</li>
+<li class="calibre11"><b class="calibre12">About...</b>: gives the Version number of your copy of LTVT, which
+  	   may or may not coincide with the one described in this Help file.</li>
+</ul>
+</ul>
+<a name="Right_Click_Menu"></a>
+<a name="ReferencePoints"></a>
+<p class="calibre5">A number of important additional choices and functions, including measurement and display 
+tools, are available in the right-click 
+<b class="calibre12"><a href="ImageRightClickMenu.htm">pop-up menu</a></b> that appears when one
+right-clicks the mouse as it hovers over the image area.</p>
+<p class="calibre5">The function of the remaining controls is:</p>
+<ul class="calibre10">
+<a name="Current_UT"></a>
+<li class="calibre11"><b class="calibre12">Current UT</b>: sets the date/time selection boxes to
+	the current Universal Time based on your PC's internal clock.  Universal Time is
+	similar to what used to be called Greenwich Mean Time. It <i class="calibre6">does not</i> mean
+	simply the local time expressed on a 24 hour scale. If you live in the continental 
+	United States, due to your 4 to 8 hour offset with respect the Greenwich, the 
+	Universal Time in the evening hours will
+	almost always be one day later than the local calendar date, but the minutes and
+	seconds should agree with your watch. Our reason for making LTVT operate only
+	in Universal Time is explained <a href="Why_UT.htm">elsewhere</a>.  Perhaps it
+	will encourage the many amateurs who are interested in lunar lighting and post
+	their drawings/photos on the web to always clearly label then with the Universal Date/Time.
+	Clicking <b class="calibre12">Current UT</b> will automatically re-compute the viewing
+	geometry and update the current map.
+	</li>
+
+<br class="calibre3"/>
+<a name="Date_Time"></a>
+<li class="calibre11"><b class="calibre12">Date and Time Spin-boxes</b>: these allow you to enter the
+	date and time for which you want a simulation of the terminator position.  Please
+	note that they are not essential for the operation of LTVT.  You may well wish
+	to view the simulated Moon from a manually entered geometry, or you may have the
+	coordinates of the sub-earth and sub-solar points from some other source, such
+	as <i class="calibre6"><a href="JPL_Horizons.htm">JPL Horizons</a></i> or the <i class="calibre6">Astronomical Almanac</i>. In such cases the date/time
+	in these boxes is ignored.  We have mixed emotions about displaying the seconds
+	because it gives things a false sense of precision.  Amateur lunar observations
+	are seldom timed that precisely, and from a practical point of view, changes in
+	lunar lighting are rarely perceptible over time scales of less than many minutes.
+	For your convenience, if you begin to manually enter a time, the previous entry
+	will be automatically rounded to the nearest whole minute.  This effectively makes 
+	it an hour-minutes entry, although you can set the seconds if you wish to.
+	Manually changing the date/time has no effect until you click the <b class="calibre12">Compute Geometry</b>
+	button.  The date setting spin-boxes are a standard Windows operating system
+	control, and because of limitations in its design, it may prove impossible to set 
+	it to certain dates (especially those prior to 1752). If this is a problem, press
+	the <b class="calibre12">ESC</b> key on the keyboard while the date setting spin-boxes are highlighted.  
+	This will bring up a <a href="SetYearForm.htm"><b class="calibre12">Set Year</b></a> dialog window
+	which you to specify the year in a simple numeric input box, whose contents
+	will be transfered to the date setting control. 
+  	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="Set_Location"></a>
+<li class="calibre11"><a href="SetLocationForm.htm"><b class="calibre12">Change Location</b></a>: clicking
+  	this button will open a new form allowing you to specify the observer's location on Earth.
+  	When you first start LTVT, the longitude will, by default, be set to (0,0), a
+  	location in the Atlantic Ocean south of Ghana.  Since LTVT displays the altitude of
+  	the Moon and Sun above the local horizontal (which is different at every location on
+  	Earth), you probably want to enter something closer to your actual location.  Note that
+  	LTVT, like <a href="JPL_Horizons.htm">JPL Horizons</a> regards positions <i class="calibre6">east</i> of Greenwich as <i class="calibre6">positive</i>.
+  	If you live anywhere in the Western hemisphere you will want to enter your longitude
+  	as a <i class="calibre6">negative</i> number to indicate that it is <i class="calibre6">west</i> of Greenwich.
+  	You can also enter your location "above sea level" (more precisely above the geodetic ellipsoid),
+  	but this is almost totally irrelevant to lunar observations:  changes in position of
+  	many kilometers are required to produce an perceptible change in parallax.  Like the
+  	date/time, the observer location is important <i class="calibre6">only</i> if you are asking LTVT to
+  	compute the lunar geometry.  Even then, the observer's location has no effect on the
+  	position of the terminator relative to the lunar surface features.  That is determined solely
+  	by the coordinates of the sub-solar point.  At a given moment, everyone on Earth sees
+  	the same lighting conditions on the Moon, but we each see it from a slightly different
+  	perspective as reflected by slight differences in the sub-observer point (which defines
+  	the selenographic longitude and latitude of the center of the apparent lunar disk as
+  	seen from our vantage point).  The <b class="calibre12">Change Location</b> button also gives
+  	you an option to select a geocentric mode of calculation.  In this mode, the lunar
+  	geometry is computed for an imaginary observer at the center of a transparent Earth.
+  	If you make a change in the current location, LTVT will automatically re-compute the viewing
+	geometry and update the current map. It is also possible to copy locations on Earth
+	from a drop down list.  This list appears if and only if LTVT is able to find a 
+	file with the name specified in the <a href="ChangingFilenames.htm">
+<b class="calibre12">Change external file associations...</b></a> panel.  The default name is
+	Observatory_list.txt, and a prototype file is included in the full distribution package.
+	To add, remove, or modify locations simply open this file with any plain text
+	processor, such as NotePad or WordPad.  The format is explained in the header 
+	section of the prototype file.
+		</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="Compute_Geometry"></a>
+<li class="calibre11"><b class="calibre12">Compute Geometry</b>: clicking
+  	this button tells LTVT to determine the locations of the sub-observer and sub-solar
+  	points based on the date/time and observer location you have entered. The results will
+  	be displayed in the appropriate boxes, and image will be automatically updated.  LTVT
+  	also computes several items which are displayed in the panels along the right side of
+  	the screen.   
+	</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="SubObserver_Location"></a>
+<a name="SubSolar_Location"></a>
+<li class="calibre11"><b class="calibre12">Geometry Inputs and Outputs</b>: the projected
+	view of the Moon from a distant point is determined <i class="calibre6">totally</i> by the coordinates
+	of these two points.  You can explore the Moon and invent various lighting scenarios
+	by entering the values manually, or you can have LTVT evaluate them for you by
+	clicking <b class="calibre12">Compute Geometry</b>.  The initial view created by LTVT is
+	always centered over the longitude and latitude of the sub-observer point, that is,
+	the center of the projected disk.  The specific inputs and outputs are:
+    <ul class="calibre18">
+<li class="calibre11"><b class="calibre12">Sub-observer Point</b>: specifies the center point of the projection
+        in terms of "planetocentric" longitude and latitude on the object being
+        depicted.  The view looks directly down on the object from over this point,
+        looking towards the object's center. The values in these boxes can be
+        manually set or automatically computed with <strong class="calibre12">Compute Geometry</strong> 
+        (based on the currently-specified Date, Time and Observer Location).</li>
+<li class="calibre11"><b class="calibre12">Sub-solar Point</b>: specifies the point in planetocentric longitude 
+        and latitude where a line drawn from the object's center to the Sun would
+        interest the surface.  The Sun is directly above this point. The values in these boxes can be
+        manually set or automatically computed with <strong class="calibre12">Compute Geometry</strong> 
+        (based on the currently-specified Date and Time).</li>
+<li class="calibre11"><b class="calibre12">DEM-related controls</b>: The following controls apply <em class="calibre6">only</em> 
+        when the <a href="About_DEM_files.htm">DEM</a> button is clicked in the 
+        <strong class="calibre12">Moon Display</strong> section (see below).
+<a name="DEMin3D"></a>
+<ul class="calibre19">
+<li class="calibre11"><b class="calibre12">Display in 3D</b>: most LTVT images represent the Moon as if it
+            were a "flat" sphere (all features at the same radius from the center).  
+            If this box is checked, the <strong class="calibre12">DEM</strong> button will 
+            create the simulations in three dimensions, 
+            with features projected to their correct heights (possibly outside the nominal
+            lunar radius) and tall foreground features hiding lower, more distant ones from view.
+            The mouse readout, after drawing such an image, will also display the longitude,
+            latitude and height of the point in the DEM used for drawing the current pixel.
+            Note that 3D simulations take longer to compute than 2D ("flat" sphere) ones,
+            because the visibility of each pixel has to be evaluated by testing for the
+            possibility of features in its way.</li>
+<li class="calibre11"><b class="calibre12">Norm</b>: In drawing DEM's, treats the Sun in the "normal" way: 
+              that is as a point source of light in the direction specified by the
+              sub-solar point (its geometric center).  This is only an approximation
+              to the actual lighting produced by the finite-sized Sun seen from the
+              planet's surface.</li>
+<li class="calibre11"><b class="calibre12">Hi</b>: In drawing DEM's, treats the Sun as a point source of light
+              at its upper limb.  In the resulting simulations this produces illumination
+              at every point with any sunlight falling upon it.  This is an appropriate
+              choice for determining the moment at which an object will first or
+              last be visible.</li>
+<li class="calibre11"><b class="calibre12">Lo</b>: In drawing DEM's, treats the Sun as a point source of light
+              at its lower limb.  In the resulting simulations this produces illumination
+              only at points from which the entire Sun is visible.  This can be used
+              for determining the moment at which an object will first or last be fully 
+              illuminated, although the brightness will be greater when the Sun is higher.</li>
+<li class="calibre11"><b class="calibre12">Const</b>: When this radio button is selected, the normal sub-solar
+              longitude and latitude input boxes turn into solar azimuth and elevation inputs, 
+              which, in drawing DEM's, are used to create a special "artifical" illumination
+              with the same light source azimuth and elevation at each surface point.  
+              This can be useful for visualizing the surface topography.  The current
+              values of the azimuth and elevation and the center of the image can be
+              automatically be determined by clicking <strong class="calibre12">Compute Geometry</strong>
+              and then selecting the <strong class="calibre12">Const</strong> radio button.  Cycling between 
+              the <strong class="calibre12">Const</strong> and other radio buttons will compute, if possible, 
+              a sub-solar longitude and latitude consistent with the specified 
+             sun angle and azimuth at the center of the current image, and vice versa. The constant 
+             solar azimuth is normally reckoned with respect to meridians of constant longitude 
+             (that is, clockwise with respect to the direction to the Moon's north pole). If the 
+             constant solar azimuth is manually set to "999" the simulation will be drawn with the
+             azimuth everywhere radially outward from the sub-observer point.  A setting of "-999"
+             will produce a lighting radially inward towards the sub-observer point.  </li>
+</ul>
+</li>
+<li class="calibre11"><b class="calibre12">Additional outputs</b>: 
+        <ul class="calibre19">
+<li class="calibre11"><strong class="calibre12">Positions and sizes in sky</strong>: the altitude and azimuth 
+          of the target planet and Sun, as seen in the observer's sky, are given 
+          along with the target planet's apparent angular diameter (computed, in the 
+          case of the Moon for a 1737.4 km diameter sphere at the
+        	Moon's distance from the observer).  Altitudes are measured
+        	from the local horizontal, which depending on your topography, may differ from the
+        	horizon (defined by distant features).  Very technically speaking, the altitudes refered to
+        	here are measured from the plane tangent to the local geodetic ellipsoid, while azimuths are
+        	measured clockwise from geodetic north (again not quite the same as the north of a compass).
+        	Altitudes are not displayed when LTVT is in the geocentric mode, since the horizon is
+        	not defined in that case.</li>
+<li class="calibre11"><strong class="calibre12">Lighting parameters</strong>:Below the sub-observer and sub-solar input/output 
+      	boxes you will see the Sun's position as
+      	seen from the Moon (or other target planet) turned into something, much beloved by lunar scientists, called the 
+      	"colongitude".  This is simply 90° minus the true longitude of the subsolar point expressed
+      	on a scale of 0 to 360°.  Because colongitude is a rather non-intuitive
+      	concept and difficult for even experienced lunar observers to relate to their
+      	visual experiences we also list what we call the morning (MT) and evening terminators (ET).
+      	These are obtained by adding or subtracting 90° from the sub-solar longitude
+      	and expressing the result on the more familiar scale of 180° West to 180° East.
+      	The MT and ET correspond roughly to the longitudes at the Moon's equator where the
+      	Sun is rising and setting.  Finally we list the percentage of the projected lunar disk
+      	illuminated by sunlight (assuming the Moon was a perfect sphere).  This is one of
+      	several measures used to express the lunar phase.  The percent illumination is <i class="calibre6">not</i> the same
+      	for every observer on Earth because, due to differences in parallax some of us see a little
+      	more to one side or the other.  You may think that calculating this percentage
+      	requires some complicated math, but it is actually exactly equal to the fraction
+      	of the Moon's horizontal diameter covered by sunlight.  That is, you can simply lay
+      	a straightedge along the horizontal diameter and compare the length of the illuminated
+      	line to the total length from limb to limb.  Sometimes people are interested in a
+      	parameter called the Moon's "elongation" -- the angular separation between the center
+      	of the Moon and the center of the Sun as seen by the observer.  Although the 
+      	percent illumination (PI) actually depends on the slightly different angle between 
+      	the Sun and observer as seen from the Moon (the "phase angle"), the elongation can
+      	be estimated from PI using the following approximate formula:
+      	<blockquote class="calibre20">Elongation (degrees) = ArcCosine(1 - PI/50)</blockquote>
+      	which is most accurate when the elongation is near the critical values of 0 
+      	(solar elipse = perfect "New" Moon) or 180° (lunar eclipse or perfect "Full" Moon).
+      	The exact elongation is displayed as part of the mouse readout when one asks
+      	for the <a href="EarthViewer.htm">optional view</a> of the Earth as seen from the Moon. 
+      	Note that if you change the sub-observer and sub-solar points, the lighting
+      	parameters will not be updated until you create a new image by clicking 
+      	one of the buttons in the <b class="calibre12">Moon Display</b> section.
+      	
+              </li>
+</ul>
+</li>
+</ul>
+</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="MoonDisplay"></a>
+<li class="calibre11"><b class="calibre12">Moon Display</b>: this set of boxes contains a number of controls
+	that can be adjusted to modify how a particular lighting/viewing geometry is displayed.
+	In addition, the caption at the top of the box indicates which of the several
+	possible <a href="DisplayOptionsForm.htm">orientation modes</a> is currently
+	in use, and whether the image is inverted.  For example, in <strong class="calibre12">Cartographic</strong> 
+	mode images are normally rendered with the Moon's north pole at the top, but
+	this can be altered by requesting an additional rotation in the box below,
+	or by inverting the image.
+<br class="calibre3"/>
+<p class="calibre5">
+<em class="calibre6">Note: when using LTVT to view the optional <a href="EarthViewer.htm">image of the Earth</a> 
+(with the Moon's position projected onto it), the choice of Texture in this panel, 
+and the <strong class="calibre12">Zoom</strong>, <strong class="calibre12">Rotation</strong> and <strong class="calibre12">Grid</strong> 
+settings have no effect on the appearance of the image; but the  <strong class="calibre12">Gamma</strong> 
+control can be used to alter its brightness and contrast.  The <strong class="calibre12">Overlay Dots</strong> 
+function is also available, but if the current <a href="LunarFeatureFile.htm">dot file</a> 
+is a list of lunar features, the result will not be very meaningful:  one will simply 
+be placing dots at the terrestrial positions which by chance happen to have the same 
+geographic coordinates as the lunar features.</em>
+</p>
+<br class="calibre3"/>
+<ul class="calibre18">
+<a name="Feature_Threshold"></a>
+<li class="calibre11"><b class="calibre12">Feature Threshold Size</b>: This setting is used in conjunction with
+		LTVT's ability to plot/overlay dots representing the location of items
+		specified in a <a href="LunarFeatureFile.htm">Dot File</a>, This is normally
+		the <a href="LunarFeatureFile.htm">IAU-USGS list of named lunar features</a>, 
+		but it can be used to represent many other kinds of data. 
+		You can easily change the Dot File with the 
+		<a href="ChangingFilenames.htm">Tools...Change External File Associations...</a> menu. 
+		All Dot Files currently consist of entries specifying
+		a lunar position, a name, a numeric data value of some kind, and, optionally, 
+		a feature type code telling LTVT how to interpret the numeric value.  In the
+		case of the <a href="LunarFeatureFile.htm">IAU-USGS list</a> of named lunar features
+		the numeric value is the size of the feature in kilometers (for craters this 
+		is the diameter).  In the 1994 Unified Lunar Control Network list, the numeric
+		value is the radial position of the point relative to the Moon's center (its "elevation"),
+		also in kilometers.  But the convention may not be obvious.  For the
+		current Clementine Altimeter file the altitude (in meters relative to a 1738 km
+		radius reference sphere) is used as a dot "name", and the numeric value is the
+		revolution number of the orbit in which the data were collected. You are also
+		quite free to prepare Dot Files of your own, such as ones representing features or
+		parameters of special interest to you.  
+		In any event
+		the <b class="calibre12">Feature Threshold Size</b> box is used to selectively plot entries on the
+		basis of the numeric value associated with them in the Dot File.
+      Indicate the size you want, and then click either <b class="calibre12">Dots</b> or <b class="calibre12">Overlay Dots</b>.  
+      All the features 
+		that exceed the threshold size (and are visible in the current view) will be plotted.
+		LTVT remembers the names and numbers associated with the features as it plots them, so you
+		can identify any of the plotted features by pointing the mouse directly at the dot (the dots
+		are actually tiny + marks).  The name will be displayed towards the bottom of the screen.
+		To erase the dots and eliminate the names from the computer's memory click the 
+		<b class="calibre12">Texture</b> button.  LTVT can <i class="calibre6">only</i> identify features currently represented
+		by dots, but you can easily plot a dot for every feature in the Dot File by setting the 
+		<b class="calibre12">Feature Threshold Size</b> to zero. The default threshold of -1 has a special meaning: 
+		it tells LTVT to plot only those features specially flagged in the
+		<a href="LunarFeatureFile.htm">Named Lunar Features File</a>.  See that topic for how to
+		"flag" a feature for display when the threshold is set to -1.
+		</li>
+<a name="Circles"></a>
+<li class="calibre11"><b class="calibre12">Draw circles</b>: check this box if you want LTVT to draw circles
+      around the feature dots.  The circles represent the feature diameters, and 
+      will be drawn if and only if LTVT is able to find single number representing
+      a valid diameter (in kilometers) in the numeric field of the 
+      <a href="LunarFeatureFile.htm">Dot File</a>. The circles are drawn on a
+      fixed radius spherical surface, and because of projection effects will 
+      usually appear as ellipses. The color in which the circles
+      are drawn will be that specified in the <a href="ModifyLabels.htm">Dot/Label Preferences</a> 
+      menu.  Please note that circles <i class="calibre6">will not</i> be drawn if you are plotting
+      dots from the 1994 or 2004 Lunar Control Networks.  That is because those
+      data sets do not contain feature diameter information. Also, LTVT is unable
+      to draw cicles in cases where the numeric entry is in an odd form, such as
+      6x12 km in the GLR Dome Catalog.  This presumably indicates an elliptical
+      shape, but LTVT cannot draw it because, among other things, it does not
+      know the orientation of the ellipse.  You <i class="calibre6">can</i> ask
+      for circles with something like a crater depth file, but in that case the
+      size of the circles will indicate the depth rather than the diameter (i.e., 
+      whatever data is in the numeric field of the dot file).  
+      </li>
+<a name="MarkCenter"></a>
+<li class="calibre11"><b class="calibre12">Mark center</b>: check this box to place a plus-mark at the center
+      of the image when it is refreshed. The mark is drawn in the style of the
+      current Reference Mark, which can be modified by means of the 
+      <a href="ModifyLabels.htm">Dot/Label Preferences</a> menu.  This mark is
+      helpful for making small adjustments to the image centering by clicking the
+      mouse (and thereby refreshing the image) with the cursor set slightly to
+      one side or another.  One can also use this as the starting point for
+      modifying image centering using the X-Y capability of the <a href="GotoForm.htm">GoTo menu</a>.
+      To do this, place the cursor on the center mark, right-click the mouse,
+      and select "Go to location, mark, or create aerial view".  In the
+      <a href="GotoForm.htm">GoTo menu</a> select the "X-Y" tab, click the button
+      to redraw the image (it shouldn't move), then follow the directions to change 
+      the X-Y centering in small increments.
+      </li>
+<a name="Dots"></a>
+<a name="Texture"></a>
+<a name="DEM"></a>
+<a name="Overlay_Dots"></a>
+<li class="calibre11"><b class="calibre12">Dots</b>, <b class="calibre12">Texture</b>, <b class="calibre12">DEM</b>, and <b class="calibre12">Overlay Dots</b>:  these
+		are the fundamental buttons for telling LTVT you wish to create a simulated image.  <b class="calibre12">Dots</b>
+		portrays the positions of the named features on a stylized background.
+		<b class="calibre12">Texture</b> creates an image using the background image
+		selected by the radio buttons below it. <b class="calibre12">DEM</b> simulates the appearance
+		of the Moon using a <a href="About_DEM_files.htm">Digital Elevation Model</a> 
+		(DEM) of heights on the lunar surface, either with the pattern of light and
+		shadow projected onto a constant radius ("flat") sphere or in three dimensions
+		if the <strong class="calibre12">Display DEM in 3D</strong> box is checked. While the DEM
+		calculation is a progress, an <strong class="calibre12">Abort</strong> button will be visible
+		and can be used to terminate the calculation (yielding a partial image).
+		If the DEM file specified in the <a href="DemOptionsForm.htm">DEM Options</a> 
+		form has not yet been loaded into memory, it will be loaded the first time the
+		<strong class="calibre12">DEM</strong> button is clicked.  If that process is aborted, no DEM
+		data will be loaded.  After a successful DEM load, the height of the feature
+		at the current mouse point will be displayed (<a href="MouseOptionsForm.htm">if requested</a>) 
+		in the mouseover information box in the lower right of the screen.
+		Clicking <b class="calibre12">Texture</b> or <b class="calibre12">DEM</b> does not draw dots nor allow you to 
+		immediately identify features. To do that click <b class="calibre12">Overlay Dots</b>.
+		The dots will then appear on top of the simulated image and you can then
+		identify any of them by pointing the mouse directly at the dot.  The named feature
+      dots are drawn using the following default color scheme:
+
+        <ol class="calibre21">
+<li class="calibre11">Red: craters with diameter greater than 100 km.</li>
+<li class="calibre11">Light green: craters with diameter greater than 50 km but less than or equal to 100 km.</li>
+<li class="calibre11">Blue: craters with diameter less than or equal to 50 km.</li>
+<li class="calibre11">Yellow: all named features that are not craters.</li>
+</ol>
+        
+       This scheme may be altered to taste with the 
+       <a href="ModifyLabels.htm">Tools...Change Dot/Label Preferences...</a> menu.
+       
+       You can also, at any time, identify nearest feature with a <a href="ImageRightClickMenu.htm">right-click</a> of 
+       the mouse.
+
+		</li>
+<a name="Abort"></a>
+<li class="calibre11"><b class="calibre12">Abort</b>:
+		this button (and sometimes a "progress bar") appear during certain time-consuming operations,
+		such as loading a large DEM file into memory.  Clicking the button will halt the operation. 
+		</li>
+<a name="Label"></a>
+<li class="calibre11"><b class="calibre12">Label</b>:
+		if there are dots in the current view (whether visible or not) you should see this button. Click it
+      to add a text label next to each dot giving the feature name and (if you request) its
+      size.  The names and dimensions are those listed in the <a href="LunarFeatureFile.htm">Named Lunar Features File</a>.
+      You can control the font, content and placement of the labels by selecting
+      <a href="ModifyLabels.htm">Tools...Change dot/labels preferences...</a> 
+      in the Main Menu.  
+		</li>
+<a name="ReferenceMapSelectors"></a>
+<li class="calibre11">
+<b class="calibre12">Background Image Selector Buttons</b>:
+      This set of radio buttons is used to select the intensity map that will be
+      used for creating a simulated lunar image when the <b class="calibre12">Texture</b> button is
+      clicked.  The first three buttons are normally used for a low-resolution
+      shaded relief map, a high resolution shaded relief map, and the Clementine
+      photo mosaic, but both the names and the files connected with them can be 
+      altered using the 
+      <a href="ChangingFilenames.htm">Tools...Change External File Associations</a> 
+      menu.
+      If you use the <a href="CalibratedPhotoSelection_Form.htm">Files...Load a Calibrated Photo</a>
+      option, a fourth radio button will appear with the name of the loaded image
+      file.
+      If you use the <a href="LTO_Viewer.htm"><b class="calibre12">Open an LTO Chart...</b></a>
+      option, and transfer that image into LTVT, a fifth radio button will appear,
+      again with the name of the loaded image
+      file.
+      The radio button captions can appear in either gray or black type.  Gray
+      type indicates the associated texture has not yet been loaded (a process that
+      can take several seconds).  Black indicates the texture has been loaded, and
+      that it is therefore ready for immediate use.
+      </li>
+<a name="Gamma"></a>
+<li class="calibre11"><b class="calibre12">Gamma</b>:
+		The value in this box affects the brightness and contrast of the image drawn
+		in the main LTVT window.  The default value is one, and this gives a normal 
+		un-doctored image. A value of
+		zero reduces the entire image to blackness.  Values larger than one are 
+		effective at bringing out detail in the shadow areas.  Try a value of 2, 3 or higher
+		and you will be amazed at how much detail can be seen beyond what looks like the
+		terminator in most photos.
+		</li>
+<a name="Zoom"></a>
+<li class="calibre11"><b class="calibre12">Zoom</b>:
+		the value in this box determines the size of the rendered image.  When the
+		Zoom is set = 1 (the default) the apparent lunar diameter just fills the 641x641 pixel
+		image box.  A value larger than 1 will increase the size of the image, while a
+		value less than one will make it smaller. There is no limit to range of zoom
+		values you can enter.  Note that if you have lots of photos taken at a fixed focal
+      length (magnification) it should be possible to find a Zoom setting that will rather
+      closely match your average image scale (the actual scale will vary a little from
+      night to night depending on the varying distance to the Moon).
+		</li>
+<a name="Rotation"></a>
+<li class="calibre11"><b class="calibre12">Rot</b> (additional rotation angle):
+      The basic settings for how you want the image oriented are set in a separate
+      <a href="DisplayOptionsForm.htm">Cartographic Options</a> menu.  
+      Despite these settings, the LTVT image will probably not precisely match
+      the orientation of any particular photograph or visual observation because of the additional variables
+      of how the telescope is mounted and how the camera or eye is situated while looking through
+      the eyepiece.  
+      These both introduce completely arbitrary rotations of the entire lunar image.
+      To mimic this, LTVT allows you to specify an additional angle (in degrees) through
+      which you want the simulated image to be rotated.
+      The basic orientation of your map depends on whether you are operating in the north-up lunar
+      atlas mode or in the line-of-cusps vertical mode.
+      The additional rotation is applied <b class="calibre12">after</b> LTVT has determined the correct 
+      orientation in the absence of the additional rotation, and <b class="calibre12">before</b> the 
+      inversions (if requested in the Cartographic Options menu) are applied.  
+      A positive angle requests a clockwise rotation of a non-inverted image, 
+      while a negative angle rotates the image counterclockwise.  
+
+      <p class="calibre5">
+      Note: the additional rotation is performed about the center of the whole Moon image.
+      If you have zoomed in on an off-axis feature, the rotation may shift the features of
+      interest out of the field.
+      Use the <a href="GotoForm.htm">Go to...</a> form to put them back in the center of the field
+      (select <b class="calibre12">Center On</b>).
+      Alternatively, after changing the setting in the <b class="calibre12">Rot</b> box, right click
+      in the middle of the current image and select <a href="GotoForm.htm">Go to...Center On</a>.
+      This will redraw the Dot or Texture map about the requested center with the new
+      rotation angle.
+      </p>
+</li>
+<a name="Grid"></a>
+<li class="calibre11"><b class="calibre12">Grid</b>: Setting this box to a non-zero decimal value will instruct
+      LTVT to overlay a coordinate grid (lines of constant lunar longitude and latitude) 
+      on the Dot or Texture image. The number in the box will be used as the spacing 
+      (in degrees) for both longitude and latitude. It does not have to be an "even"
+      number.  The lines of constant longitude 
+      are drawn starting at the central meridian (longitude = 0) and proceed in the
+      specified steps to the east.  The lines of latitude start at the equator (latitude = 0)
+      and proceed north and south.  The color of the grid is set in the
+      <a href="DisplayOptionsForm.htm">Cartographic Options</a> menu.
+      LTVT makes no effort to label the grid lines, in part because it has no
+      idea where you would like the labels to be placed.  You can easily determine
+      the longitude or latitude the lines represent by pointing the mouse at them and
+      examining the readout.  If you wish to label the grid lines on a saved image
+      you can do so with any photo-processing software.
+      </li>
+<a name="Reset"></a>
+<li class="calibre11"><b class="calibre12">Reset</b>:
+		clicking this button automatically resets the <b class="calibre12">X-Y Center</b> to (0,0),
+		the <b class="calibre12">Gamma</b> and <b class="calibre12">Zoom</b> to 1,
+		the <b class="calibre12">Feature Threshold Size</b> to -1 (flagged features only), and redraws the
+		image with the current lighting/viewing geometry and an optional rotation angle of zero.
+		</li>
+</ul>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="MousePosition"></a>
+</li><li class="calibre11"><b class="calibre12">Mouse Position panel</b>:
+		it is in this box that you will see various information displayed as you
+		move the mouse around the image.  Among the items displayed are the selenographic longitude and
+		latitude of the mouse point and the altitude and azimuth of the Sun as seen from that point
+		on the Moon. The caption line at the top of the box gives the X (horizontal) position of the cursor
+		on the screen on a scale where the full Moon would range from -1 (left) to +1 (right, and the Y 
+		(vertical) position from +1 (top) to -1 (bottom).  For lunar images this is follwed by the 
+		map zone corresponding to the current mouse point, first in the IAU-approved LAC/LTO format and, 
+		if the mouse is positioned on the Moon's Earthward side, the Rükl Sheet number (after the letter
+		"R") -- see the <a href="GotoForm.htm">GoTo Form</a> for details. 
+		if there are dots visible in the display (as after <strong class="calibre12">Overlay Dots</strong>), 
+		and the mouse is pointed near one, you will see the name, type and dimensions of the
+		feature displayed near the bottom of this panel.
+		Additional information can be displayed above this in accordance with your
+		selections in the <a href="MouseOptionsForm.htm">Mouse Options</a> menu.
+		The default is to display the elevation of the Moon's surface at the current 
+		longitude and and latitude as read from the <a href="DemOptionsForm.htm">Digital Elevation Model</a> file;
+		but this occurs only after such a file has been loaded into memory by clicking
+		the <a href="#DEM">DEM</a> button to request a simulation.
+		For example, if you have set a Reference Point, you will see the distance and bearing of the
+		the mouse from it, as measured on a great circle; and if you are measuring elevation differences 
+		on the basis of shadow lengths, the resuls will appear here.  
+		<p class="calibre5">
+      When using LTVT to view the optional <a href="EarthViewer.htm">image of the Earth</a> 
+      (with the Moon's position projected onto it), a completely different set of information
+      will appear in this box. The caption line at the top of the box will give the geographic
+      longitude and latitude of the Earth texture pixel at which the mouse is pointed.
+      The following lines give the altitude and azimuth of the Sun and Moon,
+      the Moon's librations in longitude and latitude and angular diameter,
+      the angular distance between the centers of the Sun and Moon (the "elongation"), 
+      and the Moon's theoretical percent illumination, all as seen by a sea level 
+      observer at the indicated point.
+		</p>
+</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="Save_Image"></a>
+<li class="calibre11"><b class="calibre12">Save Image</b>: this button opens a dialog for saving
+  	   an annotated copy of the current image to disk.  The annotation consists of lines added
+  	   to the top and bottom of the image you see on the screen.  The top line(s) specify the
+  	   geometry used for generating the view (sub-observer and sub-solar points, centering and zoom)
+  	   and identify the version of LTVT that was used for generating the image.
+  	   If the geometry was estimated from a user-specified date/time then a line at the bottom indicates
+  	   the assumed observer location and timing.  The file name used for drawing the texture is also
+  	   indicated, and in the case of DEM-based renderings <a href="DemOptionsForm.htm">information</a> related to the photometric model
+  	   and adjustments in step size or contrast that may have been made. In some cases, such as when making a basemap of simulated images for a lunar mosaic, you
+  	   may wish to suppress the annotations. Annotations may be suppressed using a checkbox 
+  	   in the <a href="ModifyLabels.htm">Tools...Change dot/label preferences...</a> menu. 
+  	   Images can be saved as .bmp or .jpg files. 
+  	   Although it produces a much larger file size, the Windows bitmap format is 
+  	   recommended because it exactly preserves the colors 
+  	   and resolution as seen on the screen.  
+<br class="calibre3"/>
+<br class="calibre3"/>
+  	   Although the large size of the .bmp files can be avoided by asking LTVT to save images
+  	   in JPEG format, the results will not be as good. Choosing the .jpg option
+  	   reduces the file size by a factor of about six (from about 1200 kb 
+  	   to 200 kb for a typical 641x641 pixel texture map),
+  	   but the colors will be muted and the fine details blurred (especially 
+  	   noticeable as smudged labels).
+  	   A better way to reduce the file size without losing quality is to save the 
+  	   image in .bmp format, then use the Windows Picture and Fax Viewer to convert
+  	   it to a more compact form.  To use the Picture and Fax Viewer for this purpose,
+  	   right click on the LTVT-generated .bmp file and choose "Preview".  
+  	   Then click on the floppy disk and icon and ask the Picture and Fax Viewer to re-save
+  	   the image in either the PNG or TIF format.  This will give a file size about one-third
+  	   that of the .bmp with no loss of quality.  
+  	   For those lucky enough to have Adobe Photoshop,
+  	   opening the LTVT-created .bmp file and re-saving it in JPEG format with a quality setting
+  	   of 6 (High) will result in a file approximately one-fifth the size of the original .bmp with
+  	   no discernable loss of quality.  Photoshop seems to have a unique capability of producing these
+  	   small, clean JPEG files. The Quality 6 setting seems about optimum: JPEG files created
+  	   with higher settings are larger, but look no better; those created with lower settings are 
+  	   smaller, but their resolution is noticeably degraded.  Unfortunately, 
+  	   the free Windows Picture and Fax Viewer, and LTVT itself, are much less 
+  	   successful than Photoshop at creating accurate JPEG versions of the LTVT screens,
+  	   even when the maximum quality is requested.
+<br class="calibre3"/>
+<br class="calibre3"/>
+      The identical <b class="calibre12">Save Image</b> function can be accessed from the main window
+      menu bar under <i class="calibre6"><b class="calibre12">Files...Save Image...</b></i>.  This method has
+      the advantage that, like all menu items, it can be activated without using 
+      the mouse.  The keyboard shortcut for this particular funciton is 
+      <i class="calibre6"><b class="calibre12">ALT-F-I</b></i> (which will cause the menu options to appear).
+  	   </li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="Predict"></a>
+<li class="calibre11"><a href="MoonEventPredictorForm.htm"><b class="calibre12">Predict</b></a>: opens what is,
+  	   in a sense, a completely separate program for tabulating past and present times at which the
+  	   lunar lighting conditions match a certain specification.  The form his pre-filled to correspond
+  	   to the current simulated image, but you are free to edit these data to request a tabulation of
+  	   dates/times similar to any specification.</li>
+<br class="calibre3"/>
+<br class="calibre3"/>
+<a name="Search_for_Photos"></a>
+<li class="calibre11"><b class="calibre12">Find Photos</b>:
+      this is the same as the <a href="FilesMenu.htm#LoadPhoto"><b class="calibre12">Files...Load a calibrated photo...</b></a> option in
+      the menu bar, with the exception that the <b class="calibre12">Sort</b> and <b class="calibre12">Filter List</b>
+      boxes are automatically check in the 
+      <a href="CalibratedPhotoSelection_Form.htm"><b class="calibre12">Calibrated Photo Selector</b></a> form.
+      As a result, clicking this button will give a list of all calibrated photos
+      that portray the object at the center of the current main window view,
+      sorted in order of descending sun angle.  If you select one of those photos
+      it will replace the previously selected user-calibrated photo (if any).
+      Note that this button will produce an error message if you have not created
+      a file with photo calibration data.
+		</li>
+
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="AccuracyAndInterpretation.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="FilesMenu.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

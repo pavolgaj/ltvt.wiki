@@ -1,0 +1,378 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Files Menu</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="MainForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="ChangingFilenames.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Files Menu</h1>
+<p class="calibre5">The choices provided in the <b class="calibre12">Files menu</b> in the upper left margin of
+the <a href="MainForm.htm">Main Screen</a> are as follows:</p>
+<ul class="calibre10">
+<li class="calibre11"><a href="ChangingFilenames.htm"><b class="calibre12">Change external file associations...</b></a>: opens
+  	   a new form that lets you check/modify the external files used by LTVT. </li>
+<li class="calibre11"><a href="LTO_Viewer.htm"><b class="calibre12">Open an LTO/LAC Chart...</b></a>: 
+  	   allows you to view, and optionally open for analysis in the main window,
+  	   high precision Apollo-era topographic maps of selected regions of the Moon
+  	   as well as the earlier and less detailed/accurate Lunar Astronautical Charts and 
+  	   the Geologic Atlas of the Moon (the maps must first be downloaded from the 
+  	   Lunar and Planetary Institute <a href="http://www.lpi.usra.edu/resources/mapcatalog/" target="_blank" title="Open website in new window">Map Catalog</a> website).
+  	   A very simple calibration is needed to load these maps. Since the data are
+  	   not stored, it needs to be repeated each time a map is loaded from disk.
+  	   High resolution segments of Clementine data downloaded from the 
+  	   <a href="http://pdsmaps.wr.usgs.gov/PDS/public/explorer/html/moonpick.htm" title="Open PDS site in a web browser window" target="_blank">PDS Map-a-Planet</a>
+      site in <b class="calibre12"><i class="calibre6">Mercator</i></b> projection can also be loaded into LTVT
+      by this route.</li>
+<li class="calibre11"><a href="PhotoCalibration_Form.htm"><b class="calibre12">Calibrate a user photo...</b></a>: 
+  	   allows you to save settings permitting any Earth-based lunar image to
+  	   be loaded as a texture for measurement and analysis in LTVT.  This can
+  	   also be used for calibrating other images that are equivalent to an
+  	   Earth-based photo. For example, pages from lunar atlases plotted in what is
+  	   called an orthographic projection.  Rükl's Atlas and the 
+  	   <a href="http://www.glrgroup.org/domes/lunardomes.htm" target="_blank" title="Open website in new window">Lunar Quadrant Maps</a>
+  	   from the Lunar and Planetary Lab are two well known examples in this format,
+  	   as is <a href="http://www.lpod.org/cwm/Maps-AtlasStuff/Neison/1876-Neison-indexmap.htm" target="_blank" title="Open website in new window">Neison's 1876 Map of the Moon</a>.</li>
+<li class="calibre11"><a href="SatellitePhotoCalibration_Form.htm"><b class="calibre12">Calibrate a satellite photo...</b></a>: 
+  	   provides the same functionality for images taken from space, provided the
+  	   position and altitude of the spacecraft relative to the Moon are known. 
+  	   A  wealth of images, of moderate resolution, from the American Ranger, 
+  	   Lunar Orbiter and Apollo missions can be found on the 
+  	   <a href="http://www.lpi.usra.edu/resources/" target="_blank" title="Open website in new window">Lunar and Planetary Institute</a> website.
+  	   The Ranger and Lunar Orbiter photos have full support information.  Unfortunately
+  	   few, if any, of the Apollo images give a clear indication of the date or time
+  	   at which they were taken, making it difficult to interpret the fine shadows 
+  	   they show.  The Lunar and Planetary Institute also provides a fine search 
+  	   engine for locating images of specific features.  Much higher resolution
+  	   versions of many of the Lunar Orbiter images, and some that do not appear
+  	   on the L&amp;PI website, are freely available from the 
+  	   <a href="http://astrogeology.usgs.gov/Projects/LunarOrbiterDigitization/statusmaps.html" target="_blank" title="Open website in new window">USGS</a>.
+  	   Calibration data for both Earth-based and space-based images can be co-mingled
+  	   in the same calibration file.</li>
+<a name="LoadPhoto"></a>
+<li class="calibre11"><a href="CalibratedPhotoSelection_Form.htm"><b class="calibre12">Load a calibrated photo...</b></a>: 
+  	   allows you to select an image from the current list of calibrated photos,
+  	   which can include images in both of the preceding categories.  The image
+  	   will be automatically located and loaded as a texture into the main window
+  	   based on the stored calibration data.  Optionally, you can request that
+  	   the current date, time and observer location be replaced with values
+  	   appropriate to the image being loaded.  This allows you to see the texture
+  	   in its original geometry.</li>
+<li class="calibre11"><a href="PhotosessionsSearchForm.htm"><b class="calibre12">Search a photo times list...</b></a>: 
+  	  	this selection opens a new window with various data entry boxes that allow
+		you to search through a user-supplied listing of photos or other observations
+		to identify ones taken under specified lighting conditions.  The file must be in
+		comma-separated-values text format, with the first column giving date in your local 
+		notation, the second column the Universal Time, and the third column any additional information
+		to identify the photo/observation.  LTVT will automatically tabulate your photo/observations
+		according to the location of the sub-observer and sub-solar points when they were made.
+		The listing will tell you the colongitude and librations.</li>
+<li class="calibre11"><a href="SavingOptions.htm"><b class="calibre12">Save all options...</b></a>: stores certain settings
+  	   to a user-selectable disk file, which can be used as the defaults the next time you start LTVT
+  	   or select that file.</li>
+<li class="calibre11"><a href="ChangingIniFiles.htm"><b class="calibre12">Change *.ini file...</b></a>: reloads settings
+  	   from a disk file and uses it to save new default settings.</li>
+<li class="calibre11"><b class="calibre12">Save image...</b>: This is identical to clicking 
+  	   the <a href="#Save_Image"><b class="calibre12">Save Image</b></a> button
+  	   in the lower right of the screen.  It is included here as well, because this
+  	   permits to save an image using the <b class="calibre12">ALT-F-I</b> keystroke shortcut.</li>
+<li class="calibre11"><a href="ExportTextureForm.htm"><b class="calibre12">Export texture...</b></a>: saves the
+  	   current calibrated image to disk in the former of a planet-wide (or selected
+  	   area) image in equirectangular ("simple cylindrical") projection for
+  	   construction of maps or use as in a texture in LTVT and similar programs.</li>
+<li class="calibre11"><b class="calibre12">Exit</b>: closes the main window and exits the program</li>
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="MainForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="ChangingFilenames.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>

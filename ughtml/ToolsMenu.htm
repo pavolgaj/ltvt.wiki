@@ -1,0 +1,417 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+    <title>The Tools Menu</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <link href="stylesheet.css" rel="stylesheet" type="text/css"/>
+<link href="page_styles.css" rel="stylesheet" type="text/css"/>
+
+  
+
+
+<link href="calibreHtmlOutBasicCss.css" type="text/css" rel="stylesheet" />
+
+</head>
+<body>
+
+<div class="calibreMeta">
+  <div class="calibreMetaTitle">
+  
+  
+    
+    <h1>
+      <a href="../4pe7p-7x5p0.html">LTVT User's Guide
+</a>
+    </h1>
+    
+    
+  
+  </div>
+  <div class="calibreMetaAuthor">
+    Unknown
+
+  </div>
+</div>
+
+<div class="calibreMain">
+
+  <div class="calibreEbookContent">
+    
+      <div class="calibreEbNavTop">
+        
+          <a href="ExportTextureForm.htm" class="calibreAPrev">previous page</a>
+        
+
+        
+          <a href="GotoForm.htm" class="calibreANext"> next page</a>
+        
+      </div>
+    
+
+    
+<h1 class="calibre8">The Tools Menu</h1>
+<p class="calibre5">The choices provided in the <b class="calibre12">Tools menu</b> in the upper left margin of
+the <a href="MainForm.htm">Main Screen</a> are as follows:</p>
+<ul class="calibre10">
+<li class="calibre11"><a href="GotoForm.htm"><b class="calibre12">Go to lon/lat...</b></a>: opens a dialog for re-centering
+  	   the simulation on any feature.  The desired center can be specified by longitude and latitude, 
+  	   or by feature name.  LTVT can either re-center the image without altering the viewing/lighting 
+  	   geometry or generate a completely new view showing how the Moon would look at the indicated
+  	   moment as viewed from directly over the requested point.  Note that
+      if you go to an aerial view it is not easy to restore the previous view, since, in general,
+      you will be radically changing the viewing geometry. When accessed via the <b class="calibre12"><i class="calibre6">Tools</i></b>
+      menu, the <i class="calibre6"><b class="calibre12">Go To</b></i> data boxes will retain their current values until changed; the Go To dialog
+      can also be accessed by right-clicking on the LTVT image, but in that case the
+      <i class="calibre6"><b class="calibre12">Go To</b></i> position will be automatically reset to the coordinates of the point at which
+      the mouse was clicked. In addition to its other uses, the X-Y centering option
+      of the <i class="calibre6"><b class="calibre12">Go To</b></i> tool can be used to make interactive single- or 
+      multiple-pixel adjustments to the centering of the image.</li>
+<li class="calibre11"><a href="CircleDrawingTool.htm"><b class="calibre12">Draw circle...</b></a>: opens a dialog for drawing
+  	   a circle of a specified diameter centered at a specified longtitude and latitude.
+  	   This tool can be used for interactively determining the size and location of a
+  	   previously un-catalogued feature.  It can also be used for other purposes.  For example,
+  	   drawing a circle of an appropriate diameter around the sub-observer point
+  	   will generate a line indicating the limit of what is observeable to that
+  	   observer.  As with the <i class="calibre6"><b class="calibre12">Go To</b></i> dialog, if the <b class="calibre12"><i class="calibre6">Circle Tool</i></b>
+  	   is accessed via the <b class="calibre12"><i class="calibre6">Tools</i></b> menu, the input boxes will retain
+  	   their current values.  It can also be accessed by right-clicking on the LTVT 
+  	   image, but in that case the position will be automatically reset to the 
+  	   coordinates of the point at which the mouse was clicked.</li>
+<li class="calibre11"><b class="calibre12">Draw observer's limb</b>: this option uses the 
+  	   <a href="CircleDrawingTool.htm">Circle Drawing Tool</a>
+  	   to draw a circle representing the farthest points on the lunar surface that
+  	   would be visible from the current observer's <a href="SetLocationForm.htm">location</a> at the currently specified
+  	   <a href="MainForm.htm#Date_Time">time</a> assuming an idealized spherical Moon.  This is achieved by setting the 
+  	   center of the circle to the sub-observer point and the diameter to a value
+  	   of approximately 5443 km for a 1737.4 km radius Moon (the exact value depends on the
+  	   Moon's current angular size: slightly less of the surface is visible when the
+  	   Moon is closer than normal, and slightly more when it is farther than normal).
+  	   Note that the sub-observer point calculated from the current
+  	   observer date/time/location settings may well be different from the
+  	   current values in the Sub-Observer input boxes, and the drawing of a limb
+  	   circle will not alter those values.  This permits the observer's
+  	   limb circle to be automatically superimposed on aerial and other views.
+  	   The values used for drawing the circle can be found by calling up the 
+  	   <b class="calibre12"><i class="calibre6">Circle Tool</i></b> from the <strong class="calibre12">Tools menu</strong> (calling it up with a
+  	   right mouse-click will overwrite the data).  The color of the limb circle
+  	   is determined by the color currently specified in the <strong class="calibre12"><em class="calibre6">Circle Tool</em></strong> and
+  	   can be changed by changing that prior to invoking the 
+  	   <strong class="calibre12"><em class="calibre6">Draw observer's limb</em></strong> command.</li>
+<li class="calibre11"><a href="ModifyLabels.htm"><b class="calibre12">Change dot/label preferences...</b></a>: if you wish
+      to add feature name labels next to the dots in a LTVT image, this gives you control
+      over the size, style, content and placement of the labels.  It also lets you adjust
+      the size and color of the dots and the colors of the letters used to annotated
+      saved LTVT images. </li>
+<li class="calibre11"><a href="DisplayOptionsForm.htm"><b class="calibre12">Change cartographic options...</b></a>: opens a 
+  	   form that lets you invert the image left/right or up/down, and color the sky
+  	   black or white; change to cartographic mode; or rotate the image through an
+  	   arbitary angle. You may also alter the presence or absence of the libration and
+  	   terminator circles, as well as the color used for areas with no data when a user
+  	   supplied photo is loaded as a texture.  Finally there is option that allows you
+  	   to set LTVT to automatically draw a map for the current date and universal time
+  	   each time you start the program.</li>
+<li class="calibre11"><a href="TargetPlanetSelectionForm.htm"><b class="calibre12">Change target planet...</b></a>: 
+  	   Changes the solar system body used for computing the Sub-observer and Sub-solar
+  	   points (based on the specified date, time and observer location), which in
+  	   turn determine the geometry of the simulate image, to something other than the Moon.</li>
+<li class="calibre11"><a href="DemOptionsForm.htm"><b class="calibre12">Change DEM options...</b></a>: opens a 
+  	   form that lets you select the file and options for simulating lunar images
+  	   based on a Digital Elevation Model (DEM).</li>
+<li class="calibre11"><a href="ContourDrawingTool.htm"><b class="calibre12">Draw DEM height contours...</b></a>: 
+  	   adds contour lines at a user selectable interval if a DEM has been loaded.</li>
+<li class="calibre11"><a href="MouseOptionsForm.htm"><b class="calibre12">Change mouse options...</b></a>: opens a 
+  	   form that lets you choose the kind of cursor (mouse pointer symbol) you want to use;
+  	   and select from several optional kinds of information that can be displayed as the
+  	   mouse is moved relative to a reference point.  These options allow you to measure
+  	   distances on the Moon's surface (in both degrees and kilometers), and to estimate
+  	   the difference in elevation between two points, either on the basis of the lengths of
+  	   shadows or the distance beyond the terminator at which light can be seen.
+  	   There is also a readout of the coordinates of the current reference point and
+  	   the sun angle at that point. </li>
+<li class="calibre11"><a href="LibrationTabulatorForm.htm"><b class="calibre12">Tabulate librations...</b></a>: 
+  	   opens a window containing a separate sub-program for answering questions
+  	   involving the Moon's rocking motions in longitude and latitude as seen
+  	   from a given place on Earth.  These affect when objects near the Moon's
+  	   limb will be visible.</li>
+<li class="calibre11"><a href="EarthViewer.htm"><b class="calibre12">Show Earth viewed from Moon</b></a>: 
+  	   changes the image in the Main Window to one showing a view of the Earth
+  	   centered on the point at which the Moon is directly overhead, based on the
+  	   date and time currently specified at the top of the window. This image shows
+  	   at a glance all parts of the world from which the Moon is then visible, and
+  	   red and blue lines separate the sunlit and dark parts of the Earth in the
+  	   same way as they do for lunar images.  The <a href="#MousePosition">mouse readout</a> 
+  	   changes to one giving the Moon observing parameters for a sea-level observer 
+  	   at the current mouse point on Earth, and most of the 
+  	   <a href="ImageRightClickMenu.htm">right-click image options</a> are disabled. 
+  	   To return to the previous lunar image, simply click <strong class="calibre12">Texture</strong>.</li>
+<a name="Rukl"></a>
+<li class="calibre11"><b class="calibre12">Draw Rükl grid</b>: 
+  	   superimposes a rectangular grid over the image in the Main LTVT window.
+  	   If the image is drawn in lunar atlas (north or south up) orientation with
+  	   zero rotation and with zero libration (Sub-Observer coordinates set to zero), 
+  	   then the rectangles correspond to the grid sections in
+  	   Antonin Rükl's <a href="http://the-moon.wikispaces.com/Rükl+Index+Map" title="Open site in a web browser window">Atlas</a>.  The rectangles zoom
+      and re-center with the image, however they are drawn in an X-Y fashion and
+      will not be correct with the orientation, rotation or librations are 
+      different from those just specified.  The grid is drawn in the current 
+      <a href="DisplayOptionsForm.htm">grid color</a>,
+      and its spacing is detemined by the settings in the Rükl panel of the 
+      <a href="GotoForm.htm">GoTo menu</a>. If the latter is set to the 
+      <em class="calibre6">Center on</em> option, then the normal Rükl grid spacing is used.
+      If one of the quadrant options is selected, then dashed horizontal
+      and vertical centerlines are added, dividing each map section into
+      four quadrants. A warning box appears if one attempts to add the Rükl grid
+      to an image drawn with the either Sub-Observer coordinate set to a value
+      other than zero.</li>
+</ul>
+
+
+
+  </div>
+
+  
+  <div class="calibreToc">
+    <h2><a href="../4pe7p-7x5p0.html"> Table of contents</a></h2>
+     <div>
+  <ul>
+    <li>
+      <a href=".">Welcome to LTVT</a>
+      <ul>
+        <li>
+          <a href="TitlePage.htm">The User's Guide</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Overview</a>
+      <ul>
+        <li>
+          <a href="Getting_Started.htm">What is LTVT?</a>
+        </li>
+        <li>
+          <a href="Why_LTVT.htm">Why LTVT?</a>
+        </li>
+        <li>
+          <a href="What_LTVT_can_do.htm">What LTVT can do for you</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What You Need to Know</a>
+      <ul>
+        <li>
+          <a href="Distribution.htm">How LTVT is distributed</a>
+        </li>
+        <li>
+          <a href="WhatFilesAreNeeded.htm">Overview of disk files</a>
+        </li>
+        <li>
+          <a href="TextureFiles.htm">Texture files</a>
+        </li>
+        <li>
+          <a href="JPL_EphemerisFiles.htm">JPL Ephemeris files</a>
+        </li>
+        <li>
+          <a href="LunarFeatureFile.htm">The Named Lunar Features file</a>
+        </li>
+        <li>
+          <a href="TAI_Offsets.htm">The TAI Offsets file</a>
+        </li>
+        <li>
+          <a href="TheINI_File.htm">The LTVT.ini parameters file</a>
+        </li>
+        <li>
+          <a href="FileOpeningDialogs.htm">File opening dialogs</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Getting Started - Step by Step</a>
+      <ul>
+        <li>
+          <a href="Installation.htm">Install and Test</a>
+        </li>
+        <li>
+          <a href="AccessingHelp.htm">Accessing Help</a>
+        </li>
+        <li>
+          <a href="EphemerisFilesStepByStep.htm">Adding JPL Ephemeris Files</a>
+        </li>
+        <li>
+          <a href="TextureFilesStepByStep.htm">Adding Texture Files</a>
+        </li>
+        <li>
+          <a href="ChangingTextureFiles.htm">Changing texture files</a>
+        </li>
+        <li>
+          <a href="SavingOptions.htm">Saving your options</a>
+        </li>
+        <li>
+          <a href="AccuracyAndInterpretation.htm">Interpreting the results</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">What the Buttons Do</a>
+      <ul>
+        <li>
+          <a href="MainForm.htm">The Main Window</a>
+        </li>
+        <li>
+          <a href="FilesMenu.htm">The Files Menu</a>
+        </li>
+        <li>
+          <a href="ChangingFilenames.htm">The Change File Associations Window</a>
+        </li>
+        <li>
+          <a href="PhotoCalibration_Form.htm">The Calibrate a User Photo Window</a>
+        </li>
+        <li>
+          <a href="SatellitePhotoCalibration_Form.htm">The Calibrate a Satellite Photo Window</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="CalibratedPhotoSelection_Form.htm">The Load a Calibrated Photo Window</a>
+        </li>
+        <li>
+          <a href="LTO_Viewer.htm">The Lunar Chart Viewer/Loader</a>
+        </li>
+        <li>
+          <a href="ExportTextureForm.htm">The Export Texture Window</a>
+        </li>
+        <li>
+          <a href="ToolsMenu.htm">The Tools Menu</a>
+        </li>
+        <li>
+          <a href="GotoForm.htm">The Go To Window</a>
+        </li>
+        <li>
+          <a href="CircleDrawingTool.htm">The Circle Drawing Tool</a>
+        </li>
+        <li>
+          <a href="TargetPlanetSelectionForm.htm">Changing the Target Planet</a>
+        </li>
+        <li>
+          <a href="ModifyLabels.htm">The Change Dots/Labels Window</a>
+        </li>
+        <li>
+          <a href="DisplayOptionsForm.htm">The Change Cartographic Options Window</a>
+        </li>
+        <li>
+          <a href="MouseOptionsForm.htm">The Change Mouse Options Window</a>
+        </li>
+        <li>
+          <a href="DemOptionsForm.htm">The Change DEM Options Window</a>
+        </li>
+        <li>
+          <a href="ContourDrawingTool.htm">The Contour Drawing Tool</a>
+        </li>
+        <li>
+          <a href="ImageRightClickMenu.htm">The Image Right-Click Menu</a>
+        </li>
+        <li>
+          <a href="SetYearForm.htm">The Set Year Window</a>
+        </li>
+        <li>
+          <a href="SetLocationForm.htm">The Change Location Window</a>
+        </li>
+        <li>
+          <a href="ObserverLocationNameForm.htm">New Location Entry Form</a>
+        </li>
+        <li>
+          <a href="MoonEventPredictorForm.htm">The Moon Event Predictor Window</a>
+        </li>
+        <li>
+          <a href="LibrationTabulatorForm.htm">The Libration Tabulator Window</a>
+        </li>
+        <li>
+          <a href="PhotosessionsSearchForm.htm">The Search for Photos Window</a>
+        </li>
+        <li>
+          <a href="PopUpMemo.htm">The Pop-up Memo</a>
+        </li>
+        <li>
+          <a href="CommentEntryForm.htm">The Comment Entry Form</a>
+        </li>
+        <li>
+          <a href="EarthViewer.htm">Earth viewed from Moon</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Frequently Asked Questions</a>
+      <ul>
+        <li>
+          <a href="FAQ.htm">LTVT FAQ</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Technical Details</a>
+      <ul>
+        <li>
+          <a href="SystemRequirements.htm">System Requirements</a>
+        </li>
+        <li>
+          <a href="HowLTVT_Works.htm">How LTVT Works</a>
+        </li>
+        <li>
+          <a href="JPL_Horizons.htm">JPL Horizons</a>
+        </li>
+        <li>
+          <a href="CSV_files.htm">CSV files</a>
+        </li>
+        <li>
+          <a href="About_DEM_files.htm">DEM files</a>
+        </li>
+        <li>
+          <a href="Why_UT.htm">Why does LTVT work only in UT?</a>
+        </li>
+        <li>
+          <a href="SelenographicCoordinates.htm">What are selenographic coordinates?</a>
+        </li>
+        <li>
+          <a href="X-Y.htm">What do the X and Y mean?</a>
+        </li>
+        <li>
+          <a href="WhereIsTheTerminatorReally.htm">Where is the terminator really?</a>
+        </li>
+        <li>
+          <a href="Limitations.htm">Limitations/Known Issues</a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href=".">Contact</a>
+      <ul>
+        <li>
+          <a href="Contact_Support.htm">Contact/Support</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+
+  </div>
+  
+
+  <div class="calibreEbNav">
+    
+      <a href="ExportTextureForm.htm" class="calibreAPrev">previous page</a>
+    
+
+    <a href="../4pe7p-7x5p0.html" class="calibreAHome"> start</a>
+
+    
+      <a href="GotoForm.htm" class="calibreANext"> next page</a>
+    
+  </div>
+
+</div>
+
+</body>
+</html>
